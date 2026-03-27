@@ -1,0 +1,25 @@
+file format : IDRISI Vector A.1
+file title  : 50 Contours
+id type     : real
+file type   : binary
+object type : line
+ref. system : utm-45n
+ref. units  : m
+unit dist.  : 1
+min. X      : 329120
+max. X      : 351950
+min. Y      : 3055500
+max. Y      : 3070200
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1259
+max. value  : 2048
+display min : 1259
+display max : 2048
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the CONTOUR module with the command line: 
+lineage     : C:\Data\Kathmandu\katdem30.rst*C:\Data\Kathmandu\DEMContours.vct*1259*2048*50*y*n

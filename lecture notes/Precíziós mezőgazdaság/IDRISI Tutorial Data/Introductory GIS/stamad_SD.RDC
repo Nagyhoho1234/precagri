@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : NDVI Madagascar Jan 1982
+data type   : real
+file type   : binary
+columns     : 104
+rows        : 202
+ref. system : clabs_ae
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 7408000.0000000
+max. X      : 8240000.0000000
+min. Y      : 1936000.0000000
+max. Y      : 3552000.0000000
+pos'n error : unknown
+resolution  : 8000.0000000
+min. value  : 0.0000000
+max. value  : 84.9325027
+display min : 0.0000000
+display max : 84.9325027
+value units : unspecified
+value error : unknown
+flag value  : 0.0000000
+flag def'n  : No Data
+legend cats : 0
+lineage     : This file was created by the TStats module with the command line: 
+lineage     : 111*D:\IDRISI Tutorial Data\Introductory GIS\madgroup.rgf*D:\IDRISI Tutorial Data\Introductory GIS\stamad*0*255*0*10

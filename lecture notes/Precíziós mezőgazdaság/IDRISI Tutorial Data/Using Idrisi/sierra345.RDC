@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : Sierra de Gredos Landsat Bands 3,4,5 1% Saturation
+data type   : RGB24
+file type   : binary
+columns     : 934
+rows        : 700
+ref. system : utm-30n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 342985.0000000
+max. X      : 371005.0000000
+min. Y      : 4456985.0000000
+max. Y      : 4477985.0000000
+pos'n error : unknown
+resolution  : 30
+min. value  : 13 17 19
+max. value  : 203 165 115
+display min : 21 20 25
+display max : 145 113 66
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by COMPOSITE with the command line: 
+lineage     : d:\idrisi32 tutorial\using idrisi32\sierra3.rst*d:\idrisi32 tutorial\using idrisi32\sierra4.rst*d:\idrisi32 tutorial\using idrisi32\sierra5.rst*d:\idrisi32 tutorial\using idrisi32\sierra345new.rst*1*2*1.0*3

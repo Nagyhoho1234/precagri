@@ -1,0 +1,37 @@
+file format : IDRISI Vector A.1
+file title  : Massachusetts State Environmental Regions
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1
+min. X      : 33861.2617187
+max. X      : 330846.09375
+min. Y      : 777514.3125
+max. Y      : 959747.4375
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 10
+display min : 0
+display max : 10
+value units : classes
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 10
+code      1 : Berkshires
+code      2 : Connecticut River Valley
+code      3 : Quabbin
+code      4 : Montachusett
+code      5 : Blackstone River Valley
+code      6 : Northeast
+code      7 : Interstate 495 Corridor
+code      8 : Boston Metropolitan
+code      9 : Southeast
+code     10 : Cape Cod and Islands
+lineage     : This file was created by SHAPEIDR with the command line:
+lineage     : SHAPEIDR 1*C:\Temp\stenvrp1.shp*C:\Data\MassDBW\stenv.vct*spc83ma1*m*1.0
+comment     : This file was created by the CONVERT module with the command line: 
+comment     : C:\Data\MassDBW\stenv_reg_id.vct*C:\Data\MassDBW\stenv_reg_id.vct*V*1*2*2

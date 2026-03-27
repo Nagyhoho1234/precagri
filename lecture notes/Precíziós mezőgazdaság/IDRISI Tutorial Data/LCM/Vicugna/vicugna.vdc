@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Vicugna Range Polygon
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1
+min. X      : -77.9771728515625
+max. X      : -65.4191207885742
+min. Y      : -22.9011116027832
+max. Y      : -7.13647794723511
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 1
+display min : 1
+display max : 1
+value units : classes
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

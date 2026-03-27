@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : Lawn Grass Sample Area -- Golf Course
+data type   : byte
+file type   : binary
+columns     : 8081
+rows        : 7765
+ref. system : utm-19n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 195624.0000000
+max. X      : 425932.5000000
+min. Y      : 4514913.0000000
+max. Y      : 4736215.5000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the POLYRAS module with the command line: 
+lineage     : C:\Data\Atmosc\Working\golf2.vct*C:\Data\Atmosc\Working\golf2.rst

@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Njolomole, Malawi SPOT Band 1
+data type   : byte
+file type   : binary
+columns     : 509
+rows        : 571
+ref. system : plane
+ref. units  : m
+unit dist.  : 20.0000000
+min. X      : 156.0000000
+max. X      : 665.0000000
+min. Y      : 8.0000000
+max. Y      : 579.0000000
+pos'n error : unknown
+resolution  : 1.0000000
+min. value  : 25
+max. value  : 78
+display min : 31
+display max : 54
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Las Piedras, Venezuela
+data type   : rGB24
+file type   : binary
+columns     : 797
+rows        : 493
+ref. system : utm-19n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 308355.7500000
+max. X      : 331070.2500000
+min. Y      : 976566.7500000
+max. Y      : 990617.2500000
+pos'n error : unknown
+resolution  : 28.5
+min. value  : 13 13 22
+max. value  : 255 171 248
+display min : 36 29 38
+display max : 134 124 101
+value units : m
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

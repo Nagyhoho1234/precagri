@@ -1,0 +1,231 @@
+Document_Type=GLCF_GRANULE_METADATA;
+Document_Version=2.000;
+Document_Specification_URL=http://glcf.umiacs.umd.edu/metadata/glcfmeta.html;
+Generation_Date_Time=2000-09-07 11:22:20;
+GLCF_Granule_ID=3243;
+Granule_Context=LANDSAT,SATELLITE;
+Data_Set_Name=LANDSAT_THEMATIC_MAPPER;
+Data_Set_Code=1;
+Data_Set_ID=P012R31_5T870916;
+Description=TM: 09/16/1987\; WRS-2:012/031.0 (Orthorectified);
+Projection_Name=UNIVERSAL_TRANSVERSE_MERCATOR;
+Projection_Code=1;
+Ellipsoid_Name=WGS_84;
+Ellipsoid_Code=8;
+Ellipsoid_Semi-Major_Axis=6378137.000;
+Ellipsoid_Semi-Minor_Axis=6356752.314;
+Ellipsoid_Origin_Offset=0.000,0.000,0.000;
+Ellipsoid_Rotation_Offset=0.000000,0.000000,0.000000;
+Map_Zone=19;
+Datum=WGS84;
+Coordinate_Units_Name=METERS;
+Coordinate_Units_Code=2;
+USGS_Projection_Parameters=6.37813700000000e+06,6.35675231414000e+06,5.00000000000000e+00,1.20000000000000e+01,0.00000000000000e+00,0.00000000000000e+00,0.00000000000000e+00,0.00000000000000e+00,0.00000000000000e+00,0.00000000000000e+00,0.00000000000000e+00,0.00000000000000e+00,1.00000000000000e+00,0.00000000000000e+00,0.00000000000000e+00;
+Upper_Left_Corner=1.95624000000000e+05,4.73621550000000e+06;
+Upper_Right_Corner=4.25932500000000e+05,4.73621550000000e+06;
+Lower_Right_Corner=4.25932500000000e+05,4.51491300000000e+06;
+Lower_Left_Corner=1.95624000000000e+05,4.51491300000000e+06;
+Geographic_Upper_Left_Corner=072d43'01.6795"E,042d43'05.2087"N;
+Geographic_Upper_Right_Corner=069d54'19.4739"E,042d46'29.6312"N;
+Geographic_Lower_Right_Corner=069d52'40.0754"E,040d46'54.7114"N;
+Geographic_Lower_Left_Corner=072d36'14.6297"E,040d43'44.0144"N;
+WRS_Type=2;
+WRS_Path=012;
+WRS_Row=031.0;
+Orientation_Angle=273.016527;
+Start_Date_Time=1987-09-16 14:53:59.660;
+End_Date_Time=1987-09-16 14:53:59.660;
+Solar_Elevation=45.18;
+Solar_Azimuth=142.22;
+Processing_Date_Time=1999-04-22 15:34:10;
+Processing_Level=08;
+Processing_Software=NLAPS;
+Processing_Software_Version=3_5_4E;
+Processing_Resampling_Method=CC;
+Satellite=LANDSAT5;
+Sensor=TM;
+Data_Orientation=UPPER_LEFT/RIGHT;
+Granule_Portion=FULL_GRANULE;
+Total_Data_Size=128436528;
+Number_Data_Files=7;
+Preview_Image=p012r31_5t870916.tar.jpg;
+Number_Ancillary_Files=3;
+Data_URL=ftp://hpssftp.umiacs.umd.edu/u/ftp/data/glcf/TM/orthorect/p012r31_5t870916;
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916_nn1.tif.gz;
+File_Description=Band 1 (gzipped);
+File_Context=RASTER;
+File_Size=20315669;
+Number_Of_Lines=7765;
+Pixels_Per_Line=8081;
+Pixel_Order=NOT_INVERTED;
+Pixel_Format=BYTE;
+Pixel_Resolution=2.85000000000000e+01,2.85000000000000e+01;
+Pixel_Resolution_Units=METERS;
+Reference_Point=3.10778250000000e+05,4.62556425000000e+06;
+Reference_Offset=-285.12,-10.57;
+Reference_Location=SCENE_CENTER;
+Wavelengths=0.45,0.52;
+Gains_And_Biases=6.02431400000000e-01,-1.52000000000000e+00;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916_nn2.tif.gz;
+File_Description=Band 2 (gzipped);
+File_Context=RASTER;
+File_Size=16460513;
+Number_Of_Lines=7765;
+Pixels_Per_Line=8081;
+Pixel_Order=NOT_INVERTED;
+Pixel_Format=BYTE;
+Pixel_Resolution=2.85000000000000e+01,2.85000000000000e+01;
+Pixel_Resolution_Units=METERS;
+Reference_Point=3.10778250000000e+05,4.62556425000000e+06;
+Reference_Offset=-285.12,-10.57;
+Reference_Location=SCENE_CENTER;
+Wavelengths=0.52,0.60;
+Gains_And_Biases=1.17509810000000e+00,-2.83999990000000e+00;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916_nn3.tif.gz;
+File_Description=Band 3 (gzipped);
+File_Context=RASTER;
+File_Size=18737754;
+Number_Of_Lines=7765;
+Pixels_Per_Line=8081;
+Pixel_Order=NOT_INVERTED;
+Pixel_Format=BYTE;
+Pixel_Resolution=2.85000000000000e+01,2.85000000000000e+01;
+Pixel_Resolution_Units=METERS;
+Reference_Point=3.10778250000000e+05,4.62556425000000e+06;
+Reference_Offset=-285.12,-10.57;
+Reference_Location=SCENE_CENTER;
+Wavelengths=0.63,0.69;
+Gains_And_Biases=8.05764700000000e-01,-1.17000000000000e+00;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916_nn4.tif.gz;
+File_Description=Band 4 (gzipped);
+File_Context=RASTER;
+File_Size=21466319;
+Number_Of_Lines=7765;
+Pixels_Per_Line=8081;
+Pixel_Order=NOT_INVERTED;
+Pixel_Format=BYTE;
+Pixel_Resolution=2.85000000000000e+01,2.85000000000000e+01;
+Pixel_Resolution_Units=METERS;
+Reference_Point=3.10778250000000e+05,4.62556425000000e+06;
+Reference_Offset=-285.12,-10.57;
+Reference_Location=SCENE_CENTER;
+Wavelengths=0.76,0.90;
+Gains_And_Biases=8.14549000000000e-01,-1.51000000000000e+00;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916_nn5.tif.gz;
+File_Description=Band 5 (gzipped);
+File_Context=RASTER;
+File_Size=24251720;
+Number_Of_Lines=7765;
+Pixels_Per_Line=8081;
+Pixel_Order=NOT_INVERTED;
+Pixel_Format=BYTE;
+Pixel_Resolution=2.85000000000000e+01,2.85000000000000e+01;
+Pixel_Resolution_Units=METERS;
+Reference_Point=3.10778250000000e+05,4.62556425000000e+06;
+Reference_Offset=-285.12,-10.57;
+Reference_Location=SCENE_CENTER;
+Wavelengths=1.55,1.75;
+Gains_And_Biases=1.08078400000000e-01,-3.70000000000000e-01;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916_nn6.tif.gz;
+File_Description=Band 6 (gzipped);
+File_Context=RASTER;
+File_Size=8750779;
+Number_Of_Lines=7765;
+Pixels_Per_Line=8081;
+Pixel_Order=NOT_INVERTED;
+Pixel_Format=BYTE;
+Pixel_Resolution=2.85000000000000e+01,2.85000000000000e+01;
+Pixel_Resolution_Units=METERS;
+Reference_Point=3.10778250000000e+05,4.62556425000000e+06;
+Reference_Offset=-285.12,-10.57;
+Reference_Location=SCENE_CENTER;
+Wavelengths=10.40,12.50;
+Gains_And_Biases=5.51582000000000e-02,1.23779960000000e+00;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916_nn7.tif.gz;
+File_Description=Band 7 (gzipped);
+File_Context=RASTER;
+File_Size=18374986;
+Number_Of_Lines=7765;
+Pixels_Per_Line=8081;
+Pixel_Order=NOT_INVERTED;
+Pixel_Format=BYTE;
+Pixel_Resolution=2.85000000000000e+01,2.85000000000000e+01;
+Pixel_Resolution_Units=METERS;
+Reference_Point=3.10778250000000e+05,4.62556425000000e+06;
+Reference_Offset=-285.12,-10.57;
+Reference_Location=SCENE_CENTER;
+Wavelengths=2.08,2.35;
+Gains_And_Biases=5.69804000000000e-02,-1.50000000000000e-01;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916.hdr;
+File_Description=header file;
+File_Size=2637;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916.met;
+File_Description=meta file;
+File_Size=361;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section File
+#-----------------------------------------------------------------------------
+File_Name=p012r31_5t870916.glcf;
+File_Description=GLCF METADATA;
+File_Context=GLCF_METADATA;
+#-----------------------------------------------------------------------------
+:End Section
+
+:Begin Section Data_Center_Contact
+#-----------------------------------------------------------------------------
+Global Land Cover Facility
+Science Applications Office
+University of Maryland Institute for Advanced Computer Studies
+3332 A.V. Williams Building
+College Park, MD 20742
+
+Email address: glcf@glcf.umiacs.umd.edu
+URL: http://glcf.umiacs.umd.edu
+#-----------------------------------------------------------------------------
+:End Section

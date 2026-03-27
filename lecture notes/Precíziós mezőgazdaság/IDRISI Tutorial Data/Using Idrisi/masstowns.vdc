@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Towns of Massachusetts
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1
+min. X      : 33800
+max. X      : 330900
+min. Y      : 777000
+max. Y      : 959800
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 351
+display min : 1
+display max : 351
+value units : classes
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

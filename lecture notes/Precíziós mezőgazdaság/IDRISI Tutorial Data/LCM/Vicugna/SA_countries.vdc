@@ -1,0 +1,70 @@
+file format : IDRISI Vector A.1
+file title  : Country Boundaries
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1
+min. X      : -118.404167175293
+max. X      : -26.2413902282715
+min. Y      : -58.4986114501953
+max. Y      : 32.7184562683105
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 47
+display min : 1
+display max : 47
+value units : classes
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 47
+code      1 : Bahamas
+code      2 : Dominican Republic
+code      3 : Cayman Islands
+code      4 : British Virgin Islands
+code      5 : Puerto Rico
+code      6 : Anguilla
+code      7 : St. Kitts & Nevis
+code      8 : Antigua  & Barbuda
+code      9 : Monteserrat
+code     10 : Guadeloupe
+code     11 : Martinique
+code     12 : St. Lucia
+code     13 : El Salvador
+code     14 : St. Vincent & the Grenadines
+code     15 : Barbados
+code     16 : Nicaragua
+code     17 : Aruba
+code     18 : Netherlands Antilles
+code     19 : Grenada
+code     20 : Trinidad & Tobago
+code     21 : Guyana
+code     22 : Suriname
+code     23 : French Guiana
+code     24 : Ecuador
+code     25 : Paraguay
+code     26 : Argentina
+code     27 : Uruguay
+code     28 : Falkland Islands
+code     29 : South Georgia & the South Sandwich Island
+code     30 : Mexico
+code     31 : Chile
+code     32 : Dominica
+code     33 : Venezuela
+code     34 : Peru
+code     35 : Bolivia
+code     36 : Brazil
+code     37 : Virgin Islands
+code     38 : Belize
+code     39 : Honduras
+code     40 : Guatemala
+code     41 : Costa Rica
+code     42 : Panama
+code     43 : Colombia
+code     44 : Jamaica
+code     45 : Haiti
+code     46 : Cuba
+code     47 : Turks & Caicos Islands

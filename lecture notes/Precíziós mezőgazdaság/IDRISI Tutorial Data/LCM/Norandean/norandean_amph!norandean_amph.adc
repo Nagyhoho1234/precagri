@@ -1,0 +1,113 @@
+file format : IDRISI Values A.1
+file title  : Database: norandean_amph; Table: norandean_amph
+file type   : ascii
+records     : 556
+fields      : 9
+field 0     : IDR_ID
+data type   : integer
+format      : 0
+min. value  : 1
+max. value  : 556
+display min : 1
+display max : 556
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 1     : SPECIESNAM
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 2     : FIRST_RED_
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 3     : FIRST_GENU
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 4     : FIRST_SP_1
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 5     : FIRST_ORDE
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 6     : FIRST_FAMI
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 7     : COUNT
+data type   : real
+format      : 0
+min. value  : 0
+max. value  : 31
+display min : 0
+display max : 31
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 8     : LIST_CRITE
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0

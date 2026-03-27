@@ -1,0 +1,29 @@
+file format : IDRISI Vector A.1
+file title  : Netherlands ZIP3 Districts
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : UTM-30N
+ref. units  : m
+unit dist.  : 1
+min. X      : 525685.375693
+max. X      : 782578.032324
+min. Y      : 5625837.055968
+max. Y      : 5939526.026695
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 794
+display min : 1
+display max : 794
+value units : 
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : Data derived from Macon Maps and Data Professional Sets
+lineage     : EURO Edition
+lineage     : Courtesy of MaconUSA 
+lineage     : www.maconusa.com
+lineage     : email : maconusa@msn.com
+lineage     : tel : +1-617-254-2295

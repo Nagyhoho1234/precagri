@@ -1,0 +1,30 @@
+file format : IDRISI Raster A.1
+file title  : Sierra de Gredos : Fire Risk
+data type   : byte
+file type   : binary
+columns     : 934
+rows        : 700
+ref. system : utm-30n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 343000.0000000
+max. X      : 371020.0000000
+min. Y      : 4457000.0000000
+max. Y      : 4478000.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 5
+display min : 1
+display max : 5
+value units : 1
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 6
+code      0 : 
+code      1 : Unforested
+code      2 : Low
+code      3 : Moderate
+code      4 : High
+code      5 : Severe

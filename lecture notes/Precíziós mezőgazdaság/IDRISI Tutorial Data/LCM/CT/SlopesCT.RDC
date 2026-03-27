@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Slope Gradients
+data type   : real
+file type   : binary
+columns     : 987
+rows        : 923
+ref. system : utm-20s
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 544320.2353000
+max. X      : 692370.2353000
+min. Y      : 8170450.7479000
+max. Y      : 8308900.7479000
+pos'n error : 0.3516241
+resolution  : 150
+min. value  : 0.0039756
+max. value  : 60.1672821
+display min : 0.0039756
+display max : 60.1672821
+value units : slope gradients
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

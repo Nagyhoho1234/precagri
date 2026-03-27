@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Vietnam TM Band 7
+data type   : byte
+file type   : binary
+columns     : 525
+rows        : 280
+ref. system : utm-48n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 561180.0000000
+max. X      : 576930.0000000
+min. Y      : 2080060.0000000
+max. Y      : 2088460.0000000
+pos'n error : 2.6280129
+resolution  : 30.0000000
+min. value  : 0
+max. value  : 113
+display min : 0
+display max : 113
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : no data
+legend cats : 0

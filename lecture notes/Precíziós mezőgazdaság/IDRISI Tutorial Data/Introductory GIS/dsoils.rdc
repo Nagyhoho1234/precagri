@@ -1,0 +1,30 @@
+file format : IDRISI Raster A.1
+file title  : Dirol Plain, Mauritania : Soils
+data type   : byte
+file type   : binary
+columns     : 510
+rows        : 406
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 15300.0000000
+min. Y      : 0.0000000
+max. Y      : 12180.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 5
+display min : 0
+display max : 5
+value units : classes
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 6
+code      0 : No Data
+code      1 : Heavy Clays
+code      2 : Clays
+code      3 : Sandy Clays
+code      4 : Levee
+code      5 : Stony

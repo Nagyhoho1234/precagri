@@ -1,0 +1,28 @@
+file format : IDRISI Raster A.1
+file title  : Kathmandu DEM
+data type   : integer
+file type   : binary
+columns     : 761
+rows        : 490
+ref. system : utm-45n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 329120.0000000
+max. X      : 351950.0000000
+min. Y      : 3055500.0000000
+max. Y      : 3070200.0000000
+pos'n error : unknown
+resolution  : 30.0000000
+min. value  : 1259
+max. value  : 2048
+display min : 1259
+display max : 2048
+value units : meters
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the OVERLAY module with the command line: 
+lineage     : 7*C:\Data\Kathmandu\dem\tmpfilmean.rst*C:\Data\Kathmandu\dem\katdem30.rst*C:\Data\Kathmandu\dem\katdem30whole.rst
+lineage     : This file was created by the CONVERT module with the command line: 
+lineage     : 1*C:\Data\Kathmandu\KVDEM.rst*C:\Data\Kathmandu\KVDEM.rst*1*2*2

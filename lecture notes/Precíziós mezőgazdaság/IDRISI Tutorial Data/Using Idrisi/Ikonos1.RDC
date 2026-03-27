@@ -1,0 +1,27 @@
+file format : IDRISI Raster A.1
+file title  : IKONOS 1m Panchromatic Anaglyphic Pair
+data type   : byte
+file type   : binary
+columns     : 1327
+rows        : 1103
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 3384.0000000
+max. X      : 4711.0000000
+min. Y      : 2854.0000000
+max. Y      : 3957.0000000
+pos'n error : unknown
+resolution  : 1.0000000
+min. value  : 0
+max. value  : 255
+display min : 6
+display max : 136
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+lineage     : Extracted as a subsample from po_39940_pan_0000010000.tif
+comment     : Image Courtesy of Space Imaging
+comment     : Left Image

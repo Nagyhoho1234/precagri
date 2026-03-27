@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : IKONOS 1m Panchromatic Anaglyphic Pair
+data type   : byte
+file type   : binary
+columns     : 640
+rows        : 480
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 640.0000000
+min. Y      : 0.0000000
+max. Y      : 480.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 255
+display min : 3
+display max : 114
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the ORTHO module with the command line: 
+lineage     : C:\IDRISI Tutorial Data\Using IDRISI\Ikonos1.rst*C:\IDRISI Tutorial Data\Using IDRISI\orthotmp.rst*2*50*50*1*#*#*C:\IDRISI Tutorial Data\Using IDRISI\Ikonos2.rst*C:\Program Files\IDRISI Taiga\Symbols\UniformBlue1.smp

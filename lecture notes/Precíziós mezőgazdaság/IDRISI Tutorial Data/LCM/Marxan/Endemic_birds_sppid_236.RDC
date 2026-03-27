@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : Projection from LATLONG to LATLONG
+data type   : byte
+file type   : binary
+columns     : 322
+rows        : 319
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -70.7304230
+max. X      : -56.3580170
+min. Y      : -23.3059540
+max. Y      : -9.0667171
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : no data
+legend cats : 0
+lineage     : This file was created by the PROJECT module with the command line: 
+lineage     : 1*\\Nas01\CLDA\Species\Original_August06\Birds\Birds30_bool_236.rst*C:\IDRISI Andes\Georef\LATLONG.ref*C:\CI\Bolivia_case_study\5km_Birds30_bool_236.rst*C:\IDRISI Andes\Georef\LATLONG.ref*-70.7304230*-56.3580170*-23.3059547*-9.0667171*322*319*0.0*1

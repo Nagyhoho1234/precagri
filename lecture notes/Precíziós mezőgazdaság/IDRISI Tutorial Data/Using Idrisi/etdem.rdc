@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : DEM of Ethiopia
+data type   : real
+file type   : binary
+columns     : 512
+rows        : 400
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : 33.3139992
+max. X      : 47.8100014
+min. Y      : 3.4029000
+max. Y      : 14.7349005
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0.0000000
+max. value  : 4267.0000000
+display min : 0.0000000
+display max : 4267.0000000
+value units : m
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

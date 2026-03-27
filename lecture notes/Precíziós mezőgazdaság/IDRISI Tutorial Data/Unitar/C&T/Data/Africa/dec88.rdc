@@ -1,0 +1,27 @@
+file format : IDRISI Raster A.1
+file title  : Normalized Vegetation Index December, 1988
+data type   : byte
+file type   : binary
+columns     : 240
+rows        : 219
+ref. system : lat/long
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -20.0000000
+max. X      : 60.0000000
+min. Y      : -35.0000000
+max. Y      : 38.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 180
+display min : 0
+display max : 180
+value units : unknown
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+comment     : Distributed as part of the UNITAR
+comment     : Explorations in Geographic Information Systems Technology
+comment     : Vol 1: Change and Time Series Analysis

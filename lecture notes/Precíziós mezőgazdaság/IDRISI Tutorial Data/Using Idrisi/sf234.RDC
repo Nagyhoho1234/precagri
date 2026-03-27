@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : Landsat Bands 2,3,4
+data type   : RGB24
+file type   : binary
+columns     : 4390
+rows        : 4924
+ref. system : utm-10n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 512243.6343030
+max. X      : 643927.0494900
+min. Y      : 4080504.3673641
+max. Y      : 4228203.6230866
+pos'n error : unknown
+resolution  : 30.0000000
+min. value  : 0 0 0
+max. value  : 255 255 255
+display min : 0 0 0
+display max : 255 255 255
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the WINDOW module with the command line: 
+lineage     : C:\Data\SanFrancisco\SF234.rst*C:\IDRISI TUTORIAL\USING IDRISI\XF234.rst*1*1685*860*6074*5783*0

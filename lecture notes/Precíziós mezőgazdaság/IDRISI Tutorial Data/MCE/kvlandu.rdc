@@ -1,0 +1,37 @@
+file format : IDRISI Raster A.1
+file title  : Landuse / Landcover : Kathmandu Valley
+data type   : byte
+file type   : binary
+columns     : 761
+rows        : 490
+ref. system : utm-45n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 329120.0000000
+max. X      : 351950.0000000
+min. Y      : 3055500.0000000
+max. Y      : 3070200.0000000
+pos'n error : unknown
+resolution  : 30.0000000
+min. value  : 1
+max. value  : 12
+display min : 1
+display max : 12
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 13
+code      0 : 
+code      1 : Mature Wheat
+code      2 : Urban
+code      3 : Katus
+code      4 : Forest/Shadow
+code      5 : Field
+code      6 : Pasture/Field
+code      7 : Mustard
+code      8 : Chilaune
+code      9 : Vegetables
+code     10 : Young Wheat
+code     11 : Salla/Bamboo
+code     12 : Urban Core

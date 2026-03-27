@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Exported From eastmassm.LNX
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : Spc83ma1
+ref. units  : M
+unit dist.  : 1
+min. X      : 164674.954889
+max. X      : 330801.726176
+min. Y      : 777499.893034
+max. Y      : 959705.53328
+pos'n error : unknown
+resolution  : unknown
+min. value  : 123
+max. value  : 527
+display min : 123
+display max : 527
+value units : 
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

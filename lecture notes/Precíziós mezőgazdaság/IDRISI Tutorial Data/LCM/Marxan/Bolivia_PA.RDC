@@ -1,0 +1,30 @@
+file format : IDRISI Raster A.1
+file title  : 
+data type   : byte
+file type   : binary
+columns     : 322
+rows        : 319
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -70.7304230
+max. X      : -56.3580170
+min. Y      : -23.3059547
+max. Y      : -9.0667171
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 31
+display min : 0
+display max : 31
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the RECLASS module with the command line: 
+lineage     : I*C:\CI\Bolivia_case_study\Bolivia_NATpol_I-VI_5km-msk_g.rst*C:\CI\Bolivia_case_study\Bolivia_NATpol_I-VI_5km-msk_g1.rst*3*C:\CI\Bolivia_case_study\idrtemp.rcl*1
+lineage     : File C:\CI\Bolivia_case_study\idrtemp.rcl contains the following:
+lineage     :     30 1 2
+lineage     :     31 2 3
+lineage     :     -9999

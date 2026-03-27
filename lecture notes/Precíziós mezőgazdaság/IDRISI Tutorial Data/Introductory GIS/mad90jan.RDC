@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : NDVI Madagascar Jan 1990
+data type   : byte
+file type   : binary
+columns     : 104
+rows        : 202
+ref. system : clabs_ae
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 7408000.0000000
+max. X      : 8240000.0000000
+min. Y      : 1936000.0000000
+max. Y      : 3552000.0000000
+pos'n error : unknown
+resolution  : 8000.0000000
+min. value  : 0
+max. value  : 226
+display min : 0
+display max : 226
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the WINDOW module with the command line: 
+lineage     : e:\africa00\safndvi_allnew\SAF90JAN-NDVI8.rst*C:\IDRISI32 TUTORIAL\INTRODUCTORY GIS\MAD90JAN-NDVI8.rst*1*427*87*530*288*0

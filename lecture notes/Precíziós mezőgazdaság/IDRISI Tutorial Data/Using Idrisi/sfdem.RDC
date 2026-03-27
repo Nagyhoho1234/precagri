@@ -1,0 +1,28 @@
+file format : IDRISI Raster A.1
+file title  : National Elevation Database DEM
+data type   : integer
+file type   : binary
+columns     : 4390
+rows        : 4924
+ref. system : utm-10n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 512243.6343030
+max. X      : 643927.0494900
+min. Y      : 4080504.3673641
+max. Y      : 4228203.6230866
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 1325
+display min : 0
+display max : 1325
+value units : m
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the WINDOW module with the command line: 
+lineage     : C:\Data\SanFrancisco\SFDEM3.rst*C:\IDRISI TUTORIAL\USING IDRISI\XFDEM3.rst*1*1685*860*6074*5783*0
+lineage     : This file was created by the CONVERT module with the command line: 
+lineage     : C:\Idrisi Tutorial\Using Idrisi\sfdem.rst*C:\Idrisi Tutorial\Using Idrisi\sfdem.rst*I*1*2*2

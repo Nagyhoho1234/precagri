@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Elevation
+data type   : real
+file type   : binary
+columns     : 987
+rows        : 923
+ref. system : utm-20s
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 544320.2353000
+max. X      : 692370.2353000
+min. Y      : 8170450.7479000
+max. Y      : 8308900.7479000
+pos'n error : 0.3516241
+resolution  : 150
+min. value  : 221.8349457
+max. value  : 869.7991943
+display min : 221.8349457
+display max : 869.7991943
+value units : unspecified
+value error : unknown
+flag value  : 0.0000000
+flag def'n  : no data
+legend cats : 0

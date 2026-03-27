@@ -1,0 +1,31 @@
+file format : IDRISI Raster A.1
+file title  : New England, USA -- TM Band 4
+data type   : byte
+file type   : binary
+columns     : 8081
+rows        : 7765
+ref. system : utm-19n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 195624.0000000
+max. X      : 425932.5000000
+min. Y      : 4514913.0000000
+max. Y      : 4736215.5000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 254
+display min : 5
+display max : 109
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+comment     : Scale in X : 28.5
+comment     : Scale in Y : 28.5
+comment     : Tie point 1 C R P X Y Z : 0 0 0 195624 4736215.5 0
+comment     : Georeferencing uses Plane Coordinates
+comment     : Pixel reference point is center of pixel
+comment     : Projected Coordinate System EPSG Code : 32619 : WGS84_UTM_zone_19N = Idrisi utm-19n.ref
+comment     : PCS Linear Units EPSG Code : 9001 : Meter = Idrisi 1.0 m

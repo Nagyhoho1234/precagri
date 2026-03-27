@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : South America Mean Annual Temperature
+data type   : real
+file type   : binary
+columns     : 1110
+rows        : 1556
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -83.004997253418
+max. X      : -33.4603576660156
+min. Y      : -55.9535369873047
+max. Y      : 13.5018062591553
+pos'n error : unknown
+resolution  : 0.04463711
+min. value  : -4.14155149459839
+max. value  : 57.1603393554688
+display min : -4.14155149459839
+display max : 57.1603393554688
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : no background
+legend cats : 0

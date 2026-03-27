@@ -1,0 +1,137 @@
+file format : IDRISI Values A.1
+file title  : Database: massachusetts; Table: census2000
+file type   : ascii
+records     : 351
+fields      : 11
+field 0     : TOWN_ID
+data type   : real
+format      : 0
+min. value  : 1
+max. value  : 351
+display min : 1
+display max : 351
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 1     : TOWN
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 2     : POP1980
+data type   : real
+format      : 0
+min. value  : 58
+max. value  : 570719
+display min : 58
+display max : 570719
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 3     : POP1990
+data type   : real
+format      : 0
+min. value  : 98
+max. value  : 574283
+display min : 98
+display max : 574283
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 4     : POP2000
+data type   : real
+format      : 0
+min. value  : 86
+max. value  : 588957
+display min : 86
+display max : 588957
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 5     : POPCH80_90
+data type   : real
+format      : 0
+min. value  : -3104
+max. value  : 9966
+display min : -3104
+display max : 9966
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 6     : POPCH90_00
+data type   : real
+format      : 0
+min. value  : -6348
+max. value  : 14674
+display min : -6348
+display max : 14674
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 7     : AREA
+data type   : real
+format      : 0
+min. value  : 3222821
+max. value  : 2.660052E8
+display min : 3222821
+display max : 2.660052E8
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 8     : PERIMETER
+data type   : real
+format      : 0
+min. value  : 13720.75
+max. value  : 171233.3
+display min : 13720.75
+display max : 171233.3
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 9     : ACRES
+data type   : real
+format      : 0
+min. value  : 796.4024
+max. value  : 65733.48
+display min : 796.4024
+display max : 65733.48
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 10    : SQ_MI
+data type   : real
+format      : 0
+min. value  : 1.2444
+max. value  : 102.7086
+display min : 1.2444
+display max : 102.7086
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0

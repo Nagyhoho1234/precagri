@@ -1,0 +1,38 @@
+file format : IDRISI Raster A.1
+file title  : Massachusetts State Environmental Regions
+data type   : byte
+file type   : binary
+columns     : 2971
+rows        : 1829
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 33800.0000000
+max. X      : 330900.0000000
+min. Y      : 777000.0000000
+max. Y      : 959800.0000000
+pos'n error : unknown
+resolution  : 100.0000000
+min. value  : 0
+max. value  : 10
+display min : 0
+display max : 10
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 10
+code      1 : Berkshires
+code      2 : Connecticut River Valley
+code      3 : Quabbin
+code      4 : Montachusett
+code      5 : Blackstone River Valley
+code      6 : Northeast
+code      7 : Interstate 495 Corridor
+code      8 : Boston Metropolitan
+code      9 : Southeast
+code     10 : Cape Cod and Islands
+lineage     : This file was created by the POLYRAS module with the command line: 
+lineage     : C:\Data\MassDBW\stenv_reg_id.vct*C:\Data\MassDBW\stenvreg.rst
+lineage     : This file was created by the CONVERT module with the command line: 
+lineage     : C:\Data\MassDBW\stateenvregions.rst*C:\Data\MassDBW\stateenvregions.rst*I*3*2*2

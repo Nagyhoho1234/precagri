@@ -1,0 +1,27 @@
+file format : IDRISI Raster A.1
+file title  : Open Water, Streams and Wetlands
+data type   : byte
+file type   : binary
+columns     : 615
+rows        : 558
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 12300.0000000
+min. Y      : 0.0000000
+max. Y      : 11160.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 1
+code      1 : Water
+lineage     : Compilation of Open Water class from MCELANDUSE, Wetlands classification
+lineage     : from SPOT imagery (MCEWETLAND), and rasterized streams (MCESTREAMS).

@@ -1,0 +1,36 @@
+file format : IDRISI Raster A.1
+file title  : Lowland Bolivia Land Cover 2004
+data type   : byte
+file type   : binary
+columns     : 322
+rows        : 319
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -70.7304230
+max. X      : -56.3580170
+min. Y      : -23.3059547
+max. Y      : -9.0667171
+pos'n error : unknown
+resolution  : 0.0446371
+min. value  : 0
+max. value  : 10
+display min : 0
+display max : 10
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 10
+code      1 : Forest
+code      2 : Lowland Scrub
+code      3 : Tropical Savannah
+code      4 : Lowland Grasslands
+code      5 : Montane Grasslands
+code      6 : Wetlands
+code      7 : Water
+code      8 : Snow
+code      9 : Other
+code     10 : Disturbed
+lineage     : This file was created by CONTRACT with the command line: 
+lineage     : 1*1*C:\CI\Bolivia_case_study\lu04.rst*C:\CI\Bolivia_case_study\LU_bolivia_2004_5km.rst*3*5*5

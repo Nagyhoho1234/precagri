@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : Towns of Massachusetts
+data type   : integer
+file type   : binary
+columns     : 2971
+rows        : 1829
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 33800.0000000
+max. X      : 330900.0000000
+min. Y      : 777000.0000000
+max. Y      : 959800.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 351
+display min : 0
+display max : 351
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the POLYRAS module with the command line: 
+lineage     : C:\Data\MassDBW\census2000.vct*C:\Data\MassDBW\towns.rst
