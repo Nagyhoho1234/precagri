@@ -1,11 +1,8 @@
 # Chapter 13: The Potential of Remote Sensing in Modern Agriculture
 
-*Source: AI & Data Sciences for PA, pages 277-299*
 
 275
-© The Author(s), under exclusive license to Springer Nature Switzerland AG 2026
 S. Fiaz et al. (eds.), Artificial Intelligence and Data Sciences for Precision 
-Agriculture, https://doi.org/10.1007/978-3-032-12770-9_13
 Chapter 13
 The Potential of Remote Sensing 
 in Modern Agriculture
@@ -44,7 +41,6 @@ Department of Communication and Cyber Security, Bahauddin Zakariya University,
 Multan, Pakistan
 
 
----
 
 276
 Additionally, we have discussed how RS coupled with approaches and technologies 
@@ -87,7 +83,6 @@ research and combination of innovative practices to increase resilience,
 W. Ahmad et al.
 
 
----
 
 277
 sustainability, efficiency and productivity. In the context of modern agriculture, we 
@@ -136,7 +131,6 @@ cial intelligence (Martos et  al., 2021). Agricultural remote sensing finds its
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 278
 applications from crop health monitoring to nutrient deficiency, yield estimation 
@@ -178,7 +172,6 @@ et al., 2020).
 W. Ahmad et al.
 
 
----
 
 279
 13.2.1  Woking Principle of RS and Types of Platforms 
@@ -244,7 +237,6 @@ Specific trait analysis
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 280
 indicates the number of bands recorded in given range of electromagnetic spectrum 
@@ -286,7 +278,6 @@ tural practices (Karthikeyan et al., 2020).
 W. Ahmad et al.
 
 
----
 
 281
 13.3  Applications of Remote Sensing in Modern Agriculture
@@ -328,7 +319,6 @@ sors diagnose changes in pigment concentration (i.e., chlorophyll). This level o
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 282
 precision empowers farmers to evaluate fertilization and irrigation parameters, 
@@ -371,7 +361,6 @@ is becoming more and more important in precision agriculture. It collects and
 W. Ahmad et al.
 
 
----
 
 283
 analyzes spectral and geographical data to help make well-informed decisions that 
@@ -418,7 +407,6 @@ ent components of the natural land unit including biotic, physical, environmenta
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 284
 social, infrastructural and economic as much as they are termed as land resources 
@@ -461,7 +449,6 @@ breaks and implement site-specific interventions.
 W. Ahmad et al.
 
 
----
 
 285
 13.3.4.1  Pest and Disease Surveillance
@@ -504,7 +491,6 @@ compared to other aerial imagery methods (Maes & Steppe, 2019).
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 286
 13.3.4.3  Weed Management
@@ -547,7 +533,6 @@ and based on this information.
 W. Ahmad et al.
 
 
----
 
 287
 Fig. 13.1  Applications of remote sensing in modern agriculture, including crop monitoring, preci-
@@ -569,7 +554,6 @@ agement guide about soil moisture application and nutrient application strategy.
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 288
 developing hybrid monitoring system farmers can get deeper insights of their fields 
@@ -610,7 +594,6 @@ et al., 2023).
 W. Ahmad et al.
 
 
----
 
 289
 13.4.4  Ground-Based Sensors Complementing Remote Data
@@ -651,7 +634,6 @@ farmers in developing regions. Moreover, the advanced remote sensing systems,
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 290
 UAVs and hyperspectral imaging tools require a huge upfront investment. Besides 
@@ -700,7 +682,6 @@ of precision agriculture are more evenly distributed. Additionally, collaboratio
 W. Ahmad et al.
 
 
----
 
 291
 between technology developers and farmers will allow the tools and solutions to 
@@ -745,7 +726,6 @@ funding, training and technical support.
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 292
 13.7  Conclusion
@@ -796,7 +776,6 @@ izer response in wheat using remote sensing. Precision Agriculture, 17(2), 168�
 W. Ahmad et al.
 
 
----
 
 293
 Berni, J. A., Zarco-Tejada, P. J., Suárez, L., & Fereres, E. (2009). Thermal and narrowband mul-
@@ -854,7 +833,6 @@ crop monitoring. Remote Sensing, 2(1), 290–305.
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 294
 Hunter, J.  E., III, Gannon, T.  W., Richardson, R.  J., Yelverton, F.  H., & Leon, R.  G. (2020). 
@@ -913,7 +891,6 @@ sensing in precision crop management. Remote Sensing of Environment, 61(3), 319�
 W. Ahmad et al.
 
 
----
 
 295
 Mulla, D. J. (2013). Twenty five years of remote sensing in precision agriculture: Key advances 
@@ -971,7 +948,6 @@ and emphasizing the importance of in-situ data. Remote Sensing, 16(22), 4161.
 13  The Potential of Remote Sensing in Modern Agriculture
 
 
----
 
 296
 Singh, R. P., Roy, S., & Kogan, F. (2003). Vegetation and temperature condition indices from 
@@ -1030,7 +1006,6 @@ China. Journal of Cleaner Production, 450, 141862.
 W. Ahmad et al.
 
 
----
 
 297
 Yost, M., Kitchen, N., Sudduth, K., Sadler, E., Drummond, S., & Volkmann, M. (2017). Long-term 

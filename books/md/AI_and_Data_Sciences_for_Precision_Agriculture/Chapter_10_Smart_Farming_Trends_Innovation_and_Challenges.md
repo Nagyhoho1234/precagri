@@ -1,11 +1,7 @@
 # Chapter 10: Smart Farming- Trends, Innovation and Challenges
 
-*Source: AI & Data Sciences for PA, pages 216-236*
 
 211
-© The Author(s), under exclusive license to Springer Nature Switzerland AG 2026
-S. Fiaz et al. (eds.), Artificial Intelligence and Data Sciences for Precision 
-Agriculture, https://doi.org/10.1007/978-3-032-12770-9_10
 Chapter 10
 Smart Farming- Trends, Innovation 
 and Challenges
@@ -44,7 +40,6 @@ Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya,
 Palampur, Himachal Pradesh, India
 
 
----
 
 212
 and policy makers. Enabling these practices is set with various hurdles at every 
@@ -90,7 +85,6 @@ ups and government initiatives (Galvez, 2022).
 D. D. Sri et al.
 
 
----
 
 213
 Artificial Intelligence (AI) that includes machine learning, deep learning, and 
@@ -136,7 +130,6 @@ farm to fork, improving traceability, transparency, and accountability. Smallhol
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 214
 farmers are further empowered with information and innovation by predicting crop 
@@ -177,7 +170,6 @@ Agricultural financing (Oriekhoe et al., 2024) (Fig. 10.1).
 D. D. Sri et al.
 
 
----
 
 215
 Fig. 10.1  Technological innovations in modern agriculture
@@ -203,7 +195,6 @@ storage (Singh et al., 2016) (Table 10.3).
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 216
 Table 10.1  Use of artificial intelligence in disease detection
@@ -303,7 +294,6 @@ and Chawla
 D. D. Sri et al.
 
 
----
 
 217
 Table 10.2  Use of artificial intelligence in pest detection
@@ -370,7 +360,6 @@ and forecasts of imminent weather risks. Using big data, advanced algorithms
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 218
 Table 10.3  Use of artificial intelligence in abiotic stress screening and detection
@@ -460,7 +449,6 @@ risk, and foster precision agriculture for sustainable farming (Table 10.7).
 D. D. Sri et al.
 
 
----
 
 219
 Table 10.4  Use of artificial intelligence in nutrient screening
@@ -565,7 +553,6 @@ and Sarkar
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 220
 Table 10.4  (continued)
@@ -683,7 +670,6 @@ Zhu et al.
 D. D. Sri et al.
 
 
----
 
 221
 Table 10.4  (continued)
@@ -728,7 +714,6 @@ to program algorithms efficiently. Collecting agricultural data over large geogr
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 222
 Table 10.5  Use of artificial intelligence in mapping and modelling
@@ -839,7 +824,6 @@ Baltazar et al.
 D. D. Sri et al.
 
 
----
 
 223
 Table 10.6  Use of artificial intelligence in weather forecasting
@@ -929,7 +913,6 @@ sure and weather conditions) can lead to low quality interpretations. The reduct
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 224
 Table 10.8  Use of artificial intelligence in post-harvest screening
@@ -1018,7 +1001,6 @@ technologies (privacy, security, and ethical concerns). This leads towards a dec
 D. D. Sri et al.
 
 
----
 
 225
 in technology adoption due to concerns in terms of responsible data handling 
@@ -1061,7 +1043,6 @@ scientists, policymakers, and farmers are needed to ensure ethical AI deployment
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 226
 The development of inclusive datasets increased digital literacy, and modified gov-
@@ -1114,7 +1095,6 @@ opportunities offered by technological advancements. Sustainability, 15(21), 154
 D. D. Sri et al.
 
 
----
 
 227
 Dowell, F. E., Maghirang, E. B., Xie, F. E. N. G., Lookhart, G. L., Pierce, R. O., Seabourn, B. W., 
@@ -1171,7 +1151,6 @@ spectroscopy (NIRS) in maize (Zea mays L.). Plant Breeding, 126(5), 492–497.
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 228
 Joshi, J., & Rao, P. S. (2024). Predictive modeling of allowable storage time of finger millet grains 
@@ -1229,7 +1208,6 @@ Brassicaceae seeds quality by X-ray analysis. Horticulturae, 8(1), 29.
 D. D. Sri et al.
 
 
----
 
 229
 Na, M. H., & Na, I. S. (2024). AI-powered predictive modelling of legume crop yields in a chang-
@@ -1288,7 +1266,6 @@ Electronics in Agriculture, 198, 107119.
 10  Smart Farming- Trends, Innovation and Challenges
 
 
----
 
 230
 Sharif, M., Khan, M. A., Iqbal, Z., Azam, M. F., Lali, M. I. U., & Javed, M. Y. (2018). Detection 
@@ -1347,7 +1324,6 @@ ment for enhanced sustainability. Scientific Reports, 14(1), 25721.
 D. D. Sri et al.
 
 
----
 
 231
 Yamaç, S.S., Negiş, H., Şeker, C., Memon, A.M., Kurtuluş, B., Todorovic, M. and Alomair, G., 

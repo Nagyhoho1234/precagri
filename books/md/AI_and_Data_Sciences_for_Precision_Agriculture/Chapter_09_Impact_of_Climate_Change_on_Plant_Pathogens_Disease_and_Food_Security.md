@@ -1,11 +1,8 @@
 # Chapter 9: Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
-*Source: AI & Data Sciences for PA, pages 193-215*
 
 187
-© The Author(s), under exclusive license to Springer Nature Switzerland AG 2026
 S. Fiaz et al. (eds.), Artificial Intelligence and Data Sciences for Precision 
-Agriculture, https://doi.org/10.1007/978-3-032-12770-9_9
 Chapter 9
 Impact of Climate Change on Plant 
 Pathogens, Disease and Food Security
@@ -39,7 +36,6 @@ Multan, Pakistan
 e-mail: umair.riaz@mnsuam.edu.pk
 
 
----
 
 188
 nourishment generation but moreover ensured adequate wage to buy nourishment to 
@@ -88,7 +84,6 @@ effectively stopped, it is expected to continue.
 R. Khalid et al.
 
 
----
 
 189
 Industry has contributed to man-made increases in CO2 emissions, especially 
@@ -133,7 +128,6 @@ predicted to shift as a result of predicted environmental changes that alter hos
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 190
 vulnerability and impact pathogen development and survival rates. Depending on 
@@ -179,7 +173,6 @@ et al., 2022).
 R. Khalid et al.
 
 
----
 
 191
 9.2.1  Temperature
@@ -222,7 +215,6 @@ et al., 2024).
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 192
 Changings in precipitation pattern resulting from climate variation have variety 
@@ -267,7 +259,6 @@ et al., 2022).
 R. Khalid et al.
 
 
----
 
 193
 9.3  Extreme Weather Events
@@ -312,7 +303,6 @@ levels from increased rainfall and runoff, demonstrating the intricate relations
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 194
 Table 9.1  Overview of climate change factors and their impacts on plant pathogens, with 
@@ -397,7 +387,6 @@ waves and the precise mechanisms that change the relationships between plant
 R. Khalid et al.
 
 
----
 
 195
 pathogens and their hosts in the field as a result of growing concerns about the pos-
@@ -443,7 +432,6 @@ intestinal parasites, insects like the bumblebee Bombus terrestris can also get
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 196
 tolerant (Blasco-Lavilla et al., 2024). Plant ecologists have clearly defined the dual-
@@ -487,7 +475,6 @@ had a variety of effects on people’s quality of life (Khatri et al., 2024).
 R. Khalid et al.
 
 
----
 
 197
 9.5.1  Reasons for Emerging New Plant Pathogens
@@ -524,7 +511,6 @@ pathogens(Ahsan et al., 2024).
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 198
 9.5.5  Agricultural Practices
@@ -563,7 +549,6 @@ effective and environmentally safe (Bhagat et al., 2024).
 R. Khalid et al.
 
 
----
 
 199
 Table 9.2  Emergence of new and re-emerging plant diseases: causal agents, affected crops, and 
@@ -690,7 +675,6 @@ items they are especially concerning since they straightly affect the human heal
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 200
 and animals health in addition to decreasing yield among the main food safety 
@@ -736,7 +720,6 @@ diseases, such as fungal infections and blight (World Bank, 2020)..
 R. Khalid et al.
 
 
----
 
 201
 9.7.1  Rising Expenses for Disease Control
@@ -773,7 +756,6 @@ economies.
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 202
 9.10  Future Research Directions and Knowledge Gaps
@@ -814,7 +796,6 @@ ics of infectious diseases by identifying important variables and assessing thei
 R. Khalid et al.
 
 
----
 
 203
 effects using regression analysis (Kraemer et al., 2025). A probabilistic framework 
@@ -861,7 +842,6 @@ and monoculture practices has further hastened the spread of these diseases acro
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 204
 continents. As a result, new diseases like wheat blast and tomato brown rugose virus 
@@ -912,7 +892,6 @@ ulation while preserving environmental sustainability.
 R. Khalid et al.
 
 
----
 
 205
 References
@@ -971,7 +950,6 @@ cana in the urban environment. Arboricultural Journal, 45(1), 3–29. https://do
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 206
 Costa, D., et al. (2023). Impact of climate change on catchment nutrient dynamics: Insights from 
@@ -1029,7 +1007,6 @@ cal significance. Food and Energy Security, 12(6), e440.
 R. Khalid et al.
 
 
----
 
 207
 Khatri, P., et al. (2024). Understanding the intertwined nature of rising multiple risks in mod-
@@ -1087,7 +1064,6 @@ mate change on diseases of crops and their management—A review. J Agric Sci Te
 9  Impact of Climate Change on Plant Pathogens, Disease and Food Security
 
 
----
 
 208
 Moradinezhad, F., Ranjbar, A. (2023). Advances in postharvest diseases management of fruits and 
@@ -1157,7 +1133,6 @@ Journal of Agriculture and Food Research, 14, 100733.
 R. Khalid et al.
 
 
----
 
 209
 Tanner, F., et al. (2022). Sensor-based phenotyping of above-ground plant-pathogen interactions. 

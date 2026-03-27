@@ -1,11 +1,7 @@
 # Chapter 7: Integrating Artificial Intelligence for Plant Phenotyping
 
-*Source: AI & Data Sciences for PA, pages 137-164*
 
 131
-© The Author(s), under exclusive license to Springer Nature Switzerland AG 2026
-S. Fiaz et al. (eds.), Artificial Intelligence and Data Sciences for Precision 
-Agriculture, https://doi.org/10.1007/978-3-032-12770-9_7
 Chapter 7
 Integrating Artificial Intelligence for Plant 
 Phenotyping
@@ -38,7 +34,6 @@ Department of Genetics and Plant Breeding, Centre for Plant Breeding and Genetic
 Nadu Agricultural University, Coimbatore, Tamil Nadu, India
 
 
----
 
 132
 technology, and robotics is transforming plant phenotyping and precision farming, 
@@ -82,7 +77,6 @@ root morphology, biomass, leaf and fruit characteristics, yield-related factors,
 P. K. Dash and T. A. Mohanty
 
 
----
 
 133
 photosynthetic efficiency, and responses to biotic and abiotic stresses (Li et al., 
@@ -122,7 +116,6 @@ enhance agricultural productivity (Nabwire et al., 2021).
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 134
 7.2.3.2  High-Throughput Phenotyping (HTP) Technologies
@@ -165,7 +158,6 @@ surface, they generate an electric charge, which is then processed to create a v
 P. K. Dash and T. A. Mohanty
 
 
----
 
 135
 image. These sensors capture visible light from an object, producing an RGB image 
@@ -215,7 +207,6 @@ declines under varying lighting conditions (Qiu et al., 2018). A viable solutio
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 136
 integrating multiple imaging sensor platforms to enhance high-throughput plant 
@@ -261,7 +252,6 @@ racy in plant temperature measurement; however, it is difficult to quantify mino
 P. K. Dash and T. A. Mohanty
 
 
----
 
 137
 temperature differences (Sankaran et al., 2015). The possible solution for this is the 
@@ -302,7 +292,6 @@ plant health.
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 138
 Principle of Hyper-Spectral Image Sensor
@@ -345,7 +334,6 @@ overall condition.
 P. K. Dash and T. A. Mohanty
 
 
----
 
 139
 Fluorescence Sensor: Uses, Benefits, Challenges, and Possible Solutions
@@ -389,7 +377,6 @@ accuracy LiDAR systems more affordable over time (F. Zhao et al., 2019).
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 140
 7.4  AI-Driven Phenotyping Platforms and Technologies
@@ -432,7 +419,6 @@ is a limitation (Underwood et al., 2017).
 P. K. Dash and T. A. Mohanty
 
 
----
 
 141
 •	 Human-operated phenomobiles require manual movement through the field, 
@@ -477,7 +463,6 @@ et al., 2022).
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 142
 Table 7.1  Ground based plant phenotyping platforms
@@ -615,7 +600,6 @@ Sun et al. (2018)
 P. K. Dash and T. A. Mohanty
 
 
----
 
 143
 Unmanned Aerial Vehicles (UAVs)
@@ -661,7 +645,6 @@ ters (Table 7.2).
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 144
 Table 7.2  Aerial based plant phenotyping platforms
@@ -771,7 +754,6 @@ need to be converted to compatible digital formats before data analysis (White e
 P. K. Dash and T. A. Mohanty
 
 
----
 
 145
 Fig. 7.1  Integration of AI in high-throughput phenotyping for predicting plant characteristics and 
@@ -801,7 +783,6 @@ boxing of the boundaries of the major (single) focal object of an image. In obje
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 146
 detection, the boundaries of multiple objects can be found within an image. 
@@ -848,7 +829,6 @@ builds on them to recognize patterns and extract key features, especially in com
 P. K. Dash and T. A. Mohanty
 
 
----
 
 147
 tasks like stress phenotyping. The decision cycle in plant stress phenotyping and 
@@ -937,7 +917,6 @@ Kersting et al.
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 148
 Table 7.4  Application of deep learning approaches on various crops
@@ -1004,7 +983,6 @@ Hyperspectral imaging enables the detection of early stages diseases that occur 
 P. K. Dash and T. A. Mohanty
 
 
----
 
 149
 the grapevine such as grapevine trunk diseases and grapevine leafroll associated 
@@ -1047,7 +1025,6 @@ lized drones to capture 3D point cloud data for wheat lodging identification,
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 150
 leveraging neural networks to achieve high classification accuracy, with F1 scores 
@@ -1089,7 +1066,6 @@ and hyperspectral indices in stepwise multiple linear regression, PLSR, or SVM
 P. K. Dash and T. A. Mohanty
 
 
----
 
 151
 models has increased prediction accuracy (Camoglu et  al., 2018; Mahlein 
@@ -1135,7 +1111,6 @@ computational resources, and financial constraints further hinder small to
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 152
 medium-­sized research institutions from leveraging AI technologies effectively. 
@@ -1183,7 +1158,6 @@ cessful integration of HTP in crop improvement programs (Sheikh et al., 2024).
 P. K. Dash and T. A. Mohanty
 
 
----
 
 153
 References
@@ -1241,7 +1215,6 @@ Observations and Remote Sensing, 5(2), 574–583.
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 154
 Dimech, A. M., Kaur, S., & Breen, E. J. (2024). Mapping and quantifying unique branching struc-
@@ -1299,7 +1272,6 @@ tion of remote sensing and crop models. European Journal of Agronomy, 92, 141–
 P. K. Dash and T. A. Mohanty
 
 
----
 
 155
 Jin, X., Yang, G., Xu, X., Yang, H., Feng, H., Li, Z., et al. (2015). Combined multi-temporal 
@@ -1358,7 +1330,6 @@ tral and thermal imagery. Remote Sensing, 8(4), 276.
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 156
 Lopez-Sanchez, J. M., Cloude, S. R., & Ballester-Berman, J. D. (2012). Rice phenology monitor-
@@ -1416,7 +1387,6 @@ phenotyping: A review. International Journal of Agricultural and Biological Engi
 P. K. Dash and T. A. Mohanty
 
 
----
 
 157
 Raza, S.-A., Prince, G., Clarkson, J. P., & Rajpoot, N. M. (2015). Automatic detection of diseased 
@@ -1475,7 +1445,6 @@ industry—A review. Food and Bioprocess Technology, 4, 186–199.
 7  Integrating Artificial Intelligence for Plant Phenotyping
 
 
----
 
 158
 Varela, S., Pederson, T., Bernacchi, C.  J., & Leakey, A.  D. B. (2021). Understanding growth 

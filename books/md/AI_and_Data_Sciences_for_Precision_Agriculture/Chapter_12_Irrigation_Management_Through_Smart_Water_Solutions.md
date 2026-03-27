@@ -1,11 +1,7 @@
 # Chapter 12: Irrigation Management Through Smart Water Solutions
 
-*Source: AI & Data Sciences for PA, pages 260-276*
 
 257
-© The Author(s), under exclusive license to Springer Nature Switzerland AG 2026
-S. Fiaz et al. (eds.), Artificial Intelligence and Data Sciences for Precision 
-Agriculture, https://doi.org/10.1007/978-3-032-12770-9_12
 Chapter 12
 Irrigation Management Through Smart 
 Water Solutions
@@ -37,7 +33,6 @@ Department of Plant Breeding and Genetics, Faculty of Agriculture and Environmen
 The Islamia University of Bahawalpur, Bahawalpur, Punjab, Pakistan
 
 
----
 
 258
 12.1  Introduction to Smart Irrigation
@@ -87,7 +82,6 @@ understanding of contemporary agriculture.
 Q. Ullah et al.
 
 
----
 
 259
 12.2  The Need for Smart Water Solutions in Irrigation
@@ -136,7 +130,6 @@ farmer and safeguards ecosystems, which are consistent with the currently
 12  Irrigation Management Through Smart Water Solutions
 
 
----
 
 260
 Table 12.1  Comparison of traditional vs. smart irrigation systems
@@ -252,7 +245,6 @@ tial in contemporary agriculture by ameliorating water scarcity, which plagues 2
 Q. Ullah et al.
 
 
----
 
 261
 10 9 individuals in the global population, and feed the nutritional needs of an antici-
@@ -291,7 +283,6 @@ whole stream gages (+/− 1% precision of the gage reading) (Lakshmi et al., 20
 12  Irrigation Management Through Smart Water Solutions
 
 
----
 
 262
 Fig. 12.1  Diagram of a smart irrigation system
@@ -308,7 +299,6 @@ soil and weather sensors feed real-time information to an IoT hub, which transmi
 Q. Ullah et al.
 
 
----
 
 263
 data to a central AI platform. The system then adjusts automated drip and sprinkler 
@@ -347,7 +337,6 @@ In Napa Valley, a 50-ha vineyard implemented a smart drip irrigation system in
 12  Irrigation Management Through Smart Water Solutions
 
 
----
 
 264
 et al., 2023). The system, costing USD 2500/ha, reduced water use by 30% (from 
@@ -389,7 +378,6 @@ food security.
 Q. Ullah et al.
 
 
----
 
 265
 Table 12.2  Cost-benefit analysis of smart irrigation adoption
@@ -526,7 +514,6 @@ deep water in most agricultural locations.
 12  Irrigation Management Through Smart Water Solutions
 
 
----
 
 266
 Improved Crop Yields and Quality
@@ -572,7 +559,6 @@ these systems ensure long-term food security and environmental health.
 Q. Ullah et al.
 
 
----
 
 267
 Fig. 12.2  Radar chart of water savings across crop types
@@ -591,7 +577,6 @@ achieving accuracies of ±1–2%, compared to ±2–5% in current models (Yu et�
 12  Irrigation Management Through Smart Water Solutions
 
 
----
 
 268
 (MEMS) are reducing sensor costs by 20–30%, with prices dropping from USD 
@@ -640,7 +625,6 @@ irrigated land, saving 1.2 × 1011 m3 of water annually. This could increase 
 Q. Ullah et al.
 
 
----
 
 269
 crop production by 15–20%, critical for feeding 9.7 × 109 people. In Africa, scaling 
@@ -685,7 +669,6 @@ increased adoption by 15%. Hands-on workshops, lasting 1–2 days, improve syst
 12  Irrigation Management Through Smart Water Solutions
 
 
----
 
 270
 management, reducing errors by 20–30% and ensuring long-term efficiency 
@@ -731,7 +714,6 @@ directions. IEEE Internet of Things Journal.
 Q. Ullah et al.
 
 
----
 
 271
 Ali, A., Tajamul, H., & Azlan, Z. (2025). Smart irrigation technologies and prospects for enhanc-
@@ -791,7 +773,6 @@ agement in wine grapes. Washington State University.
 12  Irrigation Management Through Smart Water Solutions
 
 
----
 
 272
 Khilchevskyi, V., & Karamushka, V. (2021). Global water resources: Distribution and demand. In 
@@ -850,7 +831,6 @@ mercial buildings. Resources, Conservation and Recycling, 143, 251–259.
 Q. Ullah et al.
 
 
----
 
 273
 Srivastava, S., Kishore, P., Birthal, P. S., & Shirsath, P. (2024). Harnessing the potential of solar-­

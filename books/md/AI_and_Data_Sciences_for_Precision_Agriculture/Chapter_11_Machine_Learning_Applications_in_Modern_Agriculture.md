@@ -1,11 +1,8 @@
 # Chapter 11: Machine Learning Applications in Modern Agriculture: Advancing Precision Farming Through Intelligent Systems
 
-*Source: AI & Data Sciences for PA, pages 237-259*
 
 233
-© The Author(s), under exclusive license to Springer Nature Switzerland AG 2026
 S. Fiaz et al. (eds.), Artificial Intelligence and Data Sciences for Precision 
-Agriculture, https://doi.org/10.1007/978-3-032-12770-9_11
 Chapter 11
 Machine Learning Applications in Modern 
 Agriculture: Advancing Precision Farming 
@@ -40,7 +37,6 @@ Department of Software Engineering, Daffodil International University, Dhaka, Ba
 e-mail: rifat.swe@diu.edu.bd
 
 
----
 
 234
 11.1  Introduction
@@ -80,7 +76,6 @@ irrigation (Araújo et al., 2023). For instance, ML-based predictive analytics 
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 235
 contributed significantly to the detection of diseases at an early stage, hence allow-
@@ -123,7 +118,6 @@ the development of more systematic and impactful research in this domain.
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 236
 11.2  Literature Review
@@ -162,7 +156,6 @@ mark future transformative changes in agriculture for the years to come
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 237
 11.2.2  Key ML Techniques Used in Agriculture
@@ -207,7 +200,6 @@ and diseases has also seen amazing progress with ML. Advanced image processing
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 238
 algorithms, usually dependent on deep learning models, have been developed to 
@@ -247,7 +239,6 @@ node concurs with the predicted value (Bishnoi & Hooda, 2022). A decision tree c
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 239
 be used to classify data using both complete data and incomplete data (Wu et al., 
@@ -287,7 +278,6 @@ stated in research by (Halder et al., 2024).
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 240
 11.3.1.5  Neural Networks
@@ -326,7 +316,6 @@ Santhi, 2020).
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 241
 11.3.2  Supervised Learning
@@ -366,7 +355,6 @@ established relationships that connect each other and extract hidden insights.
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 242
 11.3.3.1  Clustering
@@ -404,7 +392,6 @@ enable crop classification, disease detection, or weed identification. Thanks to
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 243
 ability of CNNs, it can identify pixel patterns that thereby pave the way for the 
@@ -442,7 +429,6 @@ illustrate the transformative potential of ML in agriculture:
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 244
 11.4.1  Crop Yield Prediction
@@ -551,7 +537,6 @@ Lasso −0.57, NN
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 245
 Table 11.2  Few case studies of crop disease predictions using machine learning
@@ -641,7 +626,6 @@ tural soil analysis using machine learning.
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 246
 Table 11.3  Few case studies of soil analysis using machine learning
@@ -732,7 +716,6 @@ cotton, black nightshade, and velvet crops, using a dataset of 308 images that
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 247
 Table 11.4  Few case studies of weather forecasting using machine learning
@@ -846,7 +829,6 @@ using machine learning.
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 248
 11.5  Results & Discussion
@@ -888,7 +870,6 @@ racy in its forecast. This comparison emphasizes the need to carefully choose
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 249
 Fig. 11.1  Comparative performance of machine learning models in crop yield prediction
@@ -905,7 +886,6 @@ accuracy of about 92%. The CNN model is also doing quite well but with a lower
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 250
 Fig. 11.3  Comparison of CNN-LSTM and SwinRDM models in weather forecasting using MAE 
@@ -920,7 +900,6 @@ models for weed detection.
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 251
 11.5.1.2  Real-World Impact on Farming Efficiency and Productivity
@@ -961,7 +940,6 @@ capabilities that have enhanced agricultural efficiency. Those are, however, for
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 252
 future, with the research required in the lines of data collection and labeling to 
@@ -1013,7 +991,6 @@ agricultural big data: A systematic literature review. Agronomy, 12(3), 748.
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 253
 Devi, T., Deepa, N., Gayathri, N., & Rakesh Kumar, S. (2024). AI-based weather forecasting 
@@ -1071,7 +1048,6 @@ agriculture: A comprehensive review. Computers and Electronics in Agriculture, 2
 11  Machine Learning Applications in Modern Agriculture: Advancing Precision…
 
 
----
 
 254
 Liu, G., Zhong, K., Li, H., Chen, T., & Wang, Y. (2024). A state of art review on time series 
@@ -1130,7 +1106,6 @@ deep learning techniques: A review of recent developments. Precision Agriculture
 K. R. Ahmed and S. C. Sarkar
 
 
----
 
 255
 Sarr, A. B., & Sultan, B. (2023). Predicting crop yields in Senegal using machine learning meth-

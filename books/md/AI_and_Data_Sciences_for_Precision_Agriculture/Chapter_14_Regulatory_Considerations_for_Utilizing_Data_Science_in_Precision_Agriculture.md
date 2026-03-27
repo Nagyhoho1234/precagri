@@ -1,11 +1,7 @@
 # Chapter 14: Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
-*Source: AI & Data Sciences for PA, pages 300-317*
 
 299
-© The Author(s), under exclusive license to Springer Nature Switzerland AG 2026
-S. Fiaz et al. (eds.), Artificial Intelligence and Data Sciences for Precision 
-Agriculture, https://doi.org/10.1007/978-3-032-12770-9_14
 Chapter 14
 Regulatory Considerations for Utilizing 
 Data Science in Precision Agriculture
@@ -40,7 +36,6 @@ Department of Plant Breeding and Genetics, Faculty of Agriculture and Environmen
 Islamia University of Bahawalpur, Bahawalpur, Punjab, Pakistan
 
 
----
 
 300
 14.1  Introduction
@@ -89,7 +84,6 @@ makers, etc.) can follow in this changing landscape. These objectives will be
 Q. Ullah et al.
 
 
----
 
 301
 fulfilled with the help of this chapter, which is intended to offer a detailed pathway 
@@ -132,7 +126,6 @@ aging specific technologies to address farming challenges.
 14  Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
 
----
 
 302
 	1.	 Yield Prediction: Machine learning algorithms, including random forests and 
@@ -178,7 +171,6 @@ geospatial data was 4.7 petabytes (1.2 petabytes and 3.5 petabytes on the drones
 Q. Ullah et al.
 
 
----
 
 303
 Fig. 14.1  Data flow in precision agriculture
@@ -206,7 +198,6 @@ to address these issues to have a fair consumption (Njogu et al., 2024).
 14  Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
 
----
 
 304
 14.3  Regulatory Landscape for Data Science in Agriculture
@@ -246,7 +237,6 @@ ments (Patel, 2025). California Consumer Privacy Act (CCPA) was adopted in 2020
 Q. Ullah et al.
 
 
----
 
 305
 and was reinforced in 2023, meaning that the collection of data is highly regulated, 
@@ -287,7 +277,6 @@ been consistent in rural regions (Wood et al., 2020).
 14  Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
 
----
 
 306
 14.3.2  Key Regulatory Considerations
@@ -327,7 +316,6 @@ maturity and enforcement (Table 14.1).
 Q. Ullah et al.
 
 
----
 
 307
 Table 14.1  Comparison of global data privacy regulations in agriculture (Yun, 2024; Härtel, 
@@ -498,7 +486,6 @@ precision farms
 14  Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
 
----
 
 308
 Table 14.1  (continued)
@@ -568,7 +555,6 @@ year ML platforms) as well as low connectivity to 45% of rural South Asia and
 Q. Ullah et al.
 
 
----
 
 309
 Fig. 14.2  Ethical decision-making framework for data science in agriculture
@@ -596,7 +582,6 @@ The uncontrolled growth of data-driven precision agriculture, which will occupy
 14  Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
 
----
 
 310
 use and guarantee the trustworthiness of farmers. Adherence to such regulations as 
@@ -639,7 +624,6 @@ a 50% increase in global food production by 2050. 70% of platforms applying AI
 Q. Ullah et al.
 
 
----
 
 311
 Table 14.2  Checklist for regulatory compliance in precision agriculture (Härtel, 2022; Tyagi & 
@@ -814,7 +798,6 @@ ethical and efficient data use
 14  Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
 
----
 
 312
 minimise yield prediction errors to 5–8% of crops such as maize, and blockchain, 
@@ -856,7 +839,6 @@ equitable innovation and stakeholder trust.
 Q. Ullah et al.
 
 
----
 
 313
 References
@@ -913,7 +895,6 @@ International Journal of Research in Engineering and Science, 11, 45–58.
 14  Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
 
----
 
 314
 Ferdinand, T., Illick-Frank, E., Postema, L., Stephenson, J., Rose, A., Petrovic, D., Migisha, C., 
@@ -971,7 +952,6 @@ Niu, H., & Chen, Y. (2024). Smart big data in digital agriculture applications. 
 Q. Ullah et al.
 
 
----
 
 315
 Njogu, J. W., Karuku, G., Busienei, J., & Gathiaka, J. K. (2024). Assessing determinants of scal-
@@ -1028,7 +1008,6 @@ mate change and food security. Agriculture, 12, 1554.
 14  Regulatory Considerations for Utilizing Data Science in Precision Agriculture
 
 
----
 
 316
 Wilgenbusch, J., Lynch, B., Hospodarsky, N. & Pardey, P. 2020. Dealing with data privacy and 

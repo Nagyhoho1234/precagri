@@ -1,11 +1,8 @@
 # Chapter 8: Precision Agriculture in the Era of Technological Advancement
 
-*Source: AI & Data Sciences for PA, pages 165-192*
 
 159
-© The Author(s), under exclusive license to Springer Nature Switzerland AG 2026
 S. Fiaz et al. (eds.), Artificial Intelligence and Data Sciences for Precision 
-Agriculture, https://doi.org/10.1007/978-3-032-12770-9_8
 Chapter 8
 Precision Agriculture in the Era 
 of Technological Advancement
@@ -45,7 +42,6 @@ Department of Biological Sciences, Mississippi State University,
 MS 39762 Mississippi State, USA
 
 
----
 
 160
 of precision agriculture is hindered by challenges such as high upfront costs, com-
@@ -86,7 +82,6 @@ is unavoidable (Khan et  al., 2024). When it comes to the demand in the global
 V. Pandit et al.
 
 
----
 
 161
 population that is increasing, hence the difficulties faced by farmers in meeting it, 
@@ -130,7 +125,6 @@ ods, emphasizing the advantages and disadvantages of each (Mohanty et al., 2025
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 162
 8.2  Evolution of Precision Agriculture
@@ -170,7 +164,6 @@ be more sophisticated by the integration of GIS mapping, UAV technology, and
 V. Pandit et al.
 
 
----
 
 163
 Fig. 8.1  Evolution of precision agriculture
@@ -196,7 +189,6 @@ tively processed and stored (Zhou et al., 2025).
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 164
 •	 The utilization of blockchain for agricultural supply chains in order to make 
@@ -234,7 +226,6 @@ prompt detection of plant diseases and stress conditions (Menon et al., 2025).
 V. Pandit et al.
 
 
----
 
 165
 Fig. 8.2  Technologies in precision agriculture
@@ -263,7 +254,6 @@ AI spray systems, which protect the environment from excessive chemical use and
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 166
 reduce costs (FAO, 2021). AI-powered tools such as crop yield forecasting and price 
@@ -300,7 +290,6 @@ tion, reducing environmental impact and improving agricultural productivity.
 V. Pandit et al.
 
 
----
 
 167
 Fig. 8.3  Tools and technologies in precision agriculture
@@ -329,7 +318,6 @@ increase in profit of the farm. The provision of VRT tools with AI capabilities 
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 168
 led to efficiency achieved by AI in real-time changes of soil inputs with respect to 
@@ -369,7 +357,6 @@ patterns and phenomena occurring during the watering phase, into account.
 V. Pandit et al.
 
 
----
 
 169
 8.4.5  Environmental Sustainability and Resource Conservation
@@ -407,7 +394,6 @@ costs still prevent wider use (European Commission, 2022).
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 170
 8.5.2  Requirement for Technical Expertise and Digital Literacy
@@ -446,7 +432,6 @@ cutting-edge digital infrastructure (Bwambale et al., 2025).
 V. Pandit et al.
 
 
----
 
 171
 8.5.5  Barriers to Adoption in Developing Countries
@@ -483,7 +468,6 @@ patible with small-sized farms.
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 172
 Table 8.1  Challenges of PA 
@@ -526,7 +510,6 @@ tion rates.
 V. Pandit et al.
 
 
----
 
 173
 Fig. 8.4  Cost distribution of PA technologies
@@ -551,7 +534,6 @@ impediment to the wide-scale use of the technologies.
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 174
 Table 8.2  Digital adoption barriers
@@ -590,7 +572,6 @@ ones that relied on traditional methods.
 V. Pandit et al.
 
 
----
 
 175
 Fig. 8.5  ROI on drone adoption
@@ -612,7 +593,6 @@ privacy issues continues to be a huge problem (Table 8.3).
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 176
 Table 8.3  Cybersecurity 
@@ -652,7 +632,6 @@ most common issues.
 V. Pandit et al.
 
 
----
 
 177
 8.5.6.7  Policy Recommendations
@@ -687,7 +666,6 @@ Boldú, 2018).
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 178
 8.6.2  IoT Innovations and Smart Farming
@@ -728,7 +706,6 @@ processors, and retailers accountable for the production of their produce but al
 V. Pandit et al.
 
 
----
 
 179
 tracks the entire production chain up to the final consumer (Tian, 2016). The block-
@@ -767,7 +744,6 @@ nological resources to ensure equitable benefits across different agricultural s
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 180
 Fig. 8.6  Policy and economic implications in PA
@@ -786,7 +762,6 @@ research and technology integration.
 V. Pandit et al.
 
 
----
 
 181
 8.7.2  Financial Incentives and Subsidy Programs
@@ -828,7 +803,6 @@ PA literacy (Fig. 8.6).
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 182
 8.8  Conclusion and Recommendations
@@ -868,7 +842,6 @@ and broadband connectivity in rural areas (European Commission, 2021). Therefore
 V. Pandit et al.
 
 
----
 
 183
 Table 8.4  Key findings from referenced studies
@@ -988,7 +961,6 @@ pollution
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 184
 Table 8.4  (continued)
@@ -1073,7 +1045,6 @@ of the adoption.
 V. Pandit et al.
 
 
----
 
 185
 References
@@ -1131,7 +1102,6 @@ opment in agricultural robotics: A perspective. Field Robotics, 35(1), 138–156
 8  Precision Agriculture in the Era of Technological Advancement
 
 
----
 
 186
 Tian, F. (2016). An Agri-food supply chain traceability system for China based on RFID & 
