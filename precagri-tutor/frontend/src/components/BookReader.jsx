@@ -406,7 +406,7 @@ export default function BookReader({ chapterNum, onChapterChange, onAskAboutSele
     );
   }
 
-  const summaryLabel = lang === 'hu' ? 'Osszefoglalo' : 'Summary';
+  const summaryLabel = lang === 'hu' ? 'Összefoglaló' : 'Summary';
 
   return (
     <div className="h-full flex flex-col">
@@ -556,10 +556,10 @@ export default function BookReader({ chapterNum, onChapterChange, onAskAboutSele
           />
           <div className="flex gap-2">
             <button onClick={handleAsk} className="flex-1 px-3 py-1.5 text-xs rounded-lg text-white cursor-pointer" style={{ background: 'var(--accent)' }}>
-              {lang === 'hu' ? 'Kerdes' : 'Ask'}
+              {lang === 'hu' ? 'Kérdés' : 'Ask'}
             </button>
             <button onClick={dismissPopup} className="px-3 py-1.5 text-xs rounded-lg border cursor-pointer" style={{ borderColor: 'var(--border)', color: 'var(--text-secondary)' }}>
-              {lang === 'hu' ? 'Megse' : 'Cancel'}
+              {lang === 'hu' ? 'Mégse' : 'Cancel'}
             </button>
           </div>
         </div>

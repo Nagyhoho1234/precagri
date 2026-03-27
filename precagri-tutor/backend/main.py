@@ -191,42 +191,42 @@ async def table_of_contents():
 
 
 CHAPTER_TITLES_HU: dict[int, str] = {
-    1: "Miert a precizios mezogazdasag?",
-    2: "A mezogazdasagi taj",
-    3: "Az adatforradalom a mezogazdasagban",
-    4: "Muholdas es legi taverzekeles",
-    5: "Hiperspektralis es multispektralis kepalkatas",
-    6: "Proximalis es in-field szenzorok",
-    7: "Helymeghatrozas es navigacio",
-    8: "A talajvaltozekonysg megertese",
-    9: "Vizgazdalkodas es ontozes",
-    10: "Tapanyaggazdalkodas",
-    11: "Valtozo adagolasu technologia",
-    12: "Novenyvedelmi monitoring es vedelem",
-    13: "Hozammonitorozas es terkepkeszites",
-    14: "Adatcsovezetek es adatkezeles",
-    15: "Mesterseges intelligencia es gepi tanulas a mezogazdasagban",
-    16: "Dontestamogato rendszerek",
-    17: "A precizios mezogazdasag gazdasagtana",
-    18: "Precizios allattenyesztes es tovabb",
-    19: "A precizios mezogazdasag jovoje",
-    20: "Precizios mezogazdasag Magyarorszagon",
+    1: "Miért a precíziós mezőgazdaság?",
+    2: "A mezőgazdasági táj",
+    3: "Az adatforradalom a mezőgazdaságban",
+    4: "Műholdas és légi távérzékelés",
+    5: "Hiperspektrális és multispektrális képalkotás",
+    6: "Proximális és tábla szintű szenzorok",
+    7: "Helymeghatározás és navigáció",
+    8: "A talajváltozékonyság megértése",
+    9: "Vízgazdálkodás és öntözés",
+    10: "Tápanyag-gazdálkodás",
+    11: "Változó dózisú technológia",
+    12: "Növényegészség-monitoring és növényvédelem",
+    13: "Hozammonitorozás és térképezés",
+    14: "Adatfeldolgozási csővezetékek és adatkezelés",
+    15: "Mesterséges intelligencia és gépi tanulás a mezőgazdaságban",
+    16: "Döntéstámogató rendszerek",
+    17: "A precíziós mezőgazdaság gazdaságtana",
+    18: "Precíziós állattenyésztés és azon túl",
+    19: "A precíziós mezőgazdaság jövője",
+    20: "Precíziós mezőgazdaság Magyarországon",
 }
 
 
 CHAPTER_PARTS_HU: dict[int, str] = {
-    1: "I. resz: Alapok", 2: "I. resz: Alapok",
-    3: "I. resz: Alapok",
-    4: "II. resz: Erzekeles es meres", 5: "II. resz: Erzekeles es meres",
-    6: "II. resz: Erzekeles es meres", 7: "II. resz: Erzekeles es meres",
-    8: "III. resz: Talaj es viz", 9: "III. resz: Talaj es viz",
-    10: "III. resz: Talaj es viz",
-    11: "IV. resz: Novenytermesztes", 12: "IV. resz: Novenytermesztes",
-    13: "IV. resz: Novenytermesztes",
-    14: "V. resz: Adatok es intelligencia", 15: "V. resz: Adatok es intelligencia",
-    16: "V. resz: Adatok es intelligencia",
-    17: "VI. resz: Tagabb osszefuggesek", 18: "VI. resz: Tagabb osszefuggesek",
-    19: "VI. resz: Tagabb osszefuggesek", 20: "VI. resz: Tagabb osszefuggesek",
+    1: "I. rész: Alapok", 2: "I. rész: Alapok",
+    3: "I. rész: Alapok",
+    4: "II. rész: Érzékelés és mérés", 5: "II. rész: Érzékelés és mérés",
+    6: "II. rész: Érzékelés és mérés", 7: "II. rész: Érzékelés és mérés",
+    8: "III. rész: Talaj és víz", 9: "III. rész: Talaj és víz",
+    10: "III. rész: Talaj és víz",
+    11: "IV. rész: Növénytermesztés", 12: "IV. rész: Növénytermesztés",
+    13: "IV. rész: Növénytermesztés",
+    14: "V. rész: Adatok és intelligencia", 15: "V. rész: Adatok és intelligencia",
+    16: "V. rész: Adatok és intelligencia",
+    17: "VI. rész: Tágabb összefüggések", 18: "VI. rész: Tágabb összefüggések",
+    19: "VI. rész: Tágabb összefüggések", 20: "VI. rész: Tágabb összefüggések",
 }
 
 
@@ -259,13 +259,13 @@ async def book_chapters(lang: str = Query("en")):
 
     # Add appendices at the end
     appendices = [
-        (0, "Preface" if lang == "en" else "Eloszo", "ch00_preface.md"),
+        (0, "Preface" if lang == "en" else "Előszó", "ch00_preface.md"),
         (-1, "Exercises" if lang == "en" else "Gyakorlatok", "appendix_exercises.md"),
-        (-2, "Glossary" if lang == "en" else "Szojegyzek", "appendix_glossary.md"),
-        (-3, "Data Sources" if lang == "en" else "Adatforrasok", "appendix_data_sources.md"),
-        (-4, "Software Guide" if lang == "en" else "Szoftverismerteto", "appendix_software.md"),
+        (-2, "Glossary" if lang == "en" else "Szójegyzék", "appendix_glossary.md"),
+        (-3, "Data Sources" if lang == "en" else "Adatforrások", "appendix_data_sources.md"),
+        (-4, "Software Guide" if lang == "en" else "Szoftverismertető", "appendix_software.md"),
     ]
-    app_part = "Appendices" if lang == "en" else "Fuggelekek"
+    app_part = "Appendices" if lang == "en" else "Függelékek"
     for app_num, app_title, _fname in appendices:
         chapters.append({
             "chapter_num": app_num,

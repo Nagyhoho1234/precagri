@@ -11,7 +11,7 @@ export default function SearchBar({ onResultClick, lang }) {
   const wrapperRef = useRef(null);
 
   const t = lang === 'hu'
-    ? { placeholder: 'Kereses a konyvben...', noResults: 'Nincs talalat', searching: 'Kereses...' }
+    ? { placeholder: 'Kereses a konyvben...', noResults: 'Nincs találat', searching: 'Keresés...' }
     : { placeholder: 'Search the book...', noResults: 'No results', searching: 'Searching...' };
 
   const doSearch = useCallback(async (q) => {

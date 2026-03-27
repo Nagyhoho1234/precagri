@@ -18,17 +18,17 @@ import { askAboutSelection } from './api/client';
 
 const STRINGS = {
   hu: {
-    title: 'Precizios mezogazdasag: Atfogo utmutato',
-    readBook: 'Konyv',
+    title: 'Precíziós mezőgazdaság: Átfogó útmutató',
+    readBook: 'Könyv',
     quiz: 'Teszt',
-    cards: 'Kartyak',
-    conceptMap: 'Terkep',
-    newSession: 'Uj munkamenet',
-    askPlaceholder: 'Kerdezz a precizios mezogazdasagrol...',
-    welcome: 'Udvozollek!',
-    welcomeText: 'Kerdezz barmit a precizios mezogazdasagrol!',
-    welcomeSub: 'A valaszok a tankonyvbol szarmaznak, mesterseges intelligenciaval kiegeszitve.',
-    settings: 'Beallitasok',
+    cards: 'Kártyák',
+    conceptMap: 'Térkép',
+    newSession: 'Új munkamenet',
+    askPlaceholder: 'Kérdezz a precíziós mezőgazdaságról...',
+    welcome: 'Üdvözöllek!',
+    welcomeText: 'Kérdezz bármit a precíziós mezőgazdaságról!',
+    welcomeSub: 'A válaszok a tankönyvből származnak, mesterséges intelligenciával kiegészítve.',
+    settings: 'Beállítások',
   },
   en: {
     title: 'Precision Agriculture: A Comprehensive Guide',

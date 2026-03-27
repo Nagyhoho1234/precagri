@@ -5,7 +5,7 @@ export default function QuizResults({ questions, results, lang, onJumpToAnswer, 
 
   const t = lang === 'hu' ? {
     title: 'Teszt eredmenyek',
-    close: 'Bezaras',
+    close: 'Bezárás',
     correct: 'Helyes',
     incorrect: 'Helytelen',
     feedback: 'Visszajelzes',

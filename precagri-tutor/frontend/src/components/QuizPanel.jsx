@@ -26,10 +26,10 @@ function LoadingScreen({ label }) {
 }
 
 const Q_TYPES = [
-  { key: 'mcq', hu: 'Feleletvalasztos', en: 'Multiple choice' },
+  { key: 'mcq', hu: 'Feleletválasztós', en: 'Multiple choice' },
   { key: 'true_false', hu: 'Igaz/hamis', en: 'True/false' },
-  { key: 'fill_blank', hu: 'Kiegeszitos', en: 'Fill in the blank' },
-  { key: 'essay', hu: 'Essze', en: 'Essay' },
+  { key: 'fill_blank', hu: 'Kiegészítős', en: 'Fill in the blank' },
+  { key: 'essay', hu: 'Esszé', en: 'Essay' },
 ];
 
 export default function QuizPanel({ sessionId, lang, onQuizResults, onShowResults }) {
@@ -47,22 +47,22 @@ export default function QuizPanel({ sessionId, lang, onQuizResults, onShowResult
   const [currentQ, setCurrentQ] = useState(0);
 
   const t = lang === 'hu' ? {
-    title: 'Tudasfelmeres',
+    title: 'Tudásfelmérés',
     chapter: 'Fejezet',
-    allChapters: 'Teljes konyv',
-    numQ: 'Kerdesek szama',
-    types: 'Kerdestipusok',
-    start: 'Teszt inditasa',
-    submit: 'Bekuldes',
-    next: 'Kovetkezo',
-    prev: 'Elozo',
-    loading: 'Kerdesek generalasa...',
-    submitting: 'Ertekeles...',
-    yourAnswer: 'Valaszod...',
-    essayPlaceholder: 'Ird le a valaszod reszletesen...',
+    allChapters: 'Teljes könyv',
+    numQ: 'Kérdések száma',
+    types: 'Kérdéstípusok',
+    start: 'Teszt indítása',
+    submit: 'Beküldés',
+    next: 'Következő',
+    prev: 'Előző',
+    loading: 'Kérdések generálása...',
+    submitting: 'Értékelés...',
+    yourAnswer: 'Válaszod...',
+    essayPlaceholder: 'Írd le a válaszod részletesen...',
     of: '/',
-    numErr: 'Adj meg egy szamot (1-20)',
-    noTypes: 'Valassz legalabb egy tipust',
+    numErr: 'Adj meg egy számot (1-20)',
+    noTypes: 'Válassz legalább egy típust',
     all: 'Mind',
     none: 'Egyik sem',
   } : {
@@ -173,21 +173,21 @@ export default function QuizPanel({ sessionId, lang, onQuizResults, onShowResult
     const dateStr = new Date().toLocaleDateString(lng === 'hu' ? 'hu-HU' : 'en-US', {
       year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit',
     });
-    const title = lng === 'hu' ? 'Precizios Mezogazdasag Teszt Eredmenyek' : 'Precision Agriculture Test Results';
+    const title = lng === 'hu' ? 'Precíziós Mezőgazdaság Teszt Eredmények' : 'Precision Agriculture Test Results';
     const rows = qs.map((q, i) => {
       const r = res[q.id] || {};
       const isEssay = q.type === 'essay';
       const mark = isEssay ? `${r.score || 0}%` : (r.correct ? '\u2714' : '\u2718');
       const markColor = (isEssay ? (r.score >= 50) : r.correct) ? '#16a34a' : '#dc2626';
-      const userAns = answers[q.id] || (lng === 'hu' ? '(nem valaszolt)' : '(skipped)');
+      const userAns = answers[q.id] || (lng === 'hu' ? '(nem válaszolt)' : '(skipped)');
       const correctAns = !isEssay && r.correct_answer ? r.correct_answer : '';
       const chRef = q.chapter_num ? `Ch. ${q.chapter_num}` : '';
       return `<tr>
         <td style="padding:6px;border:1px solid #ddd;text-align:center;width:28px;color:${markColor};font-weight:bold">${mark}</td>
         <td style="padding:6px;border:1px solid #ddd">
           <strong>${i + 1}. ${q.question}</strong>
-          <br/><span style="color:#555">${lng === 'hu' ? 'Valaszod' : 'Your answer'}: ${userAns}</span>
-          ${correctAns && !r.correct ? `<br/><span style="color:#555">${lng === 'hu' ? 'Helyes valasz' : 'Correct answer'}: ${correctAns}</span>` : ''}
+          <br/><span style="color:#555">${lng === 'hu' ? 'Válaszod' : 'Your answer'}: ${userAns}</span>
+          ${correctAns && !r.correct ? `<br/><span style="color:#555">${lng === 'hu' ? 'Helyes válasz' : 'Correct answer'}: ${correctAns}</span>` : ''}
           ${r.explanation ? `<br/><em style="color:#666">${r.explanation}</em>` : ''}
           ${r.feedback ? `<br/><em style="color:#666">${r.feedback}</em>` : ''}
           ${chRef ? `<br/><span style="color:#888;font-size:11px">${chRef}</span>` : ''}
@@ -338,7 +338,7 @@ export default function QuizPanel({ sessionId, lang, onQuizResults, onShowResult
                 {r.feedback && <p className="pl-5 mt-1" style={{ color: 'var(--text-secondary)' }}>{r.feedback}</p>}
                 {!isEssay && !r.correct && r.correct_answer && (
                   <p className="pl-5 mt-1" style={{ color: 'var(--text-secondary)' }}>
-                    {lang === 'hu' ? 'Helyes valasz' : 'Correct answer'}: {r.correct_answer}
+                    {lang === 'hu' ? 'Helyes válasz' : 'Correct answer'}: {r.correct_answer}
                   </p>
                 )}
                 {r.explanation && <p className="pl-5 mt-1 italic" style={{ color: 'var(--text-secondary)' }}>{r.explanation}</p>}
@@ -353,12 +353,12 @@ export default function QuizPanel({ sessionId, lang, onQuizResults, onShowResult
             onClick={() => onShowResults?.()}
             className="flex-1 py-2 rounded-lg text-white cursor-pointer text-sm font-medium min-w-[120px]"
             style={{ background: 'var(--accent)' }}
-          >{lang === 'hu' ? 'Valaszok a konyvben' : 'Answers in Book'}</button>
+          >{lang === 'hu' ? 'Válaszok a könyvben' : 'Answers in Book'}</button>
           <button
             onClick={() => handleExportPDF(questions, results, pct, correctCount, mcqQs.length, essayAvg, lang)}
             className="flex-1 py-2 rounded-lg border cursor-pointer text-sm font-medium min-w-[120px]"
             style={{ borderColor: 'var(--accent)', color: 'var(--accent)' }}
-          >{lang === 'hu' ? 'Exportalas' : 'Export'}</button>
+          >{lang === 'hu' ? 'Exportálás' : 'Export'}</button>
           <button
             onClick={() => { setQuestions([]); setResults({}); setDone(false); }}
             className="flex-1 py-2 rounded-lg border cursor-pointer text-sm min-w-[120px]"
