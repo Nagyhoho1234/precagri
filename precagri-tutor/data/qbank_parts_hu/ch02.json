@@ -1,122 +1,428 @@
 [
   {
-    "type": "true_false",
-    "question": "(1973) 'Spatial variability of field-measured soil-water properties', *Hilgardia*, 42, pp.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section 'References'."
+    "type": "mcq",
+    "question": "Miért tekinthető a tábla homogén egységként való kezelése „kényelmes fikciónak”?",
+    "options": [
+      "A) Mert a táblák jogi szempontból mindig több részre oszlanak",
+      "B) Mert a talaj, a nedvesség, a domborzat és a biológiai aktivitás térben folyamatosan változik",
+      "C) Mert a növények minden évben ugyanúgy reagálnak",
+      "D) Mert a modern gépek csak kis parcellákban használhatók"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet szerint még a látszólag egyöntetű táblák is jelentős belső változatosságot mutatnak a talaj, a vízviszonyok, a domborzat és a biológiai aktivitás terén.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik felsorolás tartalmazza Hans Jenny öt klasszikus talajképző tényezőjét?",
+    "options": [
+      "A) Anyakőzet, domborzat, éghajlat, biológiai tevékenység, idő",
+      "B) Csapadék, műtrágya, vetésváltás, talajművelés, idő",
+      "C) Anyakőzet, pH, humusz, lejtés, hőmérséklet",
+      "D) Domborzat, öntözés, gépesítés, idő, fajta"
+    ],
+    "correct": "A",
+    "explanation": "A szöveg egyértelműen megnevezi az öt klasszikus tényezőt: anyakőzet, domborzat, éghajlat, biológiai tevékenység és idő.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Hogyan járul hozzá a domborzat a táblán belüli változékonysághoz?",
+    "options": [
+      "A) Csak a talaj színét változtatja meg",
+      "B) Kizárólag a gépi művelhetőséget befolyásolja",
+      "C) A vízmozgás, a talajszemcsék átrendeződése és a besugárzás révén",
+      "D) Megszünteti a sófelhalmozódást"
+    ],
+    "correct": "C",
+    "explanation": "A domborzat a víz áramlásán, a talajszemcsék átrendeződésén és a felszínre jutó napsugárzás mennyiségén keresztül okoz különbségeket.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Mi a legjobb magyarázat arra, hogy néhány centiméteres szintkülönbség is jelentős lehet egy síknak tűnő tájon?",
+    "options": [
+      "A) Mert teljesen megszünteti a talajképződést",
+      "B) Mert megváltoztathatja a vízelvezetést, a nitrogén körforgását és a sófelhalmozódást",
+      "C) Mert csak az utak nyomvonalát befolyásolja",
+      "D) Mert kizárólag a talaj szervesanyag-tartalmát növeli"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet hangsúlyozza, hogy még nagyon kicsi szintkülönbségek is hatással lehetnek a vízre és több fontos talajfolyamatra.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Mit jelent a talajképződésben az „idő” tényező?",
+    "options": [
+      "A) A talaj csak egyetlen év alatt alakul ki",
+      "B) A talajok jelenlegi állapota hosszú mállási, eróziós, lerakódási és biológiai folyamatok eredménye",
+      "C) Az időjárás-előrejelzés pontosságát",
+      "D) A vetés idejének megválasztását"
+    ],
+    "correct": "B",
+    "explanation": "Az idő azt fejezi ki, hogy a talajok hosszú történeti folyamatok összegződő eredményei.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Miért lehet két, egymástól csak néhány méterre fekvő talaj eltérő tulajdonságú?",
+    "options": [
+      "A) Mert a növények gyökerei mindig átalakítják a textúrát",
+      "B) Mert eltérő tájpozícióban lehettek, így egyik erodálódott, a másik anyagot halmozott fel",
+      "C) Mert a pH minden méteren automatikusan változik",
+      "D) Mert a talaj textúrája hetente változik"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg szerint a közeli talajok eltérő fejlődéstörténete a tájban elfoglalt különböző pozícióból adódhat.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Milyen hatása volt a prérik feltörésének a 19. században a táblák változékonyságára?",
+    "options": [
+      "A) Csökkentette az eróziót és kiegyenlítette a feltalaj vastagságát",
+      "B) Nem volt mérhető hatása",
+      "C) Fokozta az eróziót, a dombtetőkről talajt vitt el, a mélyedésekben pedig felhalmozódást okozott",
+      "D) Megszüntette a domborzat szerepét"
+    ],
+    "correct": "C",
+    "explanation": "A természetes növényzet feltörése után a szél- és vízerózió jelentősen átrendezte a feltalajt.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Mit mutatott a Missouri állambeli tábla példája?",
+    "options": [
+      "A) Az erózió átlagosan 17 cm talajt távolított el, és ahol vékonyabb lett a feltalaj, ott alacsonyabbak voltak a hozamok",
+      "B) A feltalaj mindenhol vastagodott",
+      "C) A hozamok függetlenek a feltalaj vastagságától",
+      "D) Az erózió csak a mélyedésekben jelentkezett"
+    ],
+    "correct": "A",
+    "explanation": "A példában 1999-re átlagosan 17 cm talajveszteséget mértek, és a legvékonyabb feltalajú helyeken voltak a legrosszabb hozamok.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Mit jelent a talajkémiai „emlékhatás” a korábban kisebb parcellákra osztott táblákon?",
+    "options": [
+      "A) A talaj teljesen visszaáll eredeti állapotába egy év alatt",
+      "B) A korábbi művelési határok nyomai még évtizedek múlva is látszhatnak például pH-, foszfor- és káliumtérképeken",
+      "C) Csak a gyomflóra emlékszik a régi határokra",
+      "D) Kizárólag a textúra változását jelenti"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg szerint a korábbi kezelési egységek hatása sokáig megmaradhat a talajkémiai tulajdonságokban.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Miért nehezítheti meg a sávos műtrágyázás a talajmintavételt?",
+    "options": [
+      "A) Mert megszünteti a tápanyagok térbeli különbségeit",
+      "B) Mert évekig fennmaradó, keskeny tápanyagdús sávokat hoz létre",
+      "C) Mert csak homoktalajon alkalmazható",
+      "D) Mert csökkenti a foszfor és kálium mennyiségét mindenütt"
+    ],
+    "correct": "B",
+    "explanation": "A sávos kijuttatás öröksége miatt a tápanyagok eloszlása nem egyenletes, ami torzíthatja a mintavételt.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Miért növelheti a táblák összevonása a heterogenitást?",
+    "options": [
+      "A) Mert a kisebb, külön-külön kezelhető egységek változékonysága egy nagy területen összeadódik",
+      "B) Mert a nagyobb tábla mindig egységesebb",
+      "C) Mert a kerítések eltávolítása javítja a vízelvezetést mindenhol",
+      "D) Mert az összevonás megváltoztatja az anyakőzetet"
+    ],
+    "correct": "A",
+    "explanation": "Az összevont tábla belső variációja az eredeti parcellák eltérő tulajdonságainak összegződése lehet.",
+    "chapter_num": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le legjobban a talaj textúrájának jelentőségét?",
+    "options": [
+      "A) Könnyen és gyorsan megváltoztatható műtrágyázással",
+      "B) A homok-, iszap- és agyagfrakció arányát jelenti, és gyakorlati időtávon alig változtatható",
+      "C) Csak a talaj színét határozza meg",
+      "D) Ugyanaz, mint a talaj pH-ja"
+    ],
+    "correct": "B",
+    "explanation": "A textúra a szemcseösszetételt jelenti, és a szöveg szerint ez az egyik legállandóbb talajtulajdonság.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "(2002) 'Exploring the spatial relations between cereal yield and soil chemical properties and the implications for sampling', *Soil Use and Management*, 18, pp.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section 'References'."
+    "question": "A fejezet szerint a táblán belüli különbségek véletlenszerű kellemetlenségek, amelyeknek nincs alapvető jelentőségük a gazdálkodásban.",
+    "correct_answer": false,
+    "explanation": "A szöveg éppen azt hangsúlyozza, hogy ezek alapvető sajátosságok, és megértésük a helyspecifikus kezelés alapja.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "(2003a) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *Agronomy Journal*, 95, pp.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section 'References'."
+    "question": "Még egy látszólag sík és egyöntetű tábla is rejthet jelentős belső változatosságot.",
+    "correct_answer": true,
+    "explanation": "A fejezet szerint a talaj, a nedvesség, a domborzat és a biológiai aktivitás folyamatosan változhat a táblán belül.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 2.1: Aerial photograph of a field showing visible within-field variability in crop vigour, illustrating how soil, topography, and management history create a mosaic of growing conditions within a single field boundary.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section '2.1.2 Emberi tevékenység okozta változékonyság'."
+    "question": "Hans Jenny az öt klasszikus talajképző tényezőt 1941-ben írta le.",
+    "correct_answer": true,
+    "explanation": "Ez a szövegben kifejezetten szerepel.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "A legtöbb szántóföldi növény a hozzávetőleg 5,5--7,5 pH-tartományban fejlődik a legjobban, és az ettől való eltérés súlyosan korlátozhatja a tápanyag-hozzáférhetőséget, a mikrobiális aktivitást és a gyökérfunkciót.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section '2.2.4 Talaj-pH'."
+    "question": "Az anyakőzet eltérései rövid távolságon belül is mérhető különbségeket okozhatnak a talajban.",
+    "correct_answer": true,
+    "explanation": "A fejezet szerint bármely talajképző tényező eltérése, akár kis távolságon belül is, mérhető különbséget eredményezhet.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "(2007) *Geostatistics for Environmental Scientists*, 2nd edn, Chichester: John Wiley & Sons.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section 'References'."
+    "question": "A domborzat csak hegyvidéki területeken számít, sík tájakon nincs jelentősége.",
+    "correct_answer": false,
+    "explanation": "A szöveg példája szerint síknak tűnő tájakon is néhány centiméteres eltérés fontos lehet.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "(2004) 'On-the-go soil sensors for precision agriculture', *Computers and Electronics in Agriculture*, 44, pp.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section 'References'."
+    "question": "A Red River-völgy példája azt mutatja, hogy kis szintkülönbségek is befolyásolhatják a nitrogén körforgását.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt konkrétan említi a vízelvezetés és a sófelhalmozódás mellett.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "(2005a) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, pp.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section 'References'."
+    "question": "Az idő tényező a talajképződésben azt jelenti, hogy a talajok állapota hosszú távú folyamatok eredménye.",
+    "correct_answer": true,
+    "explanation": "A talajok évezredek és akár évmilliók folyamatainak eredményei.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 2.7: Paired yield maps from the same field in a wet year and a dry year, showing how spatial yield patterns shift in response to weather.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section '2.6.3 A tér és az idő kölcsönhatása'."
+    "question": "Az emberi tevékenység a fejezet szerint nem fokozza a táblán belüli változékonyságot, csak a természetes folyamatok számítanak.",
+    "correct_answer": false,
+    "explanation": "A szöveg hangsúlyozza, hogy az emberi tevékenység olykor drámai mértékben fokozta a változékonyságot.",
+    "chapter_num": 2
   },
   {
     "type": "true_false",
-    "question": "(2012) 'Spatial patterns of water and nitrogen response within corn production fields', in T.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 2, section 'References'."
+    "question": "A prérik feltörése után a dombtetőkön és felső lejtőkön csökkent a feltalaj vastagsága.",
+    "correct_answer": true,
+    "explanation": "Az erózió ezeken a helyeken talajt vitt el, míg a mélyedésekben felhalmozódás történt.",
+    "chapter_num": 2
+  },
+  {
+    "type": "true_false",
+    "question": "A Missouri állambeli példában a legvékonyabb feltalajú helyeken voltak a legmagasabb hozamok.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint éppen ott voltak a legalacsonyabb hozamok.",
+    "chapter_num": 2
+  },
+  {
+    "type": "true_false",
+    "question": "A korábbi kisebb parcellák határai hosszú idő után is felismerhetők lehetnek a talaj kémiai tulajdonságaiban.",
+    "correct_answer": true,
+    "explanation": "Ezt nevezi a szöveg talajkémiai „emlékhatásnak”.",
+    "chapter_num": 2
+  },
+  {
+    "type": "true_false",
+    "question": "A régi gazdasági udvarok környékén a koncentrált trágyakijuttatás miatt emelkedhet a foszfor- és szervesanyag-tartalom.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt konkrét példaként említi.",
+    "chapter_num": 2
+  },
+  {
+    "type": "true_false",
+    "question": "Az egyenetlen műtrágyaszórás magas és alacsony tápanyag-ellátottságú sávokat hozhat létre.",
+    "correct_answer": true,
+    "explanation": "Az átfedések, kihagyások és gépi egyenetlenségek ilyen mintázatot eredményezhetnek.",
+    "chapter_num": 2
+  },
+  {
+    "type": "true_false",
+    "question": "A sávos műtrágyázás teljesen megszünteti a talajmintavétel nehézségeit.",
+    "correct_answer": false,
+    "explanation": "Éppen ellenkezőleg: évekig fennmaradó sávosságot okozhat, ami nehezíti a mintavételt.",
+    "chapter_num": 2
+  },
+  {
+    "type": "true_false",
+    "question": "A táblák összevonása csökkentheti a kezelhetőséget, mert a korábbi parcellák változékonysága összeadódik.",
+    "correct_answer": true,
+    "explanation": "A szöveg szerint az összevonás kezelhetetlen heterogenitást is eredményezhet egységes kezelés mellett.",
+    "chapter_num": 2
+  },
+  {
+    "type": "true_false",
+    "question": "A talaj textúrája a pH-hoz hasonlóan könnyen megváltoztatható agrotechnikai eszközökkel.",
+    "correct_answer": false,
+    "explanation": "A textúra a legállandóbb tulajdonságok egyike, gyakorlati időtávon nem változtatható meg.",
+    "chapter_num": 2
+  },
+  {
+    "type": "true_false",
+    "question": "A homoktalaj általában gyorsabban vezeti el a vizet, mint az agyagtalaj.",
+    "correct_answer": true,
+    "explanation": "A nagyobb szemcsék és pórusok miatt a homoktalaj vízvezetése gyorsabb.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "___ jelentett az 1980-as évek eleje, amikor hozammérőket szereltek kombájnokra, és a gazdálkodók felfedezték, hogy a búzahozamok egyetlen táblán belül akár tíz tonna/hektár eltérést is mutathatnak.",
-    "correct": "Fordulópontot",
-    "explanation": "Fordulópontot jelentett az 1980-as évek eleje, amikor hozammérőket szereltek kombájnokra, és a gazdálkodók felfedezték, hogy a búzahozamok egyetlen táblán belül akár tíz tonna/hektár eltérést is mutathatnak."
+    "question": "A helyspecifikus gazdálkodás első lépése a táblán belüli _____ megértése.",
+    "correct_answer": "különbségek",
+    "explanation": "A fejezet szerint a táblán belüli eltérések megértése alapozza meg a helyspecifikus kezelést.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "(1939) *___*, New York: McGraw-Hill.",
-    "correct": "Soil Conservation",
-    "explanation": "(1939) *Soil Conservation*, New York: McGraw-Hill."
+    "question": "Hans Jenny az öt klasszikus talajképző tényezőt _____-ben írta le.",
+    "correct_answer": "1941",
+    "explanation": "A szöveg ezt az évszámot adja meg.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "(2005) 'Development of a conservation-oriented precision agriculture system: water and soil quality assessment', *Journal of Soil and ___*, 60, pp.",
-    "correct": "Water Conservation",
-    "explanation": "(2005) 'Development of a conservation-oriented precision agriculture system: water and soil quality assessment', *Journal of Soil and Water Conservation*, 60, pp."
+    "question": "Az öt klasszikus talajképző tényező egyike az anyakőzet, a domborzat, az éghajlat, a biológiai tevékenység és az _____.",
+    "correct_answer": "idő",
+    "explanation": "A felsorolás ötödik eleme az idő.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "Stafford (ed.) *___ '97*, Oxford: BIOS Scientific Publishers, pp.",
-    "correct": "Precision Agriculture",
-    "explanation": "Stafford (ed.) *Precision Agriculture '97*, Oxford: BIOS Scientific Publishers, pp."
+    "question": "A domborzat a víz áramlásán, a talajszemcsék átrendeződésén és a felszínre jutó _____ mennyiségén keresztül okoz változatosságot.",
+    "correct_answer": "napsugárzás",
+    "explanation": "A szöveg szerint a besugárzás mennyisége is fontos tényező.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 2.6: ___ showing the major abiotic and biotic stress factors affecting crop yield, with spatial and temporal dimensions indicated for each factor.",
-    "correct": "Diagram",
-    "explanation": "<!-- FIGURE 2.6: Diagram showing the major abiotic and biotic stress factors affecting crop yield, with spatial and temporal dimensions indicated for each factor."
+    "question": "A Red River-völgy példája szerint akár néhány _____ szintkülönbség is megváltoztathatja a vízelvezetést.",
+    "correct_answer": "centiméteres",
+    "explanation": "A fejezet hangsúlyozza, hogy nagyon kis magasságkülönbségek is számítanak.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "(eds) (2018) *___*, Madison, WI: ASA-CSSA-SSSA.",
-    "correct": "Precision Agriculture Basics",
-    "explanation": "(eds) (2018) *Precision Agriculture Basics*, Madison, WI: ASA-CSSA-SSSA."
+    "question": "A ma megművelt talajok évezredek vagy akár évmilliók _____, eróziós, lerakódási és biológiai folyamatainak eredményei.",
+    "correct_answer": "mállási",
+    "explanation": "A szöveg ezt a folyamatot nevezi meg elsőként.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 2.5: ___ illustrating microclimate variation within a field: cold air pooling in a depression, differential solar radiation on north- versus south-facing slopes, and the effect of soil colour on surface temperature.",
-    "correct": "Diagram",
-    "explanation": "<!-- FIGURE 2.5: Diagram illustrating microclimate variation within a field: cold air pooling in a depression, differential solar radiation on north- versus south-facing slopes, and the effect of soil colour on surface temperature."
+    "question": "A 19. századi prérifeltörés után a szél- és víz_____ megfosztotta a dombtetőket a feltalajtól.",
+    "correct_answer": "erózió",
+    "explanation": "A feltalaj lepusztulását az erózió okozta.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "(2007) 'Spatial variation of rainfall over a large watershed in central Iowa', *Theoretical and ___*, 89, pp.",
-    "correct": "Applied Climatology",
-    "explanation": "(2007) 'Spatial variation of rainfall over a large watershed in central Iowa', *Theoretical and Applied Climatology*, 89, pp."
+    "question": "A Missouri állambeli példában az erózió átlagosan _____ centiméter talajt távolított el.",
+    "correct_answer": "tizenhét",
+    "explanation": "A fejezet konkrétan 17 cm átlagos talajveszteséget említ.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "Az elhúzódó aszály, mint az 1930-as évek amerikai ___ idején tapasztalt, katasztrofális széleróziót válthat ki.",
-    "correct": "Dust Bowlja",
-    "explanation": "Az elhúzódó aszály, mint az 1930-as évek amerikai Dust Bowlja idején tapasztalt, katasztrofális széleróziót válthat ki."
+    "question": "A korábbi kisebb parcellák hatásának hosszú távú fennmaradását a szöveg talajkémiai „_____” nevezi.",
+    "correct_answer": "emlékhatásnak",
+    "explanation": "Ez a kifejezés szerepel a korábbi művelési határok nyomainak leírására.",
+    "chapter_num": 2
   },
   {
     "type": "fill_blank",
-    "question": "(2007) '___ fertilizer recommendation tables and equations', North Dakota State University Extension Service Bulletin SF-882.",
-    "correct": "North Dakota",
-    "explanation": "(2007) 'North Dakota fertilizer recommendation tables and equations', North Dakota State University Extension Service Bulletin SF-882."
+    "question": "A régi gazdasági udvarok környékén gyakran emelkedett a foszfor- és a _____-tartalom.",
+    "correct_answer": "szervesanyag",
+    "explanation": "A koncentrált trágyakijuttatás mindkettőt növelheti.",
+    "chapter_num": 2
+  },
+  {
+    "type": "fill_blank",
+    "question": "A talaj textúrája a homok-, iszap- és _____frakció arányát jelenti.",
+    "correct_answer": "agyag",
+    "explanation": "A textúra három fő szemcsefrakció arányából áll.",
+    "chapter_num": 2
+  },
+  {
+    "type": "fill_blank",
+    "question": "A homoktalaj tavasszal hamar felmelegszik és könnyen _____, de kevés vizet tart vissza.",
+    "correct_answer": "megmunkálható",
+    "explanation": "A szöveg a homoktalaj egyik előnyeként említi a könnyű művelhetőséget.",
+    "chapter_num": 2
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az agyagtalaj a tápanyagokat töltéssel rendelkező _____ megköti.",
+    "correct_answer": "felszínén",
+    "explanation": "A fejezet szerint az agyag a töltéssel rendelkező felszínén köti meg a tápanyagokat.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért problémás a táblát egységes egészként kezelni, és hogyan vezet ez a helyspecifikus szemlélet szükségességéhez.",
+    "explanation": "Kulcspontok: a táblán belüli talaj-, nedvesség-, domborzati és biológiai különbségek; a homogén kezelés korlátai; eltérő termőhelyi adottságok; kezelési zónák gondolata.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan alakítják az öt klasszikus talajképző tényező a táblán belüli változékonyságot.",
+    "explanation": "Kulcspontok: anyakőzet, domborzat, éghajlat, biológiai tevékenység, idő; rövid távolságon belüli eltérések; mérhető talajkülönbségek.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, hogyan vezethet az anyakőzet mozaikossága eltérő vízelvezetésű és tápanyag-ellátottságú foltok kialakulásához egyetlen táblán belül.",
+    "explanation": "Kulcspontok: különböző lerakódások; homok, vályog, agyag; szemcseösszetétel; vízvisszatartás és vízelvezetés; tápanyag-ellátottság.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, miért lehet agronómiailag jelentős néhány centiméteres szintkülönbség is egy síknak tűnő táblán.",
+    "explanation": "Kulcspontok: vízelvezetés, pangó víz, nitrogén körforgás, sófelhalmozódás, mikrohelyzetek, hozamhatások.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be az idő szerepét a talajok kialakulásában, és magyarázza el, hogyan lehet két közeli pont talaja eltérő fejlődéstörténetű.",
+    "explanation": "Kulcspontok: mállás, erózió, lerakódás, biológiai átalakulás; eltérő tájpozíció; erodálódó és felhalmozódó helyek.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Értelmezze az emberi tevékenység szerepét a táblán belüli heterogenitás fokozásában a prérik feltörésének példáján keresztül.",
+    "explanation": "Kulcspontok: természetes növényzet védő szerepe; feltörés; szél- és vízerózió; dombtetők lepusztulása; mélyedések feltöltődése; termékenységi következmények.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el a Missouri állambeli tábla példája alapján a feltalaj vastagsága és a hozam közötti kapcsolatot.",
+    "explanation": "Kulcspontok: 17 cm átlagos talajveszteség; növekvő változékonyság; vékony feltalaj és alacsony hozam; termőhelyi korlátozottság.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, mit jelent a talajkémiai emlékhatás, és miért fontos ez a precíziós mintavétel és tápanyag-gazdálkodás szempontjából.",
+    "explanation": "Kulcspontok: korábbi parcellahatárok; pH, foszfor, kálium hirtelen változásai; történeti kezelés nyomai; mintavételi torzítás; zónák kijelölése.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan hozhat létre a műtrágya- vagy trágyaszórás egyenetlensége rendszeres mintázatú tápanyag-heterogenitást.",
+    "explanation": "Kulcspontok: átfedések, kihagyások, gépi egyenetlenség; sávok kialakulása; következmények a növényállományra és a talajvizsgálatra.",
+    "chapter_num": 2
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a homoktalaj és az agyagtalaj termesztési szempontból fontos tulajdonságait.",
+    "explanation": "Kulcspontok: szemcseméret, pórusok, vízelvezetés, felmelegedés, művelhetőség, víz- és tápanyag-visszatartás, kockázatok.",
+    "chapter_num": 2
   }
 ]
