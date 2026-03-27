@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Rainfall
+data type   : real
+file type   : binary
+columns     : 481
+rows        : 382
+ref. system : sahconc
+ref. units  : km
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 956.5145874
+min. Y      : 0.0000000
+max. Y      : 759.9583130
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0.0000000
+max. value  : 228.0000000
+display min : 0.0000000
+display max : 228.0000000
+value units : mm
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

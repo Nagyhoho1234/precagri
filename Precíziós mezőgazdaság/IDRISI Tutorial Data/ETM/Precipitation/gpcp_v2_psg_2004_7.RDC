@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : GPCP Mean Daily Precipitation Rate (mm/d)
+data type   : real
+file type   : binary
+columns     : 144
+rows        : 72
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -180.0000000
+max. X      : 180.0000000
+min. Y      : -90.0000000
+max. Y      : 90.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0.0000000
+max. value  : 23.0998611
+display min : 0.0000000
+display max : 23.0998611
+value units : mm/d
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by CONCAT with the command line: 
+lineage     : 1*C:\TSP\GPC\w2_gpcp_v2_psg_2004_7.rst*C:\TSP\GPC\w_gpcp_v2_psg_2004_7.rst*C:\TSP\GPC\cw2_gpcp_v2_psg_2004_7.rst*1

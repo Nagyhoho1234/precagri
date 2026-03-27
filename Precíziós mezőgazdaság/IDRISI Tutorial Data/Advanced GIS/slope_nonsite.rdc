@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Probabilities of nonsite given steepness of slopes
+data type   : real
+file type   : binary
+columns     : 110
+rows        : 171
+ref. system : plane
+ref. units  : m
+unit dist.  : 100.0000000
+min. X      : 0.0000000
+max. X      : 11000.0000000
+min. Y      : 0.0000000
+max. Y      : 17100.0000000
+pos'n error : unknown
+resolution  : 100.0000000
+min. value  : 0.0000000
+max. value  : 0.9393861
+display min : 0.0000000
+display max : 0.9393861
+value units : probabilities
+value error : unknown
+flag value  : 0.0000000
+flag def'n  : none
+legend cats : 0

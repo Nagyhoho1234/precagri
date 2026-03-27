@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Sahel NDVI (for use with Geostatics exercise)
+id type     : real
+file type   : binary
+object type : point
+ref. system : sahconc
+ref. units  : km
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 956.5145874
+min. Y      : 0.0000000
+max. Y      : 759.9583130
+pos'n error : unknown
+resolution  : unknown
+min. value  : 92.5999984741211
+max. value  : 188.199996948242
+display min : 92.5999984741211
+display max : 188.199996948242
+value units : scaled NDVI
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Field 'indcom' from 'westfuz' database
+data type   : real
+file type   : binary
+columns     : 615
+rows        : 558
+ref. system : plane
+ref. units  : m
+unit dist.  : 20.0000000
+min. X      : 0.0000000
+max. X      : 615.0000000
+min. Y      : 0.0000000
+max. Y      : 558.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0.0000000
+max. value  : 0.8000000
+display min : 0.0000000
+display max : 0.8000000
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

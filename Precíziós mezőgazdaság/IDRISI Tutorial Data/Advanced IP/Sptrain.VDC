@@ -1,0 +1,34 @@
+file format : IDRISI Vector A.1
+file title  : Westboro 1992 SPOT Training Sites in Image Coordinates
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : plane
+ref. units  : m
+unit dist.  : 20
+min. X      : 0
+max. X      : 615
+min. Y      : 0
+max. Y      : 558
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 11
+display min : 1
+display max : 11
+value units : ids
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 11
+code      1 : Older Residential
+code      2 : Newer Residential
+code      3 : Industiral / Commercial
+code      4 : Roads
+code      5 : Water
+code      6 : Agriculture / Pasture
+code      7 : Deciduous Forest
+code      8 : Wetland
+code      9 : Golf Course / Grass
+code     10 : Coniferous Forest
+code     11 : Shallow Water

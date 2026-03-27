@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : Digital Elevation Model: Rutland, Massachusetts
+data type   : real
+file type   : binary
+columns     : 264
+rows        : 157
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 165284.7618492
+max. X      : 165917.8501676
+min. Y      : 903985.8150285
+max. Y      : 904561.1791907
+pos'n error : unknown
+resolution  : unknown
+min. value  : 304.8764038
+max. value  : 337.4588013
+display min : 304.8764038
+display max : 337.4588013
+value units : unknown
+value error : unknown
+flag value  : 0.0000000
+flag def'n  : background
+legend cats : 0
+lineage     : This file was created by the WINDOW module with the command line: 
+lineage     : C:\RutlandMay2003\dem.rst*C:\RutlandMay2003\Example RUSLE DEM.rst*1*195*18*458*174*0

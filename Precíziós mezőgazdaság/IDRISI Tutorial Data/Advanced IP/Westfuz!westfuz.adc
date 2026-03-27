@@ -1,0 +1,149 @@
+file format : IDRISI Values A.1
+file title  : Access Database
+file type   : access
+records     : 11
+fields      : 12
+field 0     : idr_id
+data type   : long
+format      : 0
+min. value  : 1
+max. value  : 11
+display min : 1
+display max : 11
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 1     : oldres
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.75
+display min : 0
+display max : 0.75
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 2     : newres
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.850000023841858
+display min : 0
+display max : 0.850000023841858
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 3     : indcom
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.800000011920929
+display min : 0
+display max : 0.800000011920929
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 4     : roads
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 5     : water
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 6     : agpast
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.649999976158142
+display min : 0
+display max : 0.649999976158142
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 7     : decid
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.899999976158142
+display min : 0
+display max : 0.899999976158142
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 8     : wetlnd
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.75
+display min : 0
+display max : 0.75
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 9     : golf
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.649999976158142
+display min : 0
+display max : 0.649999976158142
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 10    : conif
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.949999988079071
+display min : 0
+display max : 0.949999988079071
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 11    : shal
+data type   : single
+format      : 0
+min. value  : 0
+max. value  : 0.800000011920929
+display min : 0
+display max : 0.800000011920929
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0

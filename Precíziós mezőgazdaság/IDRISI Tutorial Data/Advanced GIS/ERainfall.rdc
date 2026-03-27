@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Average rainfall across Ethiopia (resampled from 111X111Km data)
+data type   : integer
+file type   : binary
+columns     : 261
+rows        : 200
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : 32.9999000
+max. X      : 47.9861000
+min. Y      : 3.4024000
+max. Y      : 14.8836000
+pos'n error : unknown
+resolution  : 0.0574184
+min. value  : 0
+max. value  : 2069
+display min : 0
+display max : 2069
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
