@@ -1,146 +1,421 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 3 (3.2.3 Spectral Data): The human eye perceives only a narrow band of the spectrum, roughly _______ to 700 nanometers.",
+    "question": "According to Section 3.1.1, what is the main limitation of traditional observation-based farming knowledge?",
     "options": [
-      "A) 100 t",
-      "B) 400 t",
-      "C) 300 t",
-      "D) 600 t"
+      "A) It cannot identify any crop problems",
+      "B) It is constrained by human perception, memory, and scale",
+      "C) It always requires expensive equipment",
+      "D) It ignores weather entirely"
     ],
     "correct": "B",
-    "explanation": "The human eye perceives only a narrow band of the spectrum, roughly 400 to 700 nanometers."
+    "explanation": "Section 3.1.1 explains that traditional observation was valuable but limited by what one person could perceive, remember, and monitor across larger areas.",
+    "chapter_num": 3
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 3 (References): *Geographic Information Science and Systems* (_______ th ed.).",
+    "question": "In Section 3.1.2, what made it possible for farmers to know not only what happened in a field but precisely where it happened?",
     "options": [
-      "A) 1 t",
-      "B) 3 t",
-      "C) 2 t",
-      "D) 4 t"
+      "A) Handwritten ledgers",
+      "B) Improved irrigation canals",
+      "C) The convergence of GPS/GNSS and GIS",
+      "D) Larger tractors"
     ],
-    "correct": "D",
-    "explanation": "*Geographic Information Science and Systems* (4th ed.)."
+    "correct": "C",
+    "explanation": "Section 3.1.2 states that wider availability of GPS/GNSS and practical GIS allowed events and measurements to be tied to exact field locations.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Which example best illustrates the difference between data as decoration and data as a management tool in Section 3.1.3?",
+    "options": [
+      "A) A yield map stored in a drawer",
+      "B) A yield map used to adjust next season's seeding rate",
+      "C) A weather forecast heard on the radio",
+      "D) A soil sample taken once per decade"
+    ],
+    "correct": "B",
+    "explanation": "Section 3.1.3 explicitly contrasts a yield map hanging on a wall with one used in an algorithm to guide future seeding decisions.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "What broader shift does the chapter describe with the rise of digital agriculture in the 2010s?",
+    "options": [
+      "A) From mapping variability only to building learning decision systems",
+      "B) From crop farming to livestock farming",
+      "C) From wireless communication to paper records",
+      "D) From GIS to complete abandonment of spatial data"
+    ],
+    "correct": "A",
+    "explanation": "Section 3.1.2 says digital agriculture signaled a broader ambition: not just mapping variability, but creating decision systems that learn from data and recommend actions.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "According to the chapter introduction, why is data considered essential rather than optional in modern agriculture?",
+    "options": [
+      "A) Because all farms are legally required to use cloud software",
+      "B) Because intuition alone cannot address pressures like population growth, climate uncertainty, and resource constraints",
+      "C) Because handwritten records are no longer allowed",
+      "D) Because yield has stopped depending on soil and weather"
+    ],
+    "correct": "B",
+    "explanation": "The introduction emphasizes converging pressures such as feeding a larger population, climate unpredictability, finite inputs, and tighter regulation.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Which of the following is identified in Section 3.1.3 as a documented benefit of AI-enabled weed detection and precision spraying?",
+    "options": [
+      "A) Elimination of all herbicide use",
+      "B) Herbicide reductions often around forty to sixty percent in trials",
+      "C) Guaranteed yield doubling",
+      "D) Complete removal of the need for scouting"
+    ],
+    "correct": "B",
+    "explanation": "Section 3.1.3 notes substantial herbicide reductions in documented trials, often roughly in the 40–60% range depending on conditions and systems.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "What is the most important characteristic of spatial data introduced in Section 3.2.1?",
+    "options": [
+      "A) It is always stored as text",
+      "B) It is collected only by satellites",
+      "C) It is georeferenced to a known coordinate",
+      "D) It cannot be used in GIS"
+    ],
+    "correct": "C",
+    "explanation": "Section 3.2.1 states that the critical property of spatial data is georeferencing, meaning each data point is tied to a known location.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Which option correctly matches a data type with an agricultural example from Section 3.2.1?",
+    "options": [
+      "A) Raster — field boundary",
+      "B) Vector — thermal map",
+      "C) Raster — satellite image",
+      "D) Vector — elevation grid"
+    ],
+    "correct": "C",
+    "explanation": "Section 3.2.1 gives satellite images, elevation models, and thermal maps as raster examples, while field boundaries are vector polygons.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Why does the chapter describe precision agriculture as becoming practical in the 1990s?",
+    "options": [
+      "A) Farmers stopped using machinery",
+      "B) GPS, GIS, and variable-rate equipment began working together in real farm management",
+      "C) Climate change ended",
+      "D) All fields became uniform"
+    ],
+    "correct": "B",
+    "explanation": "Section 3.1.2 identifies the convergence of GPS, GIS, and variable-rate application equipment as the birth of precision agriculture as a practical discipline.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Which statement best reflects the chapter's view of data-driven gains in agriculture?",
+    "options": [
+      "A) Benefits are universal and identical across all farms",
+      "B) Reported improvements vary by crop, field conditions, technology, and management",
+      "C) Data only improves profits, never environmental outcomes",
+      "D) Precision agriculture works only in research stations"
+    ],
+    "correct": "B",
+    "explanation": "Section 3.1.3 stresses that gains are real but variable, depending on many agronomic and management factors.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "In Section 3.1.3, what is presented as perhaps the single most consequential change brought by data?",
+    "options": [
+      "A) Replacing tractors with drones",
+      "B) Moving from reaction to anticipation",
+      "C) Eliminating the need for farmers",
+      "D) Converting all maps to paper"
+    ],
+    "correct": "B",
+    "explanation": "The section explicitly says the shift from reaction to anticipation is perhaps the single most consequential change data brings to agriculture.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Which example is a vector feature according to Section 3.2.1?",
+    "options": [
+      "A) Thermal image pixel",
+      "B) Elevation raster cell",
+      "C) Field boundary polygon",
+      "D) Satellite reflectance grid"
+    ],
+    "correct": "C",
+    "explanation": "Section 3.2.1 defines vector data as points, lines, and polygons, and gives a field boundary as a polygon example.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Agricultural Systems*, 203, 103472.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "Section 3.1.1 suggests that farmers were collecting useful data long before digital sensors existed.",
+    "correct_answer": true,
+    "explanation": "The text says farmers observed skies, soils, and crops and kept mental or written records, making them early data collectors.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "The transition from analog observation to digital data collection began in the early 1990s, when Global Positioning System receivers became available for civilian use and Geographic Information Systems moved from the domain of large research institutions into practical agriculture.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section '3.1.2 The Arrival of Digital Information'."
+    "question": "The chapter argues that traditional observation was useless before modern digital tools appeared.",
+    "correct_answer": false,
+    "explanation": "Section 3.1.1 says traditional observation was remarkably effective within the limits of human perception and memory.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "The International Organization for Standardization (ISO) has published standards for agricultural electronics, including the ISO 11783 (ISOBUS) standard for communication between tractors and implements, which enables equipment from different manufacturers to exchange data through a common protocol.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section '3.7.2 Standards and Solutions'."
+    "question": "According to the introduction, data is described as the raw material from which better decisions are forged.",
+    "correct_answer": true,
+    "explanation": "This phrase appears directly in the chapter introduction to emphasize the importance of data.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Computers and Electronics in Agriculture*, 151, 69--83.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "Section 3.1.2 states that GIS remained confined to large research institutions and never became practical for farms.",
+    "correct_answer": false,
+    "explanation": "The text says GIS moved from large research institutions into practical agriculture.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "**Display and visualization** is the most basic function.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section '3.3.2 GIS Functions That Matter for Agriculture'."
+    "question": "Yield monitors on combines can record many data points while harvesting is still underway.",
+    "correct_answer": true,
+    "explanation": "The introduction notes that yield monitors record thousands of data points per hectare while the combine still rolls.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "Data is the means by which precision becomes possible, not as a distant aspiration but as a daily practice, field by field, season by season.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section '3.7.4 The Path Forward'."
+    "question": "The chapter presents climate change as making historical weather patterns less reliable guides for decision-making.",
+    "correct_answer": true,
+    "explanation": "Section 3.1.1 explains that changing climate can reduce the reliability of historical patterns.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Journal of Precision Agriculture*, 15(4), 325--340.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "Section 3.1.3 claims that precision agriculture always increases yield by ten to thirty percent.",
+    "correct_answer": false,
+    "explanation": "The text specifically cautions that gains vary widely and are often more modest than a universal 10–30% increase.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Agricultural Systems*, 153, 69--80.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "AI-enabled weed detection has been documented to reduce herbicide use substantially in some trials.",
+    "correct_answer": true,
+    "explanation": "Section 3.1.3 reports substantial herbicide reductions, often roughly 40–60% depending on context.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Climate Change and Agricultural Sustainability*, 18(1), 55--72.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "Smart irrigation systems informed by real-time soil moisture data always reduce water use by exactly forty percent.",
+    "correct_answer": false,
+    "explanation": "The chapter says savings vary widely; around 20–40% is reported in some cases, not as a fixed outcome.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*International Journal of Agricultural and Statistical Sciences*, 12(3), 199--214.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "The chapter links digital agriculture with the use of telematics and cloud-based platforms.",
+    "correct_answer": true,
+    "explanation": "Section 3.1.2 mentions telematics systems transmitting data wirelessly to web or cloud-based platforms.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "Spatial data in agriculture is unimportant because crop performance is independent of location.",
+    "correct_answer": false,
+    "explanation": "Section 3.2.1 says spatial data is foundational because crop performance is inseparable from where it grows.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "Raster data represents landscapes as grids of cells or pixels.",
+    "correct_answer": true,
+    "explanation": "This is the definition given in Section 3.2.1.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "A tile drainage line is given as an example of a raster feature.",
+    "correct_answer": false,
+    "explanation": "Section 3.2.1 identifies a tile drainage line as a vector line feature.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "Georeferencing means each spatial data point is tied to a known coordinate.",
+    "correct_answer": true,
+    "explanation": "Section 3.2.1 identifies georeferencing as the critical property of spatial data.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "The chapter argues that data mainly matters as a decorative record rather than as a basis for action.",
+    "correct_answer": false,
+    "explanation": "Section 3.1.3 emphasizes that data's value lies in the decisions it enables.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "According to Section 3.1.3, predictive models can help identify nitrogen deficiency before visible symptoms appear.",
+    "correct_answer": true,
+    "explanation": "The chapter contrasts visible yellowing with earlier detection through predictive models.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "Both forms are handled within ___, and both are essential for precision agriculture.",
-    "correct": "Geographic Information Systems",
-    "explanation": "Both forms are handled within Geographic Information Systems, and both are essential for precision agriculture."
+    "question": "According to the introduction, agriculture has always been a knowledge-_____ endeavor.",
+    "correct_answer": "intensive",
+    "explanation": "The opening sentence describes agriculture as a knowledge-intensive endeavor.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "___ tools quantify spatial autocorrelation and predict values at unsampled locations, which is the foundation for creating prescription maps that guide variable-rate application equipment.",
-    "correct": "Geostatistical",
-    "explanation": "Geostatistical tools quantify spatial autocorrelation and predict values at unsampled locations, which is the foundation for creating prescription maps that guide variable-rate application equipment."
+    "question": "The global population is projected to reach about _____ billion by 2050.",
+    "correct_answer": "9.7",
+    "explanation": "The introduction states a projected global population of about 9.7 billion by 2050.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Agricultural Robotics*, 8(2), 99--114.",
-    "correct": "International Journal",
-    "explanation": "*International Journal of Agricultural Robotics*, 8(2), 99--114."
+    "question": "In Section 3.1.2, the transition to digital data collection accelerated in the early _____.",
+    "correct_answer": "1990s",
+    "explanation": "The text identifies the early 1990s as the period when this transition accelerated.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*Computers and ___ in Agriculture*, 187, 106294.",
-    "correct": "Electronics",
-    "explanation": "*Computers and Electronics in Agriculture*, 187, 106294."
+    "question": "Yield monitors mounted on combine harvesters could record grain flow with each measurement associated with a _____ position.",
+    "correct_answer": "GNSS",
+    "explanation": "Section 3.1.2 says each measurement could be associated with a GNSS position.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 3.6: Flowchart of the agricultural big data analytics pipeline: ___ (satellites, drones, sensors, machines) to Data Cleaning and Preprocessing to Exploratory Analysis and Visualization to Predictive Modeling to Prescriptive Recommendations -->",
-    "correct": "Data Collection",
-    "explanation": "<!-- FIGURE 3.6: Flowchart of the agricultural big data analytics pipeline: Data Collection (satellites, drones, sensors, machines) to Data Cleaning and Preprocessing to Exploratory Analysis and Visualization to Predictive Modeling to Prescriptive Recommendations -->"
+    "question": "The convergence of GPS, GIS, and variable-rate application equipment marked the birth of _____ agriculture as a practical discipline.",
+    "correct_answer": "precision",
+    "explanation": "Section 3.1.2 explicitly describes this as the birth of precision agriculture.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "___ and hyperspectral imagery from satellites such as Sentinel-2 and Landsat-8, from manned aircraft, and from unmanned aerial vehicles (UAVs) equipped with specialized cameras have become integral to precision agriculture.",
-    "correct": "Multispectral",
-    "explanation": "Multispectral and hyperspectral imagery from satellites such as Sentinel-2 and Landsat-8, from manned aircraft, and from unmanned aerial vehicles (UAVs) equipped with specialized cameras have become integral to precision agriculture."
+    "question": "By the 2010s, many tractors and harvesters were offered with _____ systems that could transmit data wirelessly.",
+    "correct_answer": "telematics",
+    "explanation": "Section 3.1.2 mentions telematics systems for wireless transmission of machine and agronomic data.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*Journal of ___ and Environmental Sustainability*, 19(3), 220--235.",
-    "correct": "Smart Farming",
-    "explanation": "*Journal of Smart Farming and Environmental Sustainability*, 19(3), 220--235."
+    "question": "The phrase \"digital agriculture\" signaled an ambition to build decision systems that could learn from data and recommend _____ .",
+    "correct_answer": "actions",
+    "explanation": "Section 3.1.2 says digital agriculture aimed to build systems that learn from data and recommend actions.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "___ and tablets serve as the primary interface through which most farmers engage with digital agriculture.",
-    "correct": "Smartphones",
-    "explanation": "Smartphones and tablets serve as the primary interface through which most farmers engage with digital agriculture."
+    "question": "Section 3.1.3 states that the value of data does not reside in the data itself but in the _____ it enables.",
+    "correct_answer": "decisions",
+    "explanation": "The section directly states that data's value lies in the decisions it enables.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 3.1: ___ showing the evolution from manual record-keeping (pre-1990s) through GPS-enabled mapping (1990s), variable-rate technology adoption (2000s), connected machinery and cloud platforms (2010s), to AI-driven predictive agriculture (2020s) -->",
-    "correct": "Timeline",
-    "explanation": "<!-- FIGURE 3.1: Timeline showing the evolution from manual record-keeping (pre-1990s) through GPS-enabled mapping (1990s), variable-rate technology adoption (2000s), connected machinery and cloud platforms (2010s), to AI-driven predictive agriculture (2020s) -->"
+    "question": "Documented trials of AI-enabled weed detection and precision spraying often report herbicide reductions of roughly _____ to _____ percent.",
+    "correct_answer": "forty to sixty",
+    "explanation": "Section 3.1.3 gives a typical reported range of roughly 40–60%.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*___ and Data Science*, 15(4), 132--148.",
-    "correct": "Agricultural Systems",
-    "explanation": "*Agricultural Systems and Data Science*, 15(4), 132--148."
+    "question": "Smart irrigation systems informed by real-time soil moisture data have reduced _____ use in many studies and farm deployments.",
+    "correct_answer": "water",
+    "explanation": "Section 3.1.3 discusses reductions in water use from smart irrigation systems.",
+    "chapter_num": 3
+  },
+  {
+    "type": "fill_blank",
+    "question": "Section 3.1.3 describes the shift from reaction to _____ as perhaps the most consequential change data brings to agriculture.",
+    "correct_answer": "anticipation",
+    "explanation": "The section uses the phrase 'from reaction to anticipation'.",
+    "chapter_num": 3
+  },
+  {
+    "type": "fill_blank",
+    "question": "In Section 3.2.1, spatial data comes in two primary forms: raster data and _____ data.",
+    "correct_answer": "vector",
+    "explanation": "The text names raster and vector as the two primary forms of spatial data.",
+    "chapter_num": 3
+  },
+  {
+    "type": "fill_blank",
+    "question": "A field boundary is an example of a vector _____ in GIS terms.",
+    "correct_answer": "polygon",
+    "explanation": "Section 3.2.1 gives a field boundary as an example of a polygon.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Using Sections 3.1.1 and 3.1.2, explain how farming moved from observation-based management to precision agriculture. What technologies made this shift practical, and what problems did they solve?",
+    "explanation": "Key points: traditional observation was valuable but limited by scale, memory, and changing conditions; GPS/GNSS enabled location-specific measurements; GIS organized and mapped field variability; yield monitors and grid soil sampling generated georeferenced data; variable-rate equipment allowed different treatments within the same field.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Section 3.1.3 argues that data matters because of the decisions it enables. Explain this idea with at least two examples from the chapter.",
+    "explanation": "Key points: data alone has little value unless used for action; yield maps become useful when used to adjust seeding or fertilizer; predictive models can identify nitrogen deficiency before visible symptoms; drone imaging and machine learning can detect pests early enough for targeted intervention.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Discuss why intuition alone is no longer sufficient for modern agriculture, based on the chapter introduction and Section 3.1.1.",
+    "explanation": "Key points: population growth, tighter margins, climate uncertainty, finite water/fertilizer/energy, environmental regulation, larger farm scale, and faster-changing conditions all reduce the adequacy of intuition alone.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Compare reactive farming and proactive farming as described in Section 3.1.3. Why is the shift important economically and agronomically?",
+    "explanation": "Key points: reactive farming responds after visible damage or deficiency; proactive farming uses predictive data for earlier intervention; earlier action can reduce yield loss, input waste, and environmental harm; anticipation improves timing and targeting of management.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Explain the role of telematics, smartphones, and cloud platforms in the expansion from precision agriculture to digital agriculture in the 2010s.",
+    "explanation": "Key points: telematics enabled wireless transfer of machine and agronomic data; cloud/web platforms enabled storage and access across locations; smartphones made weather, markets, and field information accessible in real time; together they supported connected decision systems rather than isolated maps.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Based on Section 3.1.3, evaluate the statement: 'Precision agriculture guarantees large gains on every farm.'",
+    "explanation": "Key points: the statement is too absolute; the chapter says gains are documented but variable; outcomes depend on crop, field conditions, technology, sensing method, irrigation system, and management; realistic evaluation requires context-specific expectations.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Using Section 3.2.1, explain the difference between raster and vector data and why both are important in agricultural GIS.",
+    "explanation": "Key points: raster uses grids/pixels for continuous surfaces like satellite imagery, thermal maps, and elevation; vector uses points, lines, polygons for discrete features like sample locations, drainage lines, and field boundaries; both are needed to analyze field conditions and management zones.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "How does georeferencing increase the usefulness of agricultural data? Use examples from the chapter.",
+    "explanation": "Key points: georeferencing ties measurements to exact locations; enables mapping of yield, soil nutrients, and field features; supports comparison across seasons and layers; makes variable-rate management possible because decisions can be applied precisely where needed.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "The chapter describes early farmers as practicing a kind of 'analog data science.' Interpret this phrase and discuss both its strengths and limitations.",
+    "explanation": "Key points: strengths include pattern recognition, local knowledge, and accumulated experience; limitations include lack of precision, difficulty scaling, dependence on memory, and weaker ability to detect subtle or early-stage problems across large operations.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Imagine you are advising a farm that currently relies mostly on experience and handwritten notes. Based on this chapter excerpt, propose a staged path toward more data-driven management.",
+    "explanation": "Key points: begin with digital record-keeping and basic georeferenced field boundaries; add yield monitoring and soil sampling; use GIS mapping to identify variability; adopt telematics/cloud tools for data flow; move toward decision support, predictive analytics, and targeted interventions as data quality improves.",
+    "chapter_num": 3
   }
 ]
