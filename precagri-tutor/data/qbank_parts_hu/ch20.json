@@ -1,227 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 20 (20.1 A magyar mezőgazdaság: táj és kontextus): Az ország teljes mezőgazdasági területe megközelítőleg _______ millió hektár, ebből mintegy 4,5 millió hektár művelt szántó.",
+    "question": "Miért jelent egyszerre előnyt és hátrányt az Alföld rendkívül sík domborzata a mezőgazdaság számára?",
     "options": [
-      "A) 159 m",
-      "B) 53 m",
-      "C) 40 m",
-      "D) 106 m"
-    ],
-    "correct": "B",
-    "explanation": "Az ország teljes mezőgazdasági területe megközelítőleg 5,3 millió hektár, ebből mintegy 4,5 millió hektár művelt szántó."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 20 (20.5 Talajtérképezés és tápanyaggazdálkodás a magyar szántóföldeken): Az elektromos vezetőképességi (EC) felméréseket — amelyeket Veris vagy EM_______ típusú talajalapú szenzorokkal végeznek — a talaj szövetéről és sótartalmáról nyert térbeli mintázatok feltárására használják.",
-    "options": [
-      "A) 28 t",
-      "B) 38 t",
-      "C) 57 t",
-      "D) 76 t"
-    ],
-    "correct": "B",
-    "explanation": "Az elektromos vezetőképességi (EC) felméréseket — amelyeket Veris vagy EM38 típusú talajalapú szenzorokkal végeznek — a talaj szövetéről és sótartalmáról nyert térbeli mintázatok feltárására használják."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 20 (20.2 A precíziós mezőgazdaság elterjedésének helyzete Magyarországon): 2023-ra Magyarország RTK-infrastruktúrája mintegy _______ mezőgazdasági gépet szolgált ki, hozzávetőleg 1,2 millió hektárt lefedve — a teljes művelt terület több mint negyedét.",
-    "options": [
-      "A) 2250 m",
-      "B) 4500 m",
-      "C) 3000 m",
-      "D) 750 m"
+      "A) Elősegíti a szőlőtermesztést, de akadályozza a gépesítést",
+      "B) Csökkenti a gépi művelés hatékonyságát, de javítja a vízelvezetést",
+      "C) Kedvez a nagyüzemi gépesítésnek, ugyanakkor fokozza a belvíz kockázatát",
+      "D) Növeli a csapadék mennyiségét, de rontja a talajminőséget"
     ],
     "correct": "C",
-    "explanation": "2023-ra Magyarország RTK-infrastruktúrája mintegy 3000 mezőgazdasági gépet szolgált ki, hozzávetőleg 1,2 millió hektárt lefedve — a teljes művelt terület több mint negyedét."
+    "explanation": "A sík felszín kedvez a nagyüzemi, gépesített gazdálkodásnak, ugyanakkor a rossz lefolyás miatt gyakori a belvíz kialakulása.",
+    "chapter_num": 20
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 20 (20.8 Szakpolitikai keretrendszer: KAP, nemzeti támogatások és digitális agrár stratégia): A benyújtott pályázatok a rendelkezésre álló keretet többszörösen meghaladták, és végül mintegy _______ milliárd forintot (nagyjából 1 milliárd eurót) osztottak ki.",
+    "question": "Melyik tényező késleltette leginkább a precíziós mezőgazdaság korai elterjedését Magyarországon a szocialista korszakban?",
     "options": [
-      "A) 800 m",
-      "B) 200 m",
-      "C) 1200 m",
-      "D) 400 m"
+      "A) A túl magas éves csapadék",
+      "B) A nyugati technológiához való korlátozott hozzáférés",
+      "C) A túlzottan fejlett birtokkoncentráció",
+      "D) A szőlőtermesztés hiánya"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet szerint a COCOM-embargó korlátozta a fejlett elektronikai és számítástechnikai technológiák exportját a keleti blokkba.",
+    "chapter_num": 20
+  },
+  {
+    "type": "mcq",
+    "question": "Miért volt fordulópont a 2010-es évek közepe a magyar precíziós mezőgazdaságban?",
+    "options": [
+      "A) Ekkor szűnt meg a kukoricatermesztés dominanciája",
+      "B) Ekkor váltak széles körben elérhetővé az RTK korrekciós hálózatok",
+      "C) Ekkor vezették be először a kárpótlási jegyeket",
+      "D) Ekkor nőtt 700–800 mm fölé az országos csapadék"
+    ],
+    "correct": "B",
+    "explanation": "A modern korszak kezdetét a széles körben hozzáférhető RTK-hálózatok megjelenéséhez köti a szöveg.",
+    "chapter_num": 20
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le legpontosabban a magyar birtokszerkezet és a precíziós mezőgazdaság kapcsolatát?",
+    "options": [
+      "A) Az egységes közepes birtokméret mindenütt kedvez a technológia terjedésének",
+      "B) A polarizált birtokszerkezet miatt a technológia inkább a nagyobb üzemeknek kedvez",
+      "C) A kistermelők könnyebben finanszírozzák a precíziós rendszereket, mint a nagyüzemek",
+      "D) A birtokszerkezetnek nincs érdemi hatása a technológiai adaptációra"
+    ],
+    "correct": "B",
+    "explanation": "A technológia költségszerkezete a nagyobb léptéket részesíti előnyben, ezért a polarizált birtokszerkezet fontos tényező.",
+    "chapter_num": 20
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik régióhoz kapcsolódik a fejezet szerint különösen korai precíziós szőlészeti alkalmazás?",
+    "options": [
+      "A) Alföld",
+      "B) Kisalföld",
+      "C) Dunántúl",
+      "D) Tiszántúl"
+    ],
+    "correct": "C",
+    "explanation": "A Dunántúlon a szőlőtermesztés meghatározó, és itt a precíziós szőlészet a helyspecifikus gazdálkodás egyik első alkalmazási területe volt.",
+    "chapter_num": 20
+  },
+  {
+    "type": "mcq",
+    "question": "Mit mutatott meg különösen élesen a 2022-es aszály Magyarországon?",
+    "options": [
+      "A) A belvízkezelés teljes megoldottságát",
+      "B) A precíziós vízgazdálkodás sürgető szükségességét",
+      "C) A szőlőtermelés visszaszorulását az Alföldön",
+      "D) A formalizált agrárképzés gyors javulását"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg szerint a 2022-es szélsőséges aszály minden szakpolitikai dokumentumnál erősebben jelezte a precíziós vízgazdálkodás fontosságát.",
+    "chapter_num": 20
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik adat támasztja alá leginkább a digitális felkészültség hiányát a magyar mezőgazdaságban?",
+    "options": [
+      "A) A gazdálkodók 61,3%-ának nincs formális mezőgazdasági végzettsége",
+      "B) Az Alföldön 500 mm körüli az éves csapadék",
+      "C) Az ország területe 93 030 km²",
+      "D) A Dunántúlon vulkanikus eredetű talajok is előfordulnak"
+    ],
+    "correct": "A",
+    "explanation": "A formális képzettség hiánya közvetlenül összefügg a technológiai alkalmazkodás nehézségeivel.",
+    "chapter_num": 20
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik funkció NEM szerepel kifejezetten az RTK által lehetővé tett alkalmazások között a szövegben?",
+    "options": [
+      "A) Automatikus kormányzás",
+      "B) Controlled-traffic farming",
+      "C) Permetezők és vetőgépek szakaszolása",
+      "D) Talajkémiai laborvizsgálatok automatizálása"
     ],
     "correct": "D",
-    "explanation": "A benyújtott pályázatok a rendelkezésre álló keretet többszörösen meghaladták, és végül mintegy 400 milliárd forintot (nagyjából 1 milliárd eurót) osztottak ki."
+    "explanation": "A szöveg az RTK kapcsán az automatikus kormányzást, a controlled-traffic farmingot és a szakaszolást említi, nem pedig a laborvizsgálatok automatizálását.",
+    "chapter_num": 20
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 20 (20.1 A magyar mezőgazdaság: táj és kontextus): A döntő kihívás a változékonyság: egyazon tábla egyik nyáron _______ mm, a következőn 600 mm csapadékot kaphat.",
+    "question": "Miért volt a rendszerváltás utáni időszakban lassú a technológiai modernizáció?",
     "options": [
-      "A) 600 m",
-      "B) 300 m",
-      "C) 75 m",
-      "D) 150 m"
+      "A) Mert azonnal teljes körű RTK-hálózat épült ki",
+      "B) Mert a prioritás a kárpótlás és privatizáció volt, nem a modernizáció",
+      "C) Mert megszűnt a szántóföldi gazdálkodás jelentősége",
+      "D) Mert a gazdálkodók többsége felsőfokú digitális képzésben részesült"
     ],
     "correct": "B",
-    "explanation": "A döntő kihívás a változékonyság: egyazon tábla egyik nyáron 300 mm, a következőn 600 mm csapadékot kaphat."
+    "explanation": "1989–1990 után az elsődleges cél a tulajdoni viszonyok rendezése volt, nem a technológiai fejlesztés.",
+    "chapter_num": 20
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 20 (20.1 A magyar mezőgazdaság: táj és kontextus): Az éves átlagos csapadékmennyiség az Alföld központi területein mért mintegy _______ mm-től a nyugat-dunántúli 700–800 mm-ig terjed.",
+    "question": "Melyik leírás illik legjobban a KITE Zrt. PGR rendszerére?",
     "options": [
-      "A) 500 m",
-      "B) 375 m",
-      "C) 1000 m",
-      "D) 750 m"
-    ],
-    "correct": "A",
-    "explanation": "Az éves átlagos csapadékmennyiség az Alföld központi területein mért mintegy 500 mm-től a nyugat-dunántúli 700–800 mm-ig terjed."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 20 (20.4 Távérzékelés és térinformatika a magyar mezőgazdaságban): Az EOV-koordinátákat az értéktartományuk alapján kell azonosítani, nem pedig a fejlécek alapján, amelyek az adatállományokban gyakran hibásak: az **északi koordináták** (Northing) a 0–400 _______ tartományba esnek, míg a **keleti koordináták** (Easting) 400 000 és 1 000 000 közöttiek.",
-    "options": [
-      "A) 0 t"
-    ],
-    "correct": "A",
-    "explanation": "Az EOV-koordinátákat az értéktartományuk alapján kell azonosítani, nem pedig a fejlécek alapján, amelyek az adatállományokban gyakran hibásak: az **északi koordináták** (Northing) a 0–400 000 tartományba esnek, míg a **keleti koordináták** (Easting) 400 000 és 1 000 000 közöttiek."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 20 (References): *_______ th International Conference on Sustainable Agriculture and Environment*, Konya, Turkey.",
-    "options": [
-      "A) 4 t",
-      "B) 9 t",
-      "C) 6 t",
-      "D) 12 t"
+      "A) Csak meteorológiai előrejelzéseket szolgáltat",
+      "B) Kizárólag drónképek tárolására szolgál",
+      "C) Gépadataokat gyűjt, algoritmusokkal feldolgoz, és ajánlásokat ad",
+      "D) Csak a szőlőültetvények kézi nyilvántartását támogatja"
     ],
     "correct": "C",
-    "explanation": "*6th International Conference on Sustainable Agriculture and Environment*, Konya, Turkey."
+    "explanation": "A PGR egy integrált informatikai platform, amely gépadatokat gyűjt, döntéstámogatást végez, és felhasználható ajánlásokat ad.",
+    "chapter_num": 20
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 20 (20.4 Távérzékelés és térinformatika a magyar mezőgazdaságban): A Sentinel-_______ műholdak ingyenes, nyílt hozzáférésű multispektrális képeket szolgáltatnak 10 méteres felbontásban, ötnapos visszatérési ciklussal.",
+    "question": "Melyik következtetés vonható le a K&H Bank 2022-es felméréséből?",
     "options": [
-      "A) 2 m",
-      "B) 4 m",
-      "C) 6 m",
-      "D) 3 m"
+      "A) A vállalkozások többsége stratégiai alapügyként kezeli a digitalizációt",
+      "B) A magyar agrárvállalkozások többsége kifejezetten kockázatvállaló innovátor",
+      "C) A digitalizációval kapcsolatban inkább óvatos hozzáállás jellemző",
+      "D) A technológiai beruházások gyakorlatilag megszűntek"
     ],
-    "correct": "A",
-    "explanation": "A Sentinel-2 műholdak ingyenes, nyílt hozzáférésű multispektrális képeket szolgáltatnak 10 méteres felbontásban, ötnapos visszatérési ciklussal."
+    "correct": "C",
+    "explanation": "A cégek 70%-a óvatosnak jellemezte magát a digitalizáció terén, ami visszafogott adaptációs kultúrát jelez.",
+    "chapter_num": 20
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik tényező magyarázza leginkább, hogy a magyar tapasztalat tanulságos lehet más országok számára is?",
+    "options": [
+      "A) Magyarország teljesen egyedi, ezért nem összehasonlítható",
+      "B) A technológia terjedése történelmi, szerkezeti és kulturális akadályok között zajlik",
+      "C) Az országban nincs jelentős éghajlati változékonyság",
+      "D) A precíziós mezőgazdaság kizárólag állami gazdaságokban működik"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet hangsúlyozza, hogy a technológia honosodását történelmi örökség, birtokszerkezet, infrastruktúra és kultúra együtt alakítja.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "*Agriculture and Human Values*, 38, 1181--1199.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section 'References'."
+    "question": "Az Alföld kiválóan alkalmas nagyüzemi gépesített gazdálkodásra a kis lejtésviszonyok miatt.",
+    "correct_answer": true,
+    "explanation": "A sík domborzat minimális lejtőből adódó energiaveszteséget jelent, ami kedvez a gépesítésnek.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "https://doi.org/10.1016/j.geodrs.2022.e00521\n\nMilics, G., et al.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section 'References'."
+    "question": "A belvíz kizárólag a folyók áradása miatt alakul ki.",
+    "correct_answer": false,
+    "explanation": "A belvíz átmeneti felszíni vízfelhalmozódás, amelyet csapadéktöbblet, magas talajvíz, telített vagy fagyott talaj és rossz vízelvezetés együtt okozhat.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "*Multidiszciplináris kihívások, sokszínű válaszok*, 2020/2.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section 'References'."
+    "question": "A Dunántúlon a csapadék általában valamivel több, mint az Alföldön.",
+    "correct_answer": true,
+    "explanation": "A fejezet szerint a Dunántúlon valamivel bőségesebb a csapadék.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "*Computers and Electronics in Agriculture*, 170, 105256.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section 'References'."
+    "question": "A tokaji borvidék későn kezdett érdeklődni a drónos lombkorona-térképezés iránt.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a tokaji borvidék korán ösztönözte a drónos lombkorona-térképezés és a változó dózisú permetezés kipróbálását.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "A magyar precíziós mezőgazdaság modern korszaka nagyjából a 2010-es évek közepétől datálható, amikor az RTK (valós idejű kinematikai) korrekciós hálózatok széles körben elérhetővé váltak.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section '20.2 A precíziós mezőgazdaság elterjedésének helyzete Magyarországon'."
+    "question": "Magyarország éghajlata óceáni jellegű, enyhe telekkel és hűvös nyarakkal.",
+    "correct_answer": false,
+    "explanation": "A fejezet kontinentális éghajlatot említ, meleg vagy forró nyarakkal és hideg telekkel.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "*Hungarian Geographical Bulletin*, 71(4), 313--323.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section 'References'."
+    "question": "A 2022-es aszály jelentős kukoricahozam-csökkenést okozott Magyarországon.",
+    "correct_answer": true,
+    "explanation": "A szöveg kiemeli, hogy az ország évtizedek óta nem látott alacsony kukoricahozamot produkált.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 20.4 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section '20.4 Távérzékelés és térinformatika a magyar mezőgazdaságban'."
+    "question": "Magyarország teljes mezőgazdasági területe körülbelül 5,3 millió hektár.",
+    "correct_answer": true,
+    "explanation": "Ez az érték szerepel a fejezetben.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 20.7 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section '20.7 Magyar kutatóintézetek és innováció'."
+    "question": "A magyar birtokszerkezet túlnyomórészt egységes közepes méretű gazdaságokból áll.",
+    "correct_answer": false,
+    "explanation": "A birtokszerkezet polarizált: kevés nagyüzem és sok kisgazdaság jellemző.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 20.5 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section '20.5 Talajtérképezés és tápanyaggazdálkodás a magyar szántóföldeken'."
+    "question": "A precíziós mezőgazdaság magyarországi elterjedése gyorsabban indult, mint az Egyesült Államokban.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint évtizedes késéssel követte az Egyesült Államokat.",
+    "chapter_num": 20
   },
   {
     "type": "true_false",
-    "question": "*Mezőgazdasági Technika*, July 2018, 2--6.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 20, section 'References'."
+    "question": "A COCOM-embargó hozzájárult ahhoz, hogy a keleti blokk országai nehezebben jussanak fejlett technológiához.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt a történelmi lemaradás egyik fő okaként említi.",
+    "chapter_num": 20
+  },
+  {
+    "type": "true_false",
+    "question": "A rendszerváltás után a technológiai modernizáció azonnal megelőzte a privatizációt és a kárpótlást.",
+    "correct_answer": false,
+    "explanation": "Épp ellenkezőleg: a prioritás a kárpótlás és privatizáció volt.",
+    "chapter_num": 20
+  },
+  {
+    "type": "true_false",
+    "question": "2023-ra az RTK-infrastruktúra a teljes művelt terület több mint negyedét fedte le.",
+    "correct_answer": true,
+    "explanation": "A szöveg szerint mintegy 1,2 millió hektárt fedett le, ami több mint a negyede a művelt területnek.",
+    "chapter_num": 20
+  },
+  {
+    "type": "true_false",
+    "question": "Az RTK-korrekció jellemzően méteres pontosságot biztosít, ami csak tájékoztató jellegű navigációra elég.",
+    "correct_answer": false,
+    "explanation": "Az RTK 1–2 centiméteres pontosságot biztosít, ami precíz műveletekhez is elegendő.",
+    "chapter_num": 20
+  },
+  {
+    "type": "true_false",
+    "question": "A K&H Bank felmérése szerint a mezőgazdasági vállalkozások többsége vezető innovátornak tartotta magát.",
+    "correct_answer": false,
+    "explanation": "Mindössze 12% tartotta magát vezető innovátornak.",
+    "chapter_num": 20
+  },
+  {
+    "type": "true_false",
+    "question": "A KSH 2020-as adatai szerint a gazdálkodók többségének nincs formális mezőgazdasági végzettsége.",
+    "correct_answer": true,
+    "explanation": "A gazdálkodók 61,3%-a nem rendelkezett formális mezőgazdasági végzettséggel.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "___ support systems for agriculture 4.0: Survey and challenges.",
-    "correct": "Decision",
-    "explanation": "Decision support systems for agriculture 4.0: Survey and challenges."
+    "question": "Az Alföldön gyakori átmeneti felszíni vízfelhalmozódást _____ nevezik.",
+    "correct_answer": "belvíz",
+    "explanation": "A fejezet szerint a belvíz a rossz lefolyású területeken kialakuló átmeneti felszíni vízfelhalmozódás.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "https://doi.org/10.1007/978-3-319-68715-5\n\n___ (2022).",
-    "correct": "Precedence Research",
-    "explanation": "https://doi.org/10.1007/978-3-319-68715-5\n\nPrecedence Research (2022)."
+    "question": "A Dunántúl nyugati felében a helyspecifikus gazdálkodás egyik korai alkalmazási területe a precíziós _____.",
+    "correct_answer": "szőlészet",
+    "explanation": "A szöveg ezt emeli ki a Dunántúl esetében.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "Egy tipikus munkafolyamat a ___ adatokkal indul, amelyek azonosítják a táblákon belüli variabilitás fő zónáit, majd célzott drónrepülések következnek multispektrális kamerákkal a zónahatárok finomítására, végül helyszíni ellenőrzés talajmintavétellel vagy kézi NDVI-mérőkkel.",
-    "correct": "Sentinel-2",
-    "explanation": "Egy tipikus munkafolyamat a Sentinel-2 adatokkal indul, amelyek azonosítják a táblákon belüli variabilitás fő zónáit, majd célzott drónrepülések következnek multispektrális kamerákkal a zónahatárok finomítására, végül helyszíni ellenőrzés talajmintavétellel vagy kézi NDVI-mérőkkel."
+    "question": "A tokaji borvidék korán ösztönözte a drónos _____-térképezés kipróbálását.",
+    "correct_answer": "lombkorona",
+    "explanation": "A fejezetben a drónos lombkorona-térképezés szerepel.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "___ 93 030 négyzetkilométere figyelemreméltóan elkülönülő mezőgazdasági régiókra oszlik, amelyeket a földtani adottságok, a vízrajz és az évszázados emberi tájhasználat formált.",
-    "correct": "Magyarország",
-    "explanation": "Magyarország 93 030 négyzetkilométere figyelemreméltóan elkülönülő mezőgazdasági régiókra oszlik, amelyeket a földtani adottságok, a vízrajz és az évszázados emberi tájhasználat formált."
+    "question": "Magyarország éghajlata alapvetően _____ jellegű.",
+    "correct_answer": "kontinentális",
+    "explanation": "A szöveg egyértelműen kontinentális éghajlatot ír le.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "A ___ multispektrális szenzorkészlettel felszerelt DJI Matrice 300 RTK mára megszokott látvány a magyar szántóföldek felett.",
-    "correct": "Micasense Altum",
-    "explanation": "A Micasense Altum multispektrális szenzorkészlettel felszerelt DJI Matrice 300 RTK mára megszokott látvány a magyar szántóföldek felett."
+    "question": "Az Alföld központi területein az éves átlagos csapadék körülbelül _____ mm.",
+    "correct_answer": "500",
+    "explanation": "A fejezet szerint az Alföld központi részein mintegy 500 mm az éves átlag.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "___ in agriculture -- from precision farming to farming 4.0.",
-    "correct": "Digitisation",
-    "explanation": "Digitisation in agriculture -- from precision farming to farming 4.0."
+    "question": "A nyugat-dunántúli területeken az éves csapadék jellemzően _____–_____ mm közé esik.",
+    "correct_answer": "700–800",
+    "explanation": "A szöveg ezt a tartományt adja meg.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "A 2022-es tenyészidőszak szélsőséges aszályt hozott — ___ évtizedek óta nem látott alacsony kukoricahozamot produkált, és az ország, amely történelmileg a világ tizenötödik legnagyobb kukoricatermelője volt, messze elmaradt korábbi teljesítményétől.",
-    "correct": "Magyarország",
-    "explanation": "A 2022-es tenyészidőszak szélsőséges aszályt hozott — Magyarország évtizedek óta nem látott alacsony kukoricahozamot produkált, és az ország, amely történelmileg a világ tizenötödik legnagyobb kukoricatermelője volt, messze elmaradt korábbi teljesítményétől."
+    "question": "A 2022-es tenyészidőszak szélsőséges _____ hozott Magyarországon.",
+    "correct_answer": "aszályt",
+    "explanation": "A fejezet ezt a kifejezést használja.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 24(1), 384--406.",
-    "correct": "Precision Agriculture",
-    "explanation": "*Precision Agriculture*, 24(1), 384--406."
+    "question": "Magyarország teljes mezőgazdasági területe megközelítőleg _____ millió hektár.",
+    "correct_answer": "5,3",
+    "explanation": "Ez az összes mezőgazdasági területre megadott érték.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "___ posztgraduális programja — szemeszterenként 200 000 forintos költséggel — jelentős érdeklődést váltott ki, ami jelzi, hogy a magyar agrárszakemberek felismerik a pilóta nélküli légi járművekhez kapcsolódó kompetenciák értékét.",
-    "correct": "Háromféléves",
-    "explanation": "Háromféléves posztgraduális programja — szemeszterenként 200 000 forintos költséggel — jelentős érdeklődést váltott ki, ami jelzi, hogy a magyar agrárszakemberek felismerik a pilóta nélküli légi járművekhez kapcsolódó kompetenciák értékét."
+    "question": "A művelt szántóterület nagysága mintegy _____ millió hektár.",
+    "correct_answer": "4,5",
+    "explanation": "A fejezet szerint ebből körülbelül 4,5 millió hektár művelt szántó.",
+    "chapter_num": 20
   },
   {
     "type": "fill_blank",
-    "question": "https://doi.org/10.54597/mate.0092\n\n___",
-    "correct": "VP2-4.1.8-21.",
-    "explanation": "https://doi.org/10.54597/mate.0092\n\nVP2-4.1.8-21."
+    "question": "A modern magyar precíziós mezőgazdaság egyik fordulópontja az _____ korrekciós hálózatok széles körű elérhetősége volt.",
+    "correct_answer": "RTK",
+    "explanation": "A 2010-es évek közepének kulcstényezőjeként az RTK-hálózatokat nevezi meg a szöveg.",
+    "chapter_num": 20
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az RTK-korrekciós jel jellemzően _____–_____ centiméteres helymeghatározási pontosságot biztosít.",
+    "correct_answer": "1–2",
+    "explanation": "A fejezetben ez a pontossági tartomány szerepel.",
+    "chapter_num": 20
+  },
+  {
+    "type": "fill_blank",
+    "question": "A K&H Bank 2022-es felmérése szerint a mezőgazdasági vállalkozásoknak csak _____ százaléka tartotta magát vezető innovátornak.",
+    "correct_answer": "12",
+    "explanation": "Ez az arány szerepel a felmérés eredményei között.",
+    "chapter_num": 20
+  },
+  {
+    "type": "fill_blank",
+    "question": "A KITE Zrt. integrált informatikai platformjának neve: _____.",
+    "correct_answer": "PGR",
+    "explanation": "A PGR a Precíziós Gazdálkodási Rendszer rövidítése.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan alakítják Magyarország természeti adottságai a precíziós mezőgazdaság lehetőségeit és korlátait!",
+    "explanation": "Kulcspontok: Alföld sík felszíne és gépesítési előnyei; belvízproblémák; Dunántúl változatos domborzata és szőlészeti specializációja; Északi-középhegység kisebb intenzitású, de innovatív borvidéki alkalmazásai; csapadék térbeli és időbeli változékonysága; aszály és vízgazdálkodás szerepe.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, hogyan befolyásolta a szocialista korszak és a rendszerváltás öröksége a precíziós mezőgazdaság magyarországi elterjedését!",
+    "explanation": "Kulcspontok: COCOM-embargó; nyugati technológia hiánya; szövetkezeti és állami gazdaságok rendszere; rendszerváltás utáni kárpótlás és privatizáció prioritása; parcellák feldarabolódása; tulajdoni viszonyok elhúzódó rendezése; technológiai lemaradás felhalmozódása.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért tekinthető az RTK-infrastruktúra kiépülése fordulópontnak a magyar precíziós gazdálkodásban!",
+    "explanation": "Kulcspontok: 1–2 cm pontosság; automatikus kormányzás; controlled-traffic farming; szakaszolás; nagyüzemi hatékonyság; infrastruktúra mint kritikus tömeg; 2023-as lefedettségi adatok és jelentőségük.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Értékelje, hogyan hat a magyar birtokszerkezet polarizáltsága a precíziós technológiák terjedésére!",
+    "explanation": "Kulcspontok: kevés nagyüzem és sok kisgazdaság; méretgazdaságosság; beruházási költségek; technológia megtérülése; szolgáltatásalapú modellek lehetősége; eltérő adaptációs utak nagy- és kisüzemekben.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, miért jelent különösen nagy kihívást a digitális átállás egy olyan agrárkörnyezetben, ahol alacsony a formális képzettség szintje!",
+    "explanation": "Kulcspontok: KSH-adatok; digitális alapkészségek hiánya; FMIS-rendszerek használatának akadályai; képzés és szaktanácsadás szerepe; technológiai elfogadás kulturális oldala.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze az Alföld és a Dunántúl precíziós mezőgazdasági lehetőségeit a fejezet alapján!",
+    "explanation": "Kulcspontok: sík vs. mozaikos táj; szántóföldi nagyüzem vs. szőlészet és vegyes gazdálkodás; vízelvezetés és belvíz; csapadékviszonyok; eltérő technológiai prioritások.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, milyen akadályok lassítják a precíziós mezőgazdaság terjedését Magyarországon, és javasoljon lehetséges megoldásokat!",
+    "explanation": "Kulcspontok: magas induló költségek; szétaprózott földtulajdon; képzett munkaerő hiánya; gyenge vidéki szélessáv; konzervatív ágazati kultúra; támogatások, képzés, demonstrációs gazdaságok, együttműködések.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Értelmezze a 2022-es aszály tanulságait a precíziós vízgazdálkodás szempontjából!",
+    "explanation": "Kulcspontok: terméskiesés; kukoricahozam visszaesése; éghajlati változékonyság; víz mint kritikus erőforrás; monitoring, differenciált beavatkozás, öntözési döntéstámogatás szükségessége.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be a KITE Zrt. PGR rendszerének jelentőségét a magyar precíziós mezőgazdaságban!",
+    "explanation": "Kulcspontok: integrált platform; gépadatgyűjtés; döntéstámogató algoritmusok; gyakorlati ajánlások; nagyüzemi alkalmazhatóság; magyar viszonyokra szabott működés; hálózati hatás.",
+    "chapter_num": 20
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, milyen tanulságokat kínálhat a magyar precíziós mezőgazdasági fejlődési pálya más posztszocialista vagy szerkezetileg hasonló országok számára!",
+    "explanation": "Kulcspontok: történelmi lemaradás ledolgozása; infrastruktúra szerepe; birtokszerkezet hatása; oktatás és kultúra jelentősége; klímaváltozási nyomás; helyi adaptáció fontossága a technológia egyszerű átvétele helyett.",
+    "chapter_num": 20
   }
 ]
