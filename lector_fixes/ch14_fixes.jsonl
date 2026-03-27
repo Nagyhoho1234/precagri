@@ -1,5 +1,942 @@
 {
   "chapter": "ch14",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 117,
+  "fixes": [
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "medium",
+      "original": "Agricultural systems worldwide were estimated to be producing on the order of several zettabytes of data per year by the mid-2020s, a figure that continues to climb as sensor density increases and connectivity improves.",
+      "suggested": "Agricultural systems worldwide were estimated to be producing extremely large and rapidly growing volumes of data by the mid-2020s, with totals often described in the petabyte-to-exabyte range depending on what is counted; the figure continues to climb as sensor density increases and connectivity improves.",
+      "reason": "A \"several zettabytes per year\" állítás túlzó és nehezen alátámasztható a mezőgazdaság egészére; a szakirodalomban inkább nagyságrendi, módszertantól függő becslések szerepelnek, jellemzően petabyte/exabyte tartományban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "# 14. fejezet: Adatfeldolgozási csővezetékek és adatkezelés",
+      "suggested": "# 14. fejezet: Adatfolyamok és adatkezelés",
+      "reason": "Az \"adatfeldolgozási csővezetékek\" tükörfordítás és hunglish jellegű. Magyar szakmai szövegben természetesebb az \"adatfolyam\" vagy \"adatkezelési folyamat\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Ez az átalakítás -- a szétszórt digitális jelektől a koherens gazdálkodási intelligenciáig -- az, amit adatfeldolgozási csővezetéknek nevezünk.",
+      "suggested": "Ezt az átalakítási folyamatot -- amely a szétszórt digitális jelekből egységes, a gazdálkodást támogató információt hoz létre -- nevezzük adatfolyamnak.",
+      "reason": "A \"gazdálkodási intelligencia\" és az \"adatfeldolgozási csővezeték\" erős tükörfordítás; a javasolt változat természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a mindent összefogó farmirányítási információs rendszereket",
+      "suggested": "a mindent összefogó gazdaságirányítási információs rendszereket",
+      "reason": "A \"farmirányítási\" anglicizáló; magyar szakmai környezetben a \"gazdaságirányítási információs rendszer\" a természetesebb megfelelő."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "a tábla szintű mintázatokat feltáró térinformatikai elemzési munkafolyamatokat",
+      "suggested": "a táblaszintű mintázatokat feltáró térinformatikai elemzési munkafolyamatokat",
+      "reason": "A \"tábla szintű\" helyett a magyar szaknyelvben összetett alakban természetesebb a \"táblaszintű\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Célszerű úgy gondolni a mezőgazdasági adatokra, mint amelyeknek életciklusuk van",
+      "suggested": "Hasznos a mezőgazdasági adatokat életciklusuk szerint szemlélni",
+      "reason": "Az eredeti mondat angolos szerkezetet követ; a javasolt változat tömörebb és természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egy kijuttatási térképet, amely dokumentálja a ténylegesen elvégzett műveletet",
+      "suggested": "egy tényleges kijuttatást rögzítő térképet, amely dokumentálja az elvégzett műveletet",
+      "reason": "Az angol \"as-applied map\" fordítása így pontosabb; a puszta \"kijuttatási térkép\" lehet terv- vagy előírástérkép is."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a vetőmag-populációról, az egyedi magelosztás minőségéről, a soregység lenyomóerejéről, a menetminőségről",
+      "suggested": "a vetési tőszámról, a maglesodrás vagy kihagyás minőségéről, a soregységek leszorítóerejéről, a járásminőségről",
+      "reason": "Több kifejezés tükörfordítás vagy pontatlan szakmai terminus: a \"seed population\" itt inkább vetési tőszám, a \"singulation quality\" nem \"egyedi magelosztás\", a \"downforce\" inkább leszorítóerő, a \"ride quality\" pedig járásminőség/futásminőség."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "mindezt másodperc alatti intervallumonként, egy 36 méteres vetőgép teljes szélességében rögzítve",
+      "suggested": "mindezt másodperc alatti időközönként, a 36 méteres munkaszélesség teljes sávjában rögzítve",
+      "reason": "Az \"intervallumonként\" itt nehézkes, a \"teljes szélességében\" pedig kevésbé precíz műszaki megfogalmazás, mint a \"munkaszélesség teljes sávjában\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a világ mezőgazdasági rendszerei becslések szerint évente több zettabájtnyi adatot állítottak elő",
+      "suggested": "a világ mezőgazdaságában keletkező adatmennyiséget a 2020-as évek közepére már rendkívül nagynak becsülték, és az érzékelők terjedésével ez tovább nő",
+      "reason": "A magyar mondat az angol túlzó állítást viszi tovább; a \"több zettabájtnyi\" valószínűleg nem kellően megalapozott."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "adatkormányzási irányelvek",
+      "suggested": "adatirányítási irányelvek",
+      "reason": "Az \"adatkormányzás\" érthető, de magyar szakmai szövegben az \"adatirányítás\" természetesebb és bevettebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "ez egy automatizált vagy félautomatizált csővezeték",
+      "suggested": "ez egy automatizált vagy félautomatizált adatfolyam",
+      "reason": "A \"csővezeték\" itt szó szerinti fordítás; informatikai és agráradat-kezelési kontextusban magyarul az \"adatfolyam\" vagy \"folyamat\" a természetes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "adatcsővezetékébe",
+      "suggested": "adatfolyamába",
+      "reason": "Az „adatcsővezeték” tükörfordítás az angol „pipeline” alapján; magyar szakmai szövegben természetesebb az „adatfolyam” vagy „adatkezelési folyamat”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "georeferált terepi adatok",
+      "suggested": "georeferált táblaszintű adatok",
+      "reason": "A „terepi” itt kissé bizonytalan/hunglish hatású; precíziós mezőgazdasági kontextusban a „táblaszintű” vagy egyszerűen „helyhez kötött adatok” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a hozammérő kimenete",
+      "suggested": "a hozamtérképező rendszer adatai",
+      "reason": "A „yield monitor output” magyarul nem szerencsés „kimenet”; a szaknyelvben inkább a hozamtérképező/hozammérő rendszer adatairól beszélünk."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "a talaj elektromos vezetőképességi felmérések",
+      "suggested": "a talaj elektromos vezetőképességének felmérései",
+      "reason": "A jelenlegi szerkezet magyartalan; birtokos szerkezettel természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "vesszővel tagolt értékfájlok",
+      "suggested": "CSV-fájlok",
+      "reason": "A „comma-separated value files” szó szerinti fordítása nehézkes; a bevett magyar szakmai forma a „CSV-fájl”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "tulajdonosi bináris fájlokban",
+      "suggested": "proprietary bináris fájlokban",
+      "reason": "A „proprietary” fordítására a „tulajdonosi” ebben a műszaki kontextusban nem természetes; a szaknyelvben gyakori a „proprietary” vagy a „zárt, gyártóspecifikus” megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "gyártóspecifikus naplófájl",
+      "suggested": "gyártóspecifikus logfájl",
+      "reason": "A „logfájl” bevettebb informatikai szakkifejezés, mint a „naplófájl” ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "kabinonbelüli kijelző",
+      "suggested": "fülkében elhelyezett kijelző",
+      "reason": "A „in-cab display” szó szerinti fordítása magyartalan; a „fülkében elhelyezett kijelző” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "farmirányítási szoftver",
+      "suggested": "gazdaságirányítási szoftver",
+      "reason": "A „farm” anglicizmus; magyar szaknyelvben a „gazdaságirányítási szoftver” a megfelelőbb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "fordítórétegként működik",
+      "suggested": "köztes adatátalakító rétegként működik",
+      "reason": "A „translation layer” szó szerinti fordítása félreérthető; itt adatkonverziós köztes rétegről van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "konverziós bővítmények könyvtárán keresztül",
+      "suggested": "konverziós plug-inek könyvtárán keresztül",
+      "reason": "Ebben a szoftveres kontextusban a „plug-in” bevettebb, mint a kissé körülményes „bővítmény”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "ismert tömegekhez viszonyítva",
+      "suggested": "ismert tömegű referencia-mérésekhez viszonyítva",
+      "reason": "A „known weights” itt kalibrációs referenciaértékeket jelent; a jelenlegi fordítás pontatlanul és darabosan hangzik."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a növény egészségi állapotát",
+      "suggested": "a növényállomány állapotát",
+      "reason": "Az NDVI általában nem közvetlenül a „növény egészségi állapotát”, hanem a vegetáció/növényállomány állapotát, aktivitását jelzi; ez szakmailag pontosabb megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "services like John Deere's Operations Center, Climate FieldView, Trimble's Farmer Core, and numerous others",
+      "suggested": "services like John Deere Operations Center, Climate FieldView, Trimble Ag Software, and numerous others",
+      "reason": "\"Trimble Farmer Core\" is not a well-established current product name in this context; \"Trimble Ag Software\" is the safer and more accurate umbrella term."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A hozammérő adatait PCMCIA- vagy CompactFlash-kártyákkal vitték át a kombájnról az asztali számítógépre.",
+      "suggested": "A hozamtérképező rendszer adatait PCMCIA- vagy CompactFlash-kártyával vitték át a kombájnról az asztali számítógépre.",
+      "reason": "A \"hozammérő\" pontatlan és szűkítő; a precíziós mezőgazdaságban természetesebb a hozamtérképező rendszer / yield monitor rendszer megnevezés."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A térinformatikai projektek az egyéni merevlemezeken éltek.",
+      "suggested": "A GIS-projektek egy-egy számítógép merevlemezén voltak tárolva.",
+      "reason": "Az \"éltek\" angol tükörfordítás; magyarul ebben a kontextusban természetesebb a \"voltak tárolva\" vagy \"helyezkedtek el\"."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "medium",
+      "original": "CD-ROM-okon vagy külső meghajtókon tárolódtak az iroda polcán.",
+      "suggested": "CD-ROM-okon vagy az irodában tartott külső meghajtókon tárolták őket.",
+      "reason": "A \"tárolódtak\" nehézkes, szenvedő jellegű megoldás; az aktív szerkezet gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "agronomussal vagy szaktanácsadóval",
+      "suggested": "agronómussal vagy szaktanácsadóval",
+      "reason": "Az \"agronomus\" helytelen alak; magyarul: \"agronómus\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az USB flash meghajtók bevezetése javított a hordozhatóságon",
+      "suggested": "Az USB flash drive-ok elterjedése javította a hordozhatóságot",
+      "reason": "A \"flash meghajtó\" kevésbé természetes; a szakmai nyelvben gyakori az \"USB flash drive\", és a mondatige is természetesebb így."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a nagy berendezésgyártók elkezdtek beépített mobiltelefonos modemmel felszerelt traktorokat és kombájnokat értékesíteni",
+      "suggested": "a nagy gépgyártók elkezdtek beépített celluláris modemmel felszerelt traktorokat és kombájnokat értékesíteni",
+      "reason": "A \"berendezésgyártó\" és \"mobiltelefonos modem\" pontatlan, hunglish jellegű; itt a bevett szakmai kifejezések a \"gépgyártó\" és a \"celluláris modem\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "felhőalapú farm-adatplatformokat indítottak",
+      "suggested": "felhőalapú gazdálkodási adatplatformokat vezettek be",
+      "reason": "A \"farm-adatplatform\" tükörfordítás; a \"vezettek be\" is természetesebb ebben az üzleti-technológiai kontextusban, mint az \"indítottak\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "vizualizálhattak gazdálkodási adatokat",
+      "suggested": "megjeleníthették és elemezhették a gazdálkodási adatokat",
+      "reason": "A \"vizualizálhattak\" érthető, de idegenszerű; magyar szaknyelvben a \"megjeleníteni\" természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az adatokat automatikusan biztonsági másolattal látják el több szerveren",
+      "suggested": "Az adatokról automatikusan biztonsági másolat készül több szerveren",
+      "reason": "A jelenlegi megfogalmazás tükörfordítás és nehézkes; a javasolt változat természetes magyar szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "modern ajánlási motorokat és összehasonlító szolgáltatásokat megalapozó nagymintás elemzéseket",
+      "suggested": "a modern ajánlórendszereket és benchmarking szolgáltatásokat megalapozó nagyléptékű elemzéseket",
+      "reason": "Az \"ajánlási motor\" és az \"összehasonlító szolgáltatás\" tükörfordítás-szagú; a szakmailag természetesebb alak az \"ajánlórendszer\" és a \"benchmarking szolgáltatás\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A legtöbb gazdálkodó számára ma a gyakorlati valóság egy hibrid tárolási modell.",
+      "suggested": "A legtöbb gazdaságban ma hibrid adattárolási modell működik a gyakorlatban.",
+      "reason": "A \"gyakorlati valóság\" angolos fordulat; a javasolt változat tömörebb és természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Ennek az elosztott tájképnek a kezelése",
+      "suggested": "Ennek az elosztott adattárolási környezetnek a kezelése",
+      "reason": "A \"distributed landscape\" szó szerinti fordítása itt hibás; magyarul ebben a kontextusban \"adattárolási környezet\" vagy \"rendszerkörnyezet\" a megfelelő."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "önmagában nem elhanyagolható irányítási feladat",
+      "suggested": "önmagában is jelentős üzemeltetési és adatkezelési feladat",
+      "reason": "Az \"irányítási feladat\" túl általános és kissé félrevisz; itt inkább üzemeltetési/adatkezelési kihívásról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "az adatfeldolgozási csővezeték egyik legfontosabb és legkevésbé méltányolt lépése",
+      "suggested": "az adatfeldolgozási folyamat egyik legfontosabb, mégis gyakran alábecsült lépése",
+      "reason": "A „csővezeték” az angol pipeline tükörfordítása, szakmailag és stilisztikailag idegenül hat magyarul."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a gabonaáram-érzékelő még nem érte el a stacionárius állapotot",
+      "suggested": "a szemáram-érzékelő jele még nem állandósult",
+      "reason": "A „gabonaáram-érzékelő” és a „stacionárius állapot” túl szó szerinti, műszakias fordítás; a hozamtérképezés szaknyelvében a „szemáram-érzékelő” és az „állandósult” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a tisztagabona-emelő áramlási dinamikája átmeneti hibákat okoz",
+      "suggested": "a tisztamag-felhordóban kialakuló anyagáramlás átmeneti mérési hibákat okoz",
+      "reason": "A „tisztagabona-emelő” kevésbé bevett, a „tisztamag-felhordó” természetesebb mezőgazdasági műszaki kifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "téves leolvasásokat eredményeznek",
+      "suggested": "hibás méréseket eredményeznek",
+      "reason": "A „leolvasás” itt angolos, műszerleolvasás-jellegű; hozammérő adatoknál a „mérés” vagy „érték” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A nedvességérzékelő sodródása torzíthatja a hozambecsléseket",
+      "suggested": "A nedvességérzékelő driftje torzíthatja a hozambecsléseket",
+      "reason": "A „drift” a műszaki szaknyelvben bevett, míg a „sodródás” itt félreérthető és kevésbé természetes."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Esetenként GPS-hibák a vágási sáv teljes adatsorát rossz helyre tolják el.",
+      "suggested": "Esetenként a GPS-hibák a teljes vágási sáv adatait rossz helyre tolhatják.",
+      "reason": "A mondat szórendje magyarul nehézkes; a javított változat gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A talajmintavételi adatok tartalmazhatnak átírási hibákat",
+      "suggested": "A talajmintavételből származó adatok tartalmazhatnak átírási hibákat",
+      "reason": "A „talajmintavételi adatok” szerkezet nehézkes; a javított forma természetesebb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "vagy a fordulósáv mintázatában üzemelt, ami nem reprezentálja a normál terepi körülményeket",
+      "suggested": "vagy a táblavégi fordulók során működött, ami nem jellemző a szokásos üzemi körülményekre",
+      "reason": "A „headland pattern” itt nem „fordulósáv mintázata”, hanem táblavégi fordulókhoz kapcsolódó üzemállapot."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "eltávolítsák az időjárás időbeli hatását",
+      "suggested": "kiszűrjék az évjárathatás egy részét",
+      "reason": "A többéves hozamadatok standardizálása nem pusztán az „időjárás időbeli hatását” távolítja el; agronómiailag pontosabb az „évjárathatás” említése."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "each value divided by the field average for that year -- to remove the temporal effect of weather and allow comparison across seasons",
+      "suggested": "each value divided by the field average for that year -- to reduce year-to-year scale effects, including much of the weather-driven year effect, and allow comparison across seasons",
+      "reason": "Dividing by the annual field mean does not fully remove weather effects; it mainly normalizes interannual scale differences and only partially accounts for year effects."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "talaj-elektromos vezetőképességi felméréssel",
+      "suggested": "talaj elektromos vezetőképességének felmérésével",
+      "reason": "A kötőjeles forma és a szerkezet nehézkes, kevésbé természetes magyar szaknyelvi megoldás. A javított változat idiomatikusabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "domborzati modellel",
+      "suggested": "digitális domborzatmodellel",
+      "reason": "A GIS-környezetben itt pontosabb a bevett szakkifejezés; az angol elevation model fordítására a „digitális domborzatmodell” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az agronomus",
+      "suggested": "Az agronómus",
+      "reason": "Helyes magyar írásmód: „agronómus” hosszú ó-val."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "ez az a működési határ, amely a ténylegesen kezelt területet jelöli",
+      "suggested": "ez a művelési határ, amely a ténylegesen kezelt területet jelöli",
+      "reason": "A „működési határ” tükörfordítás az angol operational boundary alapján; magyar szaknyelvben a „művelési határ” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "csupasztalaj-légifelvételeket",
+      "suggested": "csupasz talajról készült légifelvételeket",
+      "reason": "Az összetett alak hunglish jellegű és nehézkes; a javított forma természetes magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "amelyekről várhatóan hasonlóan reagálnak a beavatkozásokra",
+      "suggested": "amelyek várhatóan hasonlóan reagálnak a beavatkozásokra",
+      "reason": "A „-ről” vonzat hibás, valószínűleg angol szerkezet hatása. A mondat így nyelvtanilag helyes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "vetési sűrűséget",
+      "suggested": "vetőmagnormát",
+      "reason": "A variable-rate seeding rate szakmailag pontosabban „vetőmagnorma”, nem általános „vetési sűrűség” a kijuttatási előírások kontextusában."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "a mélyebben fekvő területek rossz vízgazdálkodástól szenvednek",
+      "suggested": "az alacsonyabban fekvő területek gyenge vízelvezetésben szenvednek",
+      "reason": "Az angol poor drainage jelentése itt nem általános „rossz vízgazdálkodás”, hanem konkrétan gyenge vízelvezetés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "finomabb szövetű talajok",
+      "suggested": "finomabb szemcseösszetételű talajok",
+      "reason": "A soil texture magyarul nem „szövet”, hanem szemcseösszetétel vagy mechanikai összetétel."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Normalizált Differenciált Vegetációs Index",
+      "suggested": "Normalizált Differencia Vegetációs Index",
+      "reason": "A magyar szakirodalomban az NDVI bevett feloldása inkább „Normalizált Differencia Vegetációs Index”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a közeli infravörös visszaverődési sávokból",
+      "suggested": "a vörös és a közeli infravörös reflektancia-sávokból",
+      "reason": "A remote sensing szaknyelvben a reflectance pontos megfelelője a „reflektancia”; a „visszaverődési sávok” pontatlanabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Csupasz talajon készített felvételek a szervesanyag-tartalom és a vízgazdálkodás olyan mintázatait tárhatják fel",
+      "suggested": "A csupasz talajról készült felvételek a szervesanyag-tartalom és a vízgazdálkodás olyan mintázatait tárhatják fel",
+      "reason": "A javított szórend és szerkezet természetesebb magyar mondatot ad."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The Normalized Difference Vegetation Index (NDVI) deserves special mention as one of the most widely used remote sensing products in precision agriculture.",
+      "suggested": "The Normalized Difference Vegetation Index (NDVI) deserves special mention as one of the most widely used vegetation indices in precision agriculture.",
+      "reason": "NDVI is more precisely a vegetation index derived from remote sensing data, not a remote sensing product category in itself."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "When collected over bare soil, imagery can reveal patterns in organic matter content and drainage that are otherwise invisible from the ground.",
+      "suggested": "When collected over bare soil, imagery can sometimes reveal patterns related to soil organic matter, texture, surface moisture, and drainage that are otherwise difficult to detect from the ground.",
+      "reason": "The original phrasing is somewhat overconfident and too narrow technically; bare-soil imagery may indicate several correlated soil properties, often indirectly."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "agronomus",
+      "suggested": "agronómus",
+      "reason": "Helyes magyar szakkifejezés: hosszú ó-val írandó."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "farmirányítási információs rendszerek",
+      "suggested": "gazdaságirányítási információs rendszerek",
+      "reason": "A \"farm\" tükörfordítás-szerű, magyar szaknyelvben természetesebb a \"gazdaságirányítási\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "jelentését",
+      "suggested": "jelentéskészítését",
+      "reason": "A szoftverfunkciók felsorolásában a \"reporting\" természetes magyar megfelelője a \"jelentéskészítés\", nem a \"jelentés\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "adatokat importáljon terepi berendezésekből",
+      "suggested": "adatokat importáljon a szántóföldi gépekből és terminálokból",
+      "reason": "A \"field equipment\" ebben a kontextusban nem \"terepi berendezések\", hanem mezőgazdasági gépek/fedélzeti kijelzők; a jelenlegi változat műszakilag pontatlan és magyartalan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "előíró térképeket hozzon létre változó dózisú kijuttatáshoz",
+      "suggested": "kijuttatási tervtérképeket készítsen változó dózisú kijuttatáshoz",
+      "reason": "Az \"előíró térkép\" érthető, de a magyar szaknyelvben a \"kijuttatási tervtérkép\" természetesebb; az ige is gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "jelentési eszközei",
+      "suggested": "jelentéskészítő eszközei",
+      "reason": "A \"reporting tools\" tükörfordítása helyett természetesebb a \"jelentéskészítő eszközök\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Az FMIS-platformok hatókörükben és kifinomultságukban nagymértékben különböznek.",
+      "suggested": "Az FMIS-platformok funkcióikban és összetettségükben jelentősen eltérnek egymástól.",
+      "reason": "A \"hatókör\" és \"kifinomultság\" itt angolos; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Egyesek szorosan integrálva vannak egyetlen berendezésgyártó ökoszisztémájával",
+      "suggested": "Egyes rendszerek szorosan kapcsolódnak egy adott gépgyártó ökoszisztémájához",
+      "reason": "A \"berendezésgyártó\" és a passzív szerkezet angolos; a \"gépgyártó\" szakmailag pontosabb, az aktívabb megfogalmazás természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "critical",
+      "original": "a szín alatti gépparkjától függetlenül",
+      "suggested": "a gépszínben álló gépparkjától függetlenül",
+      "reason": "A \"regardless of the machinery in the shed\" félrefordult; a \"szín alatti\" hibás jelentést ad."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "szabályozási nyilvántartásra",
+      "suggested": "hatósági/jogszabályi nyilvántartások vezetésére",
+      "reason": "A \"regulatory record-keeping\" nem \"szabályozási nyilvántartás\", hanem megfeleléshez kapcsolódó nyilvántartásvezetés."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a térbeli adatokkal való munka",
+      "suggested": "a térinformatikai adatok kezelése",
+      "reason": "A \"spatial data\" magyar szaknyelvi megfelelője itt inkább \"térinformatikai adatok\", nem a szó szerinti \"térbeli adatok\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a terepi viszonyokat",
+      "suggested": "a táblák állapotát",
+      "reason": "A \"field conditions\" mezőgazdasági kontextusban természetesebben \"a táblák állapota\", nem általános \"terepi viszonyok\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "ellenőrizze a berendezések állapotát",
+      "suggested": "ellenőrizze a gépek állapotát",
+      "reason": "A mezőgazdasági szaknyelvben a \"gépek\" természetesebb és pontosabb, mint a \"berendezések\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A mobilalkalmazások a terepbejárás nélkülözhetetlen eszközeivé váltak",
+      "suggested": "A mobilalkalmazások nélkülözhetetlenné váltak a táblabejárás során",
+      "reason": "A jelenlegi szerkezet nehézkes és angolos; a javasolt változat természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "GPS-címkézett jegyzeteket és fényképeket helyezzenek el közvetlenül a gazdálkodási adatbázisban",
+      "suggested": "GPS-koordinátával ellátott jegyzeteket és fényképeket rögzítsenek közvetlenül a gazdaság adatbázisában",
+      "reason": "A \"helyezzenek el\" és a \"gazdálkodási adatbázis\" tükörfordítás-szerű; a \"rögzítsenek\" és \"gazdaság adatbázisa\" természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Sok gazdálkodó, különösen a kisebb gazdaságokat irányítók, az adatkezelés bonyolultságát félelmetesnek találja",
+      "suggested": "Sok gazdálkodó, különösen a kisebb gazdaságokban dolgozók, ijesztően bonyolultnak tartja az adatkezelést",
+      "reason": "A jelenlegi mondat nehézkes és kissé idegenszerű; a javasolt szórend és szóhasználat természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "tulajdonosi rendszerekben tárolt adatok",
+      "suggested": "proprietary rendszerekben tárolt adatok",
+      "reason": "A szakterminológiai megkötés szerint a \"proprietary\" maradjon angolul; a \"tulajdonosi\" itt nem bevett szakmai megfelelő."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "az agronómia, a gépészet vagy a pénzügyek",
+      "suggested": "mint a termesztéstechnológia, a gépüzemeltetés vagy a pénzügyi tervezés",
+      "reason": "Az eredeti felsorolás túl szó szerinti és részben tudományterületeket nevez meg; a javasolt változat jobban illeszkedik a gazdaság működési funkcióihoz."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "The EU's Common Agricultural Policy (CAP) has further integrated data governance into subsidy systems, requiring farms that receive subsidies to report data-use indicators.",
+      "suggested": "The EU's Common Agricultural Policy (CAP) increasingly relies on digital reporting and monitoring, but it does not generally require farms receiving subsidies to report \"data-use indicators\" as a standard CAP obligation.",
+      "reason": "A CAP-hoz kapcsolódó digitális adminisztráció és monitoring valós, de az állítás így túl konkrét és félrevezető: általános, egységes CAP-kötelezettségként nem ismert a \"data-use indicators\" jelentése."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "EU farmers have the right to access, transfer, and delete their data",
+      "suggested": "Under GDPR, data subjects in the EU have rights to access, rectify, erase, and in some cases transfer personal data concerning them.",
+      "reason": "A GDPR csak személyes adatokra vonatkozik, és a hordozhatóság/törlés joga nem korlátlan. A jelenlegi megfogalmazás túl általános, mintha minden mezőgazdasági adatra automatikusan vonatkozna."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "In the United States, the California Consumer Privacy Act (CCPA) imposes transparency and consent requirements on companies that collect data from California residents, including agricultural operations.",
+      "suggested": "In the United States, the California Consumer Privacy Act (CCPA), as amended by the CPRA, imposes transparency requirements and certain consumer rights regarding personal information collected from California residents; its application depends on whether the data concerns identifiable residents rather than agricultural operations as such.",
+      "reason": "A CCPA/CPRA nem általában a \"mezőgazdasági üzemektől\" gyűjtött adatokra vonatkozik, hanem kaliforniai lakosok személyes adataira. A \"consent requirements\" sem általános megfogalmazásban pontos."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a digitális mezőgazdaság tágabb pályáját",
+      "suggested": "a digitális mezőgazdaság tágabb fejlődési irányát",
+      "reason": "A \"trajectory\" tükörfordítása magyarul itt természetesebben \"fejlődési irány\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "inputkijuttatásokat",
+      "suggested": "inputanyag-kijuttatásokat",
+      "reason": "Az \"inputkijuttatás\" hunglish jellegű és szakmailag kevésbé természetes; az \"inputanyag-kijuttatás\" vagy egyszerűen \"kijuttatási adatokat\" jobb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "összehasonlító elemzésekhez",
+      "suggested": "benchmarking elemzésekhez",
+      "reason": "A szövegben a \"benchmarking\" üzleti-szakmai fogalom; az \"összehasonlító elemzés\" érthető, de itt kevésbé pontos, mint a bevett terminus."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "miután azok elhagyják a gazdaság kapuját",
+      "suggested": "miután kikerülnek a gazdaságból",
+      "reason": "A \"leave the farm gate\" szó szerinti fordítása magyartalan; a javasolt változat természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "lehetőségük kell legyen az adatgyűjtésből való kilépésre",
+      "suggested": "lehetőséget kell kapniuk arra, hogy lemondjanak az adatgyűjtésről",
+      "reason": "A mondat szórendje és szerkezete nehézkes; a javasolt változat természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "meg kell tartaniuk a gazdaságukban generált adatok tulajdonjogát",
+      "suggested": "meg kell őrizniük a gazdaságukban keletkező adatok feletti rendelkezési jogukat",
+      "reason": "A \"tulajdonjog\" itt jogilag túl erős és az angol szövegben is vitatott fogalom; magyarul pontosabb a \"rendelkezési jog\"."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "amelyet független értékelő kezel és nyilvánosan megjelenít",
+      "suggested": "amelyet egy független értékelő szervezet adminisztrál, és amelyet a cégek nyilvánosan feltüntethetnek",
+      "reason": "A \"displayed publicly\" nem a pecsét általános \"megjelenítésére\", hanem a cégek általi nyilvános feltüntetésére utal."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az EU-s gazdálkodóknak joguk van adataik hozzáféréséhez, átviteléhez és törléséhez",
+      "suggested": "Az EU-ban az érintettek jogosultak a rájuk vonatkozó személyes adatokhoz hozzáférni, azokat helyesbíteni, bizonyos esetekben továbbítani és törölni",
+      "reason": "A jelenlegi fordítás pontatlan és magyartalan (\"adataik hozzáféréséhez\"). A GDPR az érintettek személyes adataira vonatkozik, nem általában minden gazdasági adatra."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Az EU Közös Agrárpolitikája (KAP) tovább integrálta az adatkormányzást a támogatási rendszerekbe, előírva, hogy a támogatásban részesülő gazdaságok adatfelhasználási mutatókat jelentsenek.",
+      "suggested": "Az EU Közös Agrárpolitikája (KAP) egyre inkább támaszkodik digitális adatszolgáltatásra és monitoringra, de általános kötelezettségként nem ír elő minden támogatott gazdaság számára \"adatfelhasználási mutatók\" jelentését.",
+      "reason": "Az angol eredetiben szereplő állítás tényszerűen túlzó; a magyar fordítás ezt változtatás nélkül átvette."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "nyílt hozzáférésű platformokon keresztül, amelyek a méltányos technológia-elosztást hangsúlyozzák",
+      "suggested": "nyílt hozzáférésű platformokon keresztül, a technológiákhoz való méltányos hozzáférést hangsúlyozva",
+      "reason": "A \"technology distribution\" szó szerinti fordítása itt darabos; a javasolt változat természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a nyers tényalapú adatokra nem vonatkozik szerzői jogi védelem",
+      "suggested": "a nyers, tényjellegű adatok általában nem állnak szerzői jogi védelem alatt",
+      "reason": "A javasolt változat idiomatikusabb és jogi-szakmai szempontból természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gazdálkodókat és tanácsadóikat egyre inkább arra ösztönzik",
+      "suggested": "Egyre gyakrabban javasolják a gazdálkodóknak és tanácsadóiknak",
+      "reason": "Az eredeti szerkezet angolos és nehézkes; a javasolt változat gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "validálva a gazdálkodási gyakorlatokat",
+      "suggested": "igazolva vagy alátámasztva a gazdálkodási gyakorlatok eredményességét",
+      "reason": "A \"validálva\" ebben a mondatban idegenszerű; magyarul természetesebb az \"igazolva/alátámasztva\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "megragadják ezeket a kollektív előnyöket",
+      "suggested": "képesek kiaknázni ezeket a közös előnyöket",
+      "reason": "A \"capture benefits\" szó szerinti fordítása magyartalan; a \"kiaknázni\" itt természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A tulajdonosi adatformátumok és zárt platformok széttagolt tájképét régóta a precíziós mezőgazdaság teljes potenciáljának kiaknázása előtt álló egyik legjelentősebb akadályként tartják számon.",
+      "suggested": "A tulajdonosi adatformátumok és a zárt platformok széttagolt világa régóta a precíziós mezőgazdaságban rejlő lehetőségek teljes kiaknázásának egyik legnagyobb akadálya.",
+      "reason": "A „széttagolt tájkép” tükörfordítás, magyarul természetesebb a „széttagolt világ”. A mondat tömörebb és gördülékenyebb így."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "az agronomus szoftvere",
+      "suggested": "az agronómus szoftvere",
+      "reason": "Helyes magyar szakmai írásmód: „agronómus”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a traktor kabinonbelüli termináljának",
+      "suggested": "a traktor fülkéjében lévő terminálnak",
+      "reason": "A „kabinonbelüli” nehézkes, hunglish jellegű szerkezet; a mezőgazdasági műszaki nyelvben természetesebb a „fülkében lévő”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A magasabb rétegek definiálják a virtuális terminál protokollt",
+      "suggested": "A magasabb rétegek határozzák meg a virtuális terminál protokollját",
+      "reason": "A „definiálják” és a tárgyas szerkezet angolos; magyar műszaki szövegben természetesebb a „határozzák meg ... protokollját”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a feladatvezérlő protokollt",
+      "suggested": "a Task Controller protokollt",
+      "reason": "Az ISOBUS funkciónevek bevett szakmai használatban gyakran angolul szerepelnek; a „feladatvezérlő” itt kevésbé természetes és pontatlanabb terminológiai megfeleltetés lehet."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "zárt hurkot hozva létre a tervezés és a végrehajtás között",
+      "suggested": "így zárt visszacsatolási kört teremt a tervezés és a végrehajtás között",
+      "reason": "A „zárt hurok” szó szerinti fordítás; magyar szakmai szövegben a „zárt visszacsatolási kör” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Szoftver- és adatcsere-szinten",
+      "suggested": "Szoftveres és adatcsere-szinten",
+      "reason": "A kötőjeles forma itt nehézkes; a „szoftveres” természetesebb magyar megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "az interoperabilitás komplementer megközelítését képviseli",
+      "suggested": "az interoperabilitás kiegészítő megközelítését képviseli",
+      "reason": "A „komplementer” itt indokolatlan idegen szó, magyarul a „kiegészítő” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "mezőgazdasági terepi műveletekhez",
+      "suggested": "mezőgazdasági szántóföldi műveletekhez",
+      "reason": "A „terepi műveletek” tükörfordítás; agrárszakmai kontextusban a „szántóföldi műveletek” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az adatok a bővítményrétegen keresztül átláthatóan áramlanak",
+      "suggested": "Az adatok a bővítményrétegen keresztül a felhasználó számára észrevétlenül áramlanak",
+      "reason": "A „transparently” itt nem „átláthatóan”, hanem „észrevétlenül / a háttérben” értelemben szerepel."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egy non-profit üzleti konzorcium",
+      "suggested": "egy nonprofit vállalati konzorcium",
+      "reason": "A „non-profit” helyett magyarul a „nonprofit” írandó; a „vállalati konzorcium” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "az elektronikus üzleti tevékenység szélesebb körű lehetővé tételére",
+      "suggested": "az elektronikus üzleti folyamatok mezőgazdasági elterjesztésére és támogatására",
+      "reason": "Az eredeti mondat erősen angolos és nehézkes; a javaslat természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "mezőgazdasági szójegyzék",
+      "suggested": "mezőgazdasági fogalomtár",
+      "reason": "A „glossary” magyar szaknyelvi megfelelője itt inkább „fogalomtár”, nem „szójegyzék”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "az adateredeti és a hozzájárulási nyilvántartások",
+      "suggested": "az adatok eredetére és a hozzájárulásokra vonatkozó nyilvántartások",
+      "reason": "Az „adateredeti” hibás, félrefordított alak; a „data provenance” jelentése az adatok eredete/származása."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A nyílt adatkezdeményezések -- mint például az EU Copernicus programja, amely ingyenes műholdfelvételeket biztosít az európai gazdálkodóknak -- demonstrálják a közpénzből finanszírozott adatok lehetőségeit a költségek csökkentésében és a hozzáférés bővítésében.",
+      "suggested": "A nyílt adatkezdeményezések -- például az EU Copernicus programja, amely ingyenes műholdfelvételeket biztosít az európai gazdálkodóknak -- jól mutatják, hogy a közpénzből finanszírozott adatok hogyan csökkenthetik a költségeket és bővíthetik a hozzáférést.",
+      "reason": "A mondat magyarul természetesebb szórenddel és kevésbé névszói szerkezettel gördülékenyebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "ISO. 2007. ISO 11783 -- Tractors and machinery for agriculture and forestry -- Serial control and communications data network. International Organization for Standardization, Geneva.",
+      "suggested": "ISO. 2007-. ISO 11783. Tractors and machinery for agriculture and forestry -- Serial control and communications data network. International Organization for Standardization, Geneva.",
+      "reason": "Az ISO 11783 többrészes, folyamatosan frissített szabványsorozat, nem egyetlen 2007-es kiadvány. A 2007 önmagában pontatlan lehet; célszerű szabványsorozatként hivatkozni, vagy megadni a konkrét részt és kiadási évet."
+    },
+    {
+      "language": "en",
+      "category": "outdated_info",
+      "severity": "medium",
+      "original": "AgGateway. 2018. ADAPT: Agricultural data application programming toolkit. Available at www.aggateway.org/ADAPT.",
+      "suggested": "AgGateway. 2018. ADAPT: Agricultural Data Application Programming Toolkit. Available at https://www.aggateway.org/.",
+      "reason": "A megadott aloldal elérhetősége időközben változhatott; a fő domain stabilabb. Emellett a címben a tulajdonnév nagybetűzése következetesebben adható meg."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "Mulla, D.J. 2013. Twenty five years of remote sensing in precision agriculture: Key advances and remaining knowledge gaps.",
+      "suggested": "Mulla, D.J. 2013. Twenty-five years of remote sensing in precision agriculture: Key advances and remaining knowledge gaps.",
+      "reason": "Az összetett számnév angol helyesírás szerint kötőjeles: twenty-five."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Sawyer, J., E. Nafziger, G. Randall, L. Bundy, G. Rehm, and B. Joern. 2006. Concepts and rationale for regional nitrogen rate guidelines for corn. PM 2015. Iowa State University Extension, Ames, IA.",
+      "suggested": "Sawyer, J., E. Nafziger, G. Randall, L. Bundy, G. Rehm, and B. Joern. 2006. Concepts and rationale for regional nitrogen rate guidelines for corn. PM 2015. Iowa State University Extension and Outreach, Ames, IA.",
+      "reason": "Az intézménynév bibliográfiai formában jellemzően Iowa State University Extension and Outreach; a jelenlegi alak részben elavult vagy hiányos lehet."
+    }
+  ]
 }

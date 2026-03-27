@@ -1,5 +1,1414 @@
 {
   "chapter": "ch09",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 176,
+  "fixes": [
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Globally, irrigated agriculture accounts for approximately 70 percent of all freshwater withdrawals, consuming some 700 billion cubic meters per year.",
+      "suggested": "Globally, agriculture accounts for about 70 percent of freshwater withdrawals, amounting to roughly 2,700 cubic kilometers (2.7 trillion cubic meters) per year; irrigated agriculture is the dominant share of that use.",
+      "reason": "A 70% share is broadly correct for agriculture's share of global freshwater withdrawals, but 700 billion m3/year is far too low. Global agricultural freshwater withdrawals are commonly cited at about 2,500-2,800 km3/year."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Globálisan az öntözéses mezőgazdaság az összes édesvíz-kivétel mintegy 70 százalékát teszi ki, évente megközelítőleg 700 milliárd köbméter vizet felhasználva.",
+      "suggested": "Globálisan a mezőgazdaság az összes édesvíz-kivétel mintegy 70 százalékát adja, ami évente nagyjából 2,7 billió köbméter vizet jelent; ennek döntő része az öntözéshez kapcsolódik.",
+      "reason": "Az angol eredetiben is tényhiba van: nem az 'öntözéses mezőgazdaság' 70%-a a pontos megfogalmazás, és a 700 milliárd m3/év nagyságrendileg túl alacsony."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "medium",
+      "original": "Flood irrigation, still used on roughly 45 percent of the world's irrigated land",
+      "suggested": "Surface irrigation methods, including flood and furrow systems, are still used on the majority of the world's irrigated land.",
+      "reason": "A 45% kifejezetten a flood irrigationre valószínűleg nem megbízható globális arány. A szakirodalom inkább azt hangsúlyozza, hogy a felszíni öntözési módok együtt dominálnak világszinten."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az árteres öntözés, amelyet a világ öntözött területeinek mintegy 45 százalékán ma is alkalmaznak",
+      "suggested": "A felszíni öntözési módok, köztük az árasztásos és a barázdás öntözés, ma is a világ öntözött területeinek jelentős részén használatosak",
+      "reason": "Az 'árteres öntözés' hibás szakkifejezés; helyesen 'árasztásos öntözés'. Emellett a 45%-os arány bizonytalan, ezért célszerűbb óvatosabban fogalmazni."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Még a hagyományos esőztető rendszerek is",
+      "suggested": "Még a hagyományos sprinkler rendszerek is",
+      "reason": "A precíziós mezőgazdasági terminológiában a 'sprinkler' bevett és pontosabb, mint az itt kissé körülményes 'esőztető rendszerek'."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "csak egy hányadot vesz fel ténylegesen a növény gyökérzónájában",
+      "suggested": "csak egy része jut el ténylegesen a gyökérzónába, ahol a növény hasznosítani tudja",
+      "reason": "A növény nem 'a gyökérzónájában vesz fel' vizet; a víz a gyökérzónába jut, és onnan veszi fel a növény. A jelenlegi mondat hunglish és szakmailag pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A túlöntözés belvizesedést okoz",
+      "suggested": "A túlöntözés víznyomást vagy pangó vizes állapotot okoz",
+      "reason": "A 'belvizesedés' magyarul inkább táji/vízrendezési jelenségre utal. Itt a waterlogging megfelelőbb magyar leírása a pangó vizes, levegőtlen talajállapot."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "és elősegíti a talaj szikesedését",
+      "suggested": "és elősegíti a talaj szikesedését, illetve másodlagos szikesedését",
+      "reason": "Öntözés hatására tipikusan másodlagos szikesedésről beszélünk; a pontosabb szakkifejezés ezt jelzi."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "a víz már ma is a mezőgazdasági termelést leginkább korlátozó egyetlen tényező",
+      "suggested": "a víz már ma is a mezőgazdasági termelést leginkább korlátozó tényező",
+      "reason": "Az 'egyetlen' itt stilárisan túlzó és nehézkes; a mondat magyarul természetesebb nélküle."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A hagyományos bölcsesség szerint",
+      "suggested": "A közkeletű felfogás szerint",
+      "reason": "A 'traditional wisdom' tükörfordítása magyarul idegenül hat; a 'közkeletű felfogás' természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Roots absorb water from the soil through osmotic gradients and transport it upward through the xylem, the plant's internal plumbing system.",
+      "suggested": "Roots absorb water from the soil primarily along water potential gradients, and the water is then transported upward through the xylem, the plant's internal water-conducting system.",
+      "reason": "Root water uptake is more accurately described by water potential gradients than by osmotic gradients alone; the original wording is an oversimplification."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A homokos talajok nagy pórusokkal rendelkeznek, amelyek lehetővé teszik a víz gyors gravitációs elvezetődését.",
+      "suggested": "A homokos talajok nagy pórusokkal rendelkeznek, ezért a víz gyorsan elszivárog belőlük a gravitáció hatására.",
+      "reason": "Az „elvezetődés” itt nehézkes, hunglish jellegű megoldás; a magyar szaknyelvben természetesebb az „elszivárog” vagy „gravitációsan leszivárog”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az agyagos talajok nagyon kis pórusaiban a víz kapilláris erőkkel szorosan kötődik, ami a növények számára hosszabb ideig hozzáférhetővé teszi, ugyanakkor a kivonást is nehezíti.",
+      "suggested": "Az agyagos talajok nagyon kis pórusaiban a víz a kapilláris és adszorpciós erők miatt erősen kötött; ezért tovább marad a talajban, de a növények nehezebben tudják felvenni.",
+      "reason": "A „kivonást” a növényi vízfelvételre használni pontatlan és idegenszerű; szakmailag helyesebb a „felvenni”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A megengedett gazdálkodási kimerítés (MAD -- Management Allowable Depletion), más néven a könnyen hozzáférhető vízfrakció, a teljes hasznosítható vízkészlet azon hányada, amely kimerhető mielőtt az öntözés szükségessé válik.",
+      "suggested": "A megengedhető vízkészlet-csökkenés (MAD -- Management Allowable Depletion), más néven a könnyen hozzáférhető víz hányada, a teljes hasznosítható vízkészletnek az a része, amely felhasználható, mielőtt öntözni kellene.",
+      "reason": "A „megengedett gazdálkodási kimerítés” tükörfordítás és nem bevett magyar szakkifejezés; a „kimerhető” is nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A precíziós öntözés célja, hogy a talajnedvességet szűk sávban tartsa a szántóföldi vízkapacitás és a MAD küszöb között, így fenntartva az optimális termesztési feltételeket pazarlás nélkül.",
+      "suggested": "A precíziós öntözés célja, hogy a talajnedvességet a szántóföldi vízkapacitás és a MAD-küszöb közötti szűk tartományban tartsa, így pazarlás nélkül biztosítva az optimális termesztési feltételeket.",
+      "reason": "A „szűk sávban tartsa” és a „MAD küszöb” kevésbé természetes magyar megfogalmazás; a kötőjeles „MAD-küszöb” és a „szűk tartomány” gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A gyökerek a talajból ozmotikus gradiensek révén veszik fel a vizet, és a xilém -- a növény belső vízvezeték-rendszere -- csövein felfelé szállítják.",
+      "suggested": "A gyökerek a talajból elsősorban a vízpotenciál-különbségek hatására veszik fel a vizet, amely ezután a xilémben, a növény belső vízszállító rendszerében áramlik felfelé.",
+      "reason": "Az eredeti nemcsak szórendileg nehézkes, hanem az angol szöveg technikai pontatlanságát is átveszi; a javított változat természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A talaj nem tömör blokk, hanem ásványi részecskék, szervesanyag, légterek és víz porózus mátrixa.",
+      "suggested": "A talaj nem tömör közeg, hanem ásványi részecskék, szerves anyag, pórusokban lévő levegő és víz porózus rendszere.",
+      "reason": "A „szervesanyag” helyesen különírandó, a „légterek” itt kevésbé szakszerű; talajtanban a pórusokhoz kötött levegő említése természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A légkör a végső hajtóereje a mezőgazdasági rendszerből való vízveszteségnek.",
+      "suggested": "A légkör a mezőgazdasági rendszer vízveszteségének végső hajtóereje.",
+      "reason": "Az eredeti mondat angolos szerkezetű („a ... hajtóereje a ...-nek”, „rendszerből való”), magyarul természetesebb a birtokos szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "nagy gőznyomáskülönbséget hoz létre a levél belseje és a környező levegő között",
+      "suggested": "nagy páranyomás-deficitet hoz létre a levél belseje és a környező levegő között",
+      "reason": "Az angol szövegben szereplő „vapor pressure deficit” szakkifejezés magyar megfelelője inkább „páranyomás-deficit”, nem általános „gőznyomáskülönbség”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A légköri igény nemcsak az időjárástól, hanem az évszaktól, a szélességi körtől és a tengerszint feletti magasságtól is függ.",
+      "suggested": "A légköri igény nemcsak az időjárástól, hanem az évszaktól, a földrajzi szélességtől és a tengerszint feletti magasságtól is függ.",
+      "reason": "A „szélességi körtől” pontatlan és kissé tükörfordításos; a magyar szaknyelvben a „földrajzi szélességtől” a természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "E mintázatok ismerete elengedhetetlen az öntözési ütemezéshez",
+      "suggested": "Ezeknek a mintázatoknak az ismerete elengedhetetlen az öntözés ütemezéséhez",
+      "reason": "Az „öntözési ütemezés” kevésbé természetes magyarul; szakmailag és stilárisan jobb az „öntözés ütemezése”."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Kc values vary through the growing season, typically following a three-stage pattern.",
+      "suggested": "Kc values vary through the growing season, typically following a four-stage pattern: initial, crop development, mid-season, and late season.",
+      "reason": "FAO-56 crop coefficient curves are conventionally described with four growth stages, not three. The text then describes only initial, mid-season, and late season, omitting the crop development stage."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "ami a talajfelszínről történő párolgás és a növényi lombozaton áthaladó transzspiráció összege",
+      "suggested": "vagyis a talajfelszín párolgásának és a növényállomány transzspirációjának összege",
+      "reason": "A „növényi lombozaton áthaladó transzspiráció” tükörfordítás és szakmailag természetellenes magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "ET-rátájaként definiálnak",
+      "suggested": "ET-értékeként definiálnak",
+      "reason": "Az „ET-ráta” hunglish jellegű; magyar szaknyelvben természetesebb az „ET-érték” vagy „evapotranszspirációs ráta” teljes alakban."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ez a standardizált referencia alapvonalat nyújt",
+      "suggested": "Ez a standardizált referencia összehasonlítási alapot nyújt",
+      "reason": "Az „alapvonalat nyújt” az angol baseline tükörfordítása; magyarul itt az „összehasonlítási alap” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "medium",
+      "original": "amelyet az FAO 56-os „Irrigation and Drainage Paper\"-ben tettek közzé",
+      "suggested": "amely az FAO Irrigation and Drainage Paper No. 56 kiadványban jelent meg",
+      "reason": "A többes szám harmadik személyű, személytelen szerkezet nehézkes; a javasolt forma természetesebb és bibliográfiailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a nemzetközi szabvány az ET~0~ kiszámítására",
+      "suggested": "a referencia-evapotranszspiráció (ET~0~) számításának nemzetközileg elfogadott szabványa",
+      "reason": "Magyarul gördülékenyebb és pontosabban kapcsolja a szabványt az ET0 számításához."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "R~n~ a nettó sugárzás a növényfelszínen",
+      "suggested": "R~n~ a nettó sugárzás a felszínnél",
+      "reason": "Az FAO Penman–Monteith egyenletben Rn a crop surface net radiation, de magyar szaknyelvben a „növényfelszín” félrevezető; a referenciafelület/felszínnél értelmezett nettó sugárzás pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "G a talaj hőárama",
+      "suggested": "G a talajhőáram-sűrűség",
+      "reason": "Az angol eredetiben soil heat flux density szerepel; a magyar fordításból hiányzik a fluxussűrűség jelentés."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "milliméter/nap-ban",
+      "suggested": "mm/nap egységben",
+      "reason": "A „-ban” toldalékolt mértékegység itt nehézkes; a rövid szakmai forma természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A növénytényező figyelembe veszi, hogy a különböző növényeknek eltérő lombozatszerkezetük, gyökérmélységük, sztómaviselkedésük és növekedési mintázatuk van.",
+      "suggested": "A növénytényező azt fejezi ki, hogy az egyes növények lombszerkezete, gyökerezési mélysége, sztómaműködése és fejlődési menete eltérő.",
+      "reason": "Az eredeti mondat angolos szerkezetű; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "A K~c~-értékek a tenyészidőszak során változnak, jellemzően háromfázisú mintázatot követve.",
+      "suggested": "A K~c~-értékek a tenyészidőszak során változnak, jellemzően négy szakasz szerint: kezdeti, fejlődési, középidénybeli és késői szakaszban.",
+      "reason": "Az FAO-56 megközelítés négy fejlődési szakaszt különít el; a háromfázisú leírás hiányos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A szezon közepén",
+      "suggested": "A középidényben",
+      "reason": "A „szezon közepe” kevésbé szakmai; az öntözési és FAO-56 terminológiában a „középidény” bevett."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "késő szezonbeli K~c~-je",
+      "suggested": "késői szakaszbeli K~c~-je",
+      "reason": "A „késő szezonbeli” angolos; a FAO-féle szakaszmegnevezéshez a „késői szakaszbeli” illeszkedik."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A talaj vízmérlege az a könyvelési keretrendszer, amely nyomon követi egy adott tábla összes vízbevételét és -kiadását.",
+      "suggested": "A talaj vízmérlege olyan számítási keret, amely egy adott tábla valamennyi vízbevitelét és vízveszteségét veszi számba.",
+      "reason": "A „könyvelési keretrendszer” az accounting framework szó szerinti fordítása, magyarul idegenül hat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "E tagok monitorozásával vagy becslésével az öntöző meghatározhatja, mikor és mennyit öntözzön.",
+      "suggested": "E tényezők mérésével, nyomon követésével vagy becslésével az öntözést tervező szakember meghatározhatja, mikor és mennyi vizet kell kijuttatni.",
+      "reason": "A „monitorozás” és az „öntöző” itt nem szerencsés; magyar szaknyelvben természetesebb a mérés/nyomon követés, illetve az öntözést tervező vagy üzemeltető megnevezés."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gyakorlatban a talaj vízmérlegét futó számlaként kezelik.",
+      "suggested": "A gyakorlatban a talaj vízmérlegét folyamatosan vezetett egyenlegként kezelik.",
+      "reason": "A „futó számla” az angol running account tükörfordítása; magyarul az „egyenleg” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Amikor a mérleg azt mutatja, hogy a talajnedvesség a MAD küszöbig merült ki, öntözést indítanak.",
+      "suggested": "Amikor a számított vízhiány eléri a MAD határértéket, meg kell kezdeni az öntözést.",
+      "reason": "A MAD nem egyszerűen „talajnedvességi küszöb”, hanem a még megengedhető vízkivétel/kiürülés határértéke; a jelenlegi megfogalmazás pontatlan és nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "szántóföldi vízkapacitásig",
+      "suggested": "szántóföldi vízkapacitásra",
+      "reason": "A magyar talajtani szaknyelvben a bevett alak a „szántóföldi vízkapacitás”, és feltöltésnél a „-ra” rag természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Tension-based sensors (tensiometers) measure the force with which water is held in the soil matrix, expressed as soil water potential in units of kilopascals or bars.",
+      "suggested": "Tension-based sensors (tensiometers) measure soil matric potential (soil water tension), typically expressed in kilopascals or centibars.",
+      "reason": "A tensiometer specifically measures matric potential/tension rather than a generic 'force'. In practice, centibar is more standard than bar in irrigation and soil moisture contexts."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Time domain reflectometry (TDR) and frequency domain reflectometry (FDR) sensors send electromagnetic pulses along probes inserted into the soil and measure the speed or frequency of the returned signal",
+      "suggested": "Time domain reflectometry (TDR) sensors send electromagnetic pulses along probes inserted into the soil and estimate apparent dielectric permittivity from signal travel time, while frequency domain reflectometry (FDR) sensors infer dielectric properties from changes in oscillation frequency or capacitance.",
+      "reason": "The original wording conflates TDR and FDR operating principles and implies both measure a 'returned signal', which is not generally accurate for all FDR/capacitance designs."
+    },
+    {
+      "language": "en",
+      "category": "outdated_info",
+      "severity": "medium",
+      "original": "Current soil moisture sensors with IoT connectivity cost between 50 and 200 dollars per unit, and prices are projected to drop to 20 to 50 dollars by 2030 as manufacturing scales up.",
+      "suggested": "Low-cost soil moisture probes may cost roughly 50 to 200 USD per unit, but complete IoT-enabled field nodes typically cost substantially more depending on probe type, telemetry, power supply, and enclosure. Any price forecast to 2030 should be cited or omitted.",
+      "reason": "The stated price range is too broad and potentially misleading for complete IoT-connected units, and the 2030 forecast is speculative without a source."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A talaj vízmérlegen alapuló megközelítés pontos információt igényel a talajnedvesség aktuális állapotáról.",
+      "suggested": "A talaj vízháztartási mérlegén alapuló megközelítéshez pontos információra van szükség a talajnedvesség aktuális állapotáról.",
+      "reason": "A 'talaj vízmérleg' tükörfordítás és szakmailag kevésbé természetes; a 'vízháztartási mérleg' bevett magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Bár a mérleg fenntartható kizárólag számítással, a hibák idővel halmozódnak, és időszakos terepi ellenőrző mérésekre van szükség a mérleg kalibrálásához.",
+      "suggested": "Bár a vízháztartási mérleg számításokkal is vezethető, a hibák idővel felhalmozódnak, ezért időszakos helyszíni ellenőrző mérések szükségesek a számítások pontosításához.",
+      "reason": "A 'mérleg fenntartható' és 'a mérleg kalibrálása' hunglish jellegű; magyarul természetesebb a 'vezethető' és a 'számítások pontosítása'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A súlykülönbség adja a víztartalmat.",
+      "suggested": "A tömegkülönbségből számítható a víztartalom.",
+      "reason": "Műszaki-szakmai szövegben a 'tömeg' pontosabb, mint a 'súly'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A tenzió-alapú érzékelők (tenziométerek) a talajmátrixban kötött víz erejét mérik, amelyet talajvíz-potenciálként kilopascalban vagy bar-ban fejeznek ki.",
+      "suggested": "A tenzióalapú érzékelők (tenziométerek) a talaj mátrixpotenciálját, illetve a talajvíz szívóerejét mérik, amelyet rendszerint kilopascalban vagy centibarban fejeznek ki.",
+      "reason": "A 'víz ereje' pontatlan és magyartalan; a tenziométer a mátrixpotenciálhoz kapcsolódó szívóerőt méri. A 'centibar' szokásosabb szakkifejezés, mint a 'bar'."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "ami vitathatóan relevánsabb a növény vízállapota szempontjából",
+      "suggested": "ami a növény vízellátottsága szempontjából gyakran relevánsabb",
+      "reason": "A 'vitathatóan relevánsabb' tükörfordítás; magyarul természetesebb a 'gyakran relevánsabb'."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Az időtartomány-reflektometriai (TDR) és frekvenciatartomány-reflektometriai (FDR) érzékelők elektromágneses impulzusokat küldenek a talajba helyezett szondákon, és a visszaérkező jel sebességét vagy frekvenciáját mérik",
+      "suggested": "Az időtartomány-reflektometriai (TDR) érzékelők elektromágneses impulzusok terjedési ideje alapján, míg a frekvenciatartomány-reflektometriai (FDR) érzékelők a frekvencia- vagy kapacitásváltozás alapján becsülik a talaj dielektromos tulajdonságait.",
+      "reason": "Az eredeti magyar szöveg ugyanúgy összemossa a TDR és FDR működési elvét, mint az angol."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "adatnaplókhoz csatlakoztathatók",
+      "suggested": "adatgyűjtőkhöz csatlakoztathatók",
+      "reason": "A 'data logger' bevett magyar megfelelője inkább 'adatgyűjtő', nem 'adatnapló'."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "rádió adót",
+      "suggested": "rádióadót",
+      "reason": "Helyesírási hiba: egybeírandó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "átjáróhoz",
+      "suggested": "gatewayhez",
+      "reason": "A megadott terminológiai szabály szerint a 'gateway' maradjon angolul."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "felhőszerverre",
+      "suggested": "cloud szerverre",
+      "reason": "A megadott terminológiai szabály szerint a 'cloud' maradjon angolul."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a gyártás skálázásával",
+      "suggested": "a gyártási volumen növekedésével",
+      "reason": "A 'skálázás' itt anglicizmus; magyarul természetesebb a 'gyártási volumen növekedése'."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Satellite platforms such as Sentinel-1 (radar) and SMAP (microwave radiometry) can estimate surface soil moisture at regional scales",
+      "suggested": "Satellite platforms such as Sentinel-1 (radar) and SMAP (microwave radiometry) can estimate near-surface soil moisture at coarse to regional scales",
+      "reason": "SMAP products are coarse-resolution, and both systems primarily estimate near-surface rather than general field-scale soil moisture; the original wording is too broad."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Drones equipped with multispectral and thermal cameras offer even higher spatial resolution (down to 1 centimeter)",
+      "suggested": "Drones equipped with multispectral and thermal cameras offer high spatial resolution, often a few centimeters depending on flight altitude and sensor type",
+      "reason": "A 1 cm resolution may be achievable for some RGB payloads at very low altitude, but it is not a generally reliable claim for multispectral and especially thermal imagery."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "critical",
+      "original": "Drone-assisted irrigation monitoring has been shown to reduce water use by 30 percent in cotton while improving yields by 10 percent.",
+      "suggested": "Drone-assisted irrigation monitoring has been reported to improve irrigation scheduling and water-use efficiency in cotton, but the magnitude of water savings and yield gains varies widely by study and management context.",
+      "reason": "The specific 30% water reduction and 10% yield increase are too strong as universal claims without citation and are unlikely to be broadly defensible across studies."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A távérzékelés tölti ki ezt a rést.",
+      "suggested": "A távérzékelés áthidalja ezt a hiányt.",
+      "reason": "A 'tölti ki ezt a rést' angolos, tükörfordítás jellegű megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A műholdplatformok, mint a Sentinel-1 (radar) és az SMAP (mikrohullámú radiometria) regionális léptékben becsülik a felszíni talajnedvességet",
+      "suggested": "Az olyan műholdas rendszerek, mint a Sentinel-1 (radar) és az SMAP (mikrohullámú radiometria), regionális léptékben a felszínközeli talajnedvességet becslik",
+      "reason": "A 'műholdplatformok' kevésbé természetes, és szakmailag pontosabb a 'felszínközeli talajnedvesség'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A termális infravörös képalkotás különösen hatékony a növényi vízstressz értékelésére.",
+      "suggested": "A termikus infravörös képalkotás különösen hatékony a növényi vízstressz értékelésében.",
+      "reason": "A 'termikus' a bevettebb magyar szakkifejezés, és az 'értékelésében' természetesebb szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Az eredetileg Jackson és munkatársai által 1981-ben javasolt Növényi Vízstressz Index (CWSI) ezt az összefüggést számszerűsíti a megfigyelt lombozathőmérsékletet az elméleti minimum (teljesen transzspiráló) és maximum (nem transzspiráló) hőmérsékletekkel összevetve:",
+      "suggested": "Az eredetileg Jackson és munkatársai által 1981-ben javasolt Crop Water Stress Index (CWSI) ezt az összefüggést úgy számszerűsíti, hogy a megfigyelt lombhőmérsékletet az elméleti minimum- (teljesen transzspiráló) és maximum- (nem transzspiráló) hőmérséklettel veti össze:",
+      "reason": "A mondat szórendje nehézkes, a 'lombhőmérséklet' természetesebb, és a CWSI angol néven használata szakmailag bevettebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "A nulla CWSI-érték jól öntözött, maximálisan transzspiráló növényt, az egyes CWSI-érték teljesen stresszes, nem transzspiráló növényt jelez.",
+      "suggested": "A 0-s CWSI-érték jól vízellátott, maximálisan transzspiráló állapotot, míg az 1-es CWSI-érték teljesen stresszes, nem transzspiráló állapotot jelez.",
+      "reason": "Nem egyetlen növényt, hanem állapotot ír le; a 'jól vízellátott' pontosabb, mint a 'jól öntözött'."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "az öntözéshez közelítő szakaszokat",
+      "suggested": "az öntözés előtt álló szakaszokat",
+      "reason": "Az 'approaching irrigation' itt nem 'öntözéshez közelítő', hanem azt jelenti, hogy hamarosan öntözést igényelnek."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A CWSI-értékek térbeli eloszlása jól egybeesett a talajszintű megfigyelésekkel és az öntözési előzményekkel, ami hasznosítható információt nyújt a helyspecifikus öntözési ütemezéshez.",
+      "suggested": "A CWSI-értékek térbeli mintázata jól megfelelt a helyszíni megfigyeléseknek és az öntözési előzményeknek, ami jól hasznosítható információt nyújt a helyspecifikus öntözés ütemezéséhez.",
+      "reason": "A 'talajszintű megfigyelések' félrevezető, mert itt ground-based/field observations értendő; a javított változat természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "ami egyre népszerűbbé teszi őket a precíziós öntözés kezelésében.",
+      "suggested": "ezért egyre népszerűbbek a precíziós öntözésben",
+      "reason": "A 'precíziós öntözés kezelésében' angolos és nehézkes megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A drónnal segített öntözés-monitoring gyapotnál 30 százalékkal csökkentette a vízfelhasználást, miközben a hozamot 10 százalékkal javította.",
+      "suggested": "A drónalapú öntözésmegfigyelés javíthatja a gyapot öntözésének időzítését és a vízfelhasználás hatékonyságát, de a vízmegtakarítás és a hozamnövekedés mértéke vizsgálatonként jelentősen eltérhet.",
+      "reason": "Az 'öntözés-monitoring' hunglish, és a konkrét 30%/10% állítás forrás nélkül túl kategorikus."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "## 9.5 Öntözési rendszerek: az ártéri öntözéstől a precíziós csepegtetésig",
+      "suggested": "## 9.5 Öntözési rendszerek: az elárasztásos öntözéstől a precíziós csepegtetésig",
+      "reason": "A 'flood irrigation' szakszerű megfelelője itt nem az 'ártéri öntözés', hanem az 'elárasztásos öntözés'. Az 'ártéri' floodplain jelentésű, ezért félrevezető."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A felszíni öntözés -- beleértve az ártéri, medencés, szegélyes és barázdás módszereket --",
+      "suggested": "A felszíni öntözés -- beleértve az elárasztásos, medencés, sávos és barázdás módszereket --",
+      "reason": "Az 'ártéri' hibás tükörfordítás, a 'border irrigation' bevett magyar megfelelője pedig inkább 'sávos öntözés', nem 'szegélyes'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az ártéri öntözés sík terepen és az elárasztást tűrő növényeknél alkalmas, mint a rizs.",
+      "suggested": "Az elárasztásos öntözés sík terepen és az elárasztást tűrő növényeknél, például a rizsnél, alkalmazható.",
+      "reason": "Az 'ártéri öntözés' hibás szakkifejezés; a mondat magyarosabbá is tehető."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A felszíni öntözés alapvető korlátja az egyenletes terepdomborzat iránti igénye.",
+      "suggested": "A felszíni öntözés alapvető korlátja, hogy egyenletes terepfelszínt igényel.",
+      "reason": "Az 'iránti igénye' tükörfordításízű és nehézkes; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a talajtextúra, a lejtés és a beszivárgási sebesség eltérései",
+      "suggested": "a talajtextúra, a lejtés és a víznyelési sebesség eltérései",
+      "reason": "Az angol 'intake rate' itt inkább a talaj víznyelési képességére/sebességére utal; a 'beszivárgási sebesség' nem a legpontosabb megfelelő ebben az összefüggésben."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A jellemző vízhatékonysági értékek 40-60 százalék körüliek",
+      "suggested": "A jellemző vízhasznosítási hatásfok 40-60%",
+      "reason": "Az öntözéstechnikában a 'water use efficiency' fordítására a 'vízhasznosítási hatásfok' vagy 'öntözési hatásfok' természetesebb, mint a 'vízhatékonysági értékek'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a csökkentett beáramlás",
+      "suggested": "a csökkentett vízhozamú üzem",
+      "reason": "A 'cutback irrigation' nem szó szerint 'csökkentett beáramlás', hanem olyan üzemmód, amikor a vízfront előrehaladása után mérséklik a bevezetett vízhozamot."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a stabil rendszerek",
+      "suggested": "a fix telepítésű rendszerek",
+      "reason": "A 'solid-set systems' magyarul természetesebben 'fix telepítésű' vagy 'állandó telepítésű' rendszerek."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a körforgó (center-pivot) és a lineáris mozgó gépek",
+      "suggested": "a center-pivot és a lineáris öntözőberendezések",
+      "reason": "A terminológiai előírás szerint a 'center-pivot' maradjon angolul; a 'körforgó' nem bevett szakkifejezés ebben a formában."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egy hosszú oldalcsőből áll",
+      "suggested": "egy hosszú oldalvezetékből áll",
+      "reason": "A center-pivot fő csövére az 'oldalvezeték' szakmailag pontosabb, mint az 'oldalcső'."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Jellegzetes kör alakú táblájuk az amerikai Nagy-síkság, a Közel-Kelet és egyre inkább más régiók mezőgazdasági tájain is felismerhető a műholdfelvételeken.",
+      "suggested": "Jellegzetes kör alakú mintázatuk az amerikai Nagy-síkság, a Közel-Kelet és egyre inkább más régiók mezőgazdasági tájain is jól felismerhető a műholdfelvételeken.",
+      "reason": "Nem maguk a 'táblák' jellegzetesek, hanem a kialakuló kör alakú mintázat; a mondat így pontosabb és gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a széldrift",
+      "suggested": "a széleltérítés",
+      "reason": "A 'drift' magyar szaknyelvi megfelelője itt inkább 'elsodródás' vagy 'széleltérítés'; a 'széldrift' hunglish jellegű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az alacsony energiaigényű precíziós kijuttatási (LEPA) rendszerek",
+      "suggested": "A Low Energy Precision Application (LEPA) rendszerek",
+      "reason": "A megadott terminológiai szabály szerint a LEPA maradjon angolul; a magyarított feloldás itt nehézkes és kevéssé bevett."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Subsurface drip irrigation (SDI), where the tubing is buried 10 to 40 centimeters below the surface, eliminates surface evaporation entirely",
+      "suggested": "Subsurface drip irrigation (SDI), where the tubing is buried about 10 to 40 centimeters below the surface, greatly reduces soil surface evaporation",
+      "reason": "Az 'eliminates surface evaporation entirely' túlzó és technikailag pontatlan; az SDI jelentősen csökkenti, de nem minden körülmény között szünteti meg teljesen a párolgást."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "AI-optimized drip systems that use machine learning to predict crop water needs and adjust delivery in real time have been demonstrated to approach near-zero waste under ideal conditions.",
+      "suggested": "AI-optimized drip systems that use machine learning to predict crop water needs and adjust delivery in real time have been shown in experimental settings to further reduce water losses under ideal conditions.",
+      "reason": "A 'near-zero waste' túl erős, nehezen általánosítható állítás; tudományos-szakmai szövegben óvatosabb megfogalmazás indokolt."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Minden emitter szabályozott vízhozamot biztosít, jellemzően 1-8 liter/óra, és csak kis talajterületet nedvesít az egyes növények körül.",
+      "suggested": "Minden emitter szabályozott térfogatáramot biztosít, jellemzően 1-8 liter/óra értékben, és csak kis talajtérfogatot nedvesít az egyes növények körül.",
+      "reason": "Az angol 'wetting only a small volume of soil' jelentése talajtérfogat, nem talajterület. A 'vízhozam' helyett itt a 'térfogatáram' pontosabb műszaki kifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "fertigation -- fertigáció",
+      "suggested": "fertigation (tápoldatozás)",
+      "reason": "A 'fertigáció' használatos, de magyar szaknyelvben a 'tápoldatozás' természetesebb és közérthetőbb megfelelő."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "A felszín alatti csepegtetőöntözésnél (SDI -- Subsurface Drip Irrigation), ahol a csövet 10-40 centiméterrel a felszín alá temetik, teljesen kiküszöböli a felszíni párolgást, és megvédi a csövet a napkárosodástól és a mechanikai bolygatástól, de telepítése drágább, ellenőrzése és javítása nehezebb.",
+      "suggested": "A felszín alatti csepegtetőöntözésnél (SDI, Subsurface Drip Irrigation) a csövet 10-40 centiméter mélyre fektetik; ez jelentősen csökkenti a felszíni párolgást, és védi a csövet a napsugárzás okozta károsodástól, valamint a mechanikai sérülésektől, ugyanakkor a telepítése drágább, az ellenőrzése és a javítása pedig nehezebb.",
+      "reason": "Az eredeti mondat alanya hibásan kapcsolódik ('ahol..., teljesen kiküszöböli'), emiatt szórendi és szerkezeti hiba van. A 'temetik' kevésbé szakmai, a 'teljesen kiküszöböli' túlzó, a 'mechanikai bolygatás' helyett a 'mechanikai sérülés' természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "az így kapott „okos csepegtetés\" a mezőgazdaságban valaha mért legmagasabb vízhatékonysági értékeket produkálja",
+      "suggested": "az így kialakított intelligens csepegtetőrendszerek a mezőgazdaságban mért legmagasabb vízhasznosítási hatékonyságot érhetik el",
+      "reason": "Az 'okos csepegtetés' és a 'produkálja' tükörfordítás-ízű, kevésbé természetes magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "A gépi tanulással optimalizált csepegtetőrendszerek, amelyek a növényi vízigényt előre jelzik és a kijuttatást valós időben igazítják, ideális körülmények között közel nulla pazarlást értek el a demonstrációs kísérletekben.",
+      "suggested": "A gépi tanulással optimalizált csepegtetőrendszerek, amelyek előre jelzik a növények vízigényét, és valós időben igazítják a vízkijuttatást, ideális körülmények között kísérleti rendszerekben tovább csökkenthetik a vízveszteséget.",
+      "reason": "A 'közel nulla pazarlást értek el' túl szó szerinti és túl erős állítás; a 'demonstrációs kísérletekben' nehézkes, a 'kísérleti rendszerekben' természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Az alapelv egyszerű: nem a tábla minden részének van szüksége ugyanannyi vízre, akkor miért juttatunk mindenhová egyforma mennyiséget?",
+      "suggested": "Az alapelv egyszerű: nem a tábla minden részének van szüksége ugyanannyi vízre, ezért miért juttatnánk mindenhová azonos mennyiséget?",
+      "reason": "Az eredeti mondat központozása és kötése magyarul darabos; az ok-okozati kapcsolat természetesebben fejezhető ki."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a domborzat víztározó és vízelvezető zónákat hozhat létre",
+      "suggested": "a domborzat lefolyást összegyűjtő és gyors lefolyású területeket alakíthat ki",
+      "reason": "A 'víztározó zóna' félrevezető, mert mesterséges tározóra utalhat; az angol eredeti a runoff felhalmozódására és levezetésére utal."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A Növényi Vízstressz Indexszel végzett kutatások",
+      "suggested": "A Crop Water Stress Index (CWSI) alkalmazásával végzett kutatások",
+      "reason": "A terminus bevett angol rövidítése szakmailag pontosabb; a teljes magyarítás kevésbé használatos."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "akár kétszeres tényezővel is eltérhet",
+      "suggested": "akár kétszeres is lehet",
+      "reason": "A 'by a factor of two' természetes magyar megfelelője az 'akár kétszeres', a 'kétszeres tényezővel' hunglish jellegű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A hagyományos öntözési ütemezésben",
+      "suggested": "A hagyományos öntözésütemezésben",
+      "reason": "Az 'öntözésütemezés' bevett, összetett szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "belvizesedést okoz",
+      "suggested": "vízborítást vagy víznyomást okoz",
+      "reason": "A 'waterlogging' nem azonos a 'belvizesedés' fogalmával; itt inkább helyi túlzott vízterhelésről, levegőtlenné váló talajról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "körforgó rendszerekhez",
+      "suggested": "center-pivot rendszerekhez",
+      "reason": "A center-pivot terminus a szaknyelvben gyakran angolul használatos; a 'körforgó' nem minden olvasónak egyértelmű."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "szögletes pozíció",
+      "suggested": "szöghelyzet",
+      "reason": "Az 'angular position' tükörfordítása; magyar műszaki nyelvben a 'szöghelyzet' természetes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a forgókar hossza mentén akár 48 zóna",
+      "suggested": "a pivotkar hossza mentén akár 48 zóna",
+      "reason": "A 'pivot arm' fordítására a 'pivotkar' szakmailag pontosabb és természetesebb ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "a forgókaron elhelyezett egyes szórófejeknél vagy szórófej-csoportoknál mágnesszelepek egy programozott munkaciklus szerint kapcsolják ki-be azokat",
+      "suggested": "a pivotkaron elhelyezett egyes szórófejeket vagy szórófejcsoportokat mágnesszelepek kapcsolják be és ki egy előre programozott kitöltési tényező szerint",
+      "reason": "Az eredeti mondat nehézkes és részben pontatlan; a duty cycle műszakilag inkább 'kitöltési tényező', nem 'munkaciklus'."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "szórófejeinek működési idejét 50 százalékra csökkentik",
+      "suggested": "szórófejei az idő 50 százalékában működnek",
+      "reason": "Az angol eredeti nem általános működési idő-csökkentést, hanem időarányos ki-be kapcsolást ír le."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "összhatékonyságát",
+      "suggested": "egyenletességét",
+      "reason": "Az angol 'overall uniformity of water distribution' jelentése egyenletesség, nem hatékonyság."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "ez volt az a kulcskérdés, amelyet a technológia gyakorlati alkalmazhatósága előtt meg kellett válaszolni",
+      "suggested": "ez kulcskérdés volt a technológia gyakorlati alkalmazhatóságának megítélésében",
+      "reason": "Az eredeti mondat angolos szerkezetű; a javasolt változat természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A térkép memóriakártyán vagy vezeték nélküli kapcsolaton keresztül kerül a forgókar vezérlőjére.",
+      "suggested": "A térképet ezután memóriakártyán vagy vezeték nélküli kapcsolaton keresztül töltik át a pivot vezérlőjére.",
+      "reason": "A 'forgókar vezérlője' pontatlan, mert nem magát a kart, hanem a teljes rendszert vezérli; a mondat aktívabb formában is természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "a szenzor-adatok",
+      "suggested": "a szenzoradatok",
+      "reason": "Magyar helyesírás szerint ez egybeírandó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "### 9.6.3 VRI csepegtető és egyéb rendszerekhez",
+      "suggested": "### 9.6.3 VRI csepegtetőöntözésben és más rendszerekben",
+      "reason": "A cím jelenlegi formája angolos és töredékes. A magyar szaknyelvben természetesebb a „csepegtetőöntözésben” és „más rendszerekben” szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "minden emitter vagy zóna nyomásszabályozáson vagy áramlásvezérlő szelepeken keresztül önállóan vezérelhető",
+      "suggested": "minden csepegtetőtest vagy zóna önállóan szabályozható nyomásszabályozással vagy átfolyást szabályozó szelepekkel",
+      "reason": "Az „emitter” indokolatlan anglicizmus, az „áramlásvezérlő szelep” itt kevésbé természetes magyar műszaki megfogalmazás. A „szabályozható” pontosabb, mint a „vezérelhető” ebben az összefüggésben."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A zónaszintű IoT-vezérléssel ellátott intelligens csepegtetőrendszerek egyedi blokkokra vagy akár egyedi sorokra igazíthatják a vízkijuttatást a talajnedvesség-érzékelők jelei alapján.",
+      "suggested": "A zónaszintű IoT-vezérléssel ellátott intelligens csepegtetőrendszerek a talajnedvesség-érzékelők jelei alapján az egyes blokkokhoz vagy akár az egyes sorokhoz igazíthatják a vízkijuttatást.",
+      "reason": "A módosított szórend gördülékenyebb és természetesebb magyar mondatot ad."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "mint a lineáris mozgó gépek és a stabil rendszerek",
+      "suggested": "mint a lineáris öntözőberendezések és a szilárd telepítésű rendszerek",
+      "reason": "A „lineáris mozgó gépek” és különösen a „stabil rendszerek” tükörfordítás-jellegű, szakmailag pontatlan megoldás. Az angol „linear-move machines” és „solid-set systems” magyar megfelelői ezek."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A szántóföldi kísérletek az egyenletes kijuttatáshoz képest 15-30 százalékos víztakarékosságot mutattak a VRI esetében, 5-15 százalékos hozamnövekedéssel a csökkent belvizesedés és a javított vízeloszlás révén.",
+      "suggested": "Szántóföldi kísérletek szerint a VRI az egyenletes vízkijuttatáshoz képest 15-30 százalékos vízmegtakarítást és 5-15 százalékos hozamnövekedést eredményezhet a csökkent túlöntözésből adódó vízborítás és az egyenletesebb vízeloszlás révén.",
+      "reason": "A „víztakarékosságot mutattak” nehézkes, a „belvizesedés” pedig itt nem pontos, mert az angol „waterlogging” inkább helyi víztelítettséget/vízborítást jelent, nem klasszikus belvizet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a vízköltségektől és a termés értékétől függően",
+      "suggested": "a vízköltségektől és a termesztett növény értékétől függően",
+      "reason": "Az angol „crop value” nem feltétlenül a már betakarított „termés értéke”, hanem inkább az adott kultúra gazdasági értéke. Ez magyarul így pontosabb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "In drip irrigation, variable rate application is inherently easier because each emitter or zone can be controlled independently through pressure regulation or flow control valves.",
+      "suggested": "In drip irrigation, variable rate application can be easier at the zone or submain level because irrigation blocks can be controlled independently through pressure regulation and flow control valves; individual emitter-level control is uncommon in commercial practice.",
+      "reason": "The sentence overstates practical controllability. In most commercial drip systems, control is typically at zone/block level rather than for each individual emitter."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Field trials have shown water savings of 15 to 30 percent with VRI compared to uniform application, with yield increases of 5 to 15 percent due to reduced waterlogging and improved water distribution. The return on investment for VRI retrofits on existing center pivots is typically achieved within 3 to 5 years, depending on water costs and crop value.",
+      "suggested": "Field trials and case studies have reported water savings and, in some cases, yield benefits with VRI compared with uniform application, but the magnitude varies widely by crop, soil variability, climate, and system design. Return on investment for VRI retrofits on existing center pivots is therefore site-specific and depends strongly on water costs, energy prices, and crop value.",
+      "reason": "The numeric ranges and payback period are presented too categorically without context. Reported VRI benefits are highly variable across studies, so these figures should be qualified unless a specific source is cited."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Annak ismerete, hogy mennyi vízre van szüksége a növénynek, és a precíz kijuttatás technológiai lehetősége szükséges, de nem elegendő feltétele a hatékony öntözésnek.",
+      "suggested": "A hatékony öntözéshez szükség van annak ismeretére, hogy mennyi vízre van szüksége a növénynek, valamint arra a technológiára, amellyel ez pontosan kijuttatható, de ez önmagában nem elegendő.",
+      "reason": "Az eredeti mondat angolos szerkezetű és nehézkes; a javított változat természetesebb magyar szórendet és megfogalmazást használ."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A talajalapú megközelítés a talajnedvességet közvetlenül monitorozza a 9.4. fejezetben leírt érzékelőkkel.",
+      "suggested": "A talajalapú megközelítés a talajnedvességet közvetlenül méri a 9.4. fejezetben ismertetett érzékelőkkel.",
+      "reason": "A „monitorozza” kerülendő hunglish; a „méri” vagy „figyelemmel kíséri” szakmailag és stilárisan jobb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A légkör-alapú megközelítés időjárási adatokat és a talaj vízmérleget használja a növényi vízfogyasztás kiszámításához és az öntözési szükséglet előrejelzéséhez.",
+      "suggested": "A légköralapú megközelítés időjárási adatokat és a talaj vízmérlegét használja a növény vízfelhasználásának kiszámításához és az öntözési igény előrejelzéséhez.",
+      "reason": "A „talaj vízmérleget” nyelvtanilag hibás, a „légkör-alapú” helyett a magyarban természetesebb az egybeírt forma, és a „növényi vízfogyasztás” helyett itt pontosabb a „növény vízfelhasználása”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a növényalapú indikátorok pedig biztonsági hálóként szolgálnak azoknak a problémáknak az elkapásához, amelyeket a modellek esetleg nem észlelnek",
+      "suggested": "a növényalapú mutatók pedig biztonsági tartalékként szolgálnak, hogy jelezzék azokat a problémákat, amelyeket a modellek esetleg nem vesznek észre",
+      "reason": "Az „indikátorok” és főleg a „problémák elkapása” tükörfordítás; a javított változat idiomatikusabb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A CROPWAT az ENSZ Élelmezésügyi és Mezőgazdasági Szervezete (FAO) által fejlesztett döntéstámogató eszköz, amely a világ egyik legszélesebb körben használt öntözéstervezési programjává vált.",
+      "suggested": "A CROPWAT az ENSZ Élelmezésügyi és Mezőgazdasági Szervezete (FAO) által fejlesztett döntéstámogató eszköz, amely a világ egyik legszélesebb körben használt öntözéstervezési szoftvere lett.",
+      "reason": "A „programjává vált” nem hibás, de a „szoftver” itt természetesebb és szakmailag gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Másodszor az ET~0~ és a növénytényezős görbék kombinálásával becsüli a növényi vízigényt a felhasználó növényére és tenyészidőszakára.",
+      "suggested": "Másodszor az ET~0~ és a növénytényező-görbék kombinálásával becsüli a növény vízigényét a felhasználó által megadott kultúrára és tenyészidőszakra.",
+      "reason": "Az eredeti mondat szórendje és a „felhasználó növényére” megfogalmazás magyartalan; a javított változat pontosabb és természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A szoftver öntözési ütemtervet állít elő, amely tartalmazza az egyes öntözési események dátumát és mélységét",
+      "suggested": "A szoftver olyan öntözési ütemtervet állít elő, amely tartalmazza az egyes öntözések időpontját és kijuttatott vízmélységét",
+      "reason": "Az öntözésnél a „mélység” önmagában pontatlan; szakmailag helyesebb a kijuttatott vízmélység vagy öntözővíz-mélység."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Nem tartalmaz valós idejű szenzor-adatokat vagy időjárás-előrejelzéseket.",
+      "suggested": "Nem épít be valós idejű szenzoradatokat vagy időjárás-előrejelzéseket.",
+      "reason": "A „szenzor-adatokat” helyesebben egybeírjuk, és a „nem épít be” jobban illik a szoftver funkcionális leírásához."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a növényi víztermelékenység-modellezés következő generációját képviseli",
+      "suggested": "a növényi víztermelékenység modellezésének következő generációját képviseli",
+      "reason": "A kötőjeles szerkezet itt tükörfordítás-ízű és magyarul természetesebb birtokos szerkezettel."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "kezelési gyakorlatok",
+      "suggested": "termesztéstechnológiai gyakorlatok",
+      "reason": "A management practices mezőgazdasági szövegkörnyezetben természetesebben adható vissza termesztéstechnológiai gyakorlatokként."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "vízmérleg-könyvelésre összpontosít",
+      "suggested": "elsősorban a vízmérleg számítására összpontosít",
+      "reason": "A bookkeeping/accounting szó szerinti átvétele szakmailag és stilárisan idegen; a CROPWAT vízmérleg-számítást végez."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a vízfelhasználást a növénytermesztéssel összekapcsoló biofizikai folyamatokat",
+      "suggested": "a vízfelhasználást a növényi biomassza- és terméshozam-képződéssel összekapcsoló biofizikai folyamatokat",
+      "reason": "A crop production itt nem általában növénytermesztést jelent, hanem a termésképződés folyamatait."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "lombozat növekedését és elöregedését",
+      "suggested": "a lombkorona fejlődését és öregedését",
+      "reason": "Az AquaCrop szaknyelvében a canopy inkább lombkorona; az elöregedés helyett az öregedés vagy szeneszcencia természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "a végleges biomasszát betakarítási indexszel osztja fel hozamra",
+      "suggested": "a végső biomasszából betakarítási index segítségével számítja a terméshozamot",
+      "reason": "Az osztja fel hozamra pontatlan és magyartalan; a harvest index alkalmazásával a biomasszából terméshozamot számítanak."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "kezelési forgatókönyvek",
+      "suggested": "gazdálkodási forgatókönyvek",
+      "reason": "A management scenarios mezőgazdasági kontextusban inkább gazdálkodási vagy termesztéstechnológiai forgatókönyv."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "lombozat-expanzió",
+      "suggested": "lombkorona-kiterjedés",
+      "reason": "Az expanzió tükörfordítás-ízű; magyar szaknyelvben természetesebb a lombkorona-kiterjedés vagy lombkorona-fejlődés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "sztóma-konduktancia",
+      "suggested": "sztómakonduktancia",
+      "reason": "A magyar szaknyelvben egybeírva használatos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "lombozat-elöregedés",
+      "suggested": "lombkorona öregedése",
+      "reason": "Természetesebb magyar megfogalmazás, és jobban illeszkedik az AquaCrop canopy senescence fogalmához."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "naponta több ezertől több százezerig terjedő adatpontot dolgozva fel a dinamikus öntözési javaslatok generálásához",
+      "suggested": "naponta több ezer, akár több százezer adatpontot dolgoznak fel, hogy dinamikus öntözési javaslatokat állítsanak elő",
+      "reason": "Az eredeti szerkezet nehézkes, részben tükörfordítás; a javított változat gördülékenyebb magyar mondat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a random forest-et és a szupport vektor gépeket",
+      "suggested": "a random forest algoritmusokat és a support vector machine modelleket",
+      "reason": "A megadott terminológiai szabály szerint ezek maradjanak angolul; a szupport vektor gépek hunglish."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "kezelési múlt",
+      "suggested": "korábbi gazdálkodási gyakorlat",
+      "reason": "A management history szó szerinti fordítása magyartalan; a jelentést ez adja vissza természetesen."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "öntözési hardvert",
+      "suggested": "öntözőberendezéseket",
+      "reason": "A hardver itt fölöslegesen anglicizáló; magyar szakmai szövegben természetesebb az öntözőberendezés."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "algoritmus-alapú javaslatok szerint nyitva-zárva a szelepeket vagy indítva-leállítva a szivattyúkat",
+      "suggested": "az algoritmusok javaslatai alapján nyithatják és zárhatják a szelepeket, illetve indíthatják és leállíthatják a szivattyúkat",
+      "reason": "Az eredeti szerkezet erősen tükörfordított és nehezen olvasható."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "teljesen automatizált öntözéskezelési kört hozva létre",
+      "suggested": "így teljesen automatizált öntözésirányítási ciklus valósul meg",
+      "reason": "A management loop szó szerinti fordítása magyartalan; a javított változat szakmailag és stilárisan természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A többféle adatforrás integrálása a kulcs e rendszerek pontosságához.",
+      "suggested": "E rendszerek pontosságának kulcsa a többféle adatforrás integrálása.",
+      "reason": "Természetesebb magyar szórend."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "predict crop water requirements with 85 to 90 percent accuracy",
+      "suggested": "predict crop water requirements with reported accuracies often in the 85 to 90 percent range, depending on crop, environment, data quality, and validation method",
+      "reason": "Az állítás túl általános és kontextus nélkül túlzottan kategorikus; a pontosság erősen adat- és módszerfüggő."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "processing thousands to hundreds of thousands of data points per day",
+      "suggested": "processing anywhere from thousands to, in some deployments, hundreds of thousands of data points per day",
+      "reason": "A mennyiség erősen rendszerfüggő; így pontosabb és kevésbé általánosító."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Systems integrating all of these elements have demonstrated water savings of 20 to 50 percent compared to conventional scheduling while maintaining or increasing yields.",
+      "suggested": "Integrated systems combining sensor data, forecasts, and models have reported water savings, often in the 20 to 50 percent range relative to conventional scheduling, though results vary widely by crop, climate, irrigation system, and baseline management.",
+      "reason": "A 20–50% túl általános állítás; az eredmények jelentősen helyspecifikusak, ezért szükséges a korlátozás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "## 9.8 Drénezés és belvíz-kezelés",
+      "suggested": "## 9.8 Drénezés és víznyomásos talajtelítettség kezelése",
+      "reason": "A „waterlogging” nem azonos a magyar „belvíz” fogalmával. A belvíz jellemzően felszíni vízborítást jelent, míg itt a gyökérzóna tartós telítettségéről van szó. A jelenlegi fordítás szakmailag pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A nem megfelelő drénezés belvizesedéshez vezet, amelyben a telített talajpórusok kiszorítják a gyökerök légzéséhez szükséges levegőt.",
+      "suggested": "A nem megfelelő drénezés a talaj elvizesedéséhez vezet, amely során a talaj pórusai vízzel telítődnek, és kiszorul a gyökerek légzéséhez szükséges levegő.",
+      "reason": "A mondat alanya hibás, a „telített talajpórusok kiszorítják” szerkezet természetellenes. Emellett elütés is van: „gyökerök” helyett „gyökerek”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "mégis jóval kevesebb figyelmet kap a precíziós gazdálkodás tárgyalásaiban",
+      "suggested": "mégis jóval kevesebb figyelmet kap a precíziós gazdálkodásról szóló szakmai diskurzusban",
+      "reason": "A „tárgyalásaiban” tükörfordítás-ízű és magyartalan ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "amikor a talajba jutó víz aránya (csapadékból, öntözésből vagy oldalirányú szivárgásból) meghaladja az eltávolítás arányát",
+      "suggested": "amikor a talajba jutó víz mennyisége (csapadékból, öntözésből vagy oldalirányú beszivárgásból) meghaladja az onnan távozó víz mennyiségét",
+      "reason": "Az angol „rate” itt nem „arány”, hanem ütem/mennyiségáram. A magyar szöveg jelenleg szakmailag pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "víztározó mélyedésekben",
+      "suggested": "mélyfekvésű területeken vagy terepmélyedésekben",
+      "reason": "Az angol „depressions where water accumulates” nem „víztározó mélyedések”, hanem természetes terepmélyedések."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "magas talajvízszintű területeken, és rosszul tervezett vagy túlöntözött táblákon",
+      "suggested": "magas talajvízszintű területeken és rosszul tervezett vagy túlöntözött táblákon",
+      "reason": "A vessző felesleges az „és” előtt."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gyökerek légzése aerob útról anaerob útra vált",
+      "suggested": "A gyökerek anyagcseréje az aerob légzésről anaerob folyamatokra áll át",
+      "reason": "Az „aerob útról anaerob útra vált” tükörfordítás-szerű; a javasolt változat természetesebb és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a mikrobiális tápanyag-forgalom",
+      "suggested": "a mikrobiális tápanyag-körforgalom",
+      "reason": "A „nutrient cycling” bevett magyar megfelelője inkább „tápanyag-körforgalom”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A belvizesedés az arid és szemiarid régiókban szikesedést is elősegít.",
+      "suggested": "A talaj elvizesedése az arid és szemiarid régiókban a másodlagos szikesedést is elősegíti.",
+      "reason": "A „belvizesedés” itt ismét pontatlan, továbbá az angol szöveg kifejezetten a másodlagos szikesedésre utal."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a kapilláris hatás sós talajvizet húz felfelé",
+      "suggested": "a kapilláris vízemelés sós talajvizet szállít felfelé",
+      "reason": "A „capillary action” ebben a talajtani kontextusban természetesebben adható vissza „kapilláris vízemelés”-ként."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A mezőgazdasági drénezési rendszerek a felesleges víz eltávolítására szolgálnak a gyökérzónából, fenntartva a növények számára szükséges aerob feltételeket.",
+      "suggested": "A mezőgazdasági drénezőrendszerek célja a felesleges víz elvezetése a gyökérzónából, hogy a növények számára szükséges levegőzött talajállapot fennmaradjon.",
+      "reason": "A „fenntartva ... aerob feltételeket” nehézkes, részben tükörfordítás. A javasolt változat természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "gerinc-árkolás",
+      "suggested": "bakhátas felszínkialakítás vagy sekély elvezető árkok kialakítása",
+      "reason": "A „crown ditching” fordítása így nem bevett; a jelenlegi alak bizonytalan és félrevezető lehet."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A felesleges víz lefelé szivárog a talajon át és behatol a dréncsövekbe",
+      "suggested": "A felesleges víz a talajon keresztül lefelé szivárog, majd a dréncsövekbe jut",
+      "reason": "A „behatol” itt túl szó szerinti, magyartalan műszaki megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egy gyűjtő kifolyóhoz",
+      "suggested": "egy gyűjtővezetékhez vagy kivezető műtárgyhoz",
+      "reason": "A „collection outlet” fordítása „gyűjtő kifolyó” formában nem természetes magyar műszaki terminus."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ez a szabványos megoldás a belvizesedés és a szikesedés kezelésére az öntözéses gazdálkodásban világszerte.",
+      "suggested": "Világszerte ez az egyik alapvető megoldás a talaj elvizesedésének és a szikesedésnek a mérséklésére az öntözéses gazdálkodásban.",
+      "reason": "A „szabványos megoldás” szó szerinti fordítás; magyarul természetesebb az „alapvető megoldás”. A „belvizesedés” itt is pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A tábla nem minden része szenved egyformán a belvizesedéstől.",
+      "suggested": "A tábla nem minden része érintett egyformán a vízborítottságban vagy a vízzel telített állapotban.",
+      "reason": "A „belvizesedés” magyar agrárszakmai környezetben inkább a belvízhez kötődik, míg az angol „waterlogging” általánosabban vízzel telített talajállapotot jelent. A „szenved” is kevésbé szakmai hangvételű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "az áthatolhatatlan agyagrétegekkel rendelkező területek",
+      "suggested": "a vízzáró agyagréteggel rendelkező területek",
+      "reason": "Az „impermeable clay layers” szakszerű magyar megfelelője a „vízzáró agyagréteg”, nem az „áthatolhatatlan”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "szivárgási forrásokhoz közeli zónák",
+      "suggested": "szivárgási vagy fakadóvizes területekhez közeli zónák",
+      "reason": "A „seepage sources” szó szerinti fordítása kissé idegenül hangzik; magyar szaknyelvben a „fakadóvizes terület” természetesebb lehet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A szabályozott drénezés állítható bukószelvényű műtárgyakat használ a drénkifolyóknál a talajvízszint magasságának szabályozására.",
+      "suggested": "A szabályozott drénezés a drénkifolyóknál állítható bukós műtárgyakat alkalmaz a talajvízszint szabályozására.",
+      "reason": "A „bukószelvényű” nehézkes és kevéssé természetes; a „talajvízszint magassága” redundáns."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Nedves időszakban a bukók leengedésével szabad drénezést biztosítanak.",
+      "suggested": "Nedves időszakban a bukók leengedésével biztosítják a szabad vízelvezetést.",
+      "reason": "A javított szórend természetesebb, és a „szabad vízelvezetés” magyarul gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A talajnedvesség-érzékelők és a talajvízszint-figyelő kutak, amelyeket a tábla IoT-szenzor-hálózata részeként telepítenek, valós idejű információt nyújtanak a drénezési állapotról.",
+      "suggested": "A tábla IoT-szenzorhálózatának részeként telepített talajnedvesség-érzékelők és talajvízszint-figyelő kutak valós idejű információt szolgáltatnak a vízelvezetés állapotáról.",
+      "reason": "Az eredeti mondat erősen angolos szerkezetű. A „drénezési állapot” helyett a „vízelvezetés állapota” természetesebb magyarul."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "ez az információ lehetővé teszi a vezetők számára",
+      "suggested": "ez az információ lehetővé teszi a gazdálkodók vagy az üzemeltetők számára",
+      "reason": "A „managers” itt nem „vezetők” vállalati értelemben, hanem inkább gazdálkodók/üzemeltetők."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A nagy felbontású digitális domborzatmodellek (DEM), amelyeket LiDAR-ból vagy drón-fotogrammetriából nyernek, topográfiai elemzés révén azonosíthatják a víztározásra hajlamos területeket",
+      "suggested": "A LiDAR-ból vagy drón-fotogrammetriából származó nagy felbontású digitális domborzatmodellek (DEM) topográfiai elemzésével azonosíthatók a vízfelhalmozódásra hajlamos területek",
+      "reason": "A „víztározásra hajlamos területek” félrefordítás; itt nem tározásról, hanem vízösszegyülekezésről/vízfelhalmozódásról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "sómintázatokat",
+      "suggested": "szikesedési mintázatokat vagy sóeloszlási mintázatokat",
+      "reason": "A „salinity patterns” magyarul szakmaibban „sóeloszlási mintázat” vagy adott esetben „szikesedési mintázat”."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "high",
+      "original": "lehetővé teszik, hogy a drénezési rendszereket változó csőtávolsággal és mélységgel tervezzék",
+      "suggested": "lehetővé teszik a drénezési rendszerek változó csőtávolsággal és mélységgel történő tervezését",
+      "reason": "Az eredeti személytelen, angolos szerkezet. A javított változat tömörebb és természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az öntözés-drénezés nexus",
+      "suggested": "Az öntözés és vízelvezetés kapcsolata",
+      "reason": "A „nexus” indokolatlanul idegen elem a magyar címben, a „drénezés” helyett pedig itt a „vízelvezetés” természetesebb és közérthetőbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a gyenge drénezés pedig az öntözési hatékonytalanság vezető oka",
+      "suggested": "a nem megfelelő vízelvezetés pedig az öntözés alacsony hatékonyságának egyik fő oka",
+      "reason": "A „hatékonytalanság” nehézkes, a „leading cause” pedig óvatosabban, szakmailag védhetőbben adható vissza „egyik fő oka” formában."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Studies have shown that controlled drainage can reduce nitrate losses in drainage water by 30 to 50 percent while maintaining or improving crop yields.",
+      "suggested": "Studies have shown that controlled drainage can often reduce nitrate losses in drainage water by about 30 to 50 percent, while maintaining yields and in some cases improving them.",
+      "reason": "The original claim is broadly plausible, but the yield effect is context-dependent. The revised wording is more technically cautious and better reflects variability across soils, climates, and management systems."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "Over-irrigation is the leading cause of waterlogging in irrigated agriculture, and poor drainage is the leading cause of irrigation inefficiency",
+      "suggested": "Over-irrigation is a major cause of waterlogging in irrigated agriculture, and poor drainage is a major cause of irrigation inefficiency",
+      "reason": "Using „the leading cause” is stronger than the evidence typically supports across all regions and systems. „A major cause” is more defensible."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "az alaptalajtani fizikától",
+      "suggested": "az alapvető talajfizikától",
+      "reason": "Az „alaptalajtani fizika” nem bevett magyar szakkifejezés; az angol „basic soil physics” természetes és szakmailag helyes megfelelője az „alapvető talajfizika”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a változó dózisú körforgó rendszerekig",
+      "suggested": "a változó dózisú center pivot öntözőrendszerekig",
+      "reason": "A „körforgó rendszer” pontatlan és szokatlan fordítás a center pivot öntözésre; a szaknyelvben a „center pivot” használata vagy a „körforgó öntözőrendszer” elfogadottabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "a gazdálkodók számára legértékesebb erőforrásuk kezeléséhez rendelkezésre álló eszközök kontinuumát képviselik",
+      "suggested": "a gazdálkodók számára legértékesebb erőforrásuk, a víz kezeléséhez rendelkezésre álló eszközök folytonos skáláját képviselik",
+      "reason": "Az eredeti mondatrész nehézkes és kissé félreérthető; a javított változat magyarosabb szórendű és egyértelműsíti, hogy a vízről van szó."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a növény értékétől",
+      "suggested": "a termesztett növénykultúra értékétől",
+      "reason": "Az angol „value of the crop” tükörfordítása itt túl általános; magyar agrárszövegben a „növénykultúra értéke” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egy alacsony költségű csepegtetőrendszer lehet egyetlen talajnedvesség-érzékelővel",
+      "suggested": "egy alacsony költségű csepegtető öntözőrendszer lehet, egyetlen talajnedvesség-érzékelővel",
+      "reason": "A „csepegtetőrendszer” önmagában kissé pongyola; a teljes szakkifejezés a „csepegtető öntözőrendszer”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "mintegy 1200 dolláros hektáronkénti beruházással",
+      "suggested": "mintegy 1200 dollár/hektár beruházási költséggel",
+      "reason": "A javított forma tömörebb, természetesebb és szakmai szövegben szokásosabb költségmegadás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Egy amerikai Nagy-síksági nagyüzemi öntöző számára",
+      "suggested": "Az amerikai Great Plains térségében működő nagyüzemi öntözéses gazdaság számára",
+      "reason": "A „Nagy-síksági” és a „nagyüzemi öntöző” ebben a formában magyartalan és pontatlan; a Great Plains földrajzi név gyakran angolul marad, az „irrigator” pedig itt inkább gazdaságot/üzemeltetőt jelent."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "egy meglévő körforgó rendszer VRI-vezérlővel történő utófelszerelése",
+      "suggested": "egy meglévő center pivot öntözőrendszer VRI-szabályozással való utólagos felszerelése",
+      "reason": "A „körforgó rendszer” és a „VRI-vezérlő” itt kevésbé természetes; a „VRI-szabályozás” és a „center pivot öntözőrendszer” pontosabb szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "miközben a hozamokat finomhangolja a tábla térbeli változatossága mentén",
+      "suggested": "miközben a hozamokat a tábla térbeli változékonyságához igazítja",
+      "reason": "A „finomhangolja ... mentén” tükörfordítás-ízű és magyartalan; a „térbeli változékonyságához igazítja” természetesebb szakmai magyar."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a növényi vízállapotot",
+      "suggested": "a növény vízállapotát",
+      "reason": "A „crop water status” magyarul természetesebben „a növény vízállapota”; a „növényi” itt feleslegesen idegenszerű."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a légköri igényt",
+      "suggested": "a légköri vízigényt",
+      "reason": "Az angol „atmospheric demand” ebben a kontextusban a párolgási/evapotranszspirációs hajtóerőre, azaz légköri vízigényre utal; a jelenlegi forma túl általános és pontatlan."
+    }
+  ]
 }

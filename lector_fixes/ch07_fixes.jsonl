@@ -1,5 +1,910 @@
 {
   "chapter": "ch07",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 113,
+  "fixes": [
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "how corrections sharpen that knowledge from meters to millimeters",
+      "suggested": "how corrections sharpen that knowledge from meters to centimeters, and in some specialized cases to millimeter-level relative precision",
+      "reason": "In agricultural GNSS, practical field positioning is typically improved from meter-level to sub-meter or centimeter-level accuracy (e.g., DGPS, SBAS, RTK). Stating millimeters without qualification is misleading for routine machine positioning."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hogyan javítják a korrekciós módszerek a méterszintű pontosságot milliméteres szintre",
+      "suggested": "hogyan javítják a korrekciós módszerek a méteres pontosságot centiméteres szintre, speciális esetekben pedig milliméter közeli relatív pontosságra",
+      "reason": "A magyar fordítás átveszi az angol technikai pontatlanságot. A mezőgazdasági helymeghatározásban a gyakorlati pontosság jellemzően centiméteres, a milliméteres érték csak speciális, relatív méréseknél értelmezhető."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A vetőmag, a műtrágya és a növényvédő szer változó adagolása",
+      "suggested": "A vetőmag, a műtrágya és a növényvédő szer változó dózisú kijuttatása",
+      "reason": "A 'változó dózisú kijuttatás' a bevett precíziós mezőgazdasági szakkifejezés; az 'adagolás' itt kevésbé pontos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Egy olyan alkalmazási térkép",
+      "suggested": "Egy olyan kijuttatási térkép",
+      "reason": "Az 'application map' precíziós mezőgazdasági megfelelője magyarul inkább 'kijuttatási térkép', nem 'alkalmazási térkép'."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Pontos helymeghatározás nélkül a gépkezelőnek becsülnie kell, hol végződött az egyik menetsor és hol kell kezdődnie a következőnek.",
+      "suggested": "Pontos helymeghatározás nélkül a gépkezelőnek becsülnie kell, hol ért véget az egyik menet, és hol kezdődjön a következő.",
+      "reason": "A 'menetsor' itt kevésbé természetes, a mondat szórendje és megfogalmazása magyarul gördülékenyebb a javasolt változatban."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "Az aktuális szezontól függetlenül a helymeghatározás biztosítja az időbeli tudásépítés térbeli keretét is.",
+      "suggested": "A helymeghatározás nemcsak az adott szezonban fontos, hanem a több év alatt felhalmozott tudás térbeli keretét is biztosítja.",
+      "reason": "Az eredeti mondat angolos, elvont szerkezetű ('időbeli tudásépítés térbeli kerete'). A javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "The Global Positioning System, developed by the United States Department of Defense beginning in the 1970s and reaching full operational capability in 1993",
+      "suggested": "The Global Positioning System, developed by the United States Department of Defense beginning in the 1970s, reached full operational capability in 1995.",
+      "reason": "GPS is generally recognized as having reached Full Operational Capability (FOC) in 1995, not 1993."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "A globális helymeghatározó rendszert (GPS) az Egyesült Államok Védelmi Minisztériuma fejlesztette ki az 1970-es évektől kezdve, és 1993-ban érte el a teljes üzemi készültséget.",
+      "suggested": "A globális helymeghatározó rendszert (GPS) az Egyesült Államok Védelmi Minisztériuma fejlesztette ki az 1970-es évektől kezdve, és 1995-ben érte el a teljes műveleti képességet.",
+      "reason": "A GPS teljes üzemképességének / full operational capability dátuma általában 1995, nem 1993; a magyar szaknyelvben a „teljes műveleti képesség” természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "In 2011, the constellation was expanded to 27 core satellites.",
+      "suggested": "The nominal GPS constellation was expanded beyond the original 24 satellites; modern GPS commonly operates with around 31 active satellites, while the nominal baseline has often been described as 24-slot or 24+ spares rather than 27 core satellites.",
+      "reason": "The statement \"27 core satellites\" is not a standard or stable way to describe the GPS constellation and may mislead readers; GPS constellation descriptions are usually given as 24 nominal satellites, often with additional active satellites and on-orbit spares."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "2011-ben a rendszert 27 alapműholdra bővítették.",
+      "suggested": "A GPS névleges konstellációja az eredeti 24 műholdnál nagyobbra bővült; a gyakorlatban rendszerint ennél több aktív műhold üzemel, ezért a „27 alapműhold” megfogalmazás helyett érdemesebb a 24 műholdas alapkonstellációról és a további aktív műholdakról beszélni.",
+      "reason": "A „27 alapműhold” nem bevett, és technikailag pontatlan leegyszerűsítés; a GPS-et jellemzően 24 műholdas névleges konstellációként írják le, kiegészítő aktív műholdakkal."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A negyedik műhold jelére a vevő belső órájának időhibáját kell korrigálni",
+      "suggested": "A negyedik műhold jele azért szükséges, hogy a vevő belső órájának hibáját korrigálni lehessen",
+      "reason": "Az eredeti mondat nyelvtanilag darabos és pontatlan; a javított változat természetesebb és szakmailag világosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "így biztosítva a vezetési és vezérlőrendszerek számára szükséges valós idejű koordináta-áramot",
+      "suggested": "így biztosítva a kormányzási és vezérlőrendszerek számára szükséges valós idejű koordinátaadatokat",
+      "reason": "A „koordináta-áram” hunglish jellegű tükörfordítás; magyarul a „koordinátaadatok” természetesebb. Precíziós mezőgazdaságban a „kormányzási rendszer” is szokásosabb, mint a „vezetési rendszer”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "55 fokos inklináció mellett az egyenlítőhöz képest",
+      "suggested": "az egyenlítő síkjához képest 55°-os pályahajlással",
+      "reason": "Az „inklináció” érthető, de a magyar műszaki szövegben a „pályahajlás” természetesebb és pontosabb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Galileo also offers a High Accuracy Service intended for professional applications that require centimeter-level precision",
+      "suggested": "Galileo also offers a High Accuracy Service intended for professional applications that can enable decimeter-level positioning directly and support higher precision when combined with appropriate correction services and techniques.",
+      "reason": "A Galileo High Accuracy Service önmagában általában nem írható le egyszerűen centiméteres pontosságúként minden felhasználásra; a centiméteres szint tipikusan további korrekciókkal és megfelelő feldolgozással érhető el."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Szabadon elérhető Nyílt Szolgáltatása egy méternél jobb vízszintes pontossággal céloz.",
+      "suggested": "A szabadon elérhető Open Service célja az egy méternél jobb vízszintes pontosság.",
+      "reason": "A „céloz” itt hunglishes, természetellenes megoldás; magyarul szakmailag és stilárisan természetesebb a „célja ...”. Az Open Service terminus angolul hagyása is indokolt."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "Keresési és Mentési Szolgáltatást",
+      "suggested": "kutatási-mentési szolgáltatást",
+      "reason": "A Search and Rescue bevett magyar megfelelője inkább „kutatási-mentési”, nem „keresési és mentési”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A GNSS (Global Navigation Satellite Systems – globális navigációs műholdrendszerek) általános elnevezést a műholdas helymeghatározó rendszerek összességére alkalmazzák.",
+      "suggested": "A GNSS (Global Navigation Satellite Systems) általános gyűjtőfogalom a műholdas helymeghatározó rendszerek összességére.",
+      "reason": "Az eredeti mondat nehézkes és tükörfordítás-szerű; a javított változat természetesebb magyar szórendű és tömörebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "### 7.3.1 A GNSS-hibaforrások",
+      "suggested": "### 7.3.1 A GNSS hibaforrásai",
+      "reason": "A magyar cím természetesebb birtokos szerkezettel. A „GNSS-hibaforrások” érthető, de kevésbé gördülékeny szakkönyvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A **légköri interferencia** az egyik legnagyobb hibaforrás.",
+      "suggested": "A **légköri késleltetés** az egyik legnagyobb hibaforrás.",
+      "reason": "A GNSS esetében az ionoszféra és troposzféra fő hatása nem általános „interferencia”, hanem terjedési késleltetés és ebből adódó mérési hiba."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A horizont közelében lévő műholdak jelei vastagabb légköri rétegen haladnak át, ezért jobban torzulnak.",
+      "suggested": "Az alacsony elevációs szögű műholdak jelei hosszabb utat tesznek meg a légkörben, ezért nagyobb késleltetést szenvednek.",
+      "reason": "A „jobban torzulnak” pongyola és részben tükörfordításos; GNSS-környezetben a késleltetés a pontosabb megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "jellemzően 8–14 fok alattit",
+      "suggested": "jellemzően a horizont felett 8–14 foknál alacsonyabban lévőket",
+      "reason": "Az eredeti szerkezet nyelvtanilag darabos, hiányos utalószóval. A javított változat természetesebb és egyértelműbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A **többutas terjedés (multipath) hibái** akkor keletkeznek",
+      "suggested": "A **multipath hibák** akkor jelentkeznek",
+      "reason": "A „többutas terjedés hibái” nehézkes. Mivel a developer utasítás szerint a multipath maradhat angolul, a rövidebb forma természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A gyártók speciális antennatervezéssel – például choke-ring antennákkal – és szoftveres szűrőalgoritmusokkal minimalizálják ezt a hatást",
+      "suggested": "A gyártók speciális antenna-kialakítással – például choke ring antennákkal – és szoftveres szűrőalgoritmusokkal csökkentik ezt a hatást",
+      "reason": "Az „antennatervezés” itt kevésbé pontos, mint az antenna-kialakítás. A „choke ring” az előírás szerint maradhat angolul, kötőjel nélkül természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A pozícióadat matematikai minősége az alkalmazott műholdak térbeli eloszlásától függ.",
+      "suggested": "A helymeghatározási megoldás matematikai minősége a használt műholdak térbeli eloszlásától függ.",
+      "reason": "A „pozícióadat matematikai minősége” hunglish jellegű és szakmailag pontatlan; a GNSS-ben a position solution minőségéről beszélünk."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Ezt a geometriai minőséget a DOP (Dilution of Precision – pontosságromlási) mutatóval számszerűsítik.",
+      "suggested": "Ezt a geometriai minőséget a DOP (Dilution of Precision) mutatóval számszerűsítik.",
+      "reason": "A „pontosságromlási” magyarítás szokatlan és félkész. Mivel a DOP rövidítés bevett, jobb az angol feloldást változatlanul hagyni."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Mivel a műholdrendszerek folyamatosan mozognak, a DOP a nap folyamán változik.",
+      "suggested": "Mivel a műholdak folyamatosan mozognak, a DOP a nap folyamán változik.",
+      "reason": "Nem a teljes műholdrendszerek mozognak, hanem az egyes műholdak látszólagos/valós helyzete változik a vevőhöz képest."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "műholdtervező szoftverrel konzultálnak",
+      "suggested": "műholdtervező szoftvert használnak",
+      "reason": "A „szoftverrel konzultálnak” angolos tükörfordítás; magyarul természetesebb a „használnak”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "rontva a pozícióadatot",
+      "suggested": "rontva a helymeghatározás pontosságát",
+      "reason": "A „pozícióadat rontása” nem természetes magyar szaknyelv; itt a helymeghatározás pontossága romlik."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "fém gabonatartály-toldó",
+      "suggested": "a magtartály fém toldata",
+      "reason": "A kombájnoknál a „magtartály” a bevett szakkifejezés; a „gabonatartály” kevésbé pontos ebben a kontextusban."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "A typical accuracy specification for an RTK system might be expressed as \"2 cm + 5 ppm,\" meaning the fundamental accuracy is 2 centimeters when the rover is very close to the base station, degrading by 5 centimeters for every 10 kilometers of separation. In practical terms, RTK accuracy degrades by approximately 1 centimeter per 10 kilometers of baseline distance.",
+      "suggested": "A typical accuracy specification for an RTK system might be expressed as \"2 cm + 1 ppm\" to \"2 cm + 5 ppm,\" meaning the fundamental accuracy is 2 centimeters when the rover is very close to the base station, with the distance-dependent term increasing by 1 to 5 centimeters for every 10 kilometers of separation. In practical terms, RTK accuracy often degrades by roughly 1 to 5 centimeters per 10 kilometers of baseline distance, depending on the system and conditions.",
+      "reason": "Az eredeti szöveg belső ellentmondást tartalmaz: a 5 ppm nem egyezik az utána szereplő 1 cm / 10 km állítással. Mivel 1 ppm = 1 cm / 10 km, a 5 ppm pedig 5 cm / 10 km, ezt egységesíteni kell."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Egy RTK-rendszer jellemző pontossági specifikációja lehet például „2 cm + 5 ppm\", ami azt jelenti, hogy az alappontosság 2 centiméter, amikor a rover nagyon közel van a bázisállomáshoz, és minden 10 kilométeres távolságnövekedéssel 5 centiméterrel romlik. A gyakorlatban az RTK pontossága 10 kilométerenként körülbelül 1 centiméterrel csökken.",
+      "suggested": "Egy RTK-rendszer jellemző pontossági specifikációja lehet például „2 cm + 1 ppm” vagy „2 cm + 5 ppm”, ami azt jelenti, hogy az alappontosság 2 centiméter, amikor a rover nagyon közel van a bázisállomáshoz, a távolságfüggő hibatag pedig 10 kilométerenként 1–5 centiméterrel nő. A gyakorlatban az RTK pontossága a bázisvonaltól és a körülményektől függően nagyjából 1–5 centiméterrel romolhat 10 kilométerenként.",
+      "reason": "A magyar szöveg ugyanazt a műszaki ellentmondást viszi tovább, mint az angol: a 5 ppm és az 1 cm / 10 km nem ugyanaz. A javítás egységesíti a ppm jelentését."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "RTK differs fundamentally from other differential correction methods in that it uses the carrier phase of the satellite signal, not just the timing code, to compute distance.",
+      "suggested": "RTK differs fundamentally from code-based differential correction methods in that it uses carrier-phase measurements, rather than relying only on pseudorange code measurements, to estimate relative position with centimeter-level precision.",
+      "reason": "Az eredeti megfogalmazás leegyszerűsítő: az RTK nem közvetlenül egyszerűen „distance”-et számít, hanem vivőfázis-mérésekből relatív pozíciót becsül. A „timing code” helyett a szakmailag pontosabb „pseudorange code measurements” használata indokoltabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "nem csupán az időkódot",
+      "suggested": "nem csupán a pszeudotávolság-kódméréseket",
+      "reason": "Az „időkód” pontatlan és nem bevett GNSS-szakkifejezés ebben a kontextusban. A pszeudotávolság-kódmérés szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "medium",
+      "original": "a rovernek nevezett mobil vevőhöz kerül továbbításra",
+      "suggested": "a rovernek nevezett mobil vevőhöz továbbítják",
+      "reason": "A „kerül + -ásra” típusú szenvedő szerkezet nehézkes; az aktív igealak természetesebb magyarul."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az elv magától értetődő.",
+      "suggested": "Az elv egyszerű.",
+      "reason": "A „straightforward” tükörfordítása itt kissé modoros; magyar szakmai szövegben az „egyszerű” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hozamméréshez",
+      "suggested": "hozamtérképezéshez",
+      "reason": "A precision agriculture terminológia szerint a yield monitoring megfelelőbb magyar megfelelője itt a „hozamtérképezés”, nem a tágabb és kevésbé pontos „hozammérés”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A legtöbb változó adagolási munkához",
+      "suggested": "A legtöbb változó dózisú kijuttatási feladathoz",
+      "reason": "A megadott terminológia szerint a bevett szakkifejezés a „változó dózisú kijuttatás”; a „változó adagolás” kevésbé szabatos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "közepes munkaszélességű eszközökkel végzett nyomvezetéshez",
+      "suggested": "közepes munkaszélességű munkagépekkel végzett nyomvezetéshez",
+      "reason": "A mezőgazdasági szaknyelvben a „munkagép” pontosabb, mint az általános „eszköz”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a saját maga és az egyes műholdak között",
+      "suggested": "a vevő és az egyes műholdak között",
+      "reason": "A „between itself and each satellite” szó szerinti visszaadása magyarul nehézkes; a javított változat természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egész szám fázisambiguitás-feloldásnak",
+      "suggested": "egész számú ambiguitás feloldásának",
+      "reason": "A jelenlegi forma erősen hunglish jellegű és nehézkes. A javított változat magyarosabb, miközben megőrzi a szakmai jelentést."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Many U.S. states have established networks of RTK base stations registered under the Continuously Operating Reference Station (CORS) program administered by the National Geodetic Survey.",
+      "suggested": "Many U.S. states operate GNSS reference-station networks, and some stations may also be part of the National Geodetic Survey’s Continuously Operating Reference Stations (CORS) program, but state RTK networks are not simply synonymous with CORS registration.",
+      "reason": "A CORS hálózat és az állami network RTK szolgáltatások nem azonosak. Sok állami referenciaállomás-hálózat használható RTK-ra, de nem mindegyik állomás CORS, és a CORS-program önmagában nem egyenlő egy teljes RTK szolgáltatással."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A **precíz pontos helymeghatározás (PPP)** egy újabb megközelítés",
+      "suggested": "A **Precise Point Positioning (PPP)** egy újabb megközelítés",
+      "reason": "A megadott terminológiai szabály szerint a PPP maradjon angolul; a magyar feloldás itt nem szükséges, és szokatlanul hangzik."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A szerver a legközelebbi referenciaállomások adataiból a rover helyére optimalizált korrekciós megoldást számít – ezt néha virtuális referenciaállomásnak (VRS) nevezik.",
+      "suggested": "A szerver a legközelebbi referenciaállomások adataiból a rover helyére szabott korrekciót számít; ezt gyakran Virtual Reference Station (VRS) megoldásnak nevezik.",
+      "reason": "A „korrekciós megoldást számít” és a „ezt ... referenciaállomásnak nevezik” tükörfordításos, pontatlan megfogalmazás. A VRS nem maga a rover helyére optimalizált „állomás”, hanem egy ilyen elven előállított korrekciós megoldás/szolgáltatás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "Hozamméréshez és széles munkaszélességű műveletekhez",
+      "suggested": "Hozamtérképezéshez és széles munkaszélességű műveletekhez",
+      "reason": "A precíziós mezőgazdaságban a „yield monitoring” bevett megfelelője inkább a „hozamtérképezés” vagy „hozammonitorozás”, nem a kevésbé szakszerű „hozammérés”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "különböző gépektől, különböző napoktól vagy évszakoktól származó adatokat kell egymásra helyezni",
+      "suggested": "különböző gépekről, különböző napokon vagy évszakokban gyűjtött adatokat kell egymásra vetíteni",
+      "reason": "A „gépektől/napoktól/évszakoktól származó adatok” és az „egymásra helyezni” idegenszerű. A javított változat természetesebb szakmai magyar."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "egy menetes nyomvezetéshez",
+      "suggested": "egyetlen menetben végzett nyomvezetéshez",
+      "reason": "A „single-pass guidance” fordítása itt hibásan tömörült. Az „egy menetes” nem természetes magyar szaknyelvi forma."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "GPS auto-guidance systems physically control the vehicle's steering to maintain the desired path.",
+      "suggested": "GNSS auto-guidance systems physically control the vehicle's steering to maintain the desired path.",
+      "reason": "A szakasz következetesen GNSS-ről szól, és a mezőgazdasági automata kormányzás nem csak GPS-re, hanem több műholdrendszerre is támaszkodhat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "## 7.4 Automatikus kormányzás és vezetési rendszerek",
+      "suggested": "## 7.4 Automatikus kormányzás és nyomvezető rendszerek",
+      "reason": "A 'guidance systems' szakszerűbb magyar megfelelője ebben a kontextusban a 'nyomvezető rendszerek', nem a tükörszerű 'vezetési rendszerek'."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gépkezelő feladata az volt, hogy a fénycsíkot figyelve folyamatosan korrigálja a kormányzást a középső LED égve tartásáért.",
+      "suggested": "A gépkezelő feladata az volt, hogy a fénycsíkot figyelve folyamatosan korrigálja a kormányzást, hogy a középső LED világítson.",
+      "reason": "Az 'égve tartásáért' itt magyartalan, tükörfordításízű megoldás; a célhatározói szerkezet természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A hidraulikus megoldás gyorsabb reakcióidőt biztosít, nem igényel mechanikai átalakítást a kabinban, és a gyárilag telepített vezetési rendszerek szabvány megoldásává vált a modern traktorokon és önjáró gépeken.",
+      "suggested": "A hidraulikus megoldás gyorsabb reakciót biztosít, nem igényel mechanikai átalakítást a kabinban, és a modern traktorok és önjáró gépek gyárilag beépített nyomvezető rendszereiben ez vált szabványos megoldássá.",
+      "reason": "A 'vezetési rendszerek' pontatlan, a 'szabvány megoldásává vált' nehézkes; a javított változat természetesebb és szakszerűbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A kereskedelmi forgalomban kapható nyomvezető termékekben a PID-szabályozó paramétereit gyakran szemléletesebb nevekkel illetik.",
+      "suggested": "A kereskedelmi forgalomban kapható automatikus kormányzási rendszerekben a PID-szabályozó paramétereit gyakran szemléletesebb nevekkel jelölik.",
+      "reason": "Itt nem általános 'nyomvezető termékekről', hanem kifejezetten auto-steering rendszerekről van szó; a 'termékekben' is kevésbé természetes."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Az arányos erősítést – amely meghatározza, milyen hatékonyan kormányoz vissza a rendszer a célvonal felé az aktuális eltérés arányában – „nyomvonalra állás agresszivitásaként\" emlegethetik.",
+      "suggested": "Az arányos erősítést – amely meghatározza, milyen agresszíven kormányoz vissza a rendszer a célvonal felé az aktuális eltérés arányában – „nyomvonal-felvételi agresszivitásnak\" is nevezhetik.",
+      "reason": "A 'line acquisition aggressiveness' jelentése inkább a nyomvonal felvételének agresszivitása; a 'milyen hatékonyan' pontatlan, a 'nyomvonalra állás' kevésbé bevett."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A derivatív erősítést – amely a rendszer reakcióját szabályozza az eltérés változási sebességére, csillapítóként működve a túlkorrekcióval szemben – „eltérés-érzékenységnek\" hívhatják.",
+      "suggested": "A derivatív erősítést – amely azt szabályozza, hogyan reagál a rendszer az eltérés változási sebességére, és csillapítja a túlkorrekciót – egyes rendszerekben „offline sensitivity\" néven jelölhetik.",
+      "reason": "Az angol eredetiben konkrétan az 'offline sensitivity' szerepel mint gyártói elnevezés; ezt nem célszerű önkényesen magyarítani, különösen a megadott terminológiai elv mellett."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A nagyobb előretekintési távolság simább, fokozatosabb korrekciókat eredményez, ami általában a nagy sebességű műveleteknél megfelelő.",
+      "suggested": "A nagyobb előretekintési távolság simább, fokozatosabb korrekciókat eredményez, ami általában nagy sebességű műveleteknél megfelelő.",
+      "reason": "A névelő elhagyásával gördülékenyebb és természetesebb a szakmai szöveg."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A traktor és a munkagép közötti függesztőmű mechanikai játékot ad, és a munkagép domboldalakon, kanyarokban vagy egyenetlen talajon eltérően követheti a traktor nyomvonalát.",
+      "suggested": "A traktor és a munkagép közötti kapcsolódás mechanikai holtjátékot visz a rendszerbe, és a munkagép lejtőn, kanyarban vagy egyenetlen talajon eltérően követheti a traktor nyomvonalát.",
+      "reason": "A 'függesztőmű' túl szűk, mert nem minden implement steering rendszer függesztett munkagépre vonatkozik; a 'mechanikai játékot ad' kevésbé szakszerű, a 'holtjátékot visz a rendszerbe' pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "és a függesztőmű csuklója vagy a talajjal érintkező kormánycsoroszlya segítségével a munkagépet oldalirányban a célvonalra igazítja.",
+      "suggested": "és vagy a vonórúd-/kapcsolószerkezet oldalirányú elmozdításával, vagy a talajjal érintkező kormánycsoroszlya segítségével a munkagépet oldalirányban a célvonalra igazítja.",
+      "reason": "Az angol 'linkage on the hitch' nem egyszerűen 'a függesztőmű csuklója'; inkább olyan mechanizmus, amely oldalirányban kormányozza a munkagépet a kapcsolódási ponton."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A szabályozott forgalmú gazdálkodás, amelyben az összes táblaközlekedés állandó nyomsávokra korlátozódik a tábla többi részén a talajtömörödés minimalizálása érdekében, évről évre centiméteres ismételhetőséget igényel.",
+      "suggested": "Az ellenőrzött forgalmú gazdálkodás (controlled traffic farming), amelyben minden táblai forgalom állandó taposási sávokra korlátozódik, hogy a tábla többi részén minimális legyen a talajtömörödés, évről évre centiméteres ismételhetőséget igényel.",
+      "reason": "A „szabályozott forgalmú gazdálkodás” és a „nyomsáv” itt kevésbé bevett, a szaknyelvben gyakoribb az „ellenőrzött forgalmú gazdálkodás” és a „taposási sáv”. A mondat szórendje is természetesebb így."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A precíziós sávos talajművelés, amelyben ősszel keskeny sávokat művelnek meg, és tavasszal közvetlenül ezekbe vetnek, megköveteli, hogy a vetőgép hónapokkal később pontosan a sávos talajművelő nyomvonalát kövesse.",
+      "suggested": "A strip-till rendszerben, amelyben ősszel keskeny talajsávokat művelnek meg, majd tavasszal ezekbe vetnek, a vetőgépnek hónapokkal később pontosan a strip-till munkamenet nyomvonalát kell követnie.",
+      "reason": "A „precíziós sávos talajművelés” körülményes és kevésbé bevett fordítás; a „strip-till” használata szakmailag természetesebb. A „sávos talajművelő nyomvonala” nehézkes, a javított változat idiomatikusabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Mivel az automatikus kormányzás átveszi a nyomvonal-követés folyamatos feladatát, a kezelő figyelme felszabadul a munkagép-teljesítmény ellenőrzésére, az akadályok megfigyelésére és a művelet egyéb aspektusainak kezelésére.",
+      "suggested": "Mivel az automatikus kormányzás átveszi a folyamatos nyomvonal-követést, a kezelő a munkagép teljesítményét ellenőrizheti, figyelheti az akadályokat, és a művelet egyéb elemeire összpontosíthat.",
+      "reason": "A „figyelme felszabadul” és a „munkagép-teljesítmény” hunglish hatású, nehézkes szerkezetek. A javított mondat természetesebb magyar szórendű és gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "A technológiát alkalmazó gazdálkodók által leggyakrabban említett előnyök egyike éppen ez a kognitív tehermentesítés.",
+      "suggested": "A technológiát használó gazdálkodók ezt gyakran említik az egyik legfontosabb előnyként.",
+      "reason": "A „kognitív tehermentesítés” itt tükörfordítás-szerű és túl elvont. A forrás értelme egyszerűbben, természetesebb magyar megfogalmazással adható vissza."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Lehetővé teszik a vezetési rendszer számára a teljes táblaméret kiszámítását",
+      "suggested": "Lehetővé teszik a nyomvezető rendszer számára a teljes táblaterület kiszámítását",
+      "reason": "A \"guidance system\" szakszerűbb megfelelője itt a \"nyomvezető rendszer\", a \"field area\" pedig terület, nem méret."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "automatikus szórókeretszelekció",
+      "suggested": "automatikus szórókeret-szakaszvezérlés",
+      "reason": "A \"boom section control\" bevett magyar megfelelője a \"szakaszvezérlés\", a \"szelekció\" hunglish és szakmailag pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Tartalmazhatnak tiltott zónákat vízfelszínek, puffersávok vagy környezetileg érzékeny területek körül",
+      "suggested": "Tartalmazhatnak kizárt zónákat vízfelületek, pufferzónák vagy környezeti szempontból érzékeny területek körül",
+      "reason": "A \"tiltott zóna\" és a \"vízfelszín\" itt tükörfordítás-ízű; a szaknyelvben természetesebb a \"kizárt zóna\", \"vízfelület\", illetve a \"pufferzóna\"."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "alkalmazási térképeket",
+      "suggested": "kijuttatási térképeket",
+      "reason": "A \"prescription maps\" precíziós mezőgazdasági megfelelője magyarul \"kijuttatási térkép\", nem \"alkalmazási térkép\"."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "amelyre az összes egyéb táblaadatot – hozamtérképeket, talajtérképeket és alkalmazási térképeket – hivatkoznak",
+      "suggested": "amelyhez az összes egyéb táblaadatot – hozamtérképeket, talajtérképeket és kijuttatási térképeket – viszonyítják",
+      "reason": "A \"hivatkoznak\" ebben a szerkezetben magyartalan; a térinformatikai kontextusban a \"viszonyítják\" természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "permetezőfejek",
+      "suggested": "szórófejek",
+      "reason": "A mezőgazdasági permetezésben a bevett szakkifejezés a \"szórófej\" vagy \"fúvóka\"; a \"permetezőfej\" kevésbé szakszerű."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "amelyek menetsorsort hoznak létre a teljes tábla lefedéséhez",
+      "suggested": "így a teljes tábla lefedéséhez szükséges párhuzamos menetsorok jönnek létre",
+      "reason": "A \"menetsorsor\" hibás, tükörfordításos és nehézkes megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az adaptív ívvezetés",
+      "suggested": "Az adaptív görbevezetés",
+      "reason": "Az \"adaptive curve guidance\" magyarul természetesebben \"adaptív görbevezetés\"; az \"ívvezetés\" kevésbé bevett."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A vezetési rendszer programozható az automatikus fordulási sorrend kezelésére",
+      "suggested": "A nyomvezető rendszer beállítható úgy, hogy automatikusan kezelje a fordulási sorrendet",
+      "reason": "Az eredeti szerkezet angolos és nehézkes; a javasolt változat természetesebb magyar mondat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "vetőgép-tengelykapcsolók",
+      "suggested": "vetőgép-szakaszkapcsolók",
+      "reason": "A \"planter clutches\" mezőgazdasági kontextusban inkább szakaszkapcsolóként jelenik meg; a \"tengelykapcsoló\" gépészeti tükörfordítás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "asztali üzemirányítási szoftverrel",
+      "suggested": "asztali gazdaságirányítási szoftverrel",
+      "reason": "A \"desktop farm management software\" természetesebb magyar megfelelője a \"gazdaságirányítási szoftver\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Lefedettségi térképezés",
+      "suggested": "Fedettségtérképezés",
+      "reason": "A szaknyelvben a \"coverage mapping\" tömörebb és természetesebb megfelelője a \"fedettségtérképezés\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "állandó dokumentációt biztosít a műveletről",
+      "suggested": "maradandó nyilvántartást ad a műveletről",
+      "reason": "Az \"állandó dokumentáció\" angolos; a \"maradandó nyilvántartás\" természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "farm-menedzsment információs rendszerben",
+      "suggested": "gazdaságirányítási információs rendszerben",
+      "reason": "A \"farm-menedzsment\" indokolatlan anglicizmus; magyar szaknyelvben a \"gazdaságirányítási információs rendszer\" megfelelő."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "ISOBUS divides the communication network into two separate but connected buses. The Tractor Bus carries messages related to the engine, transmission, steering, power take-off, hitch, and hydraulic valves. The Implement Bus carries messages related to the implement controller, the GNSS receiver, the task controller, and operator interface devices. A special ECU called the Tractor ECU (TECU) bridges the two buses, selectively relaying relevant messages between them.",
+      "suggested": "ISOBUS is based on a CAN bus architecture with defined network segments and functions. In practice, tractor and implement ECUs communicate over the ISOBUS network via standardized messages, and the Tractor ECU (TECU) provides tractor data such as speed, PTO status, hitch position, and hydraulic information to the implement side.",
+      "reason": "A két, TECU által összekapcsolt külön buszra bontott leírás félrevezető. Az ISO 11783 rendszerben a TECU elsődlegesen traktoradatokat szolgáltat az implement számára; nem általánosan úgy írják le, mint két külön busz közti híd."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Each message on the ISOBUS network includes a 29-bit identifier containing the sender's address, the destination address, and a Parameter Group Number (PGN) that describes the content of the message.",
+      "suggested": "Each message on the ISOBUS network uses an extended 29-bit CAN identifier that encodes priority, the Parameter Group Number (PGN), and source address; for some message types it also includes destination addressing.",
+      "reason": "A 29 bites CAN azonosító nem egyszerűen mindig feladó- és célcímet tartalmaz; a címzés a PDU-formátumtól függ, a priority is része az azonosítónak."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The UT stores this data pool so that the transfer only needs to occur once.",
+      "suggested": "The UT receives the implement's object pool when the implement is connected; depending on the terminal and implementation, it may cache this data, but it should not be assumed that the transfer occurs only once.",
+      "reason": "Az Object Pool/Working Set kezelés implementációfüggő; nem garantált, hogy a UT egyszer tárolja és utána soha többé nem kell átküldeni."
+    },
+    {
+      "language": "en",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "in a package called the implement data pool",
+      "suggested": "in a structure commonly referred to as the object pool",
+      "reason": "Az ISOBUS UT terminológiában a bevett szakkifejezés az Object Pool, nem az implement data pool."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "The ISOBUS standard also supports sensor-based rate control through ISO 11783 Part 10.",
+      "suggested": "The ISOBUS standard supports task control and data exchange for rate control, while sensor integration and control functions are handled through multiple parts of ISO 11783 rather than being attributed solely to Part 10.",
+      "reason": "Az ISO 11783-10 a Task Controller and Management Information System Data Interchange rész; a szenzoros szabályozás kizárólag ehhez a részhez kötése pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A Traktor Busz",
+      "suggested": "A Tractor Bus",
+      "reason": "Az ISOBUS funkcionális elnevezéseit nem szokás magyarosítva, nagy kezdőbetűs tükörfordításban használni; ez terminológiailag idegenül hat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az Eszközbusz",
+      "suggested": "Az Implement Bus",
+      "reason": "Az \"Eszközbusz\" nem bevett ISOBUS szakkifejezés; az implement oldal megnevezésére az angol terminus használata pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az üzenetek küldhetők minden ECU-nak szórva vagy egy adott címzettnek irányítottan.",
+      "suggested": "Az üzenetek lehetnek minden ECU számára sugárzott üzenetek, vagy egy adott címzettnek küldött üzenetek.",
+      "reason": "A \"szórva\" és \"irányítottan\" hunglish jellegű, természetellenes megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "medium",
+      "original": "míg a kevésbé időkritikus adatok másodpercenként egyszer vagy rögzített távolságközönként kerülnek elküldésre.",
+      "suggested": "míg a kevésbé időkritikus adatokat másodpercenként egyszer vagy meghatározott távolságközönként küldik.",
+      "reason": "A \"kerülnek elküldésre\" kerülős szenvedő szerkezet, magyarul nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "egy úgynevezett eszközadatcsomag formájában",
+      "suggested": "egy úgynevezett object pool formájában",
+      "reason": "Az ISOBUS UT-hez kapcsolódó helyes szakkifejezés az object pool; az \"eszközadatcsomag\" pontatlan tükörfordítás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "szóró",
+      "suggested": "műtrágyaszóró",
+      "reason": "A \"spreader\" ebben a kontextusban túl általánosan lett fordítva; mezőgazdasági szaknyelvben pontosabb a \"műtrágyaszóró\" vagy a konkrét munkagép megnevezése."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A feladatvezérlő az ISOBUS azon komponense, amely a térképalapú műveleteket kezeli. A farm-menedzsment információs rendszerből alkalmazási térképeket fogad",
+      "suggested": "A Task Controller az ISOBUS azon komponense, amely az előírástérkép-alapú műveleteket kezeli. A farm management information systemből előírástérképeket fogad",
+      "reason": "A \"feladatvezérlő\" és \"alkalmazási térkép\" kevésbé bevett, mint a Task Controller és előírástérkép; a megadott terminológiai környezetben ezek pontosabbak."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "szenzor alapú adagolásszabályozást",
+      "suggested": "szenzoralapú változó dózisú kijuttatást",
+      "reason": "A precíziós mezőgazdasági terminológiában a \"változó dózisú kijuttatás\" a bevett kifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a növényállomány nitrogénállapotát mérő optikai lombszenzorok",
+      "suggested": "a növényállomány nitrogénellátottságát becslő optikai növényszenzorok",
+      "reason": "Az ilyen szenzorok jellemzően nem közvetlenül a nitrogénállapotot mérik, hanem optikai jellemzők alapján becslést adnak; a \"lombszenzor\" is szűkítő és kevésbé bevett."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "hibrid vezérlési stratégiákat téve lehetővé, amelyek ötvözik a térképalapú és a szenzor alapú megközelítéseket",
+      "suggested": "így olyan hibrid szabályozási stratégiák valósíthatók meg, amelyek az előírástérkép-alapú és a szenzoralapú megközelítést ötvözik",
+      "reason": "A jelenlegi mondat angolos szerkezetű; a javított változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "a „ténylegesen kijuttatott\" információt visszajelenti a feladatvezérlőnek",
+      "suggested": "a tényleges kijuttatási adatokat visszaküldi a Task Controllernek",
+      "reason": "Az \"as-applied information\" tükörfordítása nehézkes; magyarul természetesebb a \"tényleges kijuttatási adatok\"."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "medium",
+      "original": "lehetővé teszi a feladatvezérlő számára ténylegesen kijuttatott térképek generálását, amelyeket feltöltenek a farm-menedzsment információs rendszerbe",
+      "suggested": "lehetővé teszi, hogy a Task Controller tényleges kijuttatási térképet készítsen, majd azt feltöltsék a farm management information systembe",
+      "reason": "A \"generálását, amelyeket feltöltenek\" szerkezet nehézkes és részben szenvedő; a javított változat gördülékenyebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Equipment that passes these tests can be certified as ISOBUS-compatible, giving farmers confidence that it will work with other certified products.",
+      "suggested": "Equipment that successfully completes recognized conformance and interoperability testing may carry AEF ISOBUS certification for specific functionalities, giving farmers greater confidence that it will work with other certified products supporting the same functions.",
+      "reason": "A Plugfest önmagában nem egyenlő a hivatalos tanúsítással; az AEF ISOBUS certification funkcióspecifikus, ezért a jelenlegi megfogalmazás túl általános."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Ezek az események döntő fontosságúak annak biztosítására, hogy a tetszőleges összeválogathatóság ígérete a gyakorlatban is megvalósuljon.",
+      "suggested": "Ezek az események kulcsszerepet játszanak abban, hogy a különböző gyártóktól származó eszközök ténylegesen együttműködjenek a gyakorlatban.",
+      "reason": "A „tetszőleges összeválogathatóság” hunglish jellegű, természetellenes fordulat; a javasolt változat szakmailag pontosabb és magyarosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Az ISOBUS-berendezéseket Plugfest elnevezésű rendezvényeken tesztelik kompatibilitásra, ahol különböző gyártók mérnökei más gyártók berendezéseivel próbálják ki ECU-ikat.",
+      "suggested": "Az ISOBUS-berendezések kompatibilitását Plugfest rendezvényeken vizsgálják, ahol a különböző gyártók mérnökei más gyártók eszközeivel együtt tesztelik az ECU-kat.",
+      "reason": "A „tesztelik kompatibilitásra” és a „próbálják ki ECU-ikat” nehézkes, részben tükörfordításos megoldás; a javított változat természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A teszteken átment berendezéseket ISOBUS-kompatibilisként tanúsítják, ami garanciát nyújt a gazdálkodóknak, hogy a berendezés más tanúsított termékekkel együttműködik.",
+      "suggested": "A teszteken megfelelt berendezések ISOBUS-kompatibilis tanúsítást kaphatnak, ami nagyobb biztonságot ad a gazdálkodóknak abban, hogy az adott eszköz más, azonos funkcióra tanúsított termékekkel együttműködik.",
+      "reason": "Az eredeti túl kategorikus („garanciát nyújt”), és nem tükrözi, hogy a tanúsítás funkcióspecifikus lehet; a „berendezések” ismétlése is ügyetlen."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "high",
+      "original": "Nem minden munkagép minden funkciója van teljesen lefedve a jelenlegi szabvány által, és a fejlett funkciókhoz továbbra is gyakoriak a gyártóspecifikus kiterjesztések.",
+      "suggested": "A jelenlegi szabvány még nem fedi le teljes körűen minden munkagép összes funkcióját, és a fejlettebb funkcióknál továbbra is gyakoriak a gyártóspecifikus kiterjesztések.",
+      "reason": "Az eredeti mondat angolos, szenvedő szerkezetű és nehézkes; a javított változat magyarosabb és gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Mindazonáltal a szabványosított kommunikáció felé mutató trend egyértelmű és gyorsuló, amelyet a gazdálkodók rugalmasság és interoperabilitás iránti igénye hajt.",
+      "suggested": "Mindazonáltal a szabványosított kommunikáció irányába mutató trend egyértelmű, és gyorsul is; ezt a gazdálkodók rugalmasság és interoperabilitás iránti igénye hajtja.",
+      "reason": "Az eredeti mondat vége kissé nehézkes, az „egyértelmű és gyorsuló” szerkezet pedig stilárisan darabos; a javasolt változat természetesebb magyar szórendű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "## 7.7 Beltéri és állattartási helymeghatározó rendszerek",
+      "suggested": "## 7.7 Beltéri és haszonállat-helymeghatározó rendszerek",
+      "reason": "Az „livestock” magyarul ebben a szakkörnyezetben inkább „haszonállat”, az „állattartási” itt pontatlan és kissé körülményes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "haszonállatok nyomon követése istállókban és hizlaldákban",
+      "suggested": "haszonállatok nyomon követése istállókban és feedlotokban",
+      "reason": "A „feedlot” nem minden esetben azonos a „hizlalda” fogalmával; a magyar szaknyelvben gyakran angolul használják, különösen nemzetközi technológiai kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a zárt teres mezőgazdaság feltételeinek monitorozása",
+      "suggested": "az ellenőrzött környezetű termesztés körülményeinek nyomon követése",
+      "reason": "A „zárt teres mezőgazdaság” és a „monitorozása” hunglish jellegű; természetesebb és szakmailag bevettebb az „ellenőrzött környezetű termesztés” és a „nyomon követés”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "fix rögzítőpontok hálózatát használják a mobil jeladók pozíciójának meghatározásához",
+      "suggested": "fix horgonyponthálózatot használnak a mobil tagek helyzetének meghatározásához",
+      "reason": "UWB esetén az „anchor” bevett megfelelője a „horgonypont”, a „rögzítőpont” pontatlan. A „tag” is pontosabb szakkifejezés, mint a „jeladó”, mert nem minden tag aktív beacon értelemben."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A **Bluetooth Low Energy (BLE)** jeladók",
+      "suggested": "A **Bluetooth Low Energy (BLE)** beaconök",
+      "reason": "A BLE-rendszerekben a „beacon” a bevett technikai terminus; a „jeladó” érthető, de kevésbé pontos ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A **Wi-Fi ujjlenyomatolás** több Wi-Fi hozzáférési pont jelintenzitását használja",
+      "suggested": "A **Wi-Fi fingerprinting** több Wi-Fi hozzáférési pont jelerősségét használja",
+      "reason": "A fejlesztői utasítás szerint a Wi-Fi fingerprinting maradjon angolul. A „jelintenzitás” helyett a rádiós kontextusban a „jelerősség” a természetesebb szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "külső infrastruktúra nélkül képesek a mozgás és orientáció követésére",
+      "suggested": "külső infrastruktúra nélkül képesek a mozgás és a tájolás követésére",
+      "reason": "Az „orientáció” itt anglicizmus; magyar műszaki szövegben a „tájolás” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A helymeghatározó technológia állatállomány-kezelési alkalmazása gyorsan fejlődő terület",
+      "suggested": "A helymeghatározó technológiák állattartási alkalmazása gyorsan fejlődő terület",
+      "reason": "Az „állatállomány-kezelési alkalmazása” tükörfordítás-szerű és nehézkes; a javított változat természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "GPS-képes nyakörvek és füljelzők",
+      "suggested": "GPS-alapú nyakörvek és füljelzők",
+      "reason": "A „GPS-képes” kissé marketinges, kevésbé szakmai megfogalmazás; a „GPS-alapú” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "betegségre, illetve stresszre utaló mozgásmintákat mutatnak-e",
+      "suggested": "betegségre vagy rossz közérzetre utaló mozgásmintákat mutatnak-e",
+      "reason": "Az angol „distress” nem egyszerűen „stressz”; állategészségügyi kontextusban inkább rossz közérzetet, diszkomfortot vagy szenvedést jelez."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A takarmányfelvételt az állat RFID-jelzőjének egy adott etetőállomáshoz való hozzárendelésével rögzíthetik.",
+      "suggested": "A takarmányfelvétel úgy rögzíthető, hogy az állat RFID-azonosítóját egy adott etetőállomás adataival kapcsolják össze.",
+      "reason": "Az eredeti mondat nehézkes, nominalizált és tükörfordítás-szerű; a javított változat gördülékenyebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A helymeghatározó és azonosító rendszer az, ami lehetővé teszi e robotok számára, hogy minden tehenet egyedként kezeljenek",
+      "suggested": "Ez a helymeghatározó és azonosító rendszer teszi lehetővé, hogy a robotok minden tehenet egyedileg kezeljenek",
+      "reason": "A javított szórend természetesebb magyar mondatszerkesztést ad, és az „egyedként kezeljenek” helyett az „egyedileg kezeljenek” idiomatikusabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "zárt teres mezőgazdasági rendszerek",
+      "suggested": "zárt környezetű mezőgazdasági rendszerek",
+      "reason": "A „zárt teres” hunglish jellegű és szokatlan magyar szaknyelvi megoldás; a „zárt környezetű” természetesebb és pontosabb megfelelője a controlled-environment agriculture kifejezésnek."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "kameraalapú rendszerek",
+      "suggested": "gépi látás alapú rendszerek",
+      "reason": "Az angol „vision-based systems” ebben a műszaki kontextusban inkább „gépi látás alapú”, nem pusztán „kameraalapú”, mert a képfeldolgozás és értelmezés is része a rendszernek."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Institute of Navigation Standards. 1997. ION STD 101. Recommended test procedures for GPS receivers. Institute of Navigation, Alexandria, VA.",
+      "suggested": "The Institute of Navigation. 1997. ION STD 101. Recommended test procedures for GPS receivers. The Institute of Navigation, Alexandria, VA.",
+      "reason": "A szerző/intézménynév pontatlan. A szabványkiadó szervezet hivatalos neve The Institute of Navigation (ION), nem 'Institute of Navigation Standards'."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "## References",
+      "suggested": "## Hivatkozások",
+      "reason": "A magyar szakaszcím nincs lefordítva; magyar szövegkörnyezetben a bevett forma a 'Hivatkozások' vagy 'Irodalomjegyzék'."
+    }
+  ]
 }

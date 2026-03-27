@@ -1,5 +1,1158 @@
 {
   "chapter": "ch15",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 144,
+  "fixes": [
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Kevés technológia ragadta meg a mezőgazdasági világ képzeletét olyan gyorsan és mélyrehatóan, mint a mesterséges intelligencia.",
+      "suggested": "Kevés technológia mozgatta meg olyan gyorsan és mélyen a mezőgazdaság szereplőinek fantáziáját, mint a mesterséges intelligencia.",
+      "reason": "A „megragadta ... képzeletét” tükörfordítás-ízű, magyarul természetesebb a „megmozgatta a fantáziáját” szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Egy gazdálkodó számára a legegyszerűbb módja az MI megértésének egy analógia.",
+      "suggested": "Egy gazdálkodó számára az MI megértésének legegyszerűbb módja egy analógia.",
+      "reason": "A jelenlegi szórend nehézkes; a javított változat természetesebb magyar mondatszerkesztés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "ránéz a lombkorona színére",
+      "suggested": "ránéz az állomány színére",
+      "reason": "Szántóföldi búzában a „lombkorona” kevésbé természetes, inkább kertészeti/erdészeti kontextusban szokásos; itt az „állomány” szakmailag és stilárisan jobb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "talajérzékelő-leolvasásokból",
+      "suggested": "talajérzékelők méréseiből",
+      "reason": "A „leolvasások” angolos, műszaki tükörfordítás; magyar szaknyelvben természetesebb a „mérések”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "ez az MI azon ága, amely a mezőgazdaság számára a legtranszformatívabbnak bizonyult",
+      "suggested": "ez az MI azon ága, amely a mezőgazdaságban a legnagyobb átalakulást hozta",
+      "reason": "A „transzformatív” indokolatlan idegenszerűség; magyarul természetesebb és világosabb az „átalakulást hozta”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "javasolhat egy változó dózisú műtrágyázási előírást",
+      "suggested": "javasolhat egy változó dózisú műtrágya-kijuttatási tervet",
+      "reason": "A „prescription” itt nem „előírás”, hanem gyakorlati kijuttatási terv/receptúra; a precíziós mezőgazdasági szaknyelvben a „kijuttatási terv” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "A gazdálkodó továbbra is ő dönti el, hogy cselekszik-e és hogyan",
+      "suggested": "A gazdálkodó továbbra is maga dönti el, hogy cselekszik-e, és ha igen, hogyan",
+      "reason": "A jelenlegi szerkezet nyelvtanilag darabos; a javított változat gördülékenyebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a kártevő-kezelés vagy az öntözésütemezés szabályalapú szakértői rendszereire",
+      "suggested": "a kártevők elleni védekezést vagy az öntözés ütemezését támogató szabályalapú szakértői rendszerekre",
+      "reason": "A „kártevő-kezelés” és az „öntözésütemezés” kissé idegenszerű összetételek; a javított változat magyarosabb és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a dolgok internetéből",
+      "suggested": "az IoT-eszközökből",
+      "reason": "A megadott terminológiai szabály szerint az „IoT” maradjon angolul; a „dolgok internete” kerülendő."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "különösen a mély tanulás",
+      "suggested": "különösen a deep learning",
+      "reason": "A megadott terminológiai szabály szerint a „deep learning” maradjon angolul."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "fitoftórás",
+      "suggested": "burgonyavésszel fertőzött",
+      "reason": "A \"late blight\" magyarul nem általánosan \"fitoftórás\", hanem közérthetőbben és szakszerűbben \"burgonyavésszel fertőzött\" (paradicsomnál is használatos a fitoftórás fertőzés, de itt a címkézésben a betegség neve pontosabban adható meg)."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "támogatóvektor-gépek (SVM-ek)",
+      "suggested": "támaszvektor-gépek (SVM-ek)",
+      "reason": "A support vector machine bevett magyar szakkifejezése a \"támaszvektor-gép\", nem a tükörfordítás jellegű \"támogatóvektor-gép\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "véletlen erdők",
+      "suggested": "véletlen erdő algoritmusok",
+      "reason": "A \"random forest\" magyar megfelelője szaknyelvben \"véletlen erdő\" vagy \"véletlen erdő algoritmus\"; a puszta \"véletlen erdők\" ebben a kontextusban szokatlan és félreérthető."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A felügyelt tanulás a legszélesebb körben alkalmazott megközelítés a mezőgazdasági MI-ben.",
+      "suggested": "A felügyelt tanulás a mezőgazdasági MI legelterjedtebben alkalmazott megközelítése.",
+      "reason": "A jelenlegi mondat angolos szerkezetű; a javasolt változat természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A felügyelt tanulási algoritmus megvizsgálja ezeket a címkézett képeket, felfedezi az egészséges leveleket a betegektől megkülönböztető vizuális jellemzőket, és belső modellt épít erről a megkülönböztetésről.",
+      "suggested": "A felügyelt tanulási algoritmus megvizsgálja ezeket a címkézett képeket, azonosítja azokat a vizuális jellemzőket, amelyek megkülönböztetik az egészséges leveleket a fertőzöttektől, majd belső modellt épít erre a különbségre.",
+      "reason": "A jelenlegi mondat nehézkes és részben tükörfordítás; a javasolt változat gördülékenyebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A regresszióban a modell folytonos numerikus értéket jósol",
+      "suggested": "Regressziós feladatban a modell folytonos értéket jelez előre",
+      "reason": "A \"folytonos numerikus érték\" redundáns, a \"regresszióban\" helyett a \"regressziós feladatban\" természetesebb szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "particionálják",
+      "suggested": "felosztják",
+      "reason": "A \"particionálják\" érthető, de ebben a szövegben indokolatlanul idegenszerű; a \"felosztják\" természetesebb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A neurális hálózatok, különösen azok mélytanulási változatai",
+      "suggested": "A neurális hálózatok, különösen a deep learning alapú változataik",
+      "reason": "A megadott terminológiai szabály szerint a \"deep learning\" maradjon angolul."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a k-közép",
+      "suggested": "a k-means",
+      "reason": "A megadott terminológiai szabály szerint az angol algoritmusnevek megtarthatók; a \"k-means\" a szakirodalomban jóval elterjedtebb, mint a \"k-közép\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "mezőgazdasági területek kezelési zónákra történő szegmentálására",
+      "suggested": "mezőgazdasági területek kezelési zónákra osztására",
+      "reason": "A \"történő szegmentálására\" nehézkes, bürokratikus szerkezet; a javasolt változat természetesebb magyar."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "növényállomány hiperspektrális felvétele",
+      "suggested": "a növényállományról készült hiperspektrális felvétel",
+      "reason": "A birtokos szerkezet jelenlegi formája kissé darabos; a javasolt változat gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "nagy ígérettel bír",
+      "suggested": "nagy lehetőségeket kínál",
+      "reason": "A „nagy ígérettel bír” angol mintájú, kevésbé természetes magyar megfogalmazás; szakmai szövegben a „nagy lehetőségeket kínál” gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "szoftver-vezérlő",
+      "suggested": "szoftveres vezérlő",
+      "reason": "A „szoftver-vezérlő” nem természetes magyar szakkifejezés; a „szoftveres vezérlő” idiomatikusabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "öntözésütemezés",
+      "suggested": "öntözési ütemezés",
+      "reason": "Az „öntözésütemezés” tükörfordítás jellegű összetétel; a magyar szaknyelvben az „öntözési ütemezés” a természetesebb forma."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "olyan irányelveket sajátít el, amelyek dinamikusan igazítják az öntözést",
+      "suggested": "olyan szabályozási stratégiát tanul meg, amely dinamikusan igazítja az öntözést",
+      "reason": "A „policy” itt nem „irányelvek”, hanem döntési/szabályozási stratégia. Az eredeti többes számú „irányelveket” szakmailag pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "képes kezelni a bizonytalanság melletti szekvenciális döntéshozatalt",
+      "suggested": "képes kezelni a bizonytalanság melletti egymást követő döntéseket",
+      "reason": "A „szekvenciális döntéshozatal” érthető, de nehézkes és anglicizáló; a javított változat természetesebb magyar szórenddel és szóhasználattal él."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "amelyek mindegyike progresszíven absztraktabb jellemzőket nyer ki a bemeneti adatokból",
+      "suggested": "amelyek mindegyike egyre elvontabb jellemzőket nyer ki a bemeneti adatokból",
+      "reason": "A „progresszíven absztraktabb” hunglish jellegű, magyarul természetesebb az „egyre elvontabb”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A mély tanulás munkagépe a mezőgazdaságban a konvolúciós neurális hálózat (CNN).",
+      "suggested": "A mezőgazdasági mélytanulási alkalmazások alapmodellje a konvolúciós neurális hálózat (CNN).",
+      "reason": "A „munkagépe” ebben a kontextusban tükörfordítás-szerű és félreérthető mezőgazdasági szakszó; az „alapmodellje” természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Kis szűrőket (más néven kerneleket) alkalmaznak, amelyek végigcsúsznak a képen",
+      "suggested": "Kis szűrőket (más néven kernelokat) alkalmaznak, amelyek végighaladnak a képen",
+      "reason": "A „végigcsúsznak” tükörfordítás, a „végighaladnak” szakmailag és stilisztikailag természetesebb. A kernel angol terminus megtartása is megfelel a kért terminológiai elvnek."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "a korai rétegekben alapvető jellemzőket -- éleket és színátmeneteket -- érzékelve, majd a mélyebb rétegekben ezekből magasabb szintű jellemzőket -- formákat, textúrákat és végül teljes objektumokat -- építve",
+      "suggested": "a korai rétegekben alapvető jellemzőket -- éleket és színátmeneteket -- érzékelnek, majd a mélyebb rétegekben ezekből magasabb szintű jellemzőket -- formákat, textúrákat, végül teljes objektumokat -- állítanak össze",
+      "reason": "Az eredeti szerkezet nehézkes, halmozott határozói igenévvel terhelt; az állítmányos megoldás gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az átviteli tanulás",
+      "suggested": "A transfer learning",
+      "reason": "A fejlesztői utasítás szerint az angol AI-szakkifejezések, mint a transfer learninghez kapcsolódó terminusok, maradhatnak angolul; az „átviteli tanulás” kevésbé bevett magyar szakmai forma."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "felcímkézett fényképet",
+      "suggested": "címkézett fényképet",
+      "reason": "A „felcímkézett” itt feleslegesen szó szerinti; a gépi tanulásban a bevett forma a „címkézett adat/fénykép”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "óránkénti talajnedvesség-leolvasások",
+      "suggested": "óránkénti talajnedvesség-mérések",
+      "reason": "A „leolvasás” műszerkezelési árnyalatú, itt a természetes és szakmailag bevett kifejezés a „mérés”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "megragadja, hogyan változnak ezek a jellemzők az idő múlásával",
+      "suggested": "modellezi, hogyan változnak ezek a jellemzők az időben",
+      "reason": "A „megragadja” angolból átvett metaforikus fordulat; a „modellezi” pontosabb szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Generatív adverszariális hálózatok",
+      "suggested": "Generatív ellenséges hálózatok (GAN-ok)",
+      "reason": "Az „adverszariális” idegenszerű és kevéssé honosodott meg magyar szakszövegben; a magyar szakirodalomban gyakoribb az „ellenséges” vagy az angol terminus megtartása. A jelen forma stilárisan gyenge."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Ezen adverszariális folyamaton keresztül",
+      "suggested": "E folyamat során",
+      "reason": "Az „adverszariális” itt feleslegesen idegen és nehézkes; egyszerűbben és természetesebben fogalmazható."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "adataugmentálásra",
+      "suggested": "adatbővítésre",
+      "reason": "Az „adataugmentálás” erős hunglish; magyar szakmai szövegben az „adatbővítés” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A számítógépes látás -- a gépek vizuális információ-értelmezési képességének tágabb szakterülete -- mindezeket a mélytanulási architektúrákat gyakorlati rendszerekbe integrálja.",
+      "suggested": "A számítógépes látás -- vagyis az a tágabb szakterület, amely a gépek vizuális információk értelmezésével foglalkozik -- ezeket a mélytanulási architektúrákat gyakorlati rendszerekbe illeszti.",
+      "reason": "Az „információ-értelmezési képességének tágabb szakterülete” nehézkes, tükörfordítás jellegű szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "az objektumlokalizáció",
+      "suggested": "az objektum lokalizációja",
+      "reason": "A magyar szaknyelvben az „objektumlokalizáció” összetétel idegenszerű; természetesebb az „objektum lokalizációja” forma."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "befoglaló kerettel való jelölése",
+      "suggested": "határoló téglalappal való jelölése",
+      "reason": "A computer vision szaknyelvben a bounding box bevett magyar megfelelője inkább „határoló téglalap”, a „befoglaló keret” pontatlanabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A szemantikus szegmentáció -- ahol minden pixelt növényre, gyomra, talajra vagy árnyékra címkéznek -- a precíziós permetezőrendszerek alapja",
+      "suggested": "A szemantikus szegmentáció -- amelyben minden pixel a növény, a gyom, a talaj vagy az árnyék osztályába kerül -- a precíziós permetezőrendszerek alapja",
+      "reason": "A „pixelt ... címkéznek” tükörfordítás, magyarul természetesebb az „osztályába kerül” megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "így mindegyik nyomon követhető időben",
+      "suggested": "így időben mindegyik nyomon követhető",
+      "reason": "Az eredeti szórend kissé angolos; a javított változat gördülékenyebb magyarul."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "talajszintű robotokon",
+      "suggested": "földi robotokon",
+      "reason": "A „ground-based robots” helyes magyar megfelelője itt „földi robotok”; a „talajszintű” félrevezető és nem szakszerű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "éleszköz-alapú feldolgozás",
+      "suggested": "edge computing alapú feldolgozás",
+      "reason": "Az utasítás szerint az „edge computing” maradjon angolul; az „éleszköz-alapú” hibás és természetellenes fordítás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "kiküszöböli a megbízható internetkapcsolat szükségességét távoli gazdálkodási területeken",
+      "suggested": "nincs szükség megbízható internetkapcsolatra a távoli mezőgazdasági területeken sem",
+      "reason": "Az eredeti megfogalmazás nehézkes és angolos; a javított változat természetesebb magyar mondat."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "The ACNN-OBDLSTM hybrid model achieved 97.6% accuracy in predicting brinjal price trends by integrating soil type, pH, fertility, and water-holding capacity.",
+      "suggested": "The ACNN-OBDLSTM hybrid model achieved 97.6% accuracy in predicting brinjal price trends by integrating agronomic and environmental variables such as soil type, pH, fertility, and water-holding capacity.",
+      "reason": "This example is about price prediction, not yield prediction. As written, it is presented inside the yield prediction section as if it illustrated yield forecasting performance, which is technically misleading."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Random forest models have proven optimal for yield prediction in staple crops such as maize and Irish potato when trained on weather and rainfall data.",
+      "suggested": "Random forest models have performed strongly in some studies of yield prediction for crops such as maize and potato when trained on weather and rainfall data.",
+      "reason": "\"Proven optimal\" is too strong and overgeneralized for the literature; model performance depends on dataset, region, scale, and features. \"Irish potato\" is also region-specific wording and unnecessary here."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "növényosztályozás",
+      "suggested": "növénykultúra-osztályozás",
+      "reason": "A crop classification szakszerűbb magyar megfelelője ebben a távérzékelési kontextusban a \"növénykultúra-osztályozás\" vagy \"kultúraazonosítás\"; a \"növényosztályozás\" túl általános és félreérthető."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Mindkettő óriási mértékben profitált a műholdas távérzékelés, a terepi érzékelők és a modern ML-algoritmusok konvergenciájából.",
+      "suggested": "Mindkét terület sokat nyert a műholdas távérzékelés, a terepi érzékelők és a korszerű ML-algoritmusok együttes fejlődéséből.",
+      "reason": "A \"profitált ... konvergenciájából\" hunglish hatású, kevésbé természetes magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A kép minden egyes pixelét az egyes időpontokbeli visszaverődési értékei jellemzik több spektrális sávban (látható, közeli infravörös, rövidhullámú infravörös), gazdag multitemporális, multispektrális jellemzővektort hozva létre.",
+      "suggested": "A kép minden pixelét az egyes időpontokban, több spektrális sávban (látható, közeli infravörös, rövidhullámú infravörös) mért visszaverődési értékek jellemzik; ezek együtt gazdag, multitemporális és multispektrális jellemzővektort alkotnak.",
+      "reason": "Az eredeti mondat nehézkes, részben tükörfordítás, és a függő szerkezet miatt magyarul kevésbé gördülékeny."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "válogatott betanítási adathalmazokat biztosítanak",
+      "suggested": "válogatott tanítóadat-készleteket biztosítanak",
+      "reason": "A \"betanítási adathalmaz\" kevésbé természetes; a \"tanítóadat-készlet\" szakmailag és nyelvileg jobb magyar megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "talajjellemzőket (szövet, szervesanyag-tartalom, tápanyagszintek)",
+      "suggested": "talajjellemzőket (talajtextúra, szervesanyag-tartalom, tápanyagszintek)",
+      "reason": "A soil texture helyes magyar szakkifejezése itt \"talajtextúra\" vagy \"mechanikai összetétel\", nem \"szövet\"."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "NDVI, amely a lombkorona zöldségét követi a szezon során",
+      "suggested": "NDVI, amely a növényállomány zöldtömegének vagy zöldborítottságának alakulását követi a szezon során",
+      "reason": "A \"lombkorona zöldsége\" hibás, szó szerinti félrefordítás; magyarul ebben a kontextusban a zöldborítottság vagy növényzet állapota a helyes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "korábbi hozamrekordokat",
+      "suggested": "korábbi hozamadatokat",
+      "reason": "A \"hozamrekord\" itt félrevezető, mert nem rekordértékekről, hanem történeti hozamadatokról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Az ACNN-OBDLSTM hibrid modell 97,6%-os pontosságot ért el padlizsán ár-trend előrejelzésében a talajtípus, a pH, a termékenység és a víztartóképesség integrálásával.",
+      "suggested": "Az ACNN-OBDLSTM hibrid modell 97,6%-os pontosságot ért el a padlizsán ártrendjének előrejelzésében agronómiai és környezeti változók integrálásával, például a talajtípus, a pH, a termékenység és a víztartó képesség figyelembevételével.",
+      "reason": "Ez a példa ár-előrejelzésre vonatkozik, nem hozam-előrejelzésre, ezért ebben a szakaszban félrevezető. Emellett az \"ár-trend\" és az \"integrálásával\" kevésbé természetes magyar megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A véletlen erdő modellek bizonyultak optimálisnak",
+      "suggested": "A random forest modellek több vizsgálatban jó teljesítményt nyújtottak",
+      "reason": "A \"véletlen erdő\" magyarítása ritkább a szaknyelvben, és az \"optimálisnak bizonyultak\" túlzó, általánosító állítás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "A közös szál ezekben a tanulmányokban az, hogy",
+      "suggested": "E tanulmányok közös tanulsága, hogy",
+      "reason": "A \"közös szál\" angolos metafora; magyarul a \"közös tanulság\" természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "az előrejelzési pontosság csorbát szenved",
+      "suggested": "romlik az előrejelzési pontosság",
+      "reason": "A \"csorbát szenved\" itt modoros és kevésbé természetes, egyszerűbben és világosabban megfogalmazható."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "évente a globális terméskiesés becsült 20-40 százalékáért felelősek",
+      "suggested": "évente a globális terméshozam 20-40 százalékára becsült veszteségért felelősek",
+      "reason": "A magyar szöveg jelentése elcsúszott: az angol eredeti a globális crop output veszteségére utal, nem a „terméskiesés 20-40 százalékára”. A javított változat pontosabban adja vissza az állítást."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Pontosan ezen a területen hozta az MI egyik leglátványosabb hozzájárulását.",
+      "suggested": "Az MI éppen ezen a területen érte el az egyik leglátványosabb eredményét.",
+      "reason": "A „hozta ... hozzájárulását” tükörfordítás-szerű, magyartalan megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "felcímkézett levélfelvétel-adathalmazon",
+      "suggested": "címkézett levélképekből álló adathalmazon",
+      "reason": "A „felcímkézett levélfelvétel-adathalmaz” nehézkes és nem természetes szakmai magyar."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "minél hamarabb azonosítanak egy betegséget vagy kártevő-fertőzést, annál hatékonyabban kezelhető",
+      "suggested": "minél hamarabb azonosítanak egy betegséget vagy kártevő-fertőzést, az annál hatékonyabban kezelhető",
+      "reason": "Az „az” visszautaló névmás gördülékenyebbé és egyértelműbbé teszi a mondatot."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A MobileNet és CNN architektúrák 96 százalékos pontossággal osztályoztak 22 különböző levélbetegségtípust szőlőn, narancsban és paradicsomon.",
+      "suggested": "A MobileNet-alapú és más CNN-modellek 96 százalékos pontossággal osztályoztak 22 különböző levélbetegség-kategóriát szőlő, narancs és paradicsom esetében.",
+      "reason": "A „CNN architektúrák” túl általános, a „narancsban” pedig pontatlan; növénykultúrákra vagy fajokra kell utalni, nem a termés belsejére."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Azok a szaktanácsadók, akiknek korábban évekig tartó képzésre volt szükségük a manióka-mozaikvírus diagnosztizálásához",
+      "suggested": "Azok a szaktanácsadók, akiknek korábban többéves képzésre volt szükségük a manióka mozaikbetegségének felismeréséhez",
+      "reason": "Az angol eredeti cassava mosaic disease, nem feltétlenül szűken „mozaikvírus”. A „felismerés” természetesebb ebben a kontextusban, mint a „diagnosztizálás”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Hasonló megközelítéseket terjesztettek ki a kártevőazonosításra is.",
+      "suggested": "Hasonló megközelítéseket a kártevők azonosítására is alkalmaznak.",
+      "reason": "A „terjesztettek ki” közvetlen angol tükörfordítás, magyartalan ebben a szakmai szövegben."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "kártevő-járványok előrejelzésére",
+      "suggested": "kártevő-felszaporodás vagy kártevő-gradáció előrejelzésére",
+      "reason": "A „járvány” elsősorban betegségekre használatos; kártevőknél a „felszaporodás”, illetve szakmaibban a „gradáció” a megfelelő."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a kártevő-migrációt kedvelő szélviszonyok",
+      "suggested": "a kártevők vándorlásának kedvező szélviszonyok",
+      "reason": "A „kedvelő” hibás vonzatú, angolos szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A terepi mikroklimatikus viszonyokat monitorozó IoT-érzékelőkkel való integráció lehetővé teszi a prediktív modellek számára, hogy riasszák a gazdálkodókat",
+      "suggested": "A terepi mikroklimatikus viszonyokat monitorozó IoT-érzékelőkkel való integráció lehetővé teszi, hogy a prediktív modellek előre figyelmeztessék a gazdálkodókat",
+      "reason": "A „lehetővé teszi ... számára” szerkezet nehézkes, a „riasszák” túl erős és kevésbé természetes ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "stresszspektrális jelzéseket",
+      "suggested": "stressz spektrális jeleit",
+      "reason": "A „stresszspektrális jelzések” hibás, hunglish jellegű szóalkotás; a magyar szaknyelvben a „spektrális jelek” természetes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Terepi érzékelők monitorozzák a betegségek kialakulását kedvelő környezeti feltételeket",
+      "suggested": "A terepi érzékelők a betegségek kialakulásának kedvező környezeti feltételeket monitorozzák",
+      "reason": "A „kialakulását kedvelő” nyelvtanilag hibás; a helyes szerkezet „kialakulásának kedvező”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Gépi tanulási modellek fúzionálják ezeket az adatforrásokat",
+      "suggested": "A gépi tanulási modellek egyesítik ezeket az adatforrásokat",
+      "reason": "A „fúzionálják” nem természetes magyar szaknyelvi megoldás ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "és bármely egyedi adatfolyamnál megbízhatóbb korai előrejelző rendszereket hoznak létre",
+      "suggested": "és az egyes adatforrásokra külön-külön épülő rendszereknél megbízhatóbb korai előrejelző rendszereket hoznak létre",
+      "reason": "Az „egyedi adatfolyam” itt pontatlan és angolos; az összehasonlítás magyarul így természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A nagytisztaságú fenotipizálás (HTP) kezdte áttörni ezt a szűk keresztmetszetet",
+      "suggested": "A nagy áteresztőképességű fenotipizálás (HTP) kezdte felszámolni ezt a szűk keresztmetszetet",
+      "reason": "A \"high-throughput phenotyping\" szakkifejezés helyes magyar megfelelője nem \"nagytisztaságú\", hanem \"nagy áteresztőképességű\" vagy \"nagy teljesítményű\" fenotipizálás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "érzékelő-hasznos terhet szállító pilóta nélküli légi járművekről (UAV-okról)",
+      "suggested": "érzékelőkkel felszerelt pilóta nélküli légi járművekről (UAV-okról)",
+      "reason": "A \"sensor payloads\" tükörfordítása magyartalan; a \"hasznos teher\" itt nem természetes szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "termális felvételt",
+      "suggested": "hőkamerás felvételt",
+      "reason": "A \"thermal imagery\" magyarul természetesebben \"hőkamerás\" vagy \"termikus\" felvétel; a \"termális\" itt idegenszerű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "lombtakaró",
+      "suggested": "lombborítottság",
+      "reason": "A \"canopy cover\" bevett magyar megfelelője inkább \"lombborítottság\", nem \"lombtakaró\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a levél víztartalmával korreláló visszavert infravörös fényt érzékelik",
+      "suggested": "a levél víztartalmával összefüggő visszavert infravörös sugárzást érzékelik",
+      "reason": "A \"korreláló\" hunglish jellegű, az \"összefüggő\" természetesebb; a \"sugárzás\" szakmailag pontosabb, mint a \"fény\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "sztóma-vezetőképességhez",
+      "suggested": "sztómavezetéshez",
+      "reason": "A magyar szaknyelvben a \"stomatal conductance\" bevett megfelelője a \"sztómavezetés\"; a kötőjeles forma kevésbé természetes."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "a vízstressz alatt álló növények bezárják sztómáikat, amitől hőmérsékletük megemelkedik a jól öntözött szomszédjaikhoz képest",
+      "suggested": "a vízstresszes növények bezárják a sztómáikat, ezért lombkorona-hőmérsékletük magasabb lesz, mint a jól öntözött növényeké",
+      "reason": "A jelenlegi mondat nehézkes és részben tükörfordításos; a javított változat természetesebb és pontosabban kapcsolódik a mért változóhoz."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "korai stádiumú betegségről",
+      "suggested": "korai stádiumú betegségekről",
+      "reason": "A többes szám jobban illeszkedik a felsorolás logikájához, és természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "betegséges léziót",
+      "suggested": "betegség okozta elváltozásokat",
+      "reason": "A \"disease lesions\" fordítása itt magyartalan; a \"betegséges lézió\" nem természetes magyar szaknyelvi forma."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "stresszes",
+      "suggested": "stresszhatásnak kitett",
+      "reason": "A \"stressed\" magyar megfelelőjeként a \"stresszes\" köznyelvi és pontatlan; szakmailag jobb a \"stresszhatásnak kitett\" vagy \"stresszelt\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "véletlen erdőket",
+      "suggested": "random forest modelleket",
+      "reason": "A developer utasítás szerint bizonyos AI/IT terminusok maradhatnak angolul; a \"véletlen erdő\" ugyan érthető, de a szakmai használatban a \"random forest\" gyakoribb és természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "átviteli tanulás",
+      "suggested": "transfer learning",
+      "reason": "A \"transfer learning\" magyar fordítása kevésbé bevett ebben a szakterületi kontextusban; az angol terminus használata természetesebb és összhangban van a megadott terminológiai elvvel."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "Különösen izgalmas határ az MI használata összetett tulajdonságok előrejelzésére érzékelőadatokból.",
+      "suggested": "Különösen izgalmas fejlemény, hogy az MI érzékelőadatok alapján összetett tulajdonságok előrejelzésére is használható.",
+      "reason": "Az \"exciting frontier\" tükörfordítása (\"izgalmas határ\") magyartalan."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "lehetővé téve a nemesítők számára, hogy nagy populációkat gyorsan értékeljenek és kiváló genotípusokat válasszanak ki",
+      "suggested": "így a nemesítők gyorsan értékelhetnek nagy populációkat, és kiváló genotípusokat választhatnak ki",
+      "reason": "A jelenlegi szerkezet nehézkes, angolos; a javított változat gördülékenyebb magyar mondat."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Az UAV-ok nagyobb területekre terjesztik ki ezt a képességet, légi felvételeket rögzítve, amelyeket gépi tanulási csővezetékek dolgoznak fel a növénysűrűség, a lombtakaró és az NDVI becsléséhez.",
+      "suggested": "Az UAV-ok ezt a képességet nagyobb területekre is kiterjesztik: olyan légi felvételeket készítenek, amelyeket gépi tanulási feldolgozási folyamatok elemeznek a növénysűrűség, a lombborítás és az NDVI becsléséhez.",
+      "reason": "A „terjesztik ki ezt a képességet” és a „gépi tanulási csővezetékek” tükörfordítás. A „lombtakaró” itt kevésbé természetes, a szaknyelvben a „lombborítás” bevettebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Terepi fenomobilok -- autonóm vagy traktor vontatta, több érzékelővel felszerelt platformok -- képesek a parcellák közötti közlekedésre és fenotípusos adatok gyűjtésére emberi beavatkozás nélkül.",
+      "suggested": "A terepi fenomobilok -- autonóm vagy traktor vontatta, több érzékelővel felszerelt platformok -- képesek a parcellák bejárására és fenotípusos adatok gyűjtésére emberi beavatkozás nélkül.",
+      "reason": "A „parcellák közötti közlekedés” félreérthető; az angol „traverse field plots” jelentése inkább a parcellák bejárása, végighaladása."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Még a betakarítási folyamatot is automatizálják: a fürtös paradicsomot sérülés nélkül szedő robotkarok és az egyes salátanövényeket követő, a kettős permetezést elkerülő robotpermetezők a fenotipizálás, az MI és a robotika konvergenciáját képviselik az intelligens gazdálkodásban.",
+      "suggested": "Még a betakarítás is egyre inkább automatizált: a fürtös paradicsom sérülésmentes szedésére tervezett robotkarok, valamint az egyes salátanövényeket követő és a kettős permetezést elkerülő robotpermetezők jól mutatják, hogyan kapcsolódik össze a fenotipizálás, az MI és a robotika az intelligens gazdálkodásban.",
+      "reason": "A mondat eredetiben nehézkes és jelzőhalmozó. Az átfogalmazás természetesebb magyar szórendet és gördülékenyebb stílust ad."
+    },
+    {
+      "language": "en",
+      "category": "outdated_info",
+      "severity": "high",
+      "original": "researchers at the University of Massachusetts estimated that training a single NLP model can emit as much as 300,000 kilograms of carbon dioxide.",
+      "suggested": "researchers at the University of Massachusetts estimated that training and neural architecture search for a large NLP model could emit on the order of 300,000 kilograms of CO2e, though this widely cited figure comes from a 2019 study and may not represent current training practices or newer hardware efficiencies.",
+      "reason": "A 300,000 kg figure is commonly cited from Strubell et al. (2019), but it referred to a specific large-model training/search scenario and is often overstated as applying to any single NLP model. The statement should be qualified as dated and context-specific."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a mezőgazdasági MI jelenlegi tájképét",
+      "suggested": "a mezőgazdasági MI jelenlegi helyzetét",
+      "reason": "A \"tájkép\" az angol \"landscape\" tükörfordítása, magyar szakmai szövegben itt természetellenes."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "kezdenek értelmes alkalmazásokat találni a mezőgazdaságban",
+      "suggested": "kezdenek érdemi alkalmazási teret nyerni a mezőgazdaságban",
+      "reason": "Az \"értelmes alkalmazásokat találni\" angolos, magyarul nehézkes megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Tanácsadó és szaktanácsadási szolgáltatások",
+      "suggested": "Tanácsadási és szaktanácsadási szolgáltatások",
+      "reason": "A címben a \"tanácsadó\" melléknévi/névszói alak itt pontatlan; a szolgáltatás magyarul \"tanácsadási szolgáltatás\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "kitölthetik ezt a rést",
+      "suggested": "áthidalhatják ezt a hiányt",
+      "reason": "A \"fill this gap\" tükörfordítása, magyarul az \"áthidalhatják ezt a hiányt\" természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Egy vidéki indiai gazdálkodó szöveges üzenetben írhatja le paradicsomán észlelt tüneteket",
+      "suggested": "Egy vidéki indiai gazdálkodó szöveges üzenetben írhatja le a paradicsomnövényein észlelt tüneteket",
+      "reason": "Hiányzik a névelő, és a \"paradicsomán\" félreérthető; a növényállományra utaló forma pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "az alapszintű mobilszolgáltatáson túl nem igényelve sem okostelefont, sem internetkapcsolatot",
+      "suggested": "ehhez nincs szükség sem okostelefonra, sem a mobilhálózati kapcsolaton túli internetelérésre",
+      "reason": "Az eredeti szerkezet nehézkes és angolos; a javított változat gördülékenyebb és egyértelműbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "agronomus",
+      "suggested": "agronómus",
+      "reason": "Magyarul a helyes szakmai alak: \"agronómus\"."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "amelyek döntéstámogató rendszereket alimentálnak",
+      "suggested": "amelyek a döntéstámogató rendszerek működését támogatják",
+      "reason": "Az \"alimentálnak\" nem megfelelő ebben a szakmai kontextusban, idegenszerű és pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a legtöbb mezőgazdasági NLP-eszközt angolra fejlesztették",
+      "suggested": "a legtöbb mezőgazdasági NLP-eszközt angol nyelvre fejlesztették",
+      "reason": "Az \"angolra\" önmagában pongyola; a \"angol nyelvre\" pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ahogy ezek a technológiák érlelődnek",
+      "suggested": "Ahogy ezek a technológiák kiforrottabbá válnak",
+      "reason": "Az \"érlelődnek\" itt az angol \"mature\" tükörfordítása; magyar műszaki szövegben a \"kiforrottabbá válnak\" természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A történeti hozamrekordok sok fejlődő országban hiányosak vagy nem léteznek.",
+      "suggested": "A történeti hozamadatok sok fejlődő országban hiányosak vagy nem állnak rendelkezésre.",
+      "reason": "A „hozamrekordok” hunglish jellegű tükörfordítás; szakmailag természetesebb a „hozamadatok”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A talajadatbázisok gyakran hiányosak, elavultak, vagy az üzemi szintű döntéshozatalhoz túl durva felbontásban készültek.",
+      "suggested": "A talajadatbázisok gyakran hiányosak, elavultak, vagy térbeli felbontásuk túl durva az üzemi szintű döntéshozatalhoz.",
+      "reason": "A „készültek” itt pontatlan megfogalmazás; adatbázisoknál a felbontásra vonatkozó állítás természetesebb és szakmailag precízebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A felcímkézett képi adathalmazok hajlamosak néhány fő növény -- búza, rizs, kukorica -- felé torzulni",
+      "suggested": "A címkézett képadatbázisok gyakran néhány fő kultúrára -- búzára, rizsre és kukoricára -- koncentrálnak",
+      "reason": "A „felé torzulni” tükörfordítás-szerű és nehézkes; a „képi adathalmazok” helyett a „képadatbázisok” vagy „képadatkészletek” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "az úgynevezett „árva növények\", mint a manióka, a köles, a cirok és a quinoa, alulreprezentáltak",
+      "suggested": "az úgynevezett „elhanyagolt növénykultúrák”, például a manióka, a köles, a cirok és a quinoa, alulreprezentáltak",
+      "reason": "Az „árva növények” az orphan crops szó szerinti, de magyarul kevésbé bevett fordítása; az „elhanyagolt növénykultúrák” természetesebb szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A meteorológiai állomáshálózatok éppen azokban a régiókban ritkák, ahol az éghajlati variabilitás a legsúlyosabb.",
+      "suggested": "A meteorológiai állomáshálózatok éppen azokban a régiókban a legritkábbak, ahol az éghajlati változékonyság a legnagyobb.",
+      "reason": "A „variabilitás” helyett a „változékonyság” természetesebb magyar szaknyelvi forma, a mondatfűzés is gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "és tisztázatlan tulajdonjogi és hozzáférési szabályokkal rendelkeznek",
+      "suggested": "és a tulajdonjogi, illetve hozzáférési szabályozásuk gyakran tisztázatlan",
+      "reason": "Az eredeti szerkezet nehézkes és angolos; a javított változat természetesebb magyar mondat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A kormányzati adatbázisokat, műholdarchívumokat, érzékelőhálózatokat és gazdálkodói megfigyeléseket integráló központi, nyílt forráskódú adattárházak kiépítése nélkülözhetetlen infrastrukturális beruházás.",
+      "suggested": "A kormányzati adatbázisokat, műholdarchívumokat, érzékelőhálózatokat és a gazdálkodók megfigyeléseit integráló központi, nyílt hozzáférésű adattárak kiépítése nélkülözhetetlen infrastrukturális beruházás.",
+      "reason": "Az „open-source” itt nem feltétlenül „nyílt forráskódú”, hanem inkább nyílt hozzáférésű adat-infrastruktúrát jelent; az „adattárház” is kevésbé természetes ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Egy kizárólag nagybani monokultúrás gazdaságok képein betanított betegségfelismerő modell",
+      "suggested": "Egy kizárólag nagyüzemi monokultúrás gazdaságokban készült képeken betanított betegségfelismerő modell",
+      "reason": "A „nagybani” itt nem megfelelő szakkifejezés; mezőgazdasági üzemszerkezetre a „nagyüzemi” a helyes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "ha kisgazda polikultúrás rendszereken alkalmazzák",
+      "suggested": "ha kisgazdaságok polikultúrás rendszereiben alkalmazzák",
+      "reason": "A „kisgazda” jelzős szerkezet itt angolosan tömör; a „kisgazdaságok ... rendszereiben” természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Emellett a gazdálkodók és helyi agronomusok bevonását igényli",
+      "suggested": "Emellett a gazdálkodók és a helyi agronómusok bevonását is igényli",
+      "reason": "Magyarul az „agronómus” a helyes alak, nem „agronomus”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Egy CNN 98 százalékos biztonsággal osztályozhat egy levélképet „fitoftórával fertőzöttként\"",
+      "suggested": "Egy CNN 98 százalékos bizonyossággal osztályozhat egy levélképet „burgonyavésszel fertőzöttként\"",
+      "reason": "A late blight nem általánosan „fitoftóra”, hanem magyar növénykórtani szövegben tipikusan „burgonyavész” (illetve paradicsomban fitoftórás betegség). A „biztonsággal” helyett a modellkimenetre a „bizonyossággal” vagy „konfidenciaszinttel” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "de nem tudja elmagyarázni, mely vizuális jellemzők vezettek ehhez a diagnózishoz olyan módon, amelyet egy gazdálkodó vagy agronomus megérthet.",
+      "suggested": "de nem tudja megmagyarázni, mely vizuális jegyek vezettek ehhez a diagnózishoz olyan formában, amelyet egy gazdálkodó vagy agronómus is megérthet.",
+      "reason": "Az „agronomus” hibás, a „vizuális jegyek” természetesebb, és a mondat magyarosabbá válik."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ez az átlátszatlanság számít.",
+      "suggested": "Ennek az átláthatatlanságnak komoly jelentősége van.",
+      "reason": "Az eredeti mondat szó szerinti angol tükörfordítás („This opacity matters”); magyarul így természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "egy új fajtába történő befektetés",
+      "suggested": "egy új növényfajta bevezetése melletti döntés",
+      "reason": "A „befektetés” itt kissé idegenül hangzik; mezőgazdasági kontextusban a fajtaválasztási döntés természetesebb megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "egyre inkább beépülnek a mezőgazdasági MI-rendszerekbe",
+      "suggested": "egyre gyakrabban alkalmazzák őket a mezőgazdasági MI-rendszerekben",
+      "reason": "A „beépülnek” itt angolos és passzív jellegű; az „alkalmazzák őket” természetesebb magyar megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hogy a modell gondolatmenete vizsgálható, validálható és megbízható legyen",
+      "suggested": "hogy a modell következtetési logikája vizsgálható, ellenőrizhető és megbízhatónak ítélhető legyen",
+      "reason": "A „gondolatmenet” antropomorfizáló és kevésbé szakmai; a „validálható” helyett az „ellenőrizhető” magyarosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Vidéki Afrika, Dél-Ázsia és Latin-Amerika nagy részén a megbízható áramellátás nem garantált",
+      "suggested": "Afrika, Dél-Ázsia és Latin-Amerika számos vidéki térségében a megbízható áramellátás nem biztosított",
+      "reason": "A „Vidéki Afrika” tükörfordítás és magyarul természetesebb a „számos vidéki térségében” szerkezet; a „nem garantált” helyett a „nem biztosított” idiomatikusabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "számítási hardvert",
+      "suggested": "számítástechnikai hardvert",
+      "reason": "A „computing hardware” magyarul természetesebben „számítástechnikai hardver”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "adattudományi és gépi tanulási szakértelmet",
+      "suggested": "adat­tudományi és machine learning szakértelmet",
+      "reason": "A megadott terminológiai szabály szerint a „machine learning” maradjon angolul."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az IoT-érzékelőkre és drónokra nyújtott támogatások",
+      "suggested": "Az IoT-szenzorokra és drónokra nyújtott támogatások",
+      "reason": "A „sensor” bevett magyar szakmai megfelelője itt inkább „szenzor”; az „IoT” maradjon angolul."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "mind csökkentik a bevezetés előtti akadályokat",
+      "suggested": "mind csökkentik a bevezetés akadályait",
+      "reason": "A „barriers to adoption” fordítása itt hibásan lett túlszűkítve; nem „bevezetés előtti”, hanem általában az elterjedés/bevezetés akadályairól van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hozamrekordokat",
+      "suggested": "hozamadatokat",
+      "reason": "A „yield records” mezőgazdasági szövegben természetesebben „hozamadatok”, a „hozamrekordok” félreérthető."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "adatkormányzási irányelvekre",
+      "suggested": "adatirányítási irányelvekre",
+      "reason": "A „data governance” magyar szaknyelvben gyakrabban „adatirányítás”; az „adatkormányzás” nehézkes, hunglish hatású."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "a gazdálkodók jogait védő, miközben a hatékony MI-modellek betanításához szükséges adatmegosztást lehetővé tevő szabályozási keretekre",
+      "suggested": "olyan szabályozási keretekre, amelyek védik a gazdálkodók jogait, ugyanakkor lehetővé teszik a hatékony MI-modellek betanításához szükséges adatmegosztást",
+      "reason": "Az eredeti szerkezet túlterhelt és nehezen követhető; a bontott mondat természetesebb magyar szórendet ad."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A nagy mélytanulási modellek betanítása",
+      "suggested": "A nagy deep learning modellek betanítása",
+      "reason": "A megadott terminológiai szabály szerint a „deep learning” maradjon angolul."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Az alapelv az kell legyen, hogy a technológia az embereket szolgálja",
+      "suggested": "Az alapelvnek annak kell lennie, hogy a technológia az embereket szolgálja",
+      "reason": "Az eredeti mondat érthető, de a javasolt változat nyelvtanilag gördülékenyebb és választékosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "### Éleszköz-MI és eszközszintű intelligencia",
+      "suggested": "### Edge AI és eszközszintű intelligencia",
+      "reason": "Az előírt terminológia szerint az edge computing/Edge AI maradjon angolul; az „éleszköz-MI” hibás, hunglish jellegű tükörfordítás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "közvetlenül az éleszközökön -- okostelefonokon, drónokban, érzékelőcsomópontokon és mezőgazdasági berendezéseken -- futtathatók",
+      "suggested": "közvetlenül edge eszközökön -- okostelefonokon, drónokon, szenzorcsomópontokon és mezőgazdasági gépeken -- futtathatók",
+      "reason": "Az „éleszközök” hibás fordítás; a „drónokban” és „berendezéseken” itt természetellenes, a szaknyelvben az „edge eszközök”, „drónokon”, „mezőgazdasági gépeken” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az éleszköz-MI valós idejű, terepi döntéshozatalt tesz lehetővé",
+      "suggested": "Az Edge AI valós idejű, helyszíni döntéshozatalt tesz lehetővé",
+      "reason": "Az „éleszköz-MI” hibás terminus; a „helyszíni” gördülékenyebb és szakmailag természetesebb, mint a „terepi” ebben a mondatban."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "a permetezőgép szárnyára szerelt kamera",
+      "suggested": "a permetezőgép keretére szerelt kamera",
+      "reason": "A „sprayer boom” szakszerű magyar megfelelője itt „szórókeret” vagy „keret”, nem „szárny”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A dolgok internete biztosítja azokat az adatfolyamokat",
+      "suggested": "Az IoT biztosítja azokat az adatfolyamokat",
+      "reason": "Az IoT az előírás szerint maradjon angolul; a „dolgok internete” kerülendő."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "állatokra erősített érzékelőktől",
+      "suggested": "állatokra szerelt szenzoroktól",
+      "reason": "Az angol „animal wearables” jelentését ez természetesebben adja vissza; az „erősített érzékelők” nehézkes és kevésbé idiomatikus."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Ehhez nemcsak megfizethető hardverre és csatlakoztathatóságra van szükség, hanem a kisgazdai környezetre tervezett MI-eszközökre is: vegyes termesztési rendszerekre, széttagolt földterületekre, korlátozott inputhozzáférésre és sokszínű helyi nyelvekre.",
+      "suggested": "Ehhez nemcsak megfizethető hardverre és megfelelő kapcsolódásra van szükség, hanem olyan MI-eszközökre is, amelyeket a kisgazdaságok körülményeire terveztek: vegyes termesztési rendszerekhez, széttagolt birtokszerkezethez, korlátozott inputellátottsághoz és sokféle helyi nyelvhez.",
+      "reason": "Az eredeti felsorolás nyelvtanilag a „tervezett” szerkezethez rosszul kapcsolódik; a javított változat helyreteszi a vonzatokat és természetesebb szaknyelvi megfogalmazást ad."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "a nagybani kereskedelmi gazdálkodásra fejlesztett eszközöket",
+      "suggested": "a nagyüzemi, piaci termelésre fejlesztett eszközöket",
+      "reason": "A „large-scale commercial farming” tükörfordítása itt félrevezető; a „nagybani kereskedelmi gazdálkodás” nem bevett magyar agrárszakmai kifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "fokozatosan általános célú mezőgazdasági asszisztensekként fognak szolgálni",
+      "suggested": "egyre inkább általános célú mezőgazdasági asszisztensként működnek majd",
+      "reason": "A „serve as” szó szerinti fordítása („szolgálni”) magyartalan ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "az adott táblájára optimális vetési időpontról",
+      "suggested": "az adott táblához optimális vetésidőről",
+      "reason": "A „vetésidő” természetesebb agrárszakmai terminus, és a „táblához optimális” szerkezet magyarosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "mély kérdéseket vet fel a gazdálkodás társadalmi és kulturális szerepéről",
+      "suggested": "alapvető kérdéseket vet fel a gazdálkodás társadalmi és kulturális szerepéről",
+      "reason": "A „profound questions” szó szerinti fordítása („mély kérdések”) itt kevésbé idiomatikus magyarul."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "már ma is zajlanak a világ gazdaságaiban",
+      "suggested": "már ma is jelen vannak a gazdaságokban világszerte",
+      "reason": "A „farms around the world” jelentése itt nem „a világ gazdaságaiban”, hanem „gazdaságokban világszerte”; a javított változat természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Niaz, A. A., Ashraf, R., Mahmood, T., Faisal, C. N., & Abid, M. M. (2025). An efficient smart phone application for wheat crop diseases detection using advanced machine learning. *PLoS ONE*, 20(1), e0312768.",
+      "suggested": "Niaz, A. A., Ashraf, R., Mahmood, T., Faisal, C. N., & Abid, M. M. (2025). An efficient smartphone application for wheat crop disease detection using advanced machine learning. *PLoS ONE*, 20(1), e0312768.",
+      "reason": "A címben az angol szaknyelvi forma hibás: a \"smart phone\" helyesen \"smartphone\", a \"diseases detection\" pedig természetes angolban \"disease detection\". Ha ez a tétel nem a hivatalos cikkcím szó szerinti átvétele, javítandó; ha szó szerinti bibliográfiai adat, akkor ellenőrizni kell a forrásnál."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Chen, L., Du, F., Hu, Y., Wang, Z., & Wang, F. (2023). SwinRDM: Integrate SwinRNN with diffusion model towards high-resolution and high-quality weather forecasting. In *Proceedings of the AAAI Conference on Artificial Intelligence*, 37(1), 322--330.",
+      "suggested": "Chen, L., Du, F., Hu, Y., Wang, Z., & Wang, F. (2023). SwinRDM: Integrating SwinRNN with a diffusion model for high-resolution, high-quality weather forecasting. In *Proceedings of the AAAI Conference on Artificial Intelligence*, 37, 322--330.",
+      "reason": "A cím nyelvtanilag szokatlan (\"Integrate\"), és a konferenciakötet hivatkozási formája is gyanús: az AAAI Proceedings esetén a 37-es kötet megadása tipikus, az issue \"(1)\" gyakran nem szükséges vagy nem helyes. Ellenőrizendő a hivatalos bibliográfiai rekord alapján."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Murphy, K. M., et al. (2024). Machine learning and computer vision in plant phenotyping. *Annual Review of Plant Biology*, 75.",
+      "suggested": "Murphy, K. M., et al. (2024). Machine learning and computer vision in plant phenotyping. *Annual Review of Plant Biology*, 75, [page range or article identifier].",
+      "reason": "A tétel hiányos: az *Annual Review of Plant Biology* hivatkozásból hiányzik az oldalszám-tartomány vagy cikkazonosító. Bibliográfiai szempontból ez pontatlan és ellenőrzést igényel."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Kaya, A. (2025). Advanced phenotyping technologies for crop improvement. In *Recent advances in crop science*. Springer.",
+      "suggested": "Kaya, A. (2025). Advanced phenotyping technologies for crop improvement. In [Editor(s)] (Ed./Eds.), *Recent Advances in Crop Science* ([page range]). Springer.",
+      "reason": "A könyvfejezet-hivatkozás hiányos: szerkesztő(k), oldalszámok és a cím pontos kapitalizációja hiányzik. Így a referencia nem elég pontos és valószínűleg nem teljes."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Narayana, C. L., & Ramana, K. V. (2023). An efficient real-time weed detection technique using YOLOv7. *International Journal of Advanced Computer Science and Applications*, 14(2).",
+      "suggested": "Narayana, C. L., & Ramana, K. V. (2023). An efficient real-time weed detection technique using YOLOv7. *International Journal of Advanced Computer Science and Applications*, 14(2), [page range or article number].",
+      "reason": "Hiányzik az oldalszám vagy cikkazonosító, ezért a hivatkozás bibliográfiailag hiányos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "## References",
+      "suggested": "## Irodalom",
+      "reason": "A magyar szakaszcímben az angol \"References\" helyett természetesebb és szabványosabb a magyar \"Irodalom\" vagy \"Hivatkozások\"."
+    }
+  ]
 }

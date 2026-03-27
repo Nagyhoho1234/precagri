@@ -1,5 +1,1246 @@
 {
   "chapter": "ch04",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 155,
+  "fixes": [
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Socrates, in the fifth century B.C.E., declared that \"man must rise above the earth -- to the top of the atmosphere and beyond -- for only thus will he fully understand the world in which he lives.\"",
+      "suggested": "The oft-quoted line that \"man must rise above the earth -- to the top of the atmosphere and beyond -- for only thus will he fully understand the world in which he lives\" is commonly attributed to Socrates, but the attribution is uncertain and should be treated cautiously or removed.",
+      "reason": "This quotation is widely circulated but not reliably attested in the surviving works of Plato or other primary sources on Socrates; presenting it as a direct historical quotation is unsafe."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Szókratész az i. e. 5. században kijelentette: „Az embernek a levegőégbe kell emelkednie -- a légkör tetejére és azon túlra --, mert csak így értheti meg igazán a világot, amelyben él.\"",
+      "suggested": "A gyakran Szókratésznek tulajdonított mondás szerint: „Az embernek a Föld fölé kell emelkednie -- a légkör tetejére és azon túlra --, mert csak így értheti meg igazán a világot, amelyben él.”",
+      "reason": "Az angol eredetiben szereplő idézet forrása bizonytalan, ezért magyarul sem célszerű biztos történeti tényként közölni. A „levegőégbe” régies és természetellenes szóválasztás; a „Föld fölé” természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "drónflották lebegnek a mezőgazdasági táblák felett vetéskor és aratáskor",
+      "suggested": "drónok repülnek a mezőgazdasági táblák fölött vetés és betakarítás idején",
+      "reason": "A „drónflották lebegnek” tükörfordítás-szerű és kissé túlzó. A „repülnek” természetesebb, a „betakarítás” szakmailag és stilárisan jobb párja a „vetés”-nek, mint az „aratás”, mert nem minden kultúrát aratnak."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "műtrágyázási receptúrákat",
+      "suggested": "műtrágya-kijuttatási előírásokat",
+      "reason": "A precíziós mezőgazdaságban a fertilizer prescriptions bevett magyar megfelelője inkább „kijuttatási előírás” vagy „kijuttatási terv”, nem a szó szerinti, idegenszerű „receptúra”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a középső infravörös és a termális infravörös tartomány",
+      "suggested": "a rövid hullámhosszú infravörös (SWIR) és a termális infravörös tartomány",
+      "reason": "A remote sensing szaknyelvben a 1300--2500 nm-es tartományra pontosabb a SWIR / rövid hullámhosszú infravörös megnevezés; a „középső infravörös” használata ingadozó és félreérthető lehet."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "Mindegyik tartomány más történetet mesél az alatta elterülő tájról.",
+      "suggested": "Mindegyik tartomány másféle információt hordoz az alatta fekvő felszínről.",
+      "reason": "A „más történetet mesél” angolos, képszerű fordulat; magyar szakmai szövegben természetesebb az „információt hordoz”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a célfelszín spektrális aláírását",
+      "suggested": "a célfelszín spektrális jellegét",
+      "reason": "A „spectral signature” tükörfordításaként a „spektrális aláírás” érthető, de magyar szakmai szövegben természetesebb a „spektrális jelleg” vagy „spektrális karakterisztika”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a levél belső sejtszerkezetének: a szivacsos mezofillum szövet levegő-sejt határfelületei",
+      "suggested": "a levél belső szerkezetének: a szivacsos mezofillum levegő--sejt határfelületei",
+      "reason": "A „sejtszerkezet” itt kevésbé pontos, mert nem csak sejtszintű, hanem szövetszerkezeti optikai hatásról van szó. A „szivacsos mezofillum szövet” jelzőhalmozó; a „szivacsos mezofillum” önmagában elég."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "visszaverve azokat a levélből",
+      "suggested": "és visszajuttatják azokat a levélből",
+      "reason": "Az eredeti szerkezet kissé nehézkes és tükörfordítás-ízű; a javított változat gördülékenyebb magyar mondatot ad."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A levélszövetben lévő víz meghatározott hullámhosszokon erősen abszorbál",
+      "suggested": "A levélszövetben lévő víz meghatározott hullámhosszokon erősen elnyeli a sugárzást",
+      "reason": "Az „abszorbál” idegen hangzású és kevésbé természetes ebben a szövegben; a magyar szaknyelvben az „elnyel” itt jobb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a közép-infravörös visszaverődése nő",
+      "suggested": "a SWIR-tartományban nő a visszaverődés",
+      "reason": "A szöveg korábban SWIR-ként is azonosítja ezt a tartományt; a következetes terminológia javítja a szakmai pontosságot."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "képesek feltérképezni a vízhiányt a tábla területén",
+      "suggested": "képesek feltérképezni a vízstressz térbeli mintázatát a táblán",
+      "reason": "Az angol eredetiben „water stress” szerepel, nem szűken vett „vízhiány”. A termális mérés gyakran általános vízstresszt jelez, nem kizárólag talajnedvesség-hiányt."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The real value comes from multispectral and hyperspectral sensors that record reflectance in the invisible wavelengths -- NIR, SWIR, thermal -- where the most agriculturally relevant information resides.",
+      "suggested": "The real value comes from multispectral and hyperspectral sensors that record reflectance in invisible wavelength regions such as NIR and SWIR, and from thermal sensors that measure emitted radiation, where much of the agriculturally relevant information resides.",
+      "reason": "In the thermal region, sensors typically measure emitted radiance rather than reflectance, so grouping thermal together with reflectance is technically inaccurate."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "jellegzetes visszaverődési és elnyelési mintázata van a spektrumon keresztül, amely általában ismételhető és diagnosztikus értékű",
+      "suggested": "jellegzetes reflektancia- és abszorpciós mintázata van a spektrum mentén, amely általában reprodukálható és diagnosztikai értékű",
+      "reason": "A \"spektrumon keresztül\" hunglish jellegű, a \"diagnosztikus értékű\" kevésbé természetes ebben a szakmai szövegben, és a reflektancia/abszorpció terminusok pontosabbak."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A hagyományos, látható fényes légifelvételek csak korlátozott információt nyújtanak",
+      "suggested": "A hagyományos, látható tartományban készült légifelvételek csak korlátozott információt nyújtanak",
+      "reason": "A \"látható fényes\" tükörfordítás-szerű és magyartalan; a szakterületen a \"látható tartományban\" a bevett megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a láthatatlan hullámhosszakon -- NIR, SWIR, termális -- rögzítik a visszaverődést",
+      "suggested": "a nem látható tartományokban -- például NIR és SWIR sávokban -- a reflektanciát, a termális tartományban pedig a kisugárzást rögzítik",
+      "reason": "A magyar szöveg ugyanazt a technikai pontatlanságot viszi tovább, mint az angol: a termális tartományban nem visszaverődést, hanem jellemzően kisugárzást mérnek. Emellett a \"láthatatlan hullámhosszakon\" kevésbé természetes, mint a \"nem látható tartományokban\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a búzatermést a Nagy Alföldön (Great Plains)",
+      "suggested": "a búzatermést a Great Plains térségében",
+      "reason": "A Great Plains nem a magyarországi Nagy Alföld; ez földrajzi tévedést okozó félrefordítás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A három vörös éli sáv",
+      "suggested": "A három red-edge sáv",
+      "reason": "A precíziós mezőgazdasági szaknyelvben a red-edge bevett terminus; a „vörös éli” tükörfordítás természetellenes."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A jelentőség azonnali volt",
+      "suggested": "Ennek jelentősége azonnal nyilvánvalóvá vált",
+      "reason": "Az eredeti mondat angolos, magyarul természetesebb az átfogalmazott forma."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "széles földrajzi területen figyeljenek meg",
+      "suggested": "nagy földrajzi kiterjedésben figyeljenek meg",
+      "reason": "A „széles földrajzi területen” nehézkes, kevésbé idiomatikus magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "térítésmentesen férhetnek hozzá a közel valós idejű műholdadatokhoz",
+      "suggested": "térítésmentesen férhetnek hozzá a közel valós idejű műholdas adatokhoz",
+      "reason": "A „műholdas adatok” természetesebb és szakmailag bevettebb, mint a „műholdadatok”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "átalakító hatású volt",
+      "suggested": "alapvető változást hozott",
+      "reason": "Az „átalakító hatású” angolos szerkezet; a javasolt változat gördülékenyebb magyarul."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "vonzóvá teszi ezt a platformot azokhoz a precíziós gazdálkodási alkalmazásokhoz",
+      "suggested": "vonzóvá teszi ezt a platformot azokban a precíziós gazdálkodási alkalmazásokban",
+      "reason": "Az „alkalmazásokhoz” helytelen vonzat ebben a szerkezetben; az „alkalmazásokban” a természetes magyar megoldás."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "WorldView-3 offering 31-centimeter panchromatic and 1.24-meter multispectral resolution across 29 spectral bands, including SWIR channels.",
+      "suggested": "WorldView-3 offers 31-centimeter panchromatic and 1.24-meter multispectral resolution, with 29 spectral bands in total, including SWIR bands.",
+      "reason": "A 29 sáv összesített sávszám; a jelenlegi megfogalmazás félreérthető, mintha mind a 29 sáv 1.24 m-es multispektrális felbontású lenne, miközben a sávok között SWIR és CAVIS sávok is vannak eltérő felbontással."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A Planeten túl számos más kereskedelmi műholdüzemeltető is kínál rendkívül nagy felbontású felvételeket a mezőgazdaság számára.",
+      "suggested": "A Planet mellett számos más kereskedelmi műholdüzemeltető is kínál a mezőgazdaság számára rendkívül nagy felbontású felvételeket.",
+      "reason": "Az „A Planeten túl” tükörfordítás és magyartalan ebben a jelentésben; a „Planet mellett” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "szőlő- és gyümölcsösgazdálkodás",
+      "suggested": "szőlő- és gyümölcsösültetvények kezelése",
+      "reason": "A „gyümölcsösgazdálkodás” nem természetes szakkifejezés; az ültetvénykezelés pontosabb és gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A kormányzati műholdak ingyenes adatainak (Landsat, Sentinel) és a megfizethető kereskedelmi konstellációknak (Planet, Maxar, Airbus) az együttes rendelkezésre állása azt jelenti, hogy a gazdálkodók és a szaktanácsadók ma már a felbontás, a lefedettség, a gyakoriság és a költségvetés szempontjából az igényeiknek leginkább megfelelő platformot választhatják.",
+      "suggested": "Az ingyenesen elérhető kormányzati adatok (Landsat, Sentinel) és a megfizethető kereskedelmi konstellációk (Planet, Maxar, Airbus) együttese lehetővé teszi, hogy a gazdálkodók és a szaktanácsadók a felbontás, a lefedettség, a visszatérési gyakoriság és a költségkeret alapján az igényeikhez legjobban illeszkedő platformot válasszák.",
+      "reason": "Az eredeti mondat nehézkes és angolos szerkezetű; a javított változat természetesebb magyar szórendű és pontosabb terminológiát használ."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A táblán belüli gazdálkodáshoz -- változó dózisú kijuttatási térképek készítéséhez",
+      "suggested": "A táblán belüli menedzsmenthez -- változó dózisú kijuttatási térképek készítéséhez",
+      "reason": "A „within-field management” fordítására a „táblán belüli gazdálkodás” kissé esetlen; a „táblán belüli menedzsment” vagy „táblán belüli kezelés” természetesebb szakmai szövegben."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Sentinel-2A/B | 10--60 m | 13 (vörös éli sávokkal)",
+      "suggested": "Sentinel-2A/B | 10--60 m | 13 (red-edge sávokkal)",
+      "reason": "A „vörös éli” hibás, tükörfordított terminus; a megadott terminológiai szabály szerint a red-edge maradjon angolul."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "| Planet (Dove) | ~3 m | 4--8 | Napi | Kereskedelmi | Gyors változásdetektálás, terepszemle |",
+      "suggested": "| Planet (Dove) | ~3 m | 4--8 | Napi | Kereskedelmi | Gyors változásészlelés, állományellenőrzés |",
+      "reason": "A „terepszemle” nem pontos megfelelője a „crop scouting”-nak mezőgazdasági kontextusban; az „állományellenőrzés” szakmailag pontosabb. A „változásdetektálás” helyett a természetesebb „változásészlelés” is jobb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "| WorldView-3 | 0,31 m (Pan), 1,24 m (MS) | 29 (SWIR-rel) | 1--5 nap | Kereskedelmi | Nagy értékű kultúrák, speciális alkalmazások |",
+      "suggested": "| WorldView-3 | 0,31 m (Pan), 1,24 m (MS) | 29 (beleértve a SWIR sávokat) | 1--5 nap | Kereskedelmi | Nagy értékű növénykultúrák, speciális alkalmazások |",
+      "reason": "A „SWIR-rel” túl laza, a „kultúrák” önmagában pontatlan lehet; a „növénykultúrák” egyértelműbb mezőgazdasági szövegben."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A multikopteres drónok -- leggyakrabban kvadkopterek, hexakopterek vagy oktokopterek -- a tábla szintű érzékelés igáslovai.",
+      "suggested": "A multikopteres drónok -- leggyakrabban kvadkopterek, hexakopterek vagy oktokopterek -- a táblaszintű felmérés legelterjedtebb eszközei.",
+      "reason": "A „tábla szintű” különírt forma itt kevésbé természetes, a „táblaszintű” bevett. Az „igáslovai” tükörfordítás az angol „workhorses” alapján, szakmai szövegben jobb semlegesebb megfogalmazást használni."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A leggyakoribb hasznos terhek:",
+      "suggested": "A leggyakoribb szenzorok, illetve hasznos terhek:",
+      "reason": "A „hasznos terhek” önmagában angol mintájú, műszaki szövegben drónoknál a „hasznos teher” használható, de itt a felsorolás főként szenzorokról szól, ezért pontosabb és természetesebb a javított forma."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A hagyományos, látható fényes kamerák nagy felbontású ortomozaik-térképeket készítenek, amelyek alkalmasak tőszámlálásra, gyomtérképezésre, terméskárok felméréséhez és általános terepszemléhez.",
+      "suggested": "A hagyományos, látható tartományban működő kamerák nagy felbontású ortomozaikokat készítenek, amelyek alkalmasak tőszámlálásra, gyomtérképezésre, növényállomány-károk felmérésére és általános állományfelvételezésre.",
+      "reason": "A „látható fényes kamerák” hibás, hunglish jellegű szerkezet. A „terméskárok” félrefordítás, mert itt nem feltétlenül a termés, hanem az állomány károsodása értendő. A „terepszemle” kevésbé illik ehhez a kontextushoz."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "vörös éli",
+      "suggested": "red-edge",
+      "reason": "A megadott terminológiai szabály szerint a red-edge maradjon angolul; a „vörös éli” forma szakmailag hibás és természetellenes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "specifikus tápanyaghiányok",
+      "suggested": "egyes tápanyaghiányok",
+      "reason": "A „specifikus” itt anglicizmus hatású; magyar szakmai szövegben természetesebb az „egyes” vagy „meghatározott”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a vízstressz, az öntözőrendszer meghibásodásainak és a vízvezetési problémák kimutatását",
+      "suggested": "a vízhiánystressz, az öntözőrendszer hibáinak és a vízelvezetési problémáknak a kimutatását",
+      "reason": "A „vízvezetési problémák” pontatlan, itt inkább drainage problémákról van szó, magyarul „vízelvezetési problémák”. A „vízstressz” érthető, de agronómiai szövegben a „vízhiánystressz” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A LiDAR értékes az állomány magasságának, biomasszájának és szerkezeti paramétereinek becsléséhez, valamint a tábla domborzatának és vízvezetési mintázatainak feltérképezéséhez.",
+      "suggested": "A LiDAR hasznos az állománymagasság, a biomassza és a szerkezeti paraméterek becsléséhez, valamint a tábla domborzatának és vízelvezetési mintázatainak feltérképezéséhez.",
+      "reason": "A „vízvezetési mintázatok” pontatlan; itt a felszíni lefolyáshoz, drainage-hez kapcsolódó mintázatokról van szó. A javított szerkezet magyarosabb is."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Thermal imagery from drones provides much finer spatial resolution than satellite-based thermal data (which typically has resolution of 60 to 100 meters).",
+      "suggested": "Thermal imagery from drones provides much finer spatial resolution than most satellite-based thermal data, which is commonly on the order of tens to hundreds of meters depending on the sensor.",
+      "reason": "The 60 to 100 m range is too narrow as a general statement. Satellite thermal resolution varies widely by platform; many systems are around 90–100 m, but others are coarser or differ after resampling."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a pilótának Remote Pilot tanúsítvánnyal kell rendelkeznie",
+      "suggested": "az üzemeltetőnek FAA Remote Pilot Certificate képesítéssel kell rendelkeznie",
+      "reason": "A „tanúsítvány” itt tükörfordítás; a hivatalos FAA megnevezés a „Remote Pilot Certificate”. A „pilóta” helyett az „üzemeltető” vagy „távpilóta” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "a repülés nem haladhatja meg a 120 méter (400 láb) magasságot, közvetlen látótávolságon belül, nappal kell történnie",
+      "suggested": "a repülést legfeljebb 120 méter (400 láb) magasságban, közvetlen látótávolságon belül és nappal szabad végezni",
+      "reason": "Az eredeti mondat szórendje és szerkezete nehézkes, részben tükörfordítás jellegű."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a technológia érettségének és a biztonsági tapasztalatoknak a javulásával fokozatosan válnak elérhetővé",
+      "suggested": "a technológia fejlődésével és a kedvezőbb biztonsági tapasztalatok nyomán fokozatosan válnak elérhetővé",
+      "reason": "Az „érettségének javulása” és a „biztonsági tapasztalatok javulása” magyartalan, angolos szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "össze kell illeszteni (ortorektifikálni)",
+      "suggested": "ortorektifikálni, majd mozaikolni kell",
+      "reason": "Az ortorektifikálás nem azonos az „összeillesztéssel”; a képfeldolgozási lépések szakmailag elkülönülnek."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "az automatizált feldolgozási csővezetékek",
+      "suggested": "az automatizált feldolgozási munkafolyamatok",
+      "reason": "A „csővezetékek” a pipeline szó hibás, szó szerinti fordítása ebben a szakmai kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a repüléstől az alkalmazható információig tartó munkafolyamat",
+      "suggested": "a repüléstől a gyakorlatban hasznosítható információig vezető munkafolyamat",
+      "reason": "Az „alkalmazható információ” magyartalan; a „gyakorlatban hasznosítható információ” természetesebb szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "szándékolt alkalmazási területei",
+      "suggested": "tervezett alkalmazási területei",
+      "reason": "A „szándékolt” angol mintájú, idegenszerű megfogalmazás; magyar szaknyelvben a „tervezett” vagy „célzott” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "az állomány életképességével",
+      "suggested": "az állomány vitalitásával",
+      "reason": "A „canopy vigor” fordítására a „vitalitás” bevettebb és szakmailag pontosabb, mint az „életképesség”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Normalizált differenciál vegetációs index (NDVI)",
+      "suggested": "Normalizált differencia vegetációs index (NDVI)",
+      "reason": "A magyar szakirodalomban a „normalized difference” megfelelője jellemzően „normalizált differencia”, nem „differenciál”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Javított vegetációs index (EVI)",
+      "suggested": "Továbbfejlesztett vegetációs index (EVI)",
+      "reason": "Az EVI bevett magyar megfelelője inkább „továbbfejlesztett vegetációs index”; a „javított” félrevezetően hétköznapi és kevésbé terminusszerű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Tartalmaz egy kék sávot a légköri aeroszolszóródás korrekciójaként, és egy talajkiigazítási tényezőt is",
+      "suggested": "A képlet egy kék sávot használ a légköri aeroszolszóródás hatásának korrekciójára, és egy talajháttér-korrekciós tényezőt is tartalmaz",
+      "reason": "A jelenlegi megfogalmazás tükörfordításos és terminológiailag darabos; a „talajháttér-korrekciós tényező” szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "C1 és C2 az atmoszférikus korrekciós együtthatók",
+      "suggested": "C1 és C2 a légköri korrekciós együtthatók",
+      "reason": "Az „atmoszférikus” indokolatlan idegen szó; a „légköri” a természetes magyar szakmai megfelelő."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A NASA Terra és Aqua műholdjaira szerelt MODIS szenzor standard terméke lett",
+      "suggested": "Az EVI a NASA Terra és Aqua műholdjain működő MODIS szenzor egyik standard terméke",
+      "reason": "A javított változat természetesebb szórendű és pontosabban fejezi ki, hogy az EVI egy standard MODIS-termék."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "### 4.4.4 Normalizált differenciál vörös éli index (NDRE)",
+      "suggested": "### 4.4.4 Normalizált differenciált vörösél-index (NDRE)",
+      "reason": "A „vörös éli” tükörfordítás és szakszerűtlen; a bevett magyar forma a „vörösél”. A „normalized difference” magyarul természetesebben „normalizált differenciált”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A normalizált differenciál vörös éli index a vegetációs spektrum vörös élén bekövetkező meredek reflektancia-emelkedést használja ki:",
+      "suggested": "A normalizált differenciált vörösél-index a vegetációs spektrum vörösél-tartományában bekövetkező meredek reflektancia-növekedést használja ki:",
+      "reason": "A „vörös élen” és „vörös éli” hunglish jellegű; a „vörösél-tartomány” a szokásos szakkifejezés. A „reflektancia-növekedés” természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "ahol a vörös éli sáv jellemzően 720 nm körül helyezkedik el",
+      "suggested": "ahol a vörösél-sáv központi hullámhossza jellemzően 720 nm körül van",
+      "reason": "A „vörös éli sáv” hibás terminus; a „központi hullámhossz” pontosabb műszaki megfogalmazás, mint a „helyezkedik el”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Shiratsuchi és munkatársai kimutatták, hogy a vörös éli sávokon alapuló indexek, mint az NDRE és a MERIS Terrestrial Chlorophyll Index (MTCI), viszonylag pontosan képesek felismerni a nitrogénhiányt mérsékelt vízstressz mellett -- olyan különbségtétel, amelyre az NDVI gyakran nem képes.",
+      "suggested": "Shiratsuchi és munkatársai kimutatták, hogy a vörösél-sávokon alapuló indexek, például az NDRE és a MERIS Terrestrial Chlorophyll Index (MTCI), mérsékelt vízstressz mellett is viszonylag pontosan képesek kimutatni a nitrogénhiányt — erre az NDVI gyakran nem képes.",
+      "reason": "A „mint” helyett a „például” természetesebb, a mondat vége tömörebb és magyarosabb. A „vörösél-sáv” a helyes terminus."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Az NDRE a vörös éli sávokkal felszerelt szenzorok elterjedésével nyert fontosságot.",
+      "suggested": "Az NDRE jelentősége a vörösél-sávval rendelkező szenzorok elterjedésével nőtt meg.",
+      "reason": "A „nyert fontosságot” tükörfordítás; magyarul természetesebb a „jelentősége nőtt meg”. A „vörös éli” terminológia itt is hibás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "A Sentinel-2 három vörös éli sávja és a drónra szerelhető multispektrális kamerák, mint a MicaSense RedEdge sorozat vörös éli csatornája az NDRE-t a precíziós nitrogéngazdálkodás standard eszközévé tette.",
+      "suggested": "A Sentinel-2 három vörösél-sávja, valamint az olyan elterjedt, drónra szerelhető multispektrális kamerák vörösél-csatornái, mint a MicaSense RedEdge sorozaté, az NDRE-t a precíziós nitrogéngazdálkodás egyik standard eszközévé tették.",
+      "reason": "Az eredeti mondat alany-állítmány egyeztetése hibás („sávja ... csatornája tette”), és a szerkezet nehézkes. A többes számú állítmány és az átrendezett szórend helyesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "critical",
+      "original": "szárazföldi gazdálkodási rendszerekben",
+      "suggested": "szárazgazdálkodási rendszerekben",
+      "reason": "A „dryland farming” nem „szárazföldi gazdálkodás”, hanem „szárazgazdálkodás”. Az eredeti fordítás jelentéshibás."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "critical",
+      "original": "amikor a kelés és a tőállás megállapodását értékelik",
+      "suggested": "amikor a kelést és az állománysűrűséget értékelik",
+      "reason": "A „stand establishment” fordítása itt hibás; a „tőállás megállapodása” értelmetlen. Magyar agronómiai szövegben a „kelés és az állománysűrűség értékelése” vagy „állománybeállottság” a megfelelő."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "amikor a záródott állomány kiküszöböli a talajháttér-jelet",
+      "suggested": "amikor a zárt növényállomány gyakorlatilag megszünteti a talajháttér hatását",
+      "reason": "A „kiküszöböli a ... jelet” szó szerinti és darabos; a „talajháttér hatása” szakmailag és stilárisan természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Érzékenyebb a klorofillkoncentrációra közepes-magas biomasszájú állományokban",
+      "suggested": "Érzékenyebb a klorofillkoncentrációra a közepes vagy nagy biomasszájú állományokban",
+      "reason": "A „közepes-magas” jelzős szerkezet magyartalan; a „közepes vagy nagy biomasszájú” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Vízdeficitindex (WDI) és felszíni vízindex (LSWI)",
+      "suggested": "Vízdeficit-index (WDI) és felszíni vízindex (LSWI)",
+      "reason": "Az összetett szakkifejezés kötőjeles írásmódja természetesebb és jobban követi a terminológiai gyakorlatot."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Sentinel-2's three red-edge bands",
+      "suggested": "Sentinel-2's red-edge and red-edge-adjacent bands",
+      "reason": "Sentinel-2 has bands commonly used around the red-edge region (B5, B6, B7, and often B8A adjacent to it). Calling all three simply 'red-edge bands' is common but slightly imprecise depending on definition; a more careful phrasing avoids overstatement."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "For agricultural surfaces, this emission occurs primarily in the thermal-infrared portion of the spectrum, between about 8000 and 14000 nm.",
+      "suggested": "For agricultural surfaces at typical field temperatures, this emission is primarily observed in the thermal-infrared portion of the spectrum, roughly between 8 and 14 µm (8000-14000 nm).",
+      "reason": "A megfogalmazás pontosabb, ha jelzi, hogy a mezőgazdasági felszínek hősugárzásának mérésére használt fő tartományról van szó; a 8-14 µm forma szakmailag szokásosabb a termális távérzékelésben."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The intensity of the emitted radiation is proportional to the surface temperature, so a thermal sensor pointed at a crop canopy can measure the temperature of the leaves.",
+      "suggested": "The emitted radiance increases nonlinearly with surface temperature, so a thermal sensor pointed at a crop canopy can estimate the canopy's radiometric temperature, subject to emissivity and atmospheric effects.",
+      "reason": "A hősugárzás intenzitása nem egyszerűen arányos a hőmérséklettel; a kapcsolat nemlineáris. A szenzor sem közvetlenül a levélhőmérsékletet méri, hanem radiometrikus hőmérsékletet becsül, amelyet az emisszivitás és a légkör is befolyásol."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A mezőgazdasági felszínek esetében ez a kibocsátás főként a spektrum termális infravörös tartományában történik, hozzávetőleg 8000 és 14 000 nm között.",
+      "suggested": "A mezőgazdasági felszínek esetében ez a kibocsátás főként a termális infravörös tartományban jelenik meg, hozzávetőleg 8 és 14 µm között.",
+      "reason": "A „spektrum termális infravörös tartományában” nehézkes, a 8-14 µm jelölés pedig természetesebb és szakmailag bevettebb a termális távérzékelésben."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "A kibocsátott sugárzás intenzitása arányos a felszíni hőmérséklettel, így a növényállományra irányított hőszenzor méri a levelek hőmérsékletét.",
+      "suggested": "A kibocsátott sugárzás intenzitása a felszíni hőmérséklet növekedésével nemlineárisan nő, ezért a növényállományra irányított hőszenzor az állomány radiometrikus hőmérsékletét becsli, amelyet az emisszivitás és a légköri hatások is befolyásolnak.",
+      "reason": "Az eredeti állítás fizikailag leegyszerűsítő és pontatlan. A szenzor nem közvetlenül a levélhőmérsékletet méri."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Miért fontos az állomány hőmérséklete? A válasz a transzspiráció.",
+      "suggested": "Miért fontos az állomány hőmérséklete? Ennek kulcsa a transzspiráció.",
+      "reason": "A „A válasz a transzspiráció” angolos, magyarul természetesebb a „kulcsa” vagy hasonló szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a légkör gőznyomáshiányát használja",
+      "suggested": "a levegő gőznyomásdeficitjét használja",
+      "reason": "A vapor pressure deficit bevett magyar megfelelője a „gőznyomásdeficit”; a „légkör gőznyomáshiánya” kevésbé természetes szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A CWSI-t sikeresen alkalmazták az öntözés ütemezéséhez a gyapottól és kukoricától a szőlőkig és gyümölcsösökig.",
+      "suggested": "A CWSI-t sikeresen alkalmazták az öntözés időzítésének támogatására számos kultúrában, a gyapottól és a kukoricától a szőlőig és a gyümölcsösökig.",
+      "reason": "Az „öntözés ütemezése” és a „gyapottól ... gyümölcsösökig” szerkezet kissé tükörfordításos; a javított változat gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Műholdas termális adatok a Landsat 8/9-ről (100 méteres termális felbontással, amely 30 méterre van újramintavételezve), az ASTER-ről (90 méteres termális felbontás) és különböző MODIS-termékekből állnak rendelkezésre.",
+      "suggested": "Műholdas termális adatok elérhetők például a Landsat 8/9-ről (100 m-es termális felbontás, 30 m-re újramintavételezve), az ASTER-ről (90 m-es termális felbontás) és különböző MODIS-termékekből.",
+      "reason": "Az eredeti mondat nehézkes és angolos. A javított változat természetesebb magyar szórendű és tömörebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "öntözési laterálisok",
+      "suggested": "öntözővezetékek",
+      "reason": "A „laterális” itt indokolatlan anglicizmus; magyar szaknyelvben az „öntözővezeték” vagy szükség esetén „oldalvezeték” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Drónokra szerelt hőkamerák 10-50 centiméteres felbontást érhetnek el, amely lehetővé teszi az egyedi vetéssorok, öntözési laterálisok, sőt akár az egyedi növények felismerését.",
+      "suggested": "A drónokra szerelt hőkamerák 10-50 cm-es felbontást is elérhetnek, így az egyes vetéssorok, öntözővezetékek, sőt akár az egyes növények is elkülöníthetők.",
+      "reason": "Az „egyedi” ismétlése és a mondatszerkezet angolos; a javított változat magyarosabb és gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "cseppöntöző elemeket",
+      "suggested": "csepegtetőelemeket",
+      "reason": "A „drip emitters” bevett magyar megfelelője a „csepegtetőelem” vagy „csepegtetőtest”, nem a tükörfordításos „cseppöntöző elem”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "a napfényes levelek",
+      "suggested": "a napsütötte levelek",
+      "reason": "A „napfényes levelek” kevésbé természetes magyarul; a „napsütötte levelek” idiomatikusabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "fizikailag értelmes sugárzási fényerő- (radiancia-), majd reflektanciaértékekké",
+      "suggested": "fizikailag értelmezhető radiancia-, majd reflektanciaértékekké",
+      "reason": "A „sugárzási fényerő” itt hibás szakkifejezés; a remote sensing terminológiában a „radiancia” a bevett forma. A „fizikailag értelmes” helyett természetesebb a „fizikailag értelmezhető”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az általános munkafolyamat több szakaszon halad végig",
+      "suggested": "Az általános munkafolyamat több szakaszból áll",
+      "reason": "A „szakaszon halad végig” angolos, tükörfordítás jellegű megfogalmazás; magyarul természetesebb a „szakaszból áll”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A napfény kétszer halad át a légkörön, mire a műholdszenzorhoz ér",
+      "suggested": "A napfény a műholdas távérzékelés során kétszer halad át a légkörön, mire a jel eljut a szenzorig",
+      "reason": "Az eredeti mondat pontatlanul azt sugallja, hogy maga a napfény érkezik a szenzorhoz; valójában a felszínről visszavert sugárzás jut el a szenzorig."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "és a légköri összetevők (vízgőz, aeroszolok, ózon) szórják és elnyelik az energiát az útvonalon",
+      "suggested": "és a légköri összetevők (vízgőz, aeroszolok, ózon) útközben szórják és nyelik el a sugárzást",
+      "reason": "A „szórják és elnyelik az energiát az útvonalon” nehézkes és kevéssé szakmai; a „sugárzást” pontosabb, a szórend is természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "felfelé néző besugárzásmérővel (irradianciaszenzorral) rendelkeznek, amelyek",
+      "suggested": "felfelé néző besugárzásmérővel (irradianciaszenzorral) rendelkeznek, amelyekkel",
+      "reason": "A mondat szerkezete hibás: nem a szenzorok „mérnek” többes számban a mellékmondatban, hanem az eszközzel mérik a beeső sugárzást. A „besugárzásmérő” mellett az „irradianciaszenzor” megfelelő."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a talaj megfelelő helyéhez tartozzon",
+      "suggested": "a felszínen a megfelelő helyhez tartozzon",
+      "reason": "A „ground” itt nem feltétlenül „talaj”, hanem általánosabban felszín/földfelszín. A magyar szaknyelvben ez természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "mozgásból származó struktúra (structure-from-motion) alapú fotogrammetriai szoftverrel",
+      "suggested": "structure-from-motion alapú fotogrammetriai szoftverrel",
+      "reason": "A „mozgásból származó struktúra” tükörfordítás és nem bevett magyar szakkifejezés. A fejlesztői utasítás szerint a structure-from-motion angolul maradjon."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "egy szegélymentes, geometriailag pontos térkép",
+      "suggested": "egy összefüggő, geometriailag pontos térkép",
+      "reason": "A „seamless” itt nem „szegélymentes”, hanem „illesztési határok nélküli / összefüggő”. Az „összefüggő” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A felhőmaszkolás eltávolítja a felhővel szennyezett pixeleket a műholdképekből.",
+      "suggested": "A felhőmaszkolás kiszűri a felhővel fedett vagy felhő által befolyásolt pixeleket a műholdképeken.",
+      "reason": "A felhőmaszkolás jellemzően nem „eltávolítja” a pixeleket, hanem maszkolja/kiszűri őket. A „felhővel szennyezett” sem szerencsés szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "atmoszférikusan korrigált",
+      "suggested": "atmoszferikusan korrigált",
+      "reason": "A magyar szaknyelvben az „atmoszferikus korrekció” elterjedtebb forma, mint az „atmoszférikus”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "egyszerű sávmatematikai műveletekkel számíthatók",
+      "suggested": "egyszerű sávok közötti matematikai műveletekkel számíthatók",
+      "reason": "A „band-math” tükörfordítása érthető, de a „sávmatematikai” nehézkes; magyarul természetesebb a kifejtett forma."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A biomasszabecslés a föld feletti összesített növényi anyag mennyiségét térképezi.",
+      "suggested": "A biomasszabecslés a felszín feletti növényi biomassza mennyiségét térképezi fel.",
+      "reason": "Az „above-ground plant material” szakmailag pontosabban „felszín feletti növényi biomassza”, nem „föld feletti összesített növényi anyag”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A növénytípus-osztályozás idősorozat-spektrális aláírások alapján azonosítja, milyen kultúra nő az egyes táblákon.",
+      "suggested": "A kultúratípus-osztályozás idősoros spektrális mintázatok alapján azonosítja, milyen növénykultúra található az egyes táblákon.",
+      "reason": "A „crop type classification” mezőgazdasági kontextusban inkább „kultúratípus-osztályozás”. Az „idősorozat-spektrális aláírások” nehézkes; az „idősoros spektrális mintázatok” természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Algorithms such as Sen2Cor (for Sentinel-2) or the Landsat Surface Reflectance product remove these atmospheric effects to produce surface reflectance values that are comparable across dates and locations.",
+      "suggested": "Algorithms such as Sen2Cor (for Sentinel-2) or Landsat surface reflectance processing reduce atmospheric effects to produce surface reflectance values that are more comparable across dates and locations.",
+      "reason": "Atmospheric correction does not perfectly remove all atmospheric effects; it reduces them. Also, naming it as a generic processing stream is safer than referring to a single product label, which has changed across Landsat collections and platforms."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A feldolgozott távérzékelési adatok valódi értéke akkor realizálódik, amikor azokat térinformatikai rendszerbe (GIS) vagy gazdaságirányítási információs rendszerbe (FMIS) integrálják.",
+      "suggested": "A feldolgozott távérzékelési adatok valódi értéke akkor mutatkozik meg, amikor azokat térinformatikai rendszerbe (GIS) vagy gazdaságirányítási információs rendszerbe (FMIS) integrálják.",
+      "reason": "A „realizálódik” itt tükörfordítás-ízű, magyarul természetesebb a „mutatkozik meg” vagy „érvényesül”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hozamtörténeti rétegekkel",
+      "suggested": "hozamtérkép-előzményekkel",
+      "reason": "A precíziós mezőgazdaságban a „yield history layers” magyarul természetesebben kapcsolódik a hozamtérkép terminológiájához, nem a „hozamtörténeti” alakhoz."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "változó dózisú inputkijuttatás",
+      "suggested": "változó dózisú kijuttatás",
+      "reason": "Az „inputkijuttatás” nehézkes és kevéssé bevett; a megadott terminológia szerint a helyes szakkifejezés a „változó dózisú kijuttatás”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egy növényi válaszmodellel",
+      "suggested": "egy növényi reakciómodellel",
+      "reason": "A „crop response model” magyar szaknyelvben természetesebben „reakciómodell”; a „válaszmodell” érthető, de kevésbé bevett."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a várható termékárakkal",
+      "suggested": "a várható terményárakkal",
+      "reason": "Az angol „expected crop prices” itt mezőgazdasági terményárakat jelent, nem általános „termékárakat”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "változó dózisú vezérlőjébe",
+      "suggested": "változó dózisú kijuttatás vezérlőjébe",
+      "reason": "A „variable-rate application controller” pontosabban a változó dózisú kijuttatás vezérlője; a jelenlegi forma hiányos és szakszerűtlenebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A nagy mennyiségű spektrális aláíráson és terepi referenciaadaton betanított gépi tanulási algoritmusok",
+      "suggested": "A nagy mennyiségű spektrális mintázaton és terepi referenciaadaton betanított gépi tanulási algoritmusok",
+      "reason": "A „spectral signatures” szó szerinti fordítása („spektrális aláírás”) magyarul idegenül hat; a „spektrális mintázat” természetesebb szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "növényfajokat osztályozni",
+      "suggested": "növénykultúrákat osztályozni",
+      "reason": "Az angol „crop types” itt inkább termesztett kultúrákra utal, nem botanikai értelemben vett növényfajokra."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "borítottságot mérni",
+      "suggested": "lombkorona-borítottságot mérni",
+      "reason": "A „canopy cover” pontosabb megfelelője a „lombkorona-borítottság”; a „borítottság” önmagában túl általános."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Deep learning models applied to high-resolution drone imagery can count individual plants, measure canopy cover, and identify weed species -- tasks that would be impossible with traditional index-based approaches.",
+      "suggested": "Deep learning models applied to high-resolution drone imagery can count individual plants, measure canopy cover, and identify weed species -- tasks that are difficult or far less reliable with traditional index-based approaches alone.",
+      "reason": "Az „impossible” túlzó állítás. Hagyományos indexalapú módszerekkel bizonyos esetekben részben megoldhatók ezek a feladatok, bár általában kevésbé megbízhatóan és kisebb részletességgel."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "tápanyag-input",
+      "suggested": "tápanyag-ráfordítás",
+      "reason": "Az „input” itt hunglish jellegű; magyar szaknyelvben természetesebb a „ráfordítás”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "térben explicit, tenyészidőszaki értékelést nyújt",
+      "suggested": "térben részletes, tenyészidőszaki értékelést nyújt",
+      "reason": "A „spatially explicit” tükörfordítása („térben explicit”) magyartalan; szakmailag természetesebb a „térben részletes” vagy „helyspecifikus”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A vörös éli és NIR reflektancián alapuló vegetációs indexek",
+      "suggested": "A red-edge és NIR reflektancián alapuló vegetációs indexek",
+      "reason": "A „vörös éli” hibás/mesterkélt fordítás; a megadott terminológiai elv szerint az angol „red-edge” megtartandó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "klorofillindexek",
+      "suggested": "klorofill-indexek",
+      "reason": "Összetett szakmai kifejezésben a kötőjeles forma természetesebb és jobban olvasható."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "szufficiencia-index vagy válaszindex módszerrel",
+      "suggested": "ellátottsági index vagy response index módszerrel",
+      "reason": "A „szufficiencia-index” nehézkes tükörfordítás; magyarul természetesebb az „ellátottsági index”, miközben a bevett angol „response index” akár eredetiben is hagyható."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "medium",
+      "original": "Ezt a megközelítést kereskedelmi rendszerekben valósították meg",
+      "suggested": "Ez a megközelítés kereskedelmi rendszerekben is megjelent",
+      "reason": "A szenvedő jellegű, nehézkes megfogalmazás helyett természetesebb aktívabb szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "változó dózisú nitrogén-kijuttatási térképeket",
+      "suggested": "változó dózisú nitrogén-kijuttatási előírástérképeket",
+      "reason": "A „prescription map” szakmailag pontosabban „előírástérkép”, nem általános „térkép”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "a távérzékeléssel irányított tenyészidőszaki nitrogéngazdálkodásról kimutatták, hogy",
+      "suggested": "kimutatták, hogy a távérzékeléssel támogatott tenyészidőszaki nitrogéngazdálkodás",
+      "reason": "Az eredeti szórend nehézkes; a javított változat gördülékenyebb, és a „támogatott” természetesebb, mint az „irányított”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hiányos területekre",
+      "suggested": "nitrogénhiányos területekre",
+      "reason": "A „hiányos területek” pontatlan; itt a nitrogénellátás hiányáról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Terepszemle és anomáliadetektálás",
+      "suggested": "Terepi felderítés és anomáliaészlelés",
+      "reason": "Az „anomáliadetektálás” idegenszerű; a magyar szaknyelvben természetesebb az „anomáliaészlelés”, a „crop scouting” pedig inkább „terepi felderítés”, mint „terepszemle”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A távérzékelés által végzett detektálás és a terepi szemlén alapuló diagnózis kombinációja",
+      "suggested": "A távérzékelésen alapuló észlelés és a terepi szemlével végzett diagnózis kombinációja",
+      "reason": "Az eredeti szerkezet tükörfordításos és nehézkes; a javított változat természetesebb magyar mondat."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "rossz vízgazdálkodás",
+      "suggested": "rossz vízelvezetés",
+      "reason": "Az angol „poor drainage” jelentése itt „rossz vízelvezetés”, nem általános „rossz vízgazdálkodás”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A kép térbeli információja ezután felhasználható célzott kezelés alkalmazásához",
+      "suggested": "A felvétel térbeli információi ezután célzott beavatkozásra használhatók",
+      "reason": "Az eredeti megfogalmazás körülményes és részben tükörfordítás; a javított változat tömörebb és természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "By comparing the spectral signal from each part of a field to a reference area known to have sufficient nitrogen (using a sufficiency index or response index approach), the system can identify zones that are nitrogen-deficient and calculate the additional fertilizer needed.",
+      "suggested": "By comparing the spectral signal from each part of a field to a well-fertilized reference strip or area (using a sufficiency index or response index approach), the system can identify likely nitrogen-deficient zones and estimate an additional nitrogen requirement.",
+      "reason": "A remote sensing system typically estimates N need rather than directly calculating exact fertilizer required; reference strips are commonly used, and the original wording is slightly too deterministic."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "areas of reduced vigor appear as cool colors (lower index values), while healthy zones appear as warm colors (higher values)",
+      "suggested": "areas of reduced vigor often appear as cool colors (lower index values), while healthy zones often appear as warm colors (higher values), depending on the color ramp used",
+      "reason": "Color assignment is visualization-dependent; low values are not inherently always shown as cool colors."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A távérzékelés jelentős lehetőségeket mutatott a növényi betegségek, kártevőfertőzések és gyomfoltok kimutatásában, bár a technológia sok ilyen alkalmazásnál még fejlődőben van.",
+      "suggested": "A távérzékelés jelentős potenciált mutat a növényi betegségek, kártevő-fertőzések és gyomfoltok kimutatásában, bár ezek közül sok alkalmazás még fejlesztés alatt áll.",
+      "reason": "A „lehetőségeket mutatott” és a „technológia ... fejlődőben van” angolos, nehézkes megfogalmazás. A javasolt változat természetesebb magyar szaknyelvi stílus."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "módosítják az állomány architektúráját",
+      "suggested": "megváltoztatják az állomány szerkezetét",
+      "reason": "Az „architektúra” itt fölöslegesen idegen hangzású; magyar agrárszaknyelvben a „szerkezet” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az egészséges növények magas NIR és alacsony látható tartománybeli reflektanciát mutatnak",
+      "suggested": "Az egészséges növények a NIR-tartományban magas, a látható tartományban pedig alacsony reflektanciát mutatnak",
+      "reason": "A mondat így nyelvtanilag pontosabb és gördülékenyebb; a „magas NIR” önmagában hiányos szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Betegségdetektálást számos kórokozó-gazdanövény rendszerre demonstráltak",
+      "suggested": "A betegségdetektálást számos kórokozó–gazdanövény rendszerben igazolták",
+      "reason": "A „demonstráltak” tükörfordítás, a „rendszerre” pedig helytelen vonzat. A „kórokozó–gazdanövény rendszerben igazolták” szakmailag és nyelvileg jobb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "búza csíkos mozaik vírust őszi búzában műholdas felvételek alapján",
+      "suggested": "az őszi búza wheat streak mosaic vírusos fertőzését műholdfelvételek alapján",
+      "reason": "A vírusnév magyarítása itt pontatlan és szokatlan; a nemzetközileg használt név megtartása indokoltabb. A szerkezetet is magyarosítani kellett."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "lisztharmatot búzában az 580-710 nm-es tartomány reflektanciájával",
+      "suggested": "a búza lisztharmat-fertőzését az 580–710 nm-es tartomány reflektanciája alapján",
+      "reason": "Az eredeti felsorolási elem töredékes és nehezen olvasható; a javított változat világosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "szőlő levélsodródás-betegséget többindexes elemzéssel",
+      "suggested": "a szőlő levélsodródás-betegségét több indexen alapuló elemzéssel",
+      "reason": "A „többindexes” hunglish jellegű, a „több indexen alapuló” természetesebb magyar szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "cukorrépai gombás betegségeket spektrális aláírásokkal",
+      "suggested": "a cukorrépa gombás betegségeit spektrális mintázatok alapján",
+      "reason": "A „spektrális aláírás” érthető, de magyar szakmai szövegben a „spektrális mintázat” vagy „spektrális jellegzetesség” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gyomdetektálás a távérzékelés segítségével a termesztett növény és a gyomfajok közötti spektrális és texturális különbségeket használja ki.",
+      "suggested": "A távérzékelésen alapuló gyomdetektálás a kultúrnövények és a gyomfajok közötti spektrális és texturális különbségeket használja ki.",
+      "reason": "A javított változat természetesebb szórendű, és a „termesztett növény” helyett a „kultúrnövény” a bevett szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "helyi-specifikus herbicidkijuttatás",
+      "suggested": "helyspecifikus herbicidkijuttatás",
+      "reason": "A precíziós mezőgazdaságban a bevett magyar szakkifejezés a „helyspecifikus”, nem a „helyi-specifikus”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A kártevődetektálás kutatásai vizsgálták a takácsatkák kimutatását gyapotban",
+      "suggested": "A kártevő-detektálással kapcsolatos kutatások vizsgálták a takácsatka-fertőzés kimutatását gyapotban",
+      "reason": "A „kártevődetektálás kutatásai” nehézkes, a „takácsatkák kimutatása” pedig pontatlanabb, mint a fertőzés kimutatása."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A hőkamerák képesek azonosítani a rovarszívogatás okozta csökkent párologtatású területeket.",
+      "suggested": "A hőkamerák képesek azonosítani a rovarok táplálkozási kártétele miatt csökkent transzspirációjú területeket.",
+      "reason": "A „rovarszívogatás” és a „csökkent párologtatású” kevésbé precíz; a „transzspiráció” itt szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A CWSI-alapú termális öntözésütemezést már tárgyaltuk.",
+      "suggested": "A CWSI-alapú hőkamerás öntözésütemezést már tárgyaltuk.",
+      "reason": "A „termális” itt anglicizmus; magyarul a „hőkamerás” vagy „termikus” természetesebb. Ebben a kontextusban a „hőkamerás” a legérthetőbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A termális érzékelésen túl számos megközelítés használ reflektanciaalapú indexeket és energiamérleg-modelleket",
+      "suggested": "A termikus távérzékelésen túl számos megközelítés alkalmaz reflektanciaalapú indexeket és energiamérleg-modelleket",
+      "reason": "A „termális érzékelés” kevésbé bevett, a „termikus távérzékelés” pontosabb szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "földfelszíni meteorológiai adatokat",
+      "suggested": "felszíni meteorológiai adatokat",
+      "reason": "A „ground-based meteorological data” jelentése itt nem „földfelszíni”, hanem földi/felszíni mérőállomásokból származó adat. A „földfelszíni” félrevezető lehet."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "felosztja azt szenzibilis és látens hő (evapotranszspiráció) között",
+      "suggested": "majd azt a szenzibilis hő és a látens hőáram (azaz az evapotranszspiráció) között osztja meg",
+      "reason": "Az eredeti megfogalmazás fizikailag és nyelvileg pontatlan. Az energiamérlegben hőáramokról van szó, nem egyszerűen „hőről”."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Healthy plants exhibit high NIR reflectance and low visible reflectance, while stressed plants show the opposite pattern.",
+      "suggested": "Healthy plants typically exhibit high NIR reflectance and relatively low visible reflectance, while stressed plants often show reduced NIR reflectance and increased reflectance in parts of the visible spectrum.",
+      "reason": "The original is oversimplified and can be technically misleading. Stress does not produce a uniform 'opposite pattern' across the entire visible range; responses vary by stress type, severity, and wavelength."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "drone-based thermal mapping at centimeter resolution can reveal individual irrigation zones",
+      "suggested": "drone-based thermal mapping at sub-meter to centimeter-scale spatial resolution can reveal fine-scale irrigation patterns",
+      "reason": "Claiming centimeter resolution for operational thermal mapping is too broad and can be misleading, since effective thermal ground resolution depends strongly on sensor type, flight altitude, optics, and processing; 'irrigation zones' is also more interpretive than directly observed."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "közvetett információt nyújt az alattuk rejlő talajkincsről is",
+      "suggested": "közvetett információt nyújt az alattuk lévő talajról is",
+      "reason": "A „talajkincs” hunglish/jelentésbővítő fordítás; szakszerűtlen ebben a kontextusban. A forrás egyszerűen az underlying soil resource-ra utal, amit itt természetesebben „talaj”-ként érdemes visszaadni."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a csupasz talaj multispektrális felvételei",
+      "suggested": "a csupasz talajról készült multispektrális felvételek",
+      "reason": "Magyarul természetesebb és pontosabb szerkezet; az eredeti kissé tükörfordításos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a szikesség",
+      "suggested": "a sótartalom",
+      "reason": "Az angol „salinity” általánosabban sótartalmat/sófelhalmozódást jelent. A „szikesség” szűkebb, pedológiai értelemben specifikusabb fogalom, ezért itt pontatlan lehet."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A tenyészidőszak alatt a vegetációs indexekkel mért állomány-vitalitás tükrözi az alatta lévő talaj termelőképességét.",
+      "suggested": "A tenyészidőszakban a vegetációs indexek alapján jellemzett állományvitalitás tükrözi az alatta lévő talaj termőképességét.",
+      "reason": "Az „állomány-vitalitás” kötőjeles alak és a „mért” szerkezet nehézkes; a „termelőképesség” helyett a talajra a „termőképesség” a bevett szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A többéves vegetációsindex-térképek talajtérképekkel, elektromos vezetőképesség-mérésekkel és domborzati információkkal történő összevetésével",
+      "suggested": "A többéves vegetációsindex-térképek talajmintavételi adatokkal, elektromos vezetőképesség-térképekkel és domborzati információkkal való összevetésével",
+      "reason": "Az angol forrásban „soil sample data” és „electrical conductivity maps” szerepel, nem általános „talajtérképek” és nem pusztán „mérések”. Ez fordítási pontatlanság."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "medium",
+      "original": "a távérzékelési adatok a lehatárolási folyamat egyik legfontosabb bemenetét képezik",
+      "suggested": "a távérzékelési adatok a lehatárolás egyik legfontosabb bemenő adatai",
+      "reason": "A „bemenetét képezik” nehézkes, bürokratikus szerkezet; magyarul egyszerűbben és természetesebben fogalmazható."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Bizonytalanság kezelése a térbeli adatokban",
+      "suggested": "A térbeli adatok bizonytalanságának kezelése",
+      "reason": "A cím jelenlegi alakja kevésbé természetes magyarul; a javított változat szabatosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A geostatisztikai módszerek, különösen a krigelés",
+      "suggested": "A geostatisztikai módszerek, különösen a kriging",
+      "reason": "A terminológiában a „kriging” alak széles körben használtabb és egyértelműbb a szakmai szövegekben; a „krigelés” kevésbé egységes."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "nem csak az érdeklődésre számot tartó növényi tulajdonságot tükrözi",
+      "suggested": "nemcsak a vizsgált növényi tulajdonságot tükrözi",
+      "reason": "Az „érdeklődésre számot tartó” tükörfordításos és körülményes; a „vizsgált” szakmailag természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "végleges mérési eredménynek",
+      "suggested": "önmagában döntő érvényű mérésnek",
+      "reason": "A „definitive measurement” jelentése itt nem egyszerűen „végleges mérési eredmény”, hanem olyan mérés, amelyet önmagában perdöntőnek tekintenének. A javítás pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ezek az akadályok azonban gyorsan erodálódnak.",
+      "suggested": "Ezek az akadályok azonban gyorsan csökkennek.",
+      "reason": "Az „erodálódnak” itt tükörfordítás és magyartalan; természetesebb a „csökkennek” vagy „fokozatosan leépülnek”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A drónhardver költségei a tízezer dolláros nagyságrendről néhány ezerre csökkentek a képes mezőgazdasági rendszerek esetében.",
+      "suggested": "A mezőgazdasági célra is alkalmas drónrendszerek ára a több tízezer dolláros szintről néhány ezer dollárra csökkent.",
+      "reason": "A „képes mezőgazdasági rendszerek” hibás, félrefordított szerkezet; az angol „capable agricultural systems” jelentése itt „mezőgazdasági célra is alkalmas rendszerek”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "feldolgozott vegetációsindex-térképeket és gazdálkodási ajánlásokat jelenítenek meg közvetlenül a gazdálkodók okostelefonján",
+      "suggested": "feldolgozott vegetációs index térképeket és gazdálkodási javaslatokat jelenítenek meg közvetlenül a gazdálkodók okostelefonján",
+      "reason": "A „vegetációsindex-térkép” kötőjeles alakja nehézkes; a „gazdálkodási ajánlás” helyett a szaknyelvben természetesebb a „gazdálkodási javaslat”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A jövőbe tekintve számos trend konvergálása bővíti a távérzékelés mezőgazdasági szerepét.",
+      "suggested": "A jövőbe tekintve több, egymással összefonódó trend is erősíti a távérzékelés szerepét a mezőgazdaságban.",
+      "reason": "A „trend konvergálása” hunglish jellegű és nehézkes; a javított változat természetesebb magyar szórendű és stílusú."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "javítva a visszatérési időt és a térbeli felbontást",
+      "suggested": "javítva az újralátogatási időt és a térbeli felbontást",
+      "reason": "A remote sensing szaknyelvben a „revisit time” bevett megfelelője az „újralátogatási idő”, nem a „visszatérési idő”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "kijuttatási térképeket generálni",
+      "suggested": "változó dózisú kijuttatási térképeket készíteni",
+      "reason": "A precíziós mezőgazdaságban a „prescription map” pontosabb megfelelője a „változó dózisú kijuttatási térkép”; a „generálni” helyett magyarosabb a „készíteni”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A szenzorok miniatürizálása a hiperspektrális és termális képességeket kisebb, olcsóbb platformokra hozza.",
+      "suggested": "A szenzorok miniatürizálása lehetővé teszi, hogy a hiperspektrális és termális érzékelés kisebb és olcsóbb platformokon is elérhető legyen.",
+      "reason": "A „képességeket platformokra hozza” tükörfordítás; a javított változat természetes magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Szókratész filozófiai vágyálmától a Föld fölé emelkedésről",
+      "suggested": "Szókratész filozófiai törekvésétől, hogy a Föld fölé emelkedve szemléljük a világot,",
+      "reason": "A „vágyálom” pejoratív és pontatlan az angol „philosophical aspiration” fordítására; a „törekvés” pontosabb és stílusban is megfelelőbb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Mulla, D. J. (2013). Twenty five years of remote sensing in precision agriculture: Key advances and remaining knowledge gaps. *Biosystems Engineering*, 114(4), 358--371.",
+      "suggested": "Mulla, D. J. (2013). Twenty-five years of remote sensing in precision agriculture: Key advances and remaining knowledge gaps. *Biosystems Engineering*, 114(4), 358--371.",
+      "reason": "A compound modifier before a noun should be hyphenated in standard academic English: 'Twenty-five years'."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Bellvert, J., Zarco-Tejada, P., Girona, J., and Fereres, E. (2014). Mapping crop water stress index in a 'Pinot-noir' vineyard: Comparing ground measurements with thermal remote sensing from an unmanned aerial vehicle. *Precision Agriculture*, 15, 361--376.",
+      "suggested": "Bellvert, J., Zarco-Tejada, P., Girona, J., and Fereres, E. (2014). Mapping crop water stress index in a 'Pinot Noir' vineyard: Comparing ground measurements with thermal remote sensing from an unmanned aerial vehicle. *Precision Agriculture*, 15, 361--376.",
+      "reason": "The cultivar name is normally written as 'Pinot Noir', not 'Pinot-noir'; the hyphenated lowercase form is nonstandard bibliographically."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Pinter, P., Hatfield, J., Schepers, J., Barnes, E., Moran, M., Daughtry, C., and Upchurch, D. (2003). Remote sensing for crop management. *Photogrammetric Engineering and Remote Sensing*, 69, 647--664.",
+      "suggested": "Pinter, P. J. Jr., Hatfield, J. L., Schepers, J. S., Barnes, E. M., Moran, M. S., Daughtry, C. S. T., and Upchurch, D. R. (2003). Remote sensing for crop management. *Photogrammetric Engineering & Remote Sensing*, 69(6), 647--664.",
+      "reason": "The reference appears incomplete/inconsistently formatted versus the standard citation: author initials are truncated, the journal title conventionally uses '&', and the issue number is typically given for precise bibliographic identification."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "Shiratsuchi, L. S., Ferguson, R., Adamchuk, V., Shanahan, J., and Slater, G. (2011). Integration of UAS and active crop canopy sensor for crop monitoring. *Proceedings of the 2011 AUVSI Conference*, Washington, DC.",
+      "suggested": "Shiratsuchi, L. S., Ferguson, R. B., Adamchuk, V. I., Shanahan, J. F., and Slater, G. P. (2011). Integration of aerial and ground-based sensing for crop monitoring. *Proceedings of the 2011 AUVSI Conference*, Washington, DC.",
+      "reason": "The cited title is likely inaccurate or at least nonstandard for this conference paper; known versions of this citation use fuller author initials and a different title formulation referring to aerial and ground-based sensing rather than 'UAS and active crop canopy sensor'."
+    }
+  ]
 }
