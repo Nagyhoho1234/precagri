@@ -47,7 +47,7 @@ A magyar szöveg az angol fordítása. Ellenőrizd:
 - Crop canopy: növényállomány
 - Electrical conductivity: elektromos vezetőképesség
 - Decision support: döntéstámogatás
-- GIS, DEM, GNSS, RTK, NDVI, ISOBUS, IoT → maradjon angolul
+- GIS, DEM, GNSS, RTK, NDVI, ISOBUS, IoT, edge computing, cloud, backend, frontend, deep learning → maradjon angolul (a magyar IT közösség ezeket angolul használja)
 
 **Stílus:**
 - Természetes magyar tudományos próza kell, nem "fordításszagú"
