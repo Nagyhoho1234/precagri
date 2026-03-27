@@ -1,414 +1,421 @@
 [
   {
     "type": "mcq",
-    "question": "Mi különbözteti meg leginkább a precíziós mezőgazdaság fejlődését a mezőgazdaság korábbi korszakaitól a fejezet szerint?",
+    "question": "Miért tekinti a fejezet a precíziós mezőgazdaság fejlődését gyökeresen másnak a mezőgazdaság korábbi korszakaihoz képest?",
     "options": [
-      "A) A fejlődés teljesen kiszámíthatóvá vált",
-      "B) A változás üteme sokkal gyorsabb és meredekebb",
-      "C) A technológiai fejlődés kizárólag a vetőmagokra korlátozódik",
-      "D) A gazdálkodók már nem vállalnak kockázatot"
+      "A) Mert kizárólag új vetőmagfajták jelentek meg",
+      "B) Mert a változás üteme néhány évtized alatt rendkívül felgyorsult és sokféle digitális technológiát kapcsol össze",
+      "C) Mert a gazdálkodók teljesen felhagytak a géphasználattal",
+      "D) Mert a fejlődés csak a műtrágyázásra korlátozódik"
     ],
     "correct": "B",
-    "explanation": "A szöveg hangsúlyozza, hogy a precíziós mezőgazdaságban a változás üteme gyökeresen más: néhány évtized alatt jutott el a kísérleti hozammérőktől a műholdakig, drónokig és gépi tanulásig.",
+    "explanation": "A szöveg szerint alig három évtized alatt a terület a kísérleti hozammérőktől eljutott a műholdakig, drónokig és gépi tanulásig, ami a korábbi fokozatos fejlődéshez képest sokkal gyorsabb és átfogóbb változás.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Melyik térségben vált a GPS-vezérlésű automata kormányzás alapfelszereltséggé az új traktorokon a legfejlettebb rendszerekben?",
+    "question": "Melyik gyakorlat terjedése marad el leginkább az egyszerűbb kormányzási és szakaszolási technológiákétól?",
     "options": [
-      "A) Csak Afrikában",
-      "B) Csak Délkelet-Ázsiában",
-      "C) Észak-Amerikában, Nyugat-Európában, Ausztráliában és Dél-Amerika egyes részein",
-      "D) Kizárólag Magyarországon"
+      "A) A GPS-vezérlésű automata kormányzás",
+      "B) A hozammérők használata",
+      "C) Az adatigényesebb gyakorlatok, például a differenciált vetés és a többéves talajmintavételen alapuló térképezés",
+      "D) A hagyományos talajművelés"
     ],
     "correct": "C",
-    "explanation": "A fejezet ezeket a régiókat említi a technológiailag legfejlettebb nagyüzemi gabonatermesztési rendszerek példáiként.",
+    "explanation": "A fejezet kiemeli, hogy az adatigényesebb gyakorlatok bevezetése messze elmarad az egyszerűbb technológiákétól.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Melyik technológia elterjedése marad el leginkább az egyszerűbb kormányzási és szakaszolási megoldásokétól?",
+    "question": "Melyik állítás írja le legpontosabban a precíziós mezőgazdaság jelenlegi globális elterjedését?",
     "options": [
-      "A) Adatigényesebb gyakorlatok, például differenciált vetés és többéves talajmintavételi térképezés",
-      "B) A hagyományos ekék használata",
-      "C) A kézi vetés",
-      "D) Az öntözés teljes elhagyása"
+      "A) Világszerte egységesen magas szintű az alkalmazás",
+      "B) Az alkalmazás egyenetlen, de gyorsuló, jelentős regionális és üzemméret szerinti különbségekkel",
+      "C) Csak Európában terjed",
+      "D) Kizárólag a kistermelők használják"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg hangsúlyozza, hogy a kép egyenetlen, de gyorsuló elterjedést mutat, jelentős különbségekkel régiók, üzemméretek és kultúrák között.",
+    "chapter_num": 19
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik térségben vált alapfelszereltséggé az új traktorokon a GPS-vezérlésű automata kormányzás a technológiailag legfejlettebb rendszerekben?",
+    "options": [
+      "A) Kizárólag Afrikában",
+      "B) Észak-Amerikában, Nyugat-Európában, Ausztráliában és Dél-Amerika egyes részein",
+      "C) Csak Magyarországon",
+      "D) Csak Ázsia kistermelői körében"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet ezeket a régiókat nevezi meg a technológiailag legfejlettebb nagyüzemi gabonatermesztési rendszerek példáiként.",
+    "chapter_num": 19
+  },
+  {
+    "type": "mcq",
+    "question": "Mit jelez leginkább az, hogy Magyarországon az RTK korrekciós hálózat több mint 1,2 millió hektárt fed le, miközben a gazdaságok többsége még hagyományos módon működik?",
+    "options": [
+      "A) A technikai infrastruktúra megléte önmagában nem garantálja a széles körű átállást",
+      "B) Az RTK használhatatlan a mezőgazdaságban",
+      "C) Magyarországon nincs precíziós képzés",
+      "D) A precíziós gazdálkodás már teljesen általános"
     ],
     "correct": "A",
-    "explanation": "A szöveg szerint az adatigényesebb gyakorlatok bevezetése jóval lassabb, mint az egyszerűbb automatizálási technológiáké.",
+    "explanation": "A szöveg szerint bár az infrastruktúra fejlődik, a gazdaságok többsége még hagyományos gazdálkodást folytat, tehát az infrastruktúra önmagában nem elég.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Mi jellemzi leginkább a magyarországi helyzetet a fejezet alapján?",
+    "question": "Az indiai Karnataka államban végzett felmérés alapján melyik tényező volt a leggyakrabban megjelölt akadály a precíziós technológiák bevezetésében?",
     "options": [
-      "A) A gazdaságok többsége már teljesen autonóm módon működik",
-      "B) Nincs RTK-hálózat mezőgazdasági célra",
-      "C) Az RTK-hálózat jelentős lefedettséget biztosít, de a gazdaságok többsége még hagyományosan gazdálkodik",
-      "D) Magyarországon nincs precíziós mezőgazdasági felsőoktatás"
-    ],
-    "correct": "C",
-    "explanation": "A szöveg szerint az RTK-hálózat már mintegy háromezer gépet és több mint 1,2 millió hektárt fed le, ugyanakkor a gazdaságok többsége még hagyományos gazdálkodást folytat.",
-    "chapter_num": 19
-  },
-  {
-    "type": "mcq",
-    "question": "Miért nem elegendő önmagában jobb szenzorokat fejleszteni a kistermelők technológiai lemaradásának megoldására?",
-    "options": [
-      "A) Mert a szenzorok mindig pontatlanok",
-      "B) Mert a problémák rendszerszintűek: infrastruktúra, oktatás, finanszírozás és agrárpolitika is érintett",
-      "C) Mert a kistermelők nem termelnek élelmiszert",
-      "D) Mert a precíziós mezőgazdaság csak nagyüzemekben működhet"
+      "A) A túl magas terméshozam",
+      "B) Az anyagi korlátok",
+      "C) A túl sok rendelkezésre álló szakember",
+      "D) A túlzott gépesítés"
     ],
     "correct": "B",
-    "explanation": "A fejezet világosan kimondja, hogy a korlátok nem pusztán technikaiak, hanem rendszerszintű beavatkozást igényelnek.",
+    "explanation": "A felmérés szerint a gazdálkodók 60 százaléka az anyagi korlátokat jelölte meg elsődleges akadályként.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Melyik tényező NEM szerepel a kistermelők előtt álló fő akadályok között a szövegben?",
+    "question": "Miért állítja a fejezet, hogy a kistermelők problémáit nem lehet pusztán jobb szenzorokkal megoldani?",
     "options": [
-      "A) Magas induló költségek",
-      "B) Korlátozott hálózati lefedettség",
-      "C) Szétaprózott birtokszerkezet",
-      "D) Túlzottan magas robotikai export"
-    ],
-    "correct": "D",
-    "explanation": "A szöveg az első három tényezőt említi akadályként, a robotikai exportot nem.",
-    "chapter_num": 19
-  },
-  {
-    "type": "mcq",
-    "question": "Mit jelez leginkább az, hogy az okosgazdálkodási piac értéke 2034-re várhatóan meghaladja a 117 milliárd dollárt?",
-    "options": [
-      "A) A technológia globális visszaszorulását",
-      "B) A piac gyors növekedését és a kereslet erősödését",
-      "C) A hagyományos mezőgazdaság teljes megszűnését",
-      "D) A precíziós technológiák kizárólagos állami tulajdonba kerülését"
+      "A) Mert a szenzorok csak nagyüzemekben működnek",
+      "B) Mert a fő akadályok rendszerszintűek: infrastruktúra, oktatás, finanszírozás és agrárpolitika",
+      "C) Mert a szenzorok tiltottak a fejlődő országokban",
+      "D) Mert a kistermelők nem termelnek élelmiszert"
     ],
     "correct": "B",
-    "explanation": "A becsült piaci érték és a közel 19%-os éves összetett növekedési ütem a gyors bővülést mutatja.",
+    "explanation": "A szöveg egyértelműen rendszerszintű beavatkozás szükségességét hangsúlyozza.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Mi volt a mezőgazdasági autonómia fejlődésének egyik korai formája?",
+    "question": "Melyik piacot említi a fejezet a leggyorsabban növekvők között az okosgazdálkodásban?",
     "options": [
-      "A) Teljesen ember nélküli döntéshozó rendszerek minden feladatra",
-      "B) Vezető–követő konfigurációk",
-      "C) Kizárólag drónokkal végzett betakarítás",
-      "D) Csak kézi vezérlésű robotok"
+      "A) Az ázsiai–csendes-óceáni térséget",
+      "B) Kizárólag Észak-Amerikát",
+      "C) Kizárólag Magyarországot",
+      "D) Csak a mediterrán térséget"
     ],
-    "correct": "B",
-    "explanation": "A fejezet szerint a legkorábbi rendszerek vezető–követő konfigurációk voltak, ahol az egyik gépet ember irányította, a másik követte.",
+    "correct": "A",
+    "explanation": "A fejezet szerint az ázsiai–csendes-óceáni térség a leggyorsabban növekvő piacok közé tartozik.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Miben maradt meg az emberi szerep a vezető–követő rendszerekben?",
+    "question": "Mi tette az utóbbi években reális lehetőséggé a mezőgazdasági autonómia gyakorlati megvalósítását?",
     "options": [
-      "A) Csak az üzemanyag betöltésében",
-      "B) A magasabb szintű döntéshozatalban, például feladattervezésben és akadálykezelésben",
-      "C) Kizárólag a keréknyomás mérésében",
-      "D) Semmiben, teljesen kiváltották az embert"
+      "A) Az, hogy megszűnt a GPS használata",
+      "B) Az, hogy egyszerre vált elérhetővé a megbízható GPS, a megfizethető szenzorok, a robusztus gépi látás és a nagy teljesítményű fedélzeti számítástechnika",
+      "C) Az, hogy minden gazda programozó lett",
+      "D) Az, hogy már nincs szükség döntéshozatalra a mezőgazdaságban"
     ],
     "correct": "B",
-    "explanation": "A szöveg kiemeli, hogy a magasabb szintű döntések továbbra is az emberi kezelő feladatai maradtak.",
+    "explanation": "A szöveg ezt a technológiai együttállást nevezi meg a gyakorlati autonómia küszöbének elérésében.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Mi jellemzi leginkább a BoniRob platformot?",
+    "question": "Mi jellemezte a mezőgazdasági autonómia legkorábbi vezető–követő rendszereit?",
     "options": [
-      "A) Kizárólag szőlőültetvényekhez készült drónrendszer",
-      "B) Magas hasmagasságú, moduláris, ember nélküli működésre tervezett robotplatform",
-      "C) Csak műholdas adatfeldolgozó szoftver",
-      "D) Hagyományos traktor emberi vezetővel"
+      "A) Teljesen ember nélküli döntéshozatal minden helyzetben",
+      "B) Egy ember által irányított gép vezette a vezető nélküli társát, miközben a magasabb szintű döntések embernél maradtak",
+      "C) Kizárólag drónokra épültek",
+      "D) Csak kis kertészetekben működtek"
     ],
     "correct": "B",
-    "explanation": "A BoniRobot a szöveg moduláris, cserélhető munkamodulokkal rendelkező, eleve ember nélküli működésre tervezett platformként írja le.",
+    "explanation": "A vezető–követő konfigurációkban az emberi kezelő által irányított gép vezette a másikat, és a komplex döntések továbbra is emberi feladatok maradtak.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Mi volt a Bear Flag Robotics és a John Deere együttműködésének egyik fontos eredménye?",
+    "question": "Miért tekinthető a BoniRob platform eltérő fejlesztési iránynak a hagyományos autonóm traktorokhoz képest?",
     "options": [
-      "A) A műtrágya teljes kivonása a mezőgazdaságból",
-      "B) Meglévő traktortípusok utólagos autonómmá tétele",
-      "C) A GPS kiváltása kézi irányítással",
-      "D) Az RTK-hálózatok megszüntetése"
+      "A) Mert nem mezőgazdasági célra készült",
+      "B) Mert eleve ember nélküli működésre tervezett, moduláris szántóföldi robotplatform",
+      "C) Mert csak laboratóriumban használható",
+      "D) Mert kizárólag vetésre alkalmas"
     ],
     "correct": "B",
-    "explanation": "A szöveg szerint a lidar-, radar- és kameraalapú érzékelés távfelügyelettel összekapcsolva lehetővé tette meglévő traktorok utólagos autonómmá alakítását.",
+    "explanation": "A BoniRob nem egyszerűen egy autonómmá tett hagyományos gép, hanem eleve autonóm, moduláris robotplatform.",
     "chapter_num": 19
   },
   {
     "type": "mcq",
-    "question": "Mit fejez ki a „Hands Free Hectare” koncepció?",
+    "question": "Mit fejez ki leginkább a „Hands Free Hectare” koncepció?",
     "options": [
-      "A) Egy hektár kézi művelését",
-      "B) A szántóföld emberi fizikai jelenlét nélküli művelését koordinált szenzorokkal és önvezető gépekkel",
-      "C) A földterület csökkentését egy hektárra",
-      "D) A kizárólag műholdas megfigyelésen alapuló gazdálkodást"
+      "A) A kézi munkavégzés teljes visszaállítását",
+      "B) A szántóföld művelését emberi fizikai jelenlét nélkül, szenzorok, IoT és önvezető gépek koordinálásával",
+      "C) A hektáronkénti műtrágya teljes elhagyását",
+      "D) A kizárólag műholdas megfigyelést"
     ],
     "correct": "B",
-    "explanation": "A fogalom lényege, hogy a művelés emberi fizikai jelenlét nélkül történjen, szenzorok, IoT-rendszerek és autonóm gépek összehangolásával.",
+    "explanation": "A fejezet szerint ez a koncepció az emberi fizikai jelenlét nélküli szántóföldi művelést jelenti.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "A fejezet szerint a precíziós mezőgazdaság fejlődésének üteme lassulni látszik.",
+    "question": "A fejezet szerint a mezőgazdaság történelmének nagy részében a fejlődés inkább fokozatos volt, mint ugrásszerű.",
+    "correct_answer": true,
+    "explanation": "A szöveg példái: jobb eke, ellenállóbb vetőmag, új vetésforgó — ezek fokozatos fejlődést jeleznek.",
+    "chapter_num": 19
+  },
+  {
+    "type": "true_false",
+    "question": "A precíziós mezőgazdaság fejlődésének üteme a fejezet szerint lassuló tendenciát mutat.",
     "correct_answer": false,
-    "explanation": "A szöveg éppen azt hangsúlyozza, hogy semmi jele annak, hogy a fejlődés lassulna.",
+    "explanation": "A szöveg kifejezetten azt mondja, hogy semmi jele annak, hogy a fejlődés lassulna.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "A fejezet célja többek között a jövő technológiáinak, valamint azok etikai, gazdasági és társadalmi kérdéseinek áttekintése.",
-    "correct_answer": true,
-    "explanation": "Ez a fejezet bevezetőjében egyértelműen szerepel.",
-    "chapter_num": 19
-  },
-  {
-    "type": "true_false",
-    "question": "A precíziós mezőgazdaság alkalmazása világszerte egységes és kiegyenlített.",
+    "question": "A fejezet célja kizárólag technológiai újítások felsorolása, etikai és társadalmi kérdések nélkül.",
     "correct_answer": false,
-    "explanation": "A szöveg szerint a kép egyenetlen, jelentős regionális és üzemméret szerinti különbségekkel.",
+    "explanation": "A fejezet az etikai, gazdasági és társadalmi kérdésekkel is foglalkozik.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "Az Egyesült Államokban a hozammérők szinte minden aratócséplőn megtalálhatók.",
+    "question": "A technológiailag legfejlettebb nagyüzemi rendszerekben a differenciált műtrágya- és mészkijuttatás már bevett gyakorlat.",
     "correct_answer": true,
-    "explanation": "A fejezet ezt kifejezetten kiemeli.",
+    "explanation": "A szöveg szerint ez milliónyi hektáron rutinszerű gyakorlat.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "A GPS-vezérlés alkalmazása az észak-amerikai gabonatermesztők körében a 2020-as évek elejére meghaladta a 70 százalékot.",
-    "correct_answer": true,
-    "explanation": "A szöveg a Purdue és a CropLife felméréseire hivatkozva ezt az arányt adja meg.",
-    "chapter_num": 19
-  },
-  {
-    "type": "true_false",
-    "question": "A differenciált vetés elterjedtebb, mint az automata kormányzás és a szakaszolás.",
+    "question": "Az Egyesült Államokban a hozammérők ritkaságnak számítanak az aratócséplőkön.",
     "correct_answer": false,
-    "explanation": "A szöveg szerint éppen az adatigényesebb gyakorlatok maradnak el az egyszerűbb technológiák elterjedtségétől.",
+    "explanation": "A fejezet szerint szinte minden aratócséplőn megtalálhatók.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "Magyarországon az RTK korrekciós hálózat több mint 1,2 millió hektárt fed le.",
+    "question": "Az észak-amerikai gabonatermesztők körében a GPS-vezérlés alkalmazása a 2020-as évek elejére meghaladta a 70 százalékot.",
     "correct_answer": true,
-    "explanation": "Ez a konkrét adat szerepel a fejezetben.",
+    "explanation": "Ez konkrétan szerepel a felmérési adatok ismertetésében.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "A magyar gazdaságok többsége már teljes mértékben precíziós gazdálkodást folytat.",
+    "question": "A differenciált vetés és a távérzékelési adatok rutinszerű használata gyorsabban terjedt el, mint az automata kormányzás.",
     "correct_answer": false,
-    "explanation": "A szöveg szerint a gazdaságok többsége még hagyományos gazdálkodást folytat.",
+    "explanation": "A szöveg szerint ezek az adatigényesebb gyakorlatok elmaradnak az egyszerűbb technológiák elterjedésétől.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "A kistermelők akadályai között szerepel a magas induló költség és a korlátozott hálózati lefedettség.",
+    "question": "A Közös Agrárpolitika Európában ösztönzőket vezetett be a digitális gazdálkodásra.",
     "correct_answer": true,
-    "explanation": "Mindkettőt név szerint említi a fejezet.",
+    "explanation": "A fejezet ezt egyértelműen megemlíti.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "Az indiai Karnataka államban végzett felmérés szerint a gazdálkodók többsége elegendő műszaki tudással rendelkezett a GIS-alapú szenzorok használatához.",
+    "question": "Magyarországon a precíziós mezőgazdaságra specializálódott egyetemi képzések már évtizedek óta nagy számban bocsátanak ki végzetteket.",
     "correct_answer": false,
-    "explanation": "A szöveg szerint 55%-uk nem rendelkezett még az alapszintű eszközök kezeléséhez szükséges műszaki tudással sem.",
+    "explanation": "A szöveg szerint ezek a programok csak most bocsátják ki első végzettjeiket.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "A vidéki háztartások Indiában a vizsgálat idején több mint 90 százalékban stabil internetkapcsolattal rendelkeztek.",
+    "question": "A kistermelők a világ élelmiszertermelésének jelentéktelen részét adják, ezért helyzetük kevéssé fontos.",
     "correct_answer": false,
-    "explanation": "A fejezet szerint ez az arány mindössze 45% volt.",
+    "explanation": "A fejezet szerint a kistermelők a világ élelmiszertermelésének jelentős részét adják.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "Az ázsiai–csendes-óceáni térség a leggyorsabban növekvő piacok közé tartozik az okosgazdálkodásban.",
+    "question": "Az indiai Karnataka államban végzett felmérésben sok gazdálkodó a precíziós technológiákat a kisgazdaságokkal összeegyeztethetetlennek tartotta.",
     "correct_answer": true,
-    "explanation": "A szöveg ezt a térséget emeli ki a gyors növekedés példájaként.",
+    "explanation": "A szöveg szerint 67 százalékuk így vélekedett.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "A mezőgazdasági autonómia megvalósulását segítette a megbízható GPS, a megfizethető szenzorok és a robusztus gépi látás együttes rendelkezésre állása.",
-    "correct_answer": true,
-    "explanation": "A fejezet ezeket a technológiai feltételeket együtt nevezi meg.",
-    "chapter_num": 19
-  },
-  {
-    "type": "true_false",
-    "question": "A vezető–követő rendszerekben a követő gép minden stratégiai döntést önállóan hozott meg.",
+    "question": "A vizsgálat idején Indiában a vidéki háztartások többsége stabil internetkapcsolattal rendelkezett, ezért a hálózati lefedettség nem volt probléma.",
     "correct_answer": false,
-    "explanation": "A magasabb szintű döntéshozatal továbbra is az emberi kezelőnél maradt.",
+    "explanation": "Csak 45 százalék rendelkezett stabil internetkapcsolattal, tehát ez igenis akadály volt.",
     "chapter_num": 19
   },
   {
     "type": "true_false",
-    "question": "A BoniRob platformot eleve ember nélküli működésre tervezték.",
+    "question": "A globális okosgazdálkodási piac becsült éves összetett növekedési üteme megközelíti a 19 százalékot.",
     "correct_answer": true,
-    "explanation": "A szöveg ezt hangsúlyozza a platform egyik lényegi jellemzőjeként.",
+    "explanation": "Ez a fejezetben szereplő becslés.",
+    "chapter_num": 19
+  },
+  {
+    "type": "true_false",
+    "question": "A mezőgazdasági autonómia legkorábbi rendszerei teljesen kiváltották az emberi kezelőt minden döntési helyzetben.",
+    "correct_answer": false,
+    "explanation": "A magasabb szintű döntéshozatal továbbra is emberi feladat maradt.",
+    "chapter_num": 19
+  },
+  {
+    "type": "true_false",
+    "question": "A Kinze autonómia-projektje egy teljesen autonóm traktor–gabonakocsi rendszert mutatott be.",
+    "correct_answer": true,
+    "explanation": "A szöveg ezt a projekt egyik fontos előrelépéseként említi.",
+    "chapter_num": 19
+  },
+  {
+    "type": "true_false",
+    "question": "A BoniRob platformot hagyományos traktor utólagos átalakításával hozták létre.",
+    "correct_answer": false,
+    "explanation": "A BoniRob eleve erre a célra tervezett robotplatform, nem utólag autonómmá tett hagyományos traktor.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "A precíziós mezőgazdaság fejlődése a fejezet szerint az aratócséplőkre utólag felszerelt kísérleti _____-től jutott el a műholdkonstellációkig és drónflottákig.",
-    "correct_answer": "hozammérőktől",
-    "explanation": "A bevezető ezt a fejlődési ívet használja szemléltetésként.",
+    "question": "A precíziós mezőgazdaság fejlődése alig _____ évtized alatt jutott el a kísérleti hozammérőktől a műholdkonstellációkig és gépi tanulásig.",
+    "correct_answer": "három",
+    "explanation": "A fejezet szerint alig három évtized alatt zajlott le ez a gyors fejlődés.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
     "question": "Az észak-amerikai gabonatermesztők körében a GPS-vezérlés alkalmazása a 2020-as évek elejére meghaladta a _____ százalékot.",
     "correct_answer": "70",
-    "explanation": "A fejezet szerint az arány 70% fölé emelkedett.",
+    "explanation": "A szöveg konkrétan 70 százalék feletti arányt említ.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "A differenciált műtrágyázási technológia a nagyüzemi szegmens mintegy _____ érte el.",
+    "question": "A differenciált műtrágyázási technológia az észak-amerikai nagyüzemi szegmens mintegy _____ érte el.",
     "correct_answer": "felét",
-    "explanation": "A szöveg szerint a nagyüzemi szegmens körülbelül felében alkalmazták.",
+    "explanation": "A fejezet szerint a nagyüzemi szegmens mintegy felét érte el.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "Magyarországon a valós idejű kinematikai korrekciós hálózat rövidítése: _____.",
-    "correct_answer": "RTK",
-    "explanation": "A fejezet a magyarországi példában ezt a rövidítést használja.",
+    "question": "Magyarországon az RTK korrekciós hálózat mintegy _____ mezőgazdasági gépet szolgál ki.",
+    "correct_answer": "háromezer",
+    "explanation": "Ez a magyarországi helyzetet bemutató adat.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "A magyarországi RTK-hálózat több mint _____ millió hektárt fed le.",
+    "question": "A magyarországi RTK hálózat több mint _____ millió hektárt fed le.",
     "correct_answer": "1,2",
-    "explanation": "A szövegben szereplő konkrét adat: több mint 1,2 millió hektár.",
+    "explanation": "A fejezet szerint a lefedettség több mint 1,2 millió hektár.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "A fejezet szerint Indiában a vidéki háztartásoknak mindössze _____ százaléka rendelkezett stabil internetkapcsolattal a vizsgálat idején.",
-    "correct_answer": "45",
-    "explanation": "Ez az adat a digitális infrastruktúra korlátait szemlélteti.",
-    "chapter_num": 19
-  },
-  {
-    "type": "fill_blank",
-    "question": "Karnataka államban a gazdálkodók _____ százaléka tartotta a precíziós mezőgazdasági technológiákat a kisgazdaságokkal összeegyeztethetetlennek.",
+    "question": "A Karnataka államban megkérdezett gazdálkodók _____ százaléka tartotta a precíziós technológiákat a kisgazdaságokkal összeegyeztethetetlennek.",
     "correct_answer": "67",
-    "explanation": "A felmérés egyik kulcsadata ez az arány.",
+    "explanation": "Ez a felmérés egyik kulcsadata.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "Ugyanebben a felmérésben _____ százalék jelölte meg az anyagi korlátokat elsődleges akadályként.",
+    "question": "A Karnataka államban végzett felmérésben a gazdálkodók _____ százaléka jelölte meg az anyagi korlátokat elsődleges akadályként.",
     "correct_answer": "60",
-    "explanation": "A szöveg ezt az arányt adja meg a pénzügyi akadályokra.",
+    "explanation": "A szöveg ezt az arányt adja meg.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "A még alapszintű eszközök kezeléséhez szükséges műszaki tudással nem rendelkezők aránya Karnataka államban _____ százalék volt.",
+    "question": "A felmérés szerint a gazdálkodók _____ százaléka nem rendelkezett még az alapszintű eszközök kezeléséhez szükséges műszaki tudással.",
     "correct_answer": "55",
-    "explanation": "Ez a szám a digitális és műszaki felkészültség hiányát mutatja.",
+    "explanation": "Ez a digitális és műszaki felkészültség hiányát mutató adat.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "Az okosgazdálkodási piac becsült értéke 2034-re meghaladja a _____ milliárd dollárt.",
+    "question": "A vizsgálat idején Indiában a vidéki háztartások mindössze _____ százaléka rendelkezett stabil internetkapcsolattal.",
+    "correct_answer": "45",
+    "explanation": "A fejezet ezt az infrastruktúrahiány egyik bizonyítékaként említi.",
+    "chapter_num": 19
+  },
+  {
+    "type": "fill_blank",
+    "question": "Becslések szerint a globális okosgazdálkodási piac értéke 2034-re meghaladja a _____ milliárd dollárt.",
     "correct_answer": "117",
     "explanation": "A fejezet ezt a piaci előrejelzést közli.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "Az okosgazdálkodási piac éves összetett növekedési üteme megközelíti a _____ százalékot.",
+    "question": "A globális okosgazdálkodási piac becsült éves összetett növekedési üteme megközelíti a _____ százalékot.",
     "correct_answer": "19",
-    "explanation": "A szöveg szerint a CAGR közel 19%.",
+    "explanation": "Ez a piaci növekedésre vonatkozó becslés.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "A John Deere _____ felvásárlásával kapcsolta össze az érzékelést a távfelügyeleti irányítással.",
-    "correct_answer": "Bear Flag Robotics",
-    "explanation": "A fejezet ezt a vállalatot nevezi meg.",
+    "question": "A mezőgazdasági autonómia korai rendszereit gyakran _____–követő konfigurációknak nevezték.",
+    "correct_answer": "vezető",
+    "explanation": "A szöveg a „vezető–követő” kifejezést használja.",
     "chapter_num": 19
   },
   {
     "type": "fill_blank",
-    "question": "A _____ koncepció lényege a szántóföld művelése emberi fizikai jelenlét nélkül.",
-    "correct_answer": "Hands Free Hectare",
-    "explanation": "Ez a kifejezés a teljesen koordinált, ember nélküli szántóföldi művelést jelöli.",
+    "question": "A BoniRob platform egyik fontos jellemzője a cserélhető _____ használata.",
+    "correct_answer": "munkamodulok",
+    "explanation": "A platform moduláris felépítésű, cserélhető munkamodulokkal.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Mutassa be, miért tekinthető a precíziós mezőgazdaság fejlődése minőségi ugrásnak a mezőgazdaság korábbi fokozatos technológiai változásaihoz képest!",
-    "explanation": "Kulcspontok: a fejlődés ütemének felgyorsulása; néhány évtized alatti átalakulás; hozammérőktől a műholdakig, drónokig és gépi tanulásig vezető ív; a változás rendszerszintű jellege.",
+    "question": "Mutassa be, miben különbözik a precíziós mezőgazdaság fejlődési dinamikája a mezőgazdaság korábbi, fokozatos innovációs mintázataitól.",
+    "explanation": "Kulcspontok: fokozatos múltbeli fejlődés vs. gyors digitális átalakulás; három évtized alatt végbement ugrás; hozammérők, műholdak, drónok, gépi tanulás; a változás ütemének következményei a gazdálkodói döntéshozatalra.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Elemezze, miért egyenetlen a precíziós mezőgazdaság globális elterjedése, és milyen tényezők okozzák a régiók közötti különbségeket!",
-    "explanation": "Kulcspontok: régiók, üzemméretek és kultúrák közötti eltérések; fejlett nagyüzemi rendszerek előnyei; kistermelői akadályok; infrastruktúra, tőke, tudás, hálózati lefedettség szerepe.",
+    "question": "Elemezze, miért egyenetlen a precíziós mezőgazdaság elterjedése régiók, üzemméretek és növénykultúrák szerint.",
+    "explanation": "Kulcspontok: fejlett nagyüzemi régiók előnyei; kistermelői akadályok; költség, infrastruktúra, digitális készségek, birtokszerkezet; eltérő szakpolitikai és piaci környezet.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Hasonlítsa össze az egyszerűbb precíziós technológiák és az adatigényesebb gyakorlatok elterjedését, és magyarázza meg az eltérés okait!",
-    "explanation": "Kulcspontok: automata kormányzás és szakaszolás gyorsabb terjedése; differenciált vetés, többéves talajmintavétel és távérzékelési integráció lassabb bevezetése; adatkezelési, tudás- és szervezeti igények.",
+    "question": "Értékelje, miért terjedtek el gyorsabban az egyszerűbb technológiák, például az automata kormányzás, mint az adatigényesebb gyakorlatok.",
+    "explanation": "Kulcspontok: belépési küszöb, adatkezelési igény, döntéstámogatási komplexitás, azonnali haszon, képzettségi követelmények, szervezeti alkalmazkodás.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Értékelje a magyarországi precíziós mezőgazdaság helyzetét a fejezetben szereplő példák alapján!",
-    "explanation": "Kulcspontok: RTK-hálózat kiterjedtsége; gépkapcsolódás és területi lefedettség; hagyományos gazdálkodás túlsúlya; felsőoktatási programok szerepe; átmeneti fejlődési szakasz.",
+    "question": "Magyarázza el, mit tanít a magyarországi RTK-hálózat példája a technológiai infrastruktúra és a tényleges technológiai adaptáció kapcsolatáról.",
+    "explanation": "Kulcspontok: RTK lefedettség és gépkiszolgálás; mégis hagyományos többség; infrastruktúra nem elégséges; képzés, gazdasági ösztönzők, tudás és menedzsment szerepe.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Fejtse ki, miért igényel a kistermelők precíziós technológiákhoz való hozzáférése rendszerszintű beavatkozást!",
-    "explanation": "Kulcspontok: nem csak technológiai, hanem gazdasági és társadalmi akadályok; induló költségek; internet és infrastruktúra; digitális készségek; finanszírozás; agrárpolitikai támogatás.",
+    "question": "Fejtse ki, milyen rendszerszintű beavatkozásokra lehet szükség a kistermelők precíziós mezőgazdasági integrációjához.",
+    "explanation": "Kulcspontok: infrastruktúrafejlesztés, internet-hozzáférés, finanszírozás, oktatás, szaktanácsadás, megfelelő agrárpolitika, kisgazdaságokra szabott technológiák.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Mutassa be, milyen gazdasági és stratégiai jelentősége van az okosgazdálkodási piac gyors növekedésének!",
-    "explanation": "Kulcspontok: 117 milliárd dolláros előrejelzés; közel 19%-os CAGR; befektetések, startupok, kormányzati kezdeményezések; regionális növekedési gócpontok; piaci lehetőségek és kockázatok.",
+    "question": "Elemezze, milyen gazdasági és társadalmi jelentősége van annak, hogy az ázsiai–csendes-óceáni térség a leggyorsabban növekvő okosgazdálkodási piacok közé tartozik.",
+    "explanation": "Kulcspontok: kormányzati kezdeményezések, startup-ökoszisztéma, India és Kína szerepe, piacbővülés, technológiai hozzáférés, globális verseny és innováció.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Ismertesse a mezőgazdasági autonómia fejlődésének főbb lépéseit a vezető–követő rendszerektől a teljesebb autonómiáig!",
-    "explanation": "Kulcspontok: korai vezető–követő konfigurációk; emberi döntéshozatal megmaradása; gabonaátrakodási alkalmazások; Kinze autonóm traktor–gabonakocsi rendszer; fokozatos autonómiaszint-emelkedés.",
+    "question": "Mutassa be a mezőgazdasági autonómia fejlődési útját a vezető–követő rendszerektől a teljesebb autonóm megoldásokig.",
+    "explanation": "Kulcspontok: korai vezető–követő rendszerek; emberi döntéshozatal megmaradása; John Deere Machine Sync, Case IH V2V, Fendt GuideConnect; Kinze projekt mint továbblépés.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Hasonlítsa össze a hagyományos gépek autonómizálására épülő megközelítést a kifejezetten robotikai célra tervezett szántóföldi platformokkal!",
-    "explanation": "Kulcspontok: utólag autonómmá tett meglévő traktorok; Bear Flag–John Deere megoldás; dedikált robotplatformok, például BoniRob; modularitás; eltérő tervezési logika és alkalmazási előnyök.",
+    "question": "Hasonlítsa össze a hagyományos gépek autonómmá tétele és a kifejezetten autonóm működésre tervezett robotplatformok megközelítését.",
+    "explanation": "Kulcspontok: utólagos átalakítás vs. eleve autonóm tervezés; Bear Flag/John Deere példa; BoniRob moduláris koncepciója; előnyök, korlátok, alkalmazási területek.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Magyarázza el, milyen technológiai feltételek együttes teljesülése tette reálissá az autonóm mezőgazdasági gépek gyakorlati alkalmazását!",
-    "explanation": "Kulcspontok: megbízható GPS; megfizethető szenzorok; robusztus gépi látás; nagy teljesítményű fedélzeti számítástechnika; ezek integrációjának jelentősége.",
+    "question": "Értelmezze a „Hands Free Hectare” koncepció jelentőségét a precíziós mezőgazdaság jövője szempontjából.",
+    "explanation": "Kulcspontok: emberi fizikai jelenlét nélküli művelés; szenzorok, IoT, önvezető gépek koordinációja; kutatási demonstrációból kereskedelmi közelség; munkaerő, hatékonyság, kockázatok.",
     "chapter_num": 19
   },
   {
     "type": "essay",
-    "question": "Értelmezze a „Hands Free Hectare” koncepciót, és vitassa meg, milyen előnyöket és kihívásokat hordozhat a kereskedelmi alkalmazásban!",
-    "explanation": "Kulcspontok: emberi fizikai jelenlét nélküli művelés; szenzorok, IoT és önvezető gépek koordinációja; munkaerő-hatékonyság; felügyelet, biztonság, megbízhatóság, gazdaságosság kérdései.",
+    "question": "Vitassa meg, milyen etikai, gazdasági és társadalmi kérdéseket vet fel a robotika és az autonóm rendszerek terjedése a mezőgazdaságban.",
+    "explanation": "Kulcspontok: munkaerőhelyzet, felelősség és biztonság, hozzáférési egyenlőtlenségek, beruházási költségek, adat- és irányítási kérdések, vidéki társadalomra gyakorolt hatások.",
     "chapter_num": 19
   }
 ]

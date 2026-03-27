@@ -5,11 +5,11 @@
     "options": [
       "A) A gazdálkodó teljes kiváltása automatizált döntésekkel",
       "B) Az adatok helyspecifikus, végrehajtható ajánlásokká alakítása",
-      "C) Kizárólag időjárás-előrejelzések tárolása",
-      "D) Csak a gépek üzemanyag-fogyasztásának csökkentése"
+      "C) Kizárólag a gépek üzemanyag-fogyasztásának csökkentése",
+      "D) Csak a hozamtérképek archiválása"
     ],
     "correct": "B",
-    "explanation": "A fejezet szerint a DSS feladata az adatáradatból végrehajtható, helyspecifikus ajánlásokat előállítani.",
+    "explanation": "A fejezet szerint a DSS feladata az adatáradatból végrehajtható, helyspecifikus ajánlások előállítása.",
     "chapter_num": 16
   },
   {
@@ -17,9 +17,9 @@
     "question": "Melyik állítás írja le legjobban a DSS és a teljesen automatizált rendszer közötti különbséget?",
     "options": [
       "A) A DSS mindig emberi beavatkozás nélkül működik",
-      "B) Az automatizált rendszer csak papíralapú adatokat használ",
+      "B) Az automatizált rendszer csak időjárási adatokat használ",
       "C) A DSS tájékoztatja a gazdálkodót, de a végső döntés emberi kézben marad",
-      "D) Nincs lényegi különbség a kettő között"
+      "D) Nincs érdemi különbség a kettő között"
     ],
     "correct": "C",
     "explanation": "A szöveg hangsúlyozza, hogy a DSS nem helyettesíti a gazdálkodót, hanem támogatja a döntését.",
@@ -27,12 +27,25 @@
   },
   {
     "type": "mcq",
-    "question": "Melyik NEM tartozik a precíziós mezőgazdasági DSS négy pillére közé a fejezet alapján?",
+    "question": "Miért vált különösen fontossá a DSS a modern mezőgazdaságban?",
+    "options": [
+      "A) Mert megszűnt a tapasztalati tudás jelentősége",
+      "B) Mert ma már az információhiány a fő probléma",
+      "C) Mert az adatokban gazdag környezetben az információt időben cselekvéssé kell alakítani",
+      "D) Mert a műholdképek teljesen kiváltják a terepi megfigyelést"
+    ],
+    "correct": "C",
+    "explanation": "A fejezet szerint a kihívás ma nem az információhiány, hanem az információ időben történő, helyspecifikus cselekvéssé alakítása.",
+    "chapter_num": 16
+  },
+  {
+    "type": "mcq",
+    "question": "Az alábbiak közül melyik NEM tartozik a DSS négy pillére közé a szöveg alapján?",
     "options": [
       "A) Adatgyűjtés",
       "B) Adatkezelés",
       "C) Elemzés és modellezés",
-      "D) Teljes gépautomatizálás"
+      "D) Teljes automatizálás"
     ],
     "correct": "D",
     "explanation": "A négy pillér: adatgyűjtés, adatkezelés, elemzés és modellezés, valamint az ajánlás közvetítése.",
@@ -40,375 +53,362 @@
   },
   {
     "type": "mcq",
-    "question": "Miért kulcsfontosságúak a georeferált adatok egy térben explicit DSS-ben?",
+    "question": "Miért kulcsfontosságúak a georeferált adatok a térben explicit DSS-ekben?",
     "options": [
-      "A) Mert csökkentik a műholdképek felbontását",
-      "B) Mert lehetővé teszik a helyspecifikus térképezést és döntéshozatalt",
-      "C) Mert kiváltják az összes többi adatforrást",
-      "D) Mert csak ezekből számítható hozam"
+      "A) Mert csak ezek tárolhatók felhőben",
+      "B) Mert ismert helyhez kapcsolják az információt, így helyspecifikus térképek készíthetők",
+      "C) Mert kizárólag ezek származhatnak műholdról",
+      "D) Mert nem tartalmaznak mérési hibát"
     ],
     "correct": "B",
-    "explanation": "Az ismert helyhez kapcsolt adatok teszik lehetővé, hogy a számadatokból helyspecifikus gazdálkodást támogató térképek készüljenek.",
+    "explanation": "A georeferált adatok teszik lehetővé, hogy a számhalmazból helyspecifikus gazdálkodást támogató térkép készüljön.",
     "chapter_num": 16
   },
   {
     "type": "mcq",
-    "question": "Melyik példa mutatja legjobban az interoperabilitás problémáját?",
+    "question": "Mit jelent az interoperabilitás problémája a precíziós mezőgazdasági adatkezelésben?",
     "options": [
-      "A) Egy gazda több év hozamtérképét elemzi",
-      "B) Különböző gyártók gépei eltérő, szabadalmaztatott formátumokban generálnak adatokat",
-      "C) A talajmintavétel túl drága",
-      "D) A GNSS túl pontos a gyakorlati használathoz"
+      "A) A szenzorok túl nagy térbeli felbontását",
+      "B) A különböző rendszerek nehézkes adatcseréjét",
+      "C) A hozamtérképek túl alacsony pontosságát",
+      "D) A GNSS-jelek időszakos kiesését"
     ],
     "correct": "B",
-    "explanation": "Az interoperabilitás lényege, hogy a különböző rendszerek képesek legyenek könnyen adatot cserélni; ezt nehezítik az eltérő formátumok.",
+    "explanation": "Az interoperabilitás a különböző gyártóktól származó rendszerek adatcserére való képességét jelenti.",
     "chapter_num": 16
   },
   {
     "type": "mcq",
-    "question": "Mi az ajánlás közvetítésének fő célja a DSS-ben?",
+    "question": "Melyik szervezetet vagy eszközt említi a szöveg az adatkompatibilitási problémák kezelésére?",
     "options": [
-      "A) Az adatok végleges törlése elemzés után",
-      "B) Az eredmények olyan formában való átadása, amely alapján a gazdálkodó cselekedni tud",
-      "C) A gépek közötti mechanikai kapcsolat létrehozása",
-      "D) A talajminták laboratóriumi előkészítése"
+      "A) FAOSTAT és Copernicus",
+      "B) AgGateway és ADAPT",
+      "C) ISOXML és MODIS",
+      "D) DSSAT és APSIM"
     ],
     "correct": "B",
-    "explanation": "Az utolsó lépés az ajánlás használható, cselekvést támogató formában történő átadása.",
+    "explanation": "A szöveg konkrétan az AgGateway konzorciumot és az ADAPT eszközt említi.",
     "chapter_num": 16
   },
   {
     "type": "mcq",
-    "question": "Melyik példa tartozik az adatgyűjtés pilléréhez?",
+    "question": "Mi a többéves hozamelemzés egyik fő célja a DSS-ben?",
     "options": [
-      "A) Változó dózisú kijuttatási térkép betöltése a terminálba",
-      "B) Hozammonitorok, talajmintavétel és agrometeorológiai állomások használata",
-      "C) A kompromisszumok számszerűsítése alternatívák között",
-      "D) Nyomtatott jelentés megvitatása a szaktanácsadóval"
+      "A) A gépek motorterhelésének valós idejű szabályozása",
+      "B) A következetesen magas, alacsony vagy instabil termelékenységű területek azonosítása",
+      "C) A vetőmag csírázóképességének laboratóriumi mérése",
+      "D) A talajminták kémiai tartósítása"
     ],
     "correct": "B",
-    "explanation": "Az adatgyűjtéshez tartoznak a szenzorok, felmérések és megfigyelések, például hozammonitorok és talajmintavétel.",
+    "explanation": "A standardizált hozamtérképek egymásra vetítésével stabilan eltérő termelékenységű zónák azonosíthatók.",
     "chapter_num": 16
   },
   {
     "type": "mcq",
-    "question": "Miért lehet alulértékelt, mégis kritikus az adatkezelés?",
+    "question": "Melyik példa mutatja legjobban, hogy a DSS ajánlásának közvetítési formája miért fontos?",
     "options": [
-      "A) Mert csak archiválásból áll, ezért kevés jelentősége van",
-      "B) Mert nélküle az adatok nem lesznek visszakereshetők és összevethetők a döntésekhez",
-      "C) Mert kizárólag pénzügyi adatokat kezel",
-      "D) Mert csak kutatási célokra hasznos"
+      "A) Mert minden ajánlást csak nyomtatott formában lehet használni",
+      "B) Mert a túl későn vagy túl bonyolultan érkező ajánlást valószínűleg nem alkalmazzák",
+      "C) Mert a gazdálkodók kizárólag szöveges riasztásokat fogadnak el",
+      "D) Mert a kijuttatási térképek nem tölthetők be terminálokba"
     ],
     "correct": "B",
-    "explanation": "Az adatkezelés biztosítja az adatok gyűjtését, archiválását, tárolását és későbbi visszakereshetőségét.",
+    "explanation": "A szöveg szerint az időzítés, az érthetőség és a mögöttes logika kommunikálása alapvető az elfogadáshoz.",
     "chapter_num": 16
   },
   {
     "type": "mcq",
-    "question": "Mit szolgál a többéves, standardizált hozamtérképek egymásra vetítése?",
+    "question": "Melyik állítás tükrözi legjobban a jó DSS-tervezés elvét?",
     "options": [
-      "A) A gépek üzemanyag-fogyasztásának közvetlen csökkentését",
-      "B) A következetesen magas, alacsony vagy instabil termelékenységű területek azonosítását",
-      "C) A műholdak pályájának meghatározását",
-      "D) A vetőmag csírázóképességének laboratóriumi mérését"
-    ],
-    "correct": "B",
-    "explanation": "A fejezet ezt az elemzési módszert a termelékenységi mintázatok feltárására említi.",
-    "chapter_num": 16
-  },
-  {
-    "type": "mcq",
-    "question": "Melyik tényező csökkenti leginkább annak esélyét, hogy egy DSS-ajánlást alkalmazzanak?",
-    "options": [
-      "A) Ha az ajánlás időben érkezik és érthető",
-      "B) Ha az ajánlás magyarázza a mögöttes logikát",
-      "C) Ha az ajánlás túl későn érkezik vagy túl összetett formátumban jelenik meg",
-      "D) Ha az ajánlás helyspecifikus"
+      "A) A rendszer legyen fekete doboz, hogy a felhasználó ne lássa a részleteket",
+      "B) A rendszer csak egyetlen optimális választ adjon bizonytalanság nélkül",
+      "C) A rendszer mutasson alternatívákat, kompromisszumokat és bizonytalanságot",
+      "D) A rendszer kizárólag múltbeli adatokra épüljön"
     ],
     "correct": "C",
-    "explanation": "A szöveg szerint a későn érkező, túl bonyolult vagy nem magyarázott ajánlásokat valószínűleg nem alkalmazzák.",
+    "explanation": "A legjobb DSS-ek átláthatóak, alternatívákat mutatnak be, és közlik a bizonytalanságot.",
     "chapter_num": 16
   },
   {
     "type": "mcq",
-    "question": "Miért fontos, hogy a DSS ne fekete dobozként működjön?",
+    "question": "Melyik adatforrás tartozik az adatgyűjtés pilléréhez a fejezet alapján?",
     "options": [
-      "A) Mert így teljesen megszüntethető a bizonytalanság",
-      "B) Mert az átláthatóság segít az alternatívák, kompromisszumok és bizonytalanságok megértésében",
-      "C) Mert így nincs szükség adatokra",
-      "D) Mert csak így lehet papíron használni"
+      "A) Hozammonitorok és agrometeorológiai állomások",
+      "B) Csak pénzügyi könyvelési adatok",
+      "C) Kizárólag laboratóriumi genetikai vizsgálatok",
+      "D) Csak kézi jegyzetek georeferálás nélkül"
     ],
-    "correct": "B",
-    "explanation": "A legjobb DSS-ek átláthatóak: alternatívákat mutatnak, számszerűsítik a kompromisszumokat és közlik a bizonytalanságot.",
+    "correct": "A",
+    "explanation": "Az adatgyűjtéshez a szöveg szerint többek között hozammonitorok, talajminták, távérzékelés és agrometeorológiai állomások tartoznak.",
     "chapter_num": 16
   },
   {
     "type": "mcq",
-    "question": "Melyik leírás illik a mechanisztikus növénynövekedési modellekre?",
+    "question": "Miért kell az elemzési módszereket a meghozandó döntéshez igazítani?",
     "options": [
-      "A) Csak múltbeli hozamokat tárolnak elemzés nélkül",
-      "B) A növényfejlődést irányító biofizikai folyamatokat szimulálják",
-      "C) Kizárólag gépkarbantartási adatokat dolgoznak fel",
-      "D) Csak kézi megfigyelésekre épülnek, időjárási adatok nélkül"
+      "A) Mert minden mezőgazdasági döntés ugyanazt az elemzést igényli",
+      "B) Mert más elemzési keret kell például a változó dózisú vetéshez, mint a jövő keddi N-fejtrágyázáshoz",
+      "C) Mert az elemzés csak akkor működik, ha nincs térbeli adat",
+      "D) Mert a modellezés kizárólag kutatási célra használható"
     ],
     "correct": "B",
-    "explanation": "A fejezet szerint ezek a modellek például a fotoszintézist, légzést, vízháztartást és fenológiai előrehaladást szimulálják.",
+    "explanation": "A fejezet kiemeli, hogy a döntés típusa meghatározza a megfelelő elemzési és modellezési megközelítést.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "A modern mezőgazdaság fő kihívása a fejezet szerint már nem az információhiány, hanem az információ időben történő, helyspecifikus cselekvéssé alakítása.",
-    "correct_answer": true,
-    "explanation": "Ez a fejezet egyik alapállítása a DSS szükségességének indoklására.",
-    "chapter_num": 16
-  },
-  {
-    "type": "true_false",
-    "question": "A DSS kizárólag új technológia, történelmi előzményei nincsenek.",
+    "question": "A fejezet szerint a modern mezőgazdaság fő problémája továbbra is az információhiány.",
     "correct_answer": false,
-    "explanation": "A szaktanácsadási kiadványok, műtrágya-ajánlási táblázatok és talajvizsgálaton alapuló tervek korai döntéstámogató eszközök voltak.",
+    "explanation": "A szöveg szerint ma inkább az a kihívás, hogy a sok adatot időben cselekvéssé alakítsák.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "A hozamtérképek, talajszenzor-mérések, műholdképek és időjárás-előrejelzések mind lehetnek a DSS bemeneti adatai.",
+    "question": "A DSS a precíziós mezőgazdaságban segíti a térbeli és időbeli változékonyság vizsgálatát.",
     "correct_answer": true,
-    "explanation": "A szöveg ezeket konkrét példaként sorolja fel.",
+    "explanation": "A rendszer lehetővé teszi az állományfejlődés és a hozam térbeli-időbeli változékonyságának elemzését.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "A DSS célja, hogy minden esetben automatikusan végrehajtsa a beavatkozásokat emberi jóváhagyás nélkül.",
+    "question": "A szaktanácsadási kiadványok és műtrágya-ajánlási táblázatok a múltban is döntéstámogató eszközként szolgáltak.",
+    "correct_answer": true,
+    "explanation": "A fejezet szerint ezek már több mint egy évszázada DSS-jellegű eszközök.",
+    "chapter_num": 16
+  },
+  {
+    "type": "true_false",
+    "question": "A DSS célja, hogy minden esetben automatikusan végrehajtsa a beavatkozást emberi felügyelet nélkül.",
     "correct_answer": false,
-    "explanation": "A DSS támogatja a döntést, de a végső döntés a gazdálkodó kezében marad.",
+    "explanation": "A DSS tájékoztat, de a végső döntés az emberi kezelő kezében marad.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "A georeferált adatok ismert helyhez kapcsolt információk, amelyek a térben explicit DSS gerincét adják.",
+    "question": "A gazdálkodó helyismerete, például egy korábbi árvíz emléke, olyan tényező lehet, amit egy algoritmus nem feltétlenül tud teljesen reprodukálni.",
     "correct_answer": true,
-    "explanation": "A fejezet ezt hangsúlyozza az adatgyűjtés kapcsán.",
+    "explanation": "A szöveg ezt példaként említi az emberi döntéshozó szerepének indoklására.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "Az adatkezelés csak az adatok egyszeri begyűjtését jelenti, archiválásra és visszakereshetőségre nincs szükség.",
+    "question": "Az adatgyűjtés pillérébe tartozhatnak a műholdas és drónos távérzékelési adatok is.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezeket kifejezetten felsorolja az adatforrások között.",
+    "chapter_num": 16
+  },
+  {
+    "type": "true_false",
+    "question": "Minden adatforrás azonos formátummal, felbontással és hibaszerkezettel rendelkezik.",
     "correct_answer": false,
-    "explanation": "Az adatkezelés része az összegyűjtés, archiválás, tárolás és visszakereshetőség biztosítása is.",
+    "explanation": "A szöveg hangsúlyozza, hogy minden adatforrásnak saját felbontása, hibája és formátuma van.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "Az interoperabilitás azt jelenti, hogy a különböző rendszerek különleges felhasználói erőfeszítés nélkül tudnak adatot cserélni.",
+    "question": "A georeferált adatok ismert helyhez kapcsolt információk.",
     "correct_answer": true,
-    "explanation": "Ez a fogalom definíciója a fejezetben.",
+    "explanation": "Ez a georeferált adatok definíciója a fejezetben.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "Az AgGateway és az ADAPT a kompatibilitási problémák kezelésére létrejött kezdeményezések példái.",
-    "correct_answer": true,
-    "explanation": "A szöveg mindkettőt név szerint említi.",
-    "chapter_num": 16
-  },
-  {
-    "type": "true_false",
-    "question": "A többéves hozamelemzés minden döntési helyzetben elegendő, ezért nincs szükség más modellezési megközelítésekre.",
+    "question": "Az adatkezelés csak az adatok egyszeri összegyűjtését jelenti, archiválásra nincs szükség.",
     "correct_answer": false,
-    "explanation": "A fejezet szerint az elemzési módszert a konkrét döntéshez kell igazítani.",
+    "explanation": "Az adatokat össze kell gyűjteni, archiválni és visszakereshetően tárolni kell.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "A változó dózisú vetésről szóló döntéshez és a jövő keddi nitrogén-fejtrágyázás meghatározásához azonos elemzési keret szükséges.",
-    "correct_answer": false,
-    "explanation": "A szöveg kifejezetten kiemeli, hogy ezek eltérő elemzési keretet igényelnek.",
-    "chapter_num": 16
-  },
-  {
-    "type": "true_false",
-    "question": "Az ajánlás közvetítése lehet kijuttatási térkép, táblagépen megjelenő térkép, szöveges riasztás vagy nyomtatott jelentés is.",
+    "question": "A táblaszintű adatbázis segíthet a jövedelmezőség változékonyságának megértésében is.",
     "correct_answer": true,
-    "explanation": "A fejezet több lehetséges közvetítési formát is felsorol.",
+    "explanation": "A felsorolt célok között a jövedelmezőség változékonyságának megértése is szerepel.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "Egy túl későn érkező vagy túl összetett ajánlás nagyobb valószínűséggel kerül alkalmazásra, mert részletesebb.",
-    "correct_answer": false,
-    "explanation": "Épp ellenkezőleg: az ilyen ajánlásokat valószínűleg nem fogják alkalmazni.",
-    "chapter_num": 16
-  },
-  {
-    "type": "true_false",
-    "question": "A mechanisztikus növénynövekedési modellek a fotoszintézist, légzést, tápanyagfelvételt és vízháztartást is figyelembe vehetik.",
+    "question": "Az interoperabilitás azt jelenti, hogy a különböző gyártók rendszerei könnyen tudnak adatot cserélni.",
     "correct_answer": true,
-    "explanation": "Ezek a modellek biofizikai folyamatokat szimulálnak.",
+    "explanation": "Ez az interoperabilitás lényege a szövegben.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "A gazdálkodó helyismerete, például egy korábbi árvíz emléke vagy a szomszéd dréncsövezésének ismerete, a DSS számára teljesen irreleváns.",
+    "question": "A szöveg szerint az interoperabilitás problémája már teljesen megoldott a mezőgazdaságban.",
     "correct_answer": false,
-    "explanation": "A fejezet szerint az emberi kezelő ilyen tudása fontos, és nem reprodukálható teljesen algoritmusokkal.",
+    "explanation": "A fejlődés egyenetlen, és a zökkenőmentes adatcsere még nem általános.",
     "chapter_num": 16
   },
   {
     "type": "true_false",
-    "question": "A zökkenőmentes adatcsere hiánya korlátozza a mezőgazdasági döntéstámogatás teljes potenciáljának kiaknázását.",
+    "question": "Az elemzés és modellezés fázisában a nyers adatokból megértés születik.",
     "correct_answer": true,
-    "explanation": "A szöveg ezt egyértelműen megfogalmazza az interoperabilitás kapcsán.",
+    "explanation": "A fejezet pontosan így írja le ezt a pillért.",
+    "chapter_num": 16
+  },
+  {
+    "type": "true_false",
+    "question": "A változó dózisú vetés és a nitrogén-fejtrágyázás döntése ugyanazt az elemzési keretet igényli.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint eltérő döntésekhez eltérő elemzési keret szükséges.",
+    "chapter_num": 16
+  },
+  {
+    "type": "true_false",
+    "question": "Egy túl későn érkező vagy túl bonyolultan megjelenített ajánlást kisebb eséllyel alkalmaznak a gyakorlatban.",
+    "correct_answer": true,
+    "explanation": "A közvetítés minősége és időszerűsége meghatározza az ajánlás használhatóságát.",
     "chapter_num": 16
   },
   {
     "type": "fill_blank",
-    "question": "A precíziós mezőgazdaságban a DSS feladata, hogy az adatáradatból _____ ajánlásokat szűrjön ki.",
-    "correct_answer": "végrehajtható",
-    "explanation": "A fejezet ezt a kifejezést használja az ajánlások jellegére.",
+    "question": "A döntéstámogató rendszer rövidítése: _____.",
+    "correct_answer": "DSS",
+    "explanation": "A fejezet a döntéstámogató rendszert DSS-ként rövidíti.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "A DSS szellemi hidat képez az adatok és a végül elkészülő kezelési _____ között.",
+    "correct_answer": "előírás",
+    "explanation": "A szöveg szerint az adatok és a kezelési előírás között teremt kapcsolatot.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "A precíziós mezőgazdasági DSS négy pillére közül az egyik az adatgyűjtés, a másik az adatkezelés, a harmadik az elemzés és modellezés, a negyedik pedig az ajánlás _____.",
+    "correct_answer": "közvetítése",
+    "explanation": "A fejezet ezt nevezi meg a negyedik pillérként.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az ismert helyhez kapcsolt információkat _____ adatoknak nevezzük.",
+    "correct_answer": "georeferált",
+    "explanation": "A georeferált adatok helyhez kötött információt jelentenek.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "A különböző gyártóktól származó rendszerek adatcserére való képességét _____ nevezzük.",
+    "correct_answer": "interoperabilitásnak",
+    "explanation": "Ez a fogalom írja le a rendszerek közötti kompatibilis adatcserét.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az adatkompatibilitási problémák kezelésére említett iparági konzorcium neve _____.",
+    "correct_answer": "AgGateway",
+    "explanation": "A szöveg az AgGateway-t említi példaként.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az Ag Data Application Programming Toolkit rövid neve _____.",
+    "correct_answer": "ADAPT",
+    "explanation": "A fejezet ezt a nyílt forráskódú eszközt említi.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "A több tenyészidőszak standardizált hozamtérképeinek egymásra vetítését többéves _____ nevezzük.",
+    "correct_answer": "hozamelemzésnek",
+    "explanation": "Ez az egyik alapvető elemzési módszer a stabil termelékenységi mintázatok feltárására.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "A mechanisztikus növénynövekedési modellek többek között a fotoszintézist, légzést, tápanyagfelvételt, vízháztartást és a _____ előrehaladást szimulálják.",
+    "correct_answer": "fenológiai",
+    "explanation": "A fejezet a fenológiai előrehaladást is a szimulált folyamatok közé sorolja.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "Egy modern kombájn hozammonitorral és _____-szel felszerelve georeferált megfigyelések ezreit generálhatja.",
+    "correct_answer": "GNSS",
+    "explanation": "A szöveg a hozammonitor és GNSS kombinációját említi.",
+    "chapter_num": 16
+  },
+  {
+    "type": "fill_blank",
+    "question": "A DSS feladata, hogy az adatáradatból végrehajtható _____ szűrjön ki.",
+    "correct_answer": "ajánlásokat",
+    "explanation": "A rendszer célja a nyers adatokból cselekvést támogató ajánlások készítése.",
     "chapter_num": 16
   },
   {
     "type": "fill_blank",
     "question": "A DSS nem helyettesíti a gazdálkodót, hanem _____ őt.",
     "correct_answer": "tájékoztatja",
-    "explanation": "A szöveg szerint a DSS szerepe a döntéshozó informálása.",
+    "explanation": "A fejezet egyértelműen így fogalmazza meg a DSS szerepét.",
     "chapter_num": 16
   },
   {
     "type": "fill_blank",
-    "question": "A térben explicit DSS gerincét a _____ adatok képezik.",
-    "correct_answer": "georeferált",
-    "explanation": "Az ismert helyhez kapcsolt adatok alapvetőek a helyspecifikus döntésekhez.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "A DSS négy pillére közül az egyik az adatgyűjtés, a másik az adatkezelés, a harmadik az elemzés és modellezés, a negyedik pedig az ajánlás _____.",
-    "correct_answer": "közvetítése",
-    "explanation": "A fejezet pontosan így sorolja fel a négy pillért.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "A különböző rendszerek közötti zökkenőmentes adatcsere képességét _____ nevezik.",
-    "correct_answer": "interoperabilitásnak",
-    "explanation": "Ez a fogalom írja le a kompatibilis adatcserét.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "Az iparági konzorciumok közül a fejezet az _____ nevű szervezetet említi a kompatibilitási problémák kezelésére.",
-    "correct_answer": "AgGateway",
-    "explanation": "Az AgGateway az interoperabilitási problémák megoldására létrejött kezdeményezés példája.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "A nyílt forráskódú eszközök példájaként a fejezet az _____ eszközt nevezi meg.",
-    "correct_answer": "ADAPT",
-    "explanation": "Az ADAPT az Ag Data Application Programming Toolkit rövidítése.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "Egy modern kombájn hozammonitorral és _____-szel felszerelve egyetlen menetben több ezer georeferált megfigyelést generálhat.",
-    "correct_answer": "GNSS",
-    "explanation": "A fejezet ezt a két technológiát együtt említi.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "A több tenyészidőszak standardizált hozamtérképeinek egymásra vetítése a következetesen magas, alacsony vagy _____ termelékenységű területek azonosítására szolgál.",
-    "correct_answer": "instabil",
-    "explanation": "A szöveg ezt a három kategóriát említi.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "Az ajánlás közvetítésének egyik formája lehet egy változó dózisú kijuttatást vezérlő terminálba betöltött _____ térkép.",
-    "correct_answer": "kijuttatási",
-    "explanation": "Ez a DSS-kimenet egyik tipikus formája.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "A mechanisztikus növénynövekedési modellek a növényfejlődést irányító _____ folyamatokat szimulálják.",
-    "correct_answer": "biofizikai",
-    "explanation": "A fejezet ezt a jelzőt használja a folyamatokra.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "A mechanisztikus modellek által szimulált folyamatok közé tartozik a fotoszintézis, a légzés, a tápanyagfelvétel, a vízháztartás és a _____ előrehaladás.",
-    "correct_answer": "fenológiai",
-    "explanation": "A fenológiai előrehaladás a modell fontos eleme.",
-    "chapter_num": 16
-  },
-  {
-    "type": "fill_blank",
-    "question": "A fejezet szerint a legjobb DSS-eket nem _____ dobozként, hanem átlátható eszközként tervezik.",
-    "correct_answer": "fekete",
-    "explanation": "Az átláthatóság alapvető a bizalom és a használhatóság szempontjából.",
+    "question": "A legjobb DSS-ek nem fekete dobozként működnek, hanem _____ eszközként.",
+    "correct_answer": "átlátható",
+    "explanation": "A jó döntéstámogató rendszerek átláthatóak, és bemutatják a kompromisszumokat is.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Magyarázza el, miért vált a döntéstámogató rendszerek használata különösen fontossá a modern mezőgazdaságban.",
-    "explanation": "Kulcspontok: az információhiány helyett adatbőség jellemző; a kihívás az adatok időben történő, helyspecifikus cselekvéssé alakítása; erőforrás-szűkösség; nagyobb termelési nyomás; a hagyományos tudás továbbra is értékes, de önmagában nem mindig elég.",
+    "question": "Magyarázza el, miért vált a döntéstámogató rendszerek használata különösen fontossá a modern mezőgazdaságban!",
+    "explanation": "Kulcspontok: az információhiány helyett adatbőség; helyspecifikus és időben történő döntések szükségessége; erőforrásszűkösség; a tapasztalati tudás továbbra is értékes, de önmagában nem elég a nagy mennyiségű adat feldolgozásához.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Mutassa be a DSS négy pillérét, és írja le, hogyan kapcsolódnak egymáshoz egy gyakorlati döntési folyamatban.",
-    "explanation": "Kulcspontok: adatgyűjtés, adatkezelés, elemzés és modellezés, ajánlás közvetítése; mindegyik megbízhatósága szükséges; kapcsolatuk egy folyamatláncban; gyakorlati példa, pl. nitrogén-kijuttatás vagy vetőmagnorma.",
+    "question": "Mutassa be, hogyan képez hidat a DSS a nyers adatok és a gyakorlati beavatkozások között!",
+    "explanation": "Kulcspontok: adatforrások összekapcsolása; térbeli-időbeli változékonyság elemzése; kezelési előírások kialakítása; kijuttatási térkép vagy más cselekvési forma; végrehajtható ajánlás.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Fejtse ki, miért nem célszerű a DSS-t a gazdálkodó helyettesítőjeként értelmezni.",
-    "explanation": "Kulcspontok: a végső döntés emberi kézben marad; helyismeret és kontextuális tudás szerepe; példák: dréncsövezés, korábbi árvíz, kockázattűrés; a DSS inkább tájékoztat és alternatívákat mutat.",
+    "question": "Fejtse ki, miért nem célszerű a DSS-t a gazdálkodó teljes helyettesítőjeként értelmezni!",
+    "explanation": "Kulcspontok: emberi helyismeret szerepe; nem formalizálható tudás; kockázattűrés, helyi előzmények, szomszédos területek hatásai; a DSS támogató és nem kizárólagos döntéshozó eszköz.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Értelmezze az adatkezelés szerepét a precíziós mezőgazdasági DSS-ben, és mutassa be, milyen problémákhoz vezethet a gyenge adatkezelés.",
-    "explanation": "Kulcspontok: gyűjtés, archiválás, tárolás, visszakereshetőség; sokféle adatréteg integrálása; táblaszintű adatbázis jelentősége; gyenge adatkezelés esetén elvesző, nem összevethető vagy félreértelmezett adatok.",
+    "question": "Ismertesse a precíziós mezőgazdasági DSS négy pillérét, és magyarázza el, hogyan függnek össze egymással!",
+    "explanation": "Kulcspontok: adatgyűjtés, adatkezelés, elemzés és modellezés, ajánlás közvetítése; bármelyik gyengesége rontja a teljes rendszer hatékonyságát; folyamatlogika a szenzortól a döntésig.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Mutassa be az interoperabilitás problémáját, és értékelje, hogyan befolyásolja a DSS gyakorlati használhatóságát.",
-    "explanation": "Kulcspontok: különböző gyártók eltérő formátumai; adatcsere nehézsége; felhasználói többletterhelés; AgGateway és ADAPT szerepe; a teljes potenciál kiaknázásának korlátai.",
+    "question": "Elemezze, miért központi jelentőségűek a georeferált adatok a helyspecifikus gazdálkodásban!",
+    "explanation": "Kulcspontok: helyhez kötött információ; térképezhetőség; tábla heterogenitásának feltárása; differenciált beavatkozás alapja; kapcsolat a GNSS-szel és a térbeli adatrétegekkel.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Hasonlítsa össze egy többéves hozamelemzés és egy rövid távú nitrogén-fejtrágyázási döntés elemzési igényeit.",
-    "explanation": "Kulcspontok: különböző döntésekhez eltérő elemzési keret kell; többéves stabilitási mintázatok vs. rövid távú, időjárás- és állapotfüggő döntések; időlépték és adatforrások különbsége.",
+    "question": "Mutassa be az adatkezelés szerepét egy precíziós gazdálkodási DSS-ben!",
+    "explanation": "Kulcspontok: adatgyűjtésen túl archiválás, tárolás, visszakereshetőség; táblaszintű adatbázis; különböző adatrétegek integrálása; termelékenység, tápanyag-ellátottság, talajtulajdonságok és jövedelmezőség értelmezése.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Magyarázza el, milyen jellemzői vannak egy jól megtervezett, átlátható DSS-nek.",
-    "explanation": "Kulcspontok: nem fekete doboz; alternatívákat mutat be; számszerűsíti a kompromisszumokat; közli a bizonytalanságot; érthető logika; felhasználóbarát közvetítés.",
+    "question": "Fejtse ki az interoperabilitás problémáját, és értékelje, hogyan korlátozhatja a DSS-ek gyakorlati hasznát!",
+    "explanation": "Kulcspontok: eltérő gyártói, szabadalmaztatott formátumok; nehézkes adatcsere; AgGateway és ADAPT mint válaszok; a zökkenőmentes adatáramlás hiánya csökkenti a döntéstámogatás teljes potenciálját.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Elemezze, miért kulcsfontosságú az ajánlás közvetítésének formája és időzítése a DSS sikerében.",
-    "explanation": "Kulcspontok: cselekvésre alkalmas formátum; időben érkező információ; túl késői vagy túl összetett ajánlás alacsony elfogadottsága; példák: terminálba tölthető térkép, táblagép, szöveges riasztás, nyomtatott jelentés.",
+    "question": "Hasonlítsa össze egy többéves hozamelemzés és egy rövid távú nitrogén-fejtrágyázási döntés elemzési igényeit!",
+    "explanation": "Kulcspontok: eltérő időlépték; eltérő adatigény; stabil zónák vs. aktuális állapot; döntéshez igazított elemzési keret; stratégiai és taktikai döntések különbsége.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Mutassa be, hogyan segíthetik a mechanisztikus növénynövekedési modellek a döntéstámogatást a precíziós mezőgazdaságban.",
-    "explanation": "Kulcspontok: biofizikai folyamatok szimulációja; talaj, időjárás és menedzsment együttes hatásának előrejelzése; fotoszintézis, légzés, tápanyagfelvétel, vízháztartás, fenológia; gyakorlati döntéstámogatási potenciál.",
+    "question": "Magyarázza el, miért fontos az ajánlás közvetítésének formája és időzítése a DSS sikerességében!",
+    "explanation": "Kulcspontok: használhatóság; időben érkező információ; érthető formátum; mögöttes logika kommunikálása; példák: kijuttatási térkép, táblagépes nézet, szöveges riasztás, nyomtatott jelentés.",
     "chapter_num": 16
   },
   {
     "type": "essay",
-    "question": "Értékelje, hogyan egészíti ki egymást a hagyományos gazdálkodói tapasztalat és a digitális DSS a precíziós mezőgazdaságban.",
-    "explanation": "Kulcspontok: a tapasztalat továbbra is értékes; a DSS nagy mennyiségű adatot rendszerez; az emberi helyismeret és a digitális elemzés kombinációja adja a legjobb eredményt; a technológia támogat, nem helyettesít.",
+    "question": "Ismertesse, hogyan járulhatnak hozzá a mechanisztikus növénynövekedési modellek a döntéstámogatáshoz!",
+    "explanation": "Kulcspontok: biofizikai folyamatok szimulációja; talaj, időjárás és menedzsment kölcsönhatásai; növényi reakciók előrejelzése; DSS-be ágyazható elemzőeszközök; gyakorlati döntések támogatása.",
     "chapter_num": 16
   }
 ]
