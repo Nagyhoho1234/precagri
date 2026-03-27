@@ -1,182 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 6 (6.2.3 Electromagnetic Induction: The EM38): In the standard configuration with one-metre coil spacing, the horizontal coplanar (HCP) mode provides an effective exploration depth of about _______ metres, while the vertical coplanar (VCP) mode is shallower, reaching about 0.75 metres.",
+    "question": "According to Section 6.1.1, what most clearly distinguishes proximal sensing from remote sensing?",
     "options": [
-      "A) 1.1 m",
-      "B) 0.8 m",
-      "C) 4.5 m",
-      "D) 1.5 m"
+      "A) Proximal sensing always uses active sensors",
+      "B) Proximal sensing measures only soil properties, not plant properties",
+      "C) Proximal sensing places instruments within about two metres of the target",
+      "D) Proximal sensing is limited to stationary devices"
     ],
-    "correct": "D",
-    "explanation": "In the standard configuration with one-metre coil spacing, the horizontal coplanar (HCP) mode provides an effective exploration depth of about 1.5 metres, while the vertical coplanar (VCP) mode is shallower, reaching about 0.75 metres."
+    "correct": "C",
+    "explanation": "Section 6.1.1 defines proximal sensing as measurement with instruments placed within approximately two metres of the target, unlike remote sensing from satellites, aircraft, or drones.",
+    "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 6 (6.3.2 Ion-Selective Electrodes for Soil pH): The system operates by scooping small soil samples (5--10 g) from approximately _______ cm depth using a sampling mechanism on a toolbar-mounted shank.",
+    "question": "Why does the chapter argue that proximal sensing is valuable in precision agriculture? (Section 6.1.1)",
     "options": [
-      "A) 10 cm",
-      "B) 2 cm",
-      "C) 15 cm",
-      "D) 8 cm"
-    ],
-    "correct": "A",
-    "explanation": "The system operates by scooping small soil samples (5--10 g) from approximately 10 cm depth using a sampling mechanism on a toolbar-mounted shank."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 6 (6.2.3 Electromagnetic Induction: The EM38): The EM_______ has been available since 1980 and has been used extensively in both agricultural and environmental investigations.",
-    "options": [
-      "A) 38 ha",
-      "B) 10 ha",
-      "C) 57 ha",
-      "D) 28 ha"
-    ],
-    "correct": "A",
-    "explanation": "The EM38 has been available since 1980 and has been used extensively in both agricultural and environmental investigations."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 6 (6.2.2 Galvanic Contact Methods: The Veris System): The Veris 3100 uses two different electrode spacings simultaneously, providing measurements that represent two different effective soil depths --- typically a shallow reading (approximately 0--_______ cm) and a deeper reading (0--90 cm).",
-    "options": [
-      "A) 30 cm",
-      "B) 90 cm",
-      "C) 45 cm",
-      "D) 8 cm"
-    ],
-    "correct": "A",
-    "explanation": "The Veris 3100 uses two different electrode spacings simultaneously, providing measurements that represent two different effective soil depths --- typically a shallow reading (approximately 0--30 cm) and a deeper reading (0--90 cm)."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 6 (6.2.2 Galvanic Contact Methods: The Veris System): The instrument is typically pulled at speeds of 10--_______ km/h, with readings logged every one to two seconds along with GNSS coordinates, yielding measurement densities of hundreds to thousands of points per hectare.",
-    "options": [
-      "A) 30 km",
-      "B) 15 km",
-      "C) 22 km",
-      "D) 11 km"
+      "A) It eliminates the need for calibration",
+      "B) It captures fine-scale spatial variability that conventional sampling may miss",
+      "C) It measures all agronomic properties directly",
+      "D) It works only in uniform fields"
     ],
     "correct": "B",
-    "explanation": "The instrument is typically pulled at speeds of 10--15 km/h, with readings logged every one to two seconds along with GNSS coordinates, yielding measurement densities of hundreds to thousands of points per hectare."
+    "explanation": "The chapter emphasizes that soil and crop properties vary strongly within fields, and proximal sensors can collect dense, high-resolution data that reveal patterns missed by sparse traditional sampling.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Which deployment mode is best suited to capturing hour-by-hour changes in field conditions? (Section 6.1.2)",
+    "options": [
+      "A) On-the-go",
+      "B) Stop-and-go",
+      "C) Stationary",
+      "D) Airborne"
+    ],
+    "correct": "C",
+    "explanation": "Stationary sensors such as soil moisture probes and weather stations are left in place and excel at capturing temporal dynamics over time.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "A cone penetrometer pushed vertically into the soil at selected points is an example of which deployment mode? (Section 6.1.2)",
+    "options": [
+      "A) On-the-go",
+      "B) Stop-and-go",
+      "C) Stationary",
+      "D) Passive"
+    ],
+    "correct": "B",
+    "explanation": "The chapter identifies the cone penetrometer as a classic stop-and-go system because the platform pauses at each measurement location.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "What is a major advantage of active sensors over passive sensors, according to Section 6.1.3?",
+    "options": [
+      "A) They never require interpretation",
+      "B) They directly measure clay and organic matter",
+      "C) They are less affected by ambient environmental conditions",
+      "D) They can only be used during daylight"
+    ],
+    "correct": "C",
+    "explanation": "Active sensors provide their own energy source, so they generally produce more consistent and repeatable readings under varying light and weather conditions.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Why can the GreenSeeker operate under cloudy skies or at night? (Section 6.1.3)",
+    "options": [
+      "A) It uses natural gamma radiation",
+      "B) It stores sunlight from earlier in the day",
+      "C) It emits its own modulated red and near-infrared light",
+      "D) It measures only soil temperature"
+    ],
+    "correct": "C",
+    "explanation": "The GreenSeeker is an active sensor that emits modulated pulses of red and near-infrared light and detects reflected light at the same modulation frequency.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Which statement best reflects the chapter's warning about interpreting proximal sensor data? (Section 6.1.4)",
+    "options": [
+      "A) Most proximal sensors directly measure the agronomic property of interest",
+      "B) Sensor signals often require calibration because they are indirect indicators",
+      "C) Calibration is unnecessary if enough readings are collected",
+      "D) Site conditions do not affect sensor interpretation"
+    ],
+    "correct": "B",
+    "explanation": "Section 6.1.4 stresses that many sensors measure indirect signals, so calibration with ground-truth sampling is essential.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Why are ECa maps often useful for delineating management zones? (Section 6.2.1)",
+    "options": [
+      "A) They are unaffected by soil moisture",
+      "B) They directly map fertilizer requirement",
+      "C) They reveal spatial soil patterns that tend to be temporally stable",
+      "D) They replace all other field measurements"
+    ],
+    "correct": "C",
+    "explanation": "The chapter notes that ECa patterns often reflect underlying soil differences such as texture or salinity and tend to remain stable over time, making them useful for management zones.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "According to Section 6.2.1, electrical current in soil flows primarily through which phase?",
+    "options": [
+      "A) The air phase",
+      "B) The liquid phase",
+      "C) The mineral phase alone",
+      "D) The organic phase alone"
+    ],
+    "correct": "B",
+    "explanation": "The chapter explains that electrical current flows primarily through the liquid phase, meaning conductivity increases with moisture and dissolved ions.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "A low-ECa area in a field would most likely suggest which condition? (Section 6.2.1)",
+    "options": [
+      "A) Heavy clay or saline soil",
+      "B) Sandy texture or well-drained position",
+      "C) Extremely high cation exchange capacity in all cases",
+      "D) Guaranteed high nitrogen availability"
+    ],
+    "correct": "B",
+    "explanation": "The text states that low-ECa areas may indicate sandy textures or well-drained positions.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "What is meant by the term 'apparent' electrical conductivity? (Section 6.2.1)",
+    "options": [
+      "A) Conductivity measured only in the laboratory",
+      "B) Conductivity of the soil water phase alone",
+      "C) Bulk field conductivity reflecting the combined effects of multiple soil components",
+      "D) A visual estimate of conductivity patterns"
+    ],
+    "correct": "C",
+    "explanation": "Apparent conductivity reflects the bulk behaviour of the soil as a complex mixture of solids, liquid, and air under field conditions.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "What is the main limitation of traditional grid soil sampling highlighted in Section 6.1.1?",
+    "options": [
+      "A) It cannot measure pH",
+      "B) It produces relatively few observations per hectare and is labor-intensive",
+      "C) It always overestimates variability",
+      "D) It cannot be combined with GPS"
+    ],
+    "correct": "B",
+    "explanation": "The chapter notes that grid sampling is expensive and labour-intensive and yields relatively few data points compared with on-the-go sensing.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 6.2: Side-by-side photographs of Veris 3100 coulter system and EM38 sled being towed across a field, with example ECa maps produced by each -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.2.5 Interpreting ECa Maps'."
+    "question": "Proximal sensing generally involves instruments placed within approximately two metres of the target. (Section 6.1.1)",
+    "correct_answer": true,
+    "explanation": "This is the definition given in Section 6.1.1.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "(2018) 'Proximal soil and plant sensing', in Shannon, D.K., Clay, D.E.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section 'References'."
+    "question": "In-field sensors always move continuously across the field during measurement. (Section 6.1.1-6.1.2)",
+    "correct_answer": false,
+    "explanation": "In-field sensors can also be stationary, such as weather stations and soil moisture probes.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 6.1: Diagram showing the families of proximal soil sensing tools classified by measurement principle: electrical/electromagnetic, optical/radiometric, mechanical, and electrochemical -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.1.4 What Proximal Sensors Actually Measure'."
+    "question": "A one-hectare grid sample yields one observation per 10,000 square metres. (Section 6.1.1)",
+    "correct_answer": true,
+    "explanation": "The chapter explicitly gives this comparison to illustrate sparse sampling density.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "Current CropCircle models incorporate three wavebands --- for example, the ACS-430 provides data at 670, 730, and 780 nm --- allowing the calculation of multiple vegetation indices beyond NDVI, including those that exploit the red-edge region (around 730 nm) of the spectrum.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.4.4 CropCircle'."
+    "question": "On-the-go systems usually provide lower data density than stop-and-go systems. (Section 6.1.2)",
+    "correct_answer": false,
+    "explanation": "On-the-go systems produce the highest data densities because they collect measurements continuously while moving.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "(2004) 'Growth stage, development, and spatial variability in corn evaluated using optical sensor readings', *Journal of Plant Nutrition*, 27, pp.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section 'References'."
+    "question": "Stop-and-go systems trade mapping speed for greater measurement detail at each point. (Section 6.1.2)",
+    "correct_answer": true,
+    "explanation": "This trade-off is directly described in the text.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "Electromagnetic induction instruments like the EM38 generate a primary magnetic field through a transmitter coil; the secondary field induced in the soil provides the measurement.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.1.3 Active versus Passive Sensors'."
+    "question": "Stationary sensors are best for measuring temporal dynamics rather than broad spatial patterns. (Section 6.1.2)",
+    "correct_answer": true,
+    "explanation": "Because they remain in place, stationary sensors capture changes over time at fixed locations.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "(2011a) 'Sensor fusion for precision agriculture', in Thomas, C.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section 'References'."
+    "question": "Passive crop canopy sensors are unaffected by cloud cover and sun angle. (Section 6.1.3)",
+    "correct_answer": false,
+    "explanation": "Passive sensors rely on ambient sunlight, so their readings are influenced by cloud cover, sun angle, and haze.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "Passive crop canopy sensors, for instance, measure reflected sunlight, which means their readings are affected by cloud cover, sun angle, and haze.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.1.3 Active versus Passive Sensors'."
+    "question": "Gamma-ray sensors described in the chapter detect radiation from naturally occurring isotopes in the soil. (Section 6.1.3)",
+    "correct_answer": true,
+    "explanation": "The text mentions potassium, uranium, and thorium as naturally occurring isotopes detected by passive gamma-ray sensors.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "(2011) 'Proximal soil sensing: an effective approach for soil measurements in space and time', *Advances in Agronomy*, 113, pp.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section 'References'."
+    "question": "Active sensors always require sunlight to function properly. (Section 6.1.3)",
+    "correct_answer": false,
+    "explanation": "Active sensors provide their own energy and can often operate independently of sunlight.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "A critical point that users must understand is that most proximal sensors do not directly measure the soil property of agronomic interest.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.1.4 What Proximal Sensors Actually Measure'."
+    "question": "Most proximal sensors directly measure the exact agronomic property that managers care about. (Section 6.1.4)",
+    "correct_answer": false,
+    "explanation": "The chapter emphasizes that many proximal sensors measure indirect signals from which agronomic properties are inferred.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "Calibration with traditional soil sampling may still be necessary even when using advanced proximal sensors. (Section 6.1.4)",
+    "correct_answer": true,
+    "explanation": "Ground-truth sampling is described as essential for proper calibration and interpretation.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "Apparent electrical conductivity is influenced by only one soil property at a time. (Section 6.2.1)",
+    "correct_answer": false,
+    "explanation": "ECa integrates multiple influences, including clay, moisture, salinity, cation exchange capacity, porosity, and organic matter.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "High ECa zones often correspond to heavier clay soils or saline conditions. (Section 6.2.1)",
+    "correct_answer": true,
+    "explanation": "This relationship is explicitly described in the chapter.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "Electrical current in soil flows mainly through the air-filled pore spaces. (Section 6.2.1)",
+    "correct_answer": false,
+    "explanation": "The chapter states that current flows primarily through the liquid phase, not the air phase.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "The Veris 3100 is described as a galvanic contact method that injects current directly into the soil through electrodes. (Section 6.2.2)",
+    "correct_answer": true,
+    "explanation": "This is how the Veris system is introduced in the text.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "Rather than requiring a physical nitrogen-rich strip in the field, the system uses the greenest portion of the field encountered during the application pass as its internal standard (Holland and ___ 2013).",
-    "correct": "Schepers,",
-    "explanation": "Rather than requiring a physical nitrogen-rich strip in the field, the system uses the greenest portion of the field encountered during the application pass as its internal standard (Holland and Schepers, 2013)."
+    "question": "Proximal sensing refers to measurement with instruments placed within approximately _____ metres of the target. (Section 6.1.1)",
+    "correct_answer": "two",
+    "explanation": "Section 6.1.1 defines proximal sensing as occurring within approximately two metres of the target.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "The most successful on-the-go soil chemistry sensor to date is the **Veris pH Manager** (___), which uses ion-selective electrodes (ISEs) to measure soil pH.",
-    "correct": "Veris Technologies",
-    "explanation": "The most successful on-the-go soil chemistry sensor to date is the **Veris pH Manager** (Veris Technologies), which uses ion-selective electrodes (ISEs) to measure soil pH."
+    "question": "The term _____ sensors broadens the scope to include stationary monitoring devices deployed within a field. (Section 6.1.1)",
+    "correct_answer": "in-field",
+    "explanation": "The chapter states that 'in-field sensors' includes devices such as weather stations and soil moisture probes.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2001) 'Evaluation of an on-the-go soil pH mapping system', in *Proceedings of the 3rd ___ on Precision Agriculture*, Montpellier, France, pp.",
-    "correct": "European Conference",
-    "explanation": "(2001) 'Evaluation of an on-the-go soil pH mapping system', in *Proceedings of the 3rd European Conference on Precision Agriculture*, Montpellier, France, pp."
+    "question": "A grid sample at one-hectare density yields one observation per _____ square metres. (Section 6.1.1)",
+    "correct_answer": "10,000",
+    "explanation": "This numerical example is used to contrast sparse sampling with dense proximal sensing.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2001) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *___*, 95, pp.",
-    "correct": "Agronomy Journal",
-    "explanation": "(2001) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *Agronomy Journal*, 95, pp."
+    "question": "Systems that collect measurements continuously while a vehicle travels across the field are called _____ systems. (Section 6.1.2)",
+    "correct_answer": "on-the-go",
+    "explanation": "On-the-go systems measure continuously during field travel.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "___ experiments with flat-surface combination electrodes for pH, potassium, and nitrate have shown that all sensors achieve similar repeatability, with a root mean squared error of approximately 0.25 on the log scale of ion activity.",
-    "correct": "Laboratory",
-    "explanation": "Laboratory experiments with flat-surface combination electrodes for pH, potassium, and nitrate have shown that all sensors achieve similar repeatability, with a root mean squared error of approximately 0.25 on the log scale of ion activity."
+    "question": "A cone penetrometer is presented as a classic example of a _____-and-go system. (Section 6.1.2)",
+    "correct_answer": "stop",
+    "explanation": "The chapter describes cone penetrometers as stop-and-go systems.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2013) 'Proximal soil sensing', in ___ M.A.",
-    "correct": "Oliver,",
-    "explanation": "(2013) 'Proximal soil sensing', in Oliver, M.A."
+    "question": "Sensors installed at fixed positions for a season or longer are called _____ sensors. (Section 6.1.2)",
+    "correct_answer": "stationary",
+    "explanation": "Stationary sensors remain in place and monitor changes over time.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2007) 'Development, construction, and field evaluation of a soil compaction profile sensor', *Transactions of the ___ 50, pp.",
-    "correct": "ASABE*,",
-    "explanation": "(2007) 'Development, construction, and field evaluation of a soil compaction profile sensor', *Transactions of the ASABE*, 50, pp."
+    "question": "Sensors that rely on ambient energy sources such as sunlight are called _____ sensors. (Section 6.1.3)",
+    "correct_answer": "passive",
+    "explanation": "Passive sensors depend on external energy sources.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2011) 'Evaluation of methods to determine residual soil nitrate zones across the northern ___ of the USA', *Precision Agriculture*, 12, pp.",
-    "correct": "Great Plains",
-    "explanation": "(2011) 'Evaluation of methods to determine residual soil nitrate zones across the northern Great Plains of the USA', *Precision Agriculture*, 12, pp."
+    "question": "The GreenSeeker emits modulated pulses of red and near-_____ light. (Section 6.1.3)",
+    "correct_answer": "infrared",
+    "explanation": "The chapter identifies red and near-infrared as the emitted wavelengths.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "___ the height of the instrument above the ground also affects the depth response, and theoretical analyses have shown that calibration at different heights can introduce errors of several per cent, particularly over layered soils (Dabas and Tabbagh, 2003).",
-    "correct": "Changing",
-    "explanation": "Changing the height of the instrument above the ground also affects the depth response, and theoretical analyses have shown that calibration at different heights can introduce errors of several per cent, particularly over layered soils (Dabas and Tabbagh, 2003)."
+    "question": "The EM38 generates a primary magnetic field through a transmitter _____. (Section 6.1.3)",
+    "correct_answer": "coil",
+    "explanation": "Electromagnetic induction instruments use a transmitter coil to generate the primary field.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "A distinctive feature of the ___ approach is the use of a \"virtual reference\" concept.",
-    "correct": "CropCircle",
-    "explanation": "A distinctive feature of the CropCircle approach is the use of a \"virtual reference\" concept."
+    "question": "A near-infrared spectrometer does not directly measure organic matter; instead, organic matter is _____ through calibration models. (Section 6.1.4)",
+    "correct_answer": "inferred",
+    "explanation": "The text stresses that many sensed properties are inferred rather than directly measured.",
+    "chapter_num": 6
+  },
+  {
+    "type": "fill_blank",
+    "question": "Proper _____ remains essential to link sensor signals to agronomic properties reliably. (Section 6.1.4)",
+    "correct_answer": "calibration",
+    "explanation": "Calibration with ground-truth data is emphasized as essential.",
+    "chapter_num": 6
+  },
+  {
+    "type": "fill_blank",
+    "question": "Among proximal soil sensors, those measuring apparent soil electrical conductivity are often abbreviated as _____. (Section 6.2.1)",
+    "correct_answer": "ECa",
+    "explanation": "The chapter uses ECa as the abbreviation for apparent soil electrical conductivity.",
+    "chapter_num": 6
+  },
+  {
+    "type": "fill_blank",
+    "question": "Soil is described as a _____-phase medium consisting of solids, liquid water, and air. (Section 6.2.1)",
+    "correct_answer": "three",
+    "explanation": "The text explains conductivity using the concept of soil as a three-phase medium.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Explain why proximal sensing is especially useful in fields with high spatial variability. Refer to the comparison with traditional grid sampling in Section 6.1.1.",
+    "explanation": "Key points: fields are not uniform; properties such as pH, nitrogen, clay, organic matter, and salinity can vary strongly over short distances; traditional grid sampling is expensive and sparse; one-hectare grids provide only one point per 10,000 m²; proximal sensors can collect thousands of readings per hectare; dense data reveal patterns useful for precision management.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Compare on-the-go, stop-and-go, and stationary proximal sensing systems. Discuss the strengths and limitations of each mode of deployment. (Section 6.1.2)",
+    "explanation": "Key points: on-the-go systems collect continuously and provide high spatial density; stop-and-go systems pause for more detailed point measurements but are slower; stationary systems remain fixed and are strong for temporal monitoring; trade-offs involve speed, spatial coverage, temporal resolution, and measurement detail.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Discuss the difference between active and passive proximal sensors and explain how this affects data consistency in field conditions. (Section 6.1.3)",
+    "explanation": "Key points: passive sensors rely on ambient energy such as sunlight or natural radiation; active sensors provide their own energy; passive readings can be influenced by cloud cover, sun angle, and haze; active systems like GreenSeeker are more repeatable and can operate day or night; consistency and operational flexibility differ accordingly.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Why does the chapter emphasize that proximal sensors often measure indirect signals rather than agronomic properties directly? Give examples. (Section 6.1.4)",
+    "explanation": "Key points: many sensors detect a physical signal that is only correlated with the desired property; ECa reflects multiple factors, not clay alone; NIR spectra are used to infer organic matter through models; interpretation can be site-specific and season-dependent; users must avoid overinterpreting raw sensor outputs.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Explain why calibration and ground-truth sampling remain essential even when high-density proximal sensor data are available. (Section 6.1.4)",
+    "explanation": "Key points: dense data do not guarantee correct interpretation; sensor-property relationships may vary by site, season, and soil condition; calibration links indirect signals to actual agronomic variables; traditional sampling provides reference values; without calibration, maps may be misleading.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Describe why apparent electrical conductivity (ECa) has become one of the most widely adopted proximal soil measurements in precision agriculture. (Section 6.2.1)",
+    "explanation": "Key points: ECa is easy to measure on-the-go; it integrates several important soil properties; it reveals meaningful spatial structure; patterns are often temporally stable; maps can support management zone delineation and guide further sampling or variable-rate management.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Interpret what high-ECa and low-ECa zones might mean in a field, and explain why these interpretations should still be made carefully. (Section 6.2.1)",
+    "explanation": "Key points: high ECa may indicate heavier clay, more moisture retention, salinity, higher CEC, or related factors; low ECa may indicate sandy or well-drained areas; ECa is influenced by multiple variables simultaneously; interpretation should consider local conditions and calibration data.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Using the chapter's description of soil as a three-phase medium, explain the physical basis of soil electrical conductivity. (Section 6.2.1)",
+    "explanation": "Key points: soil consists of solids, liquid water with dissolved ions, and air; current flows mainly through the liquid phase; conductivity increases with moisture and dissolved salts; clay contributes by holding water and cations; field measurements reflect the bulk mixture, hence 'apparent' conductivity.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "A farmer wants to monitor both within-field soil differences and day-to-day changes in crop conditions. Propose a sensing strategy using ideas from Sections 6.1.2 and 6.1.3.",
+    "explanation": "Key points: combine on-the-go sensors for spatial mapping with stationary sensors for temporal monitoring; choose active sensors when lighting conditions vary; use stationary probes or weather stations for continuous trends; integrate datasets for management decisions; discuss trade-offs in cost and complexity.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Evaluate the statement: 'More sensor readings automatically mean better agronomic decisions.' Use arguments from Sections 6.1.1 and 6.1.4.",
+    "explanation": "Key points: more readings improve spatial detail but not necessarily interpretation; dense data can reveal patterns missed by sparse sampling; however, many sensors are indirect and require calibration; poor interpretation can still mislead decisions; data density and data validity are both necessary.",
+    "chapter_num": 6
   }
 ]

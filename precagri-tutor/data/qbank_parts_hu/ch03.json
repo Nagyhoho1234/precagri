@@ -1,146 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 3 (References): *Geographic Information Science and Systems* (_______ th ed.).",
+    "question": "Mi a fejezet központi állítása az adat szerepéről a mezőgazdaságban?",
     "options": [
-      "A) 8 t",
-      "B) 12 t",
-      "C) 1 t",
-      "D) 4 t"
+      "A) Az adat elsősorban adminisztratív kötelezettség.",
+      "B) Az adat luxuscikk, amely csak nagyvállalatoknak hasznos.",
+      "C) Az adat jobb döntések alapanyaga a növekvő kihívások közepette.",
+      "D) Az adat csak a betakarítás utáni elemzéshez fontos."
     ],
-    "correct": "D",
-    "explanation": "*Geographic Information Science and Systems* (4th ed.)."
+    "correct": "C",
+    "explanation": "A szöveg hangsúlyozza, hogy az adat nem luxus, hanem az az alapanyag, amelyből jobb döntések születnek.",
+    "chapter_num": 3
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 3 (3.2.3 Spektrális adatok): A multispektrális és hiperspektrális felvételek — a Sentinel-2 és a Landsat-_______ műholdakról, pilóta vezette repülőgépekről és speciális kamerákkal felszerelt pilóta nélküli légi járművekről (UAV) — a precíziós mezőgazdaság szerves részévé váltak.",
+    "question": "Miért ütközik korlátokba a kizárólag megfigyelésen és tapasztalaton alapuló gazdálkodás?",
     "options": [
-      "A) 8 m",
-      "B) 2 m",
-      "C) 24 m",
-      "D) 4 m"
+      "A) Mert a gazdák nem képesek mintázatokat felismerni.",
+      "B) Mert nagyobb lépték és gyorsan változó feltételek mellett az emberi érzékelés és emlékezet korlátozott.",
+      "C) Mert a hagyományos módszerek minden esetben pontatlanok.",
+      "D) Mert a talajvizsgálatot teljesen kiváltja a szemrevételezés."
     ],
-    "correct": "A",
-    "explanation": "A multispektrális és hiperspektrális felvételek — a Sentinel-2 és a Landsat-8 műholdakról, pilóta vezette repülőgépekről és speciális kamerákkal felszerelt pilóta nélküli légi járművekről (UAV) — a precíziós mezőgazdaság szerves részévé váltak."
+    "correct": "B",
+    "explanation": "A fejezet szerint a megfigyelés hatékony, de korlátozza az emberi érzékelés hatóköre és az emlékezet törékenysége, különösen nagy területeken és gyors változásoknál.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Mi tette először lehetővé, hogy a gazda ne csak azt tudja, mi történt egy táblán, hanem azt is, hogy pontosan hol történt?",
+    "options": [
+      "A) A papíralapú főkönyvek elterjedése",
+      "B) A kézi talajtapintás módszere",
+      "C) A GPS-vevők és a GIS gyakorlati mezőgazdasági alkalmazása",
+      "D) A piaci árak telefonos lekérdezése"
+    ],
+    "correct": "C",
+    "explanation": "Az 1990-es évek elején a GPS és a GIS mezőgazdasági alkalmazása hozta el a helyhez kötött adatgyűjtést.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Mi volt a precíziós mezőgazdaság mint gyakorlati szakterület megszületésének kulcsa a szöveg szerint?",
+    "options": [
+      "A) A kézi feljegyzések digitalizálása önmagában",
+      "B) A GPS, a GIS és a változó dózisú kijuttatást lehetővé tevő gépek összekapcsolása",
+      "C) A nagyobb kombájnok megjelenése",
+      "D) A kizárólag meteorológiai előrejelzések használata"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet ezt a három elem összekapcsolását nevezi meg a precíziós mezőgazdaság gyakorlati megszületésének alapjaként.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Miben különbözik a „digitális mezőgazdaság” a korábbi, szűkebb precíziós megközelítéstől?",
+    "options": [
+      "A) Már nem foglalkozik térbeli különbségekkel.",
+      "B) Csak gépészeti fejlesztéseket jelent.",
+      "C) Nemcsak térképez, hanem adatokból tanuló döntéstámogató rendszereket is épít.",
+      "D) Kizárólag drónok használatát jelenti."
+    ],
+    "correct": "C",
+    "explanation": "A szöveg szerint a digitális mezőgazdaság tágabb ambíciót jelez: döntéstámogató rendszereket, amelyek tanulnak az adatokból és javaslatokat tesznek.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik példa mutatja legjobban, hogy az adat értéke a döntésben rejlik?",
+    "options": [
+      "A) A hozamtérkép kinyomtatása és falra akasztása",
+      "B) A hozamtérkép algoritmusba táplálása a vetési norma módosításához",
+      "C) A GPS-koordináták kézi másolása füzetbe",
+      "D) A kombájn színének megváltoztatása"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet kifejezetten ezt a példát használja annak bemutatására, hogy az adat akkor válik gazdálkodási eszközzé, ha döntést támogat.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás tükrözi helyesen a kutatási eredményeket az adatvezérelt precíziós gazdálkodás hatásairól?",
+    "options": [
+      "A) Minden esetben 30% feletti hozamnövekedést eredményez.",
+      "B) Hatása egységes, független a növénykultúrától és a menedzsmenttől.",
+      "C) Javíthatja a hozamot és csökkentheti az inputokat, de a hatás mértéke erősen kontextusfüggő.",
+      "D) Csak a vízfelhasználásra van hatással, a hozamra nem."
+    ],
+    "correct": "C",
+    "explanation": "A szöveg hangsúlyozza, hogy az eredmények a kultúrától, táblaadottságoktól, technológiától és menedzsmenttől függenek.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "A dokumentált kísérletek szerint a mesterséges intelligenciával támogatott gyomfelismerés és precíziós permetezés milyen nagyságrendben csökkentette a herbicidfelhasználást?",
+    "options": [
+      "A) 5–10%",
+      "B) 15–25%",
+      "C) 40–60%",
+      "D) 80–90%"
+    ],
+    "correct": "C",
+    "explanation": "A fejezet szerint a herbicidfelhasználás nagyjából 40–60%-kal csökkent ezekben a kísérletekben.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Mit jelent a gazdálkodás reaktívból proaktívvá válása?",
+    "options": [
+      "A) A gazda kevesebb adatot gyűjt, hogy gyorsabban döntsön.",
+      "B) A beavatkozás a látható károk után történik.",
+      "C) A döntések előrejelzésre és megelőzésre épülnek, nem csak utólagos reagálásra.",
+      "D) A gazdaság minden műveletét automatizálják emberi felügyelet nélkül."
+    ],
+    "correct": "C",
+    "explanation": "A szöveg szerint az adatvezérelt működés egyik legnagyobb előnye, hogy a reagálásról az előrejelzésre és megelőzésre helyezi a hangsúlyt.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik példa kapcsolódik az időbeli variabilitás és a közel valós idejű visszacsatolás erősödéséhez a 2010-es években?",
+    "options": [
+      "A) Rácshálós talajmintavétel első megjelenése",
+      "B) Telematikai kapcsolat és vezeték nélküli adatátvitel a gépeken",
+      "C) A kézi hozambecslés elterjedése",
+      "D) A novemberi naplemente alapján történő fagyjóslás"
+    ],
+    "correct": "B",
+    "explanation": "A 2010-es évekre a gépek telematikai kapcsolattal és vezeték nélküli adatátvitellel kerültek piacra, ami közel valós idejű adatáramlást tett lehetővé.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Miért vált különösen fontossá az adat a szűkülő gazdasági hibahatár mellett?",
+    "options": [
+      "A) Mert az adat teljesen megszünteti a termelési kockázatot.",
+      "B) Mert a felesleges inputfelhasználás közvetlenül csökkenti a vékony hasznot és környezeti kockázatot is jelent.",
+      "C) Mert az adat helyettesíti a gazdálkodói tapasztalatot.",
+      "D) Mert a szabályozás csak digitális adat birtokában engedi a termelést."
+    ],
+    "correct": "B",
+    "explanation": "A fejezet kiemeli, hogy például a felesleges műtrágyázás pazarló, csökkenti a nyereséget és környezeti kockázatot hordoz.",
+    "chapter_num": 3
+  },
+  {
+    "type": "mcq",
+    "question": "Mit ért a szöveg térbeli adat alatt?",
+    "options": [
+      "A) Olyan információt, amely kizárólag időponthoz kötött",
+      "B) A Föld felszínének egy meghatározott pontjához kötött információt",
+      "C) Csak műholdképekből származó adatot",
+      "D) Kizárólag vektoros formátumú térképi adatot"
+    ],
+    "correct": "B",
+    "explanation": "A meghatározás szerint a térbeli adat a Föld felszínének egy meghatározott pontjához kötött információ.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "A koncepció az 1960-as évek óta létezik, de a GIS csak a GPS-korszakban, az 1990-es években vált általánosan alkalmazott mezőgazdasági eszközzé, amikor a georeferált terepi adatok tömeges előállítása gyakorlatilag megvalósíthatóvá vált.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section '3.3.1 Mire képes egy GIS'."
+    "question": "A fejezet szerint a mezőgazdaság korábban nem volt tudásigényes tevékenység, csak a digitális korszakban vált azzá.",
+    "correct_answer": false,
+    "explanation": "A szöveg első mondata szerint a mezőgazdaság mindig is tudásigényes tevékenység volt.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Precision Agriculture*, 12(4), 508--518.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "A modern érzékelőhálózatok folyamatosan és pontosan továbbíthatják a talajnedvességre vonatkozó információt.",
+    "correct_answer": true,
+    "explanation": "A bevezető ezt a példát használja az adatgyűjtés átalakulásának szemléltetésére.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "Az emberi szem a spektrumnak csak egy szűk sávját érzékeli, hozzávetőleg 400 és 700 nanométer között.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section '3.2.3 Spektrális adatok'."
+    "question": "A hozamtérképező rendszerek csak a betakarítás után, irodai környezetben képesek adatot rögzíteni.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a rendszerek már a kombájn haladása közben, hektáronként több ezer adatpontot rögzítenek.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Photogrammetric Engineering and Remote Sensing*, 79(5), 413--421.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "A 2050-re várható népességnövekedés az egyik oka annak, hogy az adat fontossá vált a mezőgazdaságban.",
+    "correct_answer": true,
+    "explanation": "A fejezet a 9,7 milliárdos világnépességet a növekvő élelmiszerigény egyik fő tényezőjeként említi.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*International Journal of Agricultural Robotics*, 8(2), 99--114.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "A hagyományos megfigyelés teljesen értéktelen, mert nem képes mintázatfelismerésre.",
+    "correct_answer": false,
+    "explanation": "Épp ellenkezőleg: a szöveg szerint gazdag mintázatfelismerést kínált, csak korlátai voltak.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Journal of Precision Agriculture*, 15(4), 325--340.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "A változó éghajlat miatt a korábbi időjárási mintázatok már nem feltétlenül megbízható iránymutatások.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt a hagyományos döntéshozatal egyik gyengülő alapjaként írja le.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "Az érzékelőalapú nitrogénkezelés optimálisan megközelítőleg 0,4 négyzetméteres térbeli léptékben működik — ez az a felbontás, amely megragadja az egyedi növényi válaszok szempontjából releváns változatosságot.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section '3.2.1 Térbeli adatok'."
+    "question": "A GPS és a GIS elterjedése előtt a gazdák már pontosan helyhez kötötten tudták kezelni a hozamadatokat digitális formában.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint éppen a GPS és a GIS tette először lehetővé a helyhez kötött digitális adatkezelést.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Future Generation Computer Systems*, 86, 110--120.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "A rácsháló menti talajmintavétel lehetővé teszi, hogy ne csak egyetlen átlagértéket ismerjünk a tábláról.",
+    "correct_answer": true,
+    "explanation": "A fejezet szerint így a tápanyagértékek a tábla egészén térképezhetők.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "*Agricultural Systems and Data Science*, 15(4), 132--148.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section 'References'."
+    "question": "A digitális mezőgazdaság kifejezés kizárólag a változó dózisú kijuttatásra utal.",
+    "correct_answer": false,
+    "explanation": "A fogalom tágabb: döntéstámogató rendszereket és adatokból tanuló megoldásokat is magában foglal.",
+    "chapter_num": 3
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 3.2: Diagram showing the four categories of agricultural data (spatial, temporal, spectral, tabular/machine) with examples of each and how they converge in a farm management information system -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 3, section '3.2.4 Táblázatos és gépi adatok'."
+    "question": "A kutatási eredmények alapján minden gazdaságban általánosan elvárható 10–30%-os hozamnövekedés az adatvezérelt precíziós gazdálkodástól.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a közölt eredmények többnyire szerényebbek, és erősen kontextusfüggők.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "Az okosöntözési rendszerek valós idejű talajnedvesség-adatok alapján dokumentáltan 20–40%-kal csökkenthetik a vízfelhasználást.",
+    "correct_answer": true,
+    "explanation": "Ez a fejezetben szereplő konkrét eredmény.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "Adat nélkül a nitrogénhiány gyakran csak akkor válik nyilvánvalóvá, amikor az állomány már sárgulni kezd.",
+    "correct_answer": true,
+    "explanation": "A szöveg ezt a reaktív működés tipikus példájaként hozza fel.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "A drónos felvételezés és a machine learning alapú osztályozók csak a már súlyos kártevőfertőzések utólagos dokumentálására alkalmasak.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint éppen a legkorábbi stádiumban segíthetik a gradáció kimutatását.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "A térbeli adat a mezőgazdaságban alapvető adattípus, mert a növényállomány teljesítménye elválaszthatatlan a helytől, ahol fejlődik.",
+    "correct_answer": true,
+    "explanation": "Ez a 3.2.1 alfejezet egyik kulcsállítása.",
+    "chapter_num": 3
+  },
+  {
+    "type": "true_false",
+    "question": "A raszteres adat kizárólag pontszerű mintavételek táblázatos tárolását jelenti, térbeli rács nélkül.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a raszteres adat cellák vagy pixelek rácsaként ábrázolja a tájat.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*Journal of ___ and Environmental Sustainability*, 19(3), 220--235.",
-    "correct": "Smart Farming",
-    "explanation": "*Journal of Smart Farming and Environmental Sustainability*, 19(3), 220--235."
+    "question": "A mezőgazdaságban az adat nem luxus, hanem az az _____, amelyből jobb döntések születnek.",
+    "correct_answer": "alapanyag",
+    "explanation": "A fejezet szó szerint így fogalmaz az adat szerepéről.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 3.1: ___ showing the evolution from manual record-keeping (pre-1990s) through GPS-enabled mapping (1990s), variable-rate technology adoption (2000s), connected machinery and cloud platforms (2010s), to AI-driven predictive agriculture (2020s) -->",
-    "correct": "Timeline",
-    "explanation": "<!-- FIGURE 3.1: Timeline showing the evolution from manual record-keeping (pre-1990s) through GPS-enabled mapping (1990s), variable-rate technology adoption (2000s), connected machinery and cloud platforms (2010s), to AI-driven predictive agriculture (2020s) -->"
+    "question": "Az analóg megfigyelésről a digitális adatgyűjtésre való átállás az _____ évek elején kezdődött.",
+    "correct_answer": "1990-es",
+    "explanation": "A szöveg az 1990-es évek elejét jelöli meg fordulópontként.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*___ and Agricultural Technology*, 21(3), 67--82.",
-    "correct": "Water Resources",
-    "explanation": "*Water Resources and Agricultural Technology*, 21(3), 67--82."
+    "question": "A műholdas helymeghatározó rendszer rövidítése: _____.",
+    "correct_answer": "GPS",
+    "explanation": "A fejezet a GPS-vevők polgári elérhetőségét említi.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*Computers and ___ in Agriculture*, 187, 106294.",
-    "correct": "Electronics",
-    "explanation": "*Computers and Electronics in Agriculture*, 187, 106294."
+    "question": "A térinformatikai rendszerek rövidítése: _____.",
+    "correct_answer": "GIS",
+    "explanation": "A GPS mellett a GIS mezőgazdasági alkalmazása is kulcsszerepet kapott.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "A ___ Szabványügyi Szervezet (ISO) mezőgazdasági elektronikai szabványokat adott ki, köztük az ISO 11783 (ISOBUS) szabványt a traktorok és munkagépek közötti kommunikációra, amely lehetővé teszi, hogy a különböző gyártók berendezései közös protokollon keresztül cseréljenek adatot.",
-    "correct": "Nemzetközi",
-    "explanation": "A Nemzetközi Szabványügyi Szervezet (ISO) mezőgazdasági elektronikai szabványokat adott ki, köztük az ISO 11783 (ISOBUS) szabványt a traktorok és munkagépek közötti kommunikációra, amely lehetővé teszi, hogy a különböző gyártók berendezései közös protokollon keresztül cseréljenek adatot."
+    "question": "A kombájnokra szerelt _____ másodpercenként többször is rögzíthették a terményáramot.",
+    "correct_answer": "hozammérők",
+    "explanation": "A szöveg ezt a technológiát nevezi meg a helyhez kötött hozamadatok forrásaként.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 3.3: ___ of a GIS data structure showing multiple data layers (field boundary, soil type, yield, elevation, as-applied fertilizer) stacked and aligned by georeferencing, with the attribute table linked to map features -->",
-    "correct": "Schematic",
-    "explanation": "<!-- FIGURE 3.3: Schematic of a GIS data structure showing multiple data layers (field boundary, soil type, yield, elevation, as-applied fertilizer) stacked and aligned by georeferencing, with the attribute table linked to map features -->"
+    "question": "A tábla különböző részeinek eltérő kezelését lehetővé tevő megközelítés neve: _____ mezőgazdaság.",
+    "correct_answer": "precíziós",
+    "explanation": "A GPS, GIS és változó dózisú kijuttatás összekapcsolása vezetett a precíziós mezőgazdaság megszületéséhez.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 103(6), 1683--1691.",
-    "correct": "Agronomy Journal",
-    "explanation": "*Agronomy Journal*, 103(6), 1683--1691."
+    "question": "A 2010-es évekre a gépek egyre gyakrabban _____ kapcsolattal kerültek piacra, amely vezeték nélküli adatátvitelt tett lehetővé.",
+    "correct_answer": "telematikai",
+    "explanation": "A fejezet ezt emeli ki a közel valós idejű adatáramlás kapcsán.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*Journal of ___ and Smart Farming*, 14(2), 88--102.",
-    "correct": "Precision Agriculture",
-    "explanation": "*Journal of Precision Agriculture and Smart Farming*, 14(2), 88--102."
+    "question": "A szakmai szóhasználatban meghonosodott tágabb fogalom: _____ mezőgazdaság.",
+    "correct_answer": "digitális",
+    "explanation": "Ez a fogalom a döntéstámogató és tanuló rendszerek felé való elmozdulást jelzi.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Agricultural and Statistical Sciences*, 12(3), 199--214.",
-    "correct": "International Journal",
-    "explanation": "*International Journal of Agricultural and Statistical Sciences*, 12(3), 199--214."
+    "question": "A falra akasztott hozamtérkép csak dekoráció, de algoritmusba táplálva már _____ eszköz.",
+    "correct_answer": "gazdálkodási",
+    "explanation": "A szöveg ezzel a kontraszttal mutatja be az adat gyakorlati értékét.",
+    "chapter_num": 3
   },
   {
     "type": "fill_blank",
-    "question": "*___ in Agriculture*, 9, 101--117.",
-    "correct": "Artificial Intelligence",
-    "explanation": "*Artificial Intelligence in Agriculture*, 9, 101--117."
+    "question": "A mesterséges intelligenciával támogatott gyomfelismerés és precíziós permetezés nagyjából _____–_____%-kal csökkentette a herbicidfelhasználást.",
+    "correct_answer": "40–60",
+    "explanation": "A fejezetben szereplő dokumentált kísérleti eredmény ez a tartomány.",
+    "chapter_num": 3
+  },
+  {
+    "type": "fill_blank",
+    "question": "A valós idejű talajnedvesség-adatokra támaszkodó okosöntözési rendszerek _____–_____%-kal csökkentették a vízfelhasználást.",
+    "correct_answer": "20–40",
+    "explanation": "A szöveg ezt a tartományt adja meg a vízmegtakarításra.",
+    "chapter_num": 3
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az adatvezérelt működés a gazdálkodást reaktívból _____vá teszi.",
+    "correct_answer": "proaktív",
+    "explanation": "Ez a fejezet egyik legfontosabb következtetése.",
+    "chapter_num": 3
+  },
+  {
+    "type": "fill_blank",
+    "question": "A térbeli adatok egyik fő formája a _____ adat, amely a tájat cellák vagy pixelek rácsaként ábrázolja.",
+    "correct_answer": "raszteres",
+    "explanation": "A 3.2.1 alfejezet így definiálja a raszteres adatot.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan alakult át a mezőgazdasági tudásszerzés a hagyományos megfigyeléstől a digitális adatgyűjtésig!",
+    "explanation": "Kulcspontok: megfigyelés és tapasztalat szerepe; analóg adattudomány fogalma; emberi érzékelés és emlékezet korlátai; GPS és GIS megjelenése; hozammérők, talajmintavétel, helyhez kötött adatok; felhőplatformok és összekapcsolt adatfolyamok.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, miért vált az adat stratégiai erőforrássá a mezőgazdaságban a 21. században!",
+    "explanation": "Kulcspontok: népességnövekedés, kevesebb föld, kiszámíthatatlanabb éghajlat, drága és véges inputok, szigorodó környezetvédelmi szabályozás, szűkülő hibahatár, jobb döntések szükségessége.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a reaktív és a proaktív gazdálkodási működést a fejezet példái alapján!",
+    "explanation": "Kulcspontok: nitrogénhiány késői észlelése vs előrejelző modellek; kártevő-felszaporodás utólagos felismerése vs korai detektálás; megelőzés, időnyereség, kisebb költségű korrekció.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért nem elegendő önmagában az adatgyűjtés, és hogyan válik az adat valódi gazdálkodási eszközzé!",
+    "explanation": "Kulcspontok: adat értéke a döntésben rejlik; hozamtérkép mint dekoráció vs algoritmusba épített döntéstámogatás; adatból cselekvési javaslat; menedzsment szerepe.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, hogyan járult hozzá a GPS, a GIS és a változó dózisú kijuttatás a precíziós mezőgazdaság kialakulásához!",
+    "explanation": "Kulcspontok: helyhez kötött mérés; térképezés; tábla heterogenitásának kezelése; eltérő inputkijuttatás különböző zónákban; gyakorlati döntések támogatása.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Értékelje a fejezetben szereplő állítást, miszerint a technológiai eredmények erősen kontextusfüggők!",
+    "explanation": "Kulcspontok: növénykultúra, táblaadottságok, technológia, menedzsment; miért nem általánosíthatók túlzó hozamnövekedési ígéretek; helyspecifikus értékelés szükségessége.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan változtatta meg a 2010-es évek technológiai fejlődése az adatáramlást a gazdaságban!",
+    "explanation": "Kulcspontok: telematika, vezeték nélküli adatátvitel, felhőplatformok, harmadik féltől származó rendszerek, okostelefonok, közel valós idejű visszacsatolás.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért jelent különösen nagy kihívást a nagyüzemi lépték a kizárólag emberi megfigyelésre épülő döntéshozatal számára!",
+    "explanation": "Kulcspontok: sok tábla és nagy terület; minden sarok rendszeres bejárásának lehetetlensége; időbeli változások gyorsasága; információvesztés és késedelmes beavatkozás.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki a térbeli adatok jelentőségét a mezőgazdaságban, és kapcsolja ezt a tábla heterogenitásának kezeléséhez!",
+    "explanation": "Kulcspontok: helyhez kötött információ; növényteljesítmény és termőhely kapcsolata; térképezés; zónák közötti különbségek; differenciált kezelés alapja.",
+    "chapter_num": 3
+  },
+  {
+    "type": "essay",
+    "question": "Egy gazdaságban rendelkezésre állnak hozamadatok, talajminták és valós idejű talajnedvesség-adatok. Vázolja fel, hogyan lehetne ezekből integrált döntéstámogató rendszert építeni!",
+    "explanation": "Kulcspontok: adatintegráció; térbeli és időbeli információ összekapcsolása; vetési norma, tápanyag-kijuttatás, öntözés optimalizálása; előrejelzés és visszacsatolás; gyakorlati menedzsmentdöntések.",
+    "chapter_num": 3
   }
 ]
