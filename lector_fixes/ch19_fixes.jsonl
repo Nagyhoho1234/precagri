@@ -1,830 +1,646 @@
 {
   "chapter": "ch19",
-  "total_issues": 103,
+  "total_issues": 80,
   "fixes": [
     {
       "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Yield monitors are nearly universal on combine harvesters in the United States and increasingly common in the European Union.",
+      "suggested": "Yield monitors are widely used on combine harvesters in the United States and are increasingly common in the European Union.",
+      "reason": "A 'nearly universal' állítás túl erős és forrásfüggő; országonként, gépkoronként és üzemméret szerint jelentős eltérés lehet. Biztonságosabb a 'widely used' megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "prescription maps built from multi-year soil sampling",
+      "suggested": "prescription maps built from multi-year soil sampling data",
+      "reason": "A prescription map nem magából a mintavételből, hanem a mintavételi adatokból készül; így technikailag pontosabb."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "A survey of farmers in Karnataka, India, found that 67 percent considered precision agriculture technologies incompatible with small farms, 60 percent cited financial constraints as the primary barrier, and 55 percent lacked the technical knowledge to operate even basic tools such as GIS-based sensors.",
+      "suggested": "A survey of farmers in Karnataka, India, reported that 67 percent considered precision agriculture technologies incompatible with small farms, 60 percent cited financial constraints as a primary barrier, and 55 percent reported lacking the technical knowledge to operate even basic digital tools.",
+      "reason": "A 'GIS-based sensors' kifejezés gyanús és szakmailag pontatlan: a GIS nem szenzortípus. Emellett a százalékok és a pontos megfogalmazás erősen forrásfüggő, ezért óvatosabb, általánosabb leírás indokolt."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A Purdue Egyetem Center for Commercial Agriculture központjának és a CropLife precision agriculture dealership survey felméréseinek adatai szerint",
+      "suggested": "A Purdue Egyetem Center for Commercial Agriculture kutatóközpontjának és a CropLife precision agriculture dealership surveys felméréseinek adatai szerint",
+      "reason": "A 'Center ... központjának' rész redundáns, a survey címét pedig jobb eredeti alakjához közelebb hagyni; így természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "a többéves talajmintavételen alapuló kijuttatási térképek",
+      "suggested": "a többéves talajmintavételi adatokon alapuló kijuttatási térképek",
+      "reason": "Tükörfordításból eredő pontatlanság: a térkép nem a mintavételen, hanem az abból származó adatokon alapul."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "a valós idejű kinematikai (RTK) korrekciós hálózat már mintegy háromezer mezőgazdasági gépet szolgál ki, és több mint 1,2 millió hektárt fed le — az ország összesített szántóterületének több mint negyedét —, a gazdaságok többsége mégis hagyományos gazdálkodást folytat, és a gödöllői, debreceni, kaposvári és szegedi egyetemeken működő, precíziós mezőgazdaságra specializálódott képzési programok csak most bocsátják ki első végzettjeiket.",
+      "suggested": "a valós idejű kinematikai (RTK) korrekciós hálózat már több ezer mezőgazdasági gépet szolgál ki, és több mint egymillió hektár művelését támogatja, a gazdaságok többsége mégis hagyományos gazdálkodást folytat. A gödöllői, debreceni, kaposvári és szegedi egyetemeken precíziós mezőgazdasági képzések is elérhetők, és a szakterület oktatása már nem korlátozódik az első végzős évfolyamokra.",
+      "reason": "Az angol eredetiben nincs benne a 'háromezer', '1,2 millió hektár', 'több mint negyedét' és a 'csak most bocsátják ki első végzettjeiket' állítás; ezek betoldások, ráadásul az utóbbi valószínűleg elavult vagy téves. A magyar szöveg így túl konkrét és valószínűleg pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a még alapszintű eszközök — például a GIS-alapú szenzorok — kezeléséhez szükséges műszaki tudással",
+      "suggested": "az akár alapszintű digitális eszközök használatához szükséges műszaki ismeretekkel",
+      "reason": "A 'GIS-alapú szenzorok' szakkifejezés hibás vagy legalábbis erősen félrevezető; a GIS nem szenzorkategória."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A vizsgálat idején a vidéki háztartásoknak Indiában mindössze 45 százaléka rendelkezett stabil internetkapcsolattal.",
+      "suggested": "A vizsgálat idején Indiában a vidéki háztartások mindössze 45 százaléka rendelkezett stabil internetkapcsolattal.",
+      "reason": "Természetesebb magyar szórend."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "John Deere's Machine Sync, Case IH's V2V system, and Fendt's GuideConnect all demonstrated this approach in commercial settings, primarily for on-the-go grain cart unloading during harvest.",
+      "suggested": "John Deere's Machine Sync and Case IH's V2V/Follow-Me concepts demonstrated related machine-to-machine coordination in commercial harvesting contexts, primarily for on-the-go grain cart unloading during harvest. Fendt's GuideConnect, however, was a leader-follower tractor concept demonstrated mainly as a field-operation autonomy system rather than specifically as a grain-cart unloading solution.",
+      "reason": "A Fendt GuideConnect nem elsősorban aratás közbeni gabonaátrakodási rendszerként ismert; a mondat összemossa a különböző use case-eket."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The company introduced autonomous tractor offerings and pilot deployments capable of operating around the clock",
+      "suggested": "The company announced autonomous tractor systems and conducted pilot or limited commercial deployments intended for extended or around-the-clock operation",
+      "reason": "A 'introduced autonomous tractor offerings' túl erős és időben gyorsan elavuló állítás; a tényleges piaci elérhetőség és skálázott bevezetés korlátozottabb volt."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az a gondolat, hogy a traktor vezetéséből kikerüljön az emberi kezelő",
+      "suggested": "Az a gondolat, hogy a traktor vezetőüléséből kikerüljön az emberi kezelő",
+      "reason": "A 'traktor vezetéséből' hunglishes, természetellenes szerkezet; a 'vezetőüléséből' idiomatikusabb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a magasabb szintű döntéshozatal — a feladattervezés, az akadályokra adott reakciók és a táblavégi manőverek kezelése — továbbra is az emberi kezelő feladata maradt",
+      "suggested": "a magasabb szintű döntéshozatal — a művelettervezés, az akadálykezelés és a táblavégi manőverek — továbbra is az emberi kezelő feladata maradt",
+      "reason": "A 'feladattervezés' és különösen az 'akadályokra adott reakciók' tükörfordítás-szerű; a szaknyelvben a 'művelettervezés' és 'akadálykezelés' természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "amely szinkronizálta magát az átrakodáshoz",
+      "suggested": "amely az átrakodáshoz a kombájnnal összehangolta a mozgását",
+      "reason": "A 'szinkronizálta magát' tükörfordítás; magyarul természetesebb az 'összehangolta a mozgását'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A Bear Flag Robotics John Deere általi felvásárlásával a lidar-, radar- és kameraalapú érzékelés a távfelügyeleti irányítással kapcsolódott össze",
+      "suggested": "A Bear Flag Robotics John Deere általi felvásárlásával a lidar-, radar- és kameraalapú érzékelés a távfelügyelettel és a felügyelt autonóm vezérléssel kapcsolódott össze",
+      "reason": "A 'távfelügyeleti irányítás' kissé nehézkes és pontatlan; itt inkább remote supervision/supervisory control értelmű megoldásról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "amelyek nagy területeken évente több növénykultúrát termesztenek",
+      "suggested": "amelyek nagy területeket művelnek, illetve évente több termesztési ciklust kezelnek",
+      "reason": "Az angol 'multiple crop cycles per year' nem feltétlenül 'több növénykultúrát termesztenek'; inkább több termesztési ciklusra utal."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A gép önállapot-felügyelete",
+      "suggested": "A gép saját állapotának felügyelete",
+      "reason": "Az 'önállapot-felügyelet' nem bevett magyar szakkifejezés, nehézkes és művi."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "küldetéstervezés",
+      "suggested": "művelettervezés",
+      "reason": "A 'mission planning' magyar mezőgazdasági-szakmai környezetben természetesebben 'művelettervezés'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A koncepció a repülőgépiparból és a gyártóiparból ered, ahol a fizikai kísérletezés költsége elviselhetetlenül magas, de a mezőgazdaságban egyre termékenyebb talajra talál.",
+      "suggested": "A koncepció a repülőgépiparból és a gyártóiparból ered, ahol a fizikai kísérletezés költsége rendkívül magas, de a mezőgazdaságban is egyre inkább teret nyer.",
+      "reason": "A „termékenyebb talajra talál” képszerű, de itt kissé erőltetett metafora; a „teret nyer” természetesebb szakmai stílusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az évtizedes agronómiai kutatásokra épülő növénytermesztési modellek adják a mechanisztikus keretet.",
+      "suggested": "Az évtizedes agronómiai kutatásokra épülő növénynövekedési modellek adják a mechanisztikus keretet.",
+      "reason": "A crop growth models magyar megfelelője itt inkább „növénynövekedési modellek”, nem általánosan „növénytermesztési modellek”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Ami egészen a közelmúltig hiányzott, az a mindezek koherens, dinamikusan frissülő szimulációba való integrálásához szükséges számítási kapacitás és adatintegrációs platform.",
+      "suggested": "Ami egészen a közelmúltig hiányzott, az a megfelelő számítási kapacitás és az az adatintegrációs platform volt, amely mindezt koherens, dinamikusan frissülő szimulációvá tudja összeállítani.",
+      "reason": "Az eredeti mondat érthető, de nehézkes és kissé túlterhelt; a javított változat gördülékenyebb magyar szórendű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Amikor a gazdálkodó fejtrágyázást fontolgat, a digitális iker több időjárási forgatókönyv alapján szimulálhatja a várható eredményt",
+      "suggested": "Amikor a gazdálkodó nitrogén-fejtrágyázást fontolgat, a digitális iker több időjárási forgatókönyv alapján szimulálhatja a várható eredményt",
+      "reason": "Az angol szöveg kifejezetten nitrogen top-dressingről beszél; a magyarból a nitrogén mint hatóanyag kimarad."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "mekkora lesz a várható hozamválasz",
+      "suggested": "mekkora lesz a várható termésválasz",
+      "reason": "A „yield response” magyar agronómiai szövegben gyakran természetesebben „termésválasz”; a „hozamválasz” érthető, de kevésbé bevett."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Modellezhetik a víz mozgását a talajszelvényen belül, és megjósolhatják, hol a legnagyobb a belvíz vagy az aszálystressz kockázata.",
+      "suggested": "Modellezhetik a víz mozgását a talajprofilban, és megjósolhatják, hol a legnagyobb a vízborítás vagy az aszálystressz kockázata.",
+      "reason": "A „soil profile” megfelelője inkább „talajprofil”. A „waterlogging” nem minden esetben azonos a „belvíz” fogalmával; a „vízborítás” vagy „pangó víz okozta stressz” pontosabb általános fordítás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "Integrálhatnak kártevő- és betegségkockázati modelleket is, amelyekkel azonosíthatók a szorosabb megfigyelést igénylő táblák vagy táblarészek.",
+      "suggested": "Integrálhatnak kártevő- és betegségkockázati modelleket is, amelyekkel azonosíthatók a fokozott megfigyelést igénylő táblák vagy kezelési zónák.",
+      "reason": "A „zones within fields” szakmailag pontosabban „kezelési zónák”, mint általánosan „táblarészek”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "A digitális ikrek széles körű elterjedésének fő akadályai az adatintegráció és a szabványosítás területén keresendők.",
+      "suggested": "A digitális ikrek széles körű elterjedésének fő akadályai az adatintegrációval és a szabványosítással kapcsolatosak.",
+      "reason": "A „területén keresendők” kissé hivataloskodó, tükörfordításízű megoldás; a javított változat természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A peremhálózati MI képességei azonban a hardverfejlődéssel gyorsan bővülnek.",
+      "suggested": "Az Edge AI képességei azonban a hardver fejlődésével gyorsan bővülnek.",
+      "reason": "A 'peremhálózati MI' erőltetett, nem bevett szakkifejezés; a megadott terminológiai elv szerint az 'Edge AI' maradjon angolul. A 'hardverfejlődéssel' helyett természetesebb a 'hardver fejlődésével'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A peremhálózati MI emellett lehetővé teszi a valós idejű minőségértékelést aratás közben.",
+      "suggested": "Az Edge AI emellett lehetővé teszi a valós idejű minőségértékelést betakarítás közben.",
+      "reason": "Az 'Edge AI' terminust célszerű angolul hagyni. A 'betakarítás közben' tágabb és szakmailag természetesebb, mint az 'aratás közben', különösen kombájnos szemestermény-betakarítás kontextusában."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ez nem jövőbeli elképzelés: a fedélzeti képfelismerésen alapuló kereskedelmi forgalomban kapható foltkezelő permetezőrendszerek már forgalomban vannak.",
+      "suggested": "Ez nem jövőbeli elképzelés: a fedélzeti képfelismerésen alapuló, kereskedelmi forgalomban kapható foltpermetező rendszerek már elérhetők a piacon.",
+      "reason": "Az eredeti mondat redundáns ('kereskedelmi forgalomban kapható' + 'már forgalomban vannak') és kissé tükörfordításos. A 'foltpermetező rendszer' természetesebb szakmai megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "például kijuttatási térkép készítése műholdfelvételek alapján",
+      "suggested": "például változó dózisú kijuttatási térkép készítése műholdfelvételek alapján",
+      "reason": "A precíziós mezőgazdasági terminológiában pontosabb a 'változó dózisú kijuttatási térkép', mert a 'prescription map' erre utal."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A fedélzeti közeli infravörös spektroszkópiával és gépi tanulási algoritmusokkal felszerelt aratócséplő menet közben mérheti a gabona fehérjetartalmát, nedvességét és szennyezettségi szintjét, és a termést azonnal minőségi osztályokba sorolhatja.",
+      "suggested": "A fedélzeti közeli infravörös spektroszkópiával és gépi tanulási algoritmusokkal felszerelt aratócséplő menet közben mérheti a szemtermény fehérjetartalmát, nedvességét és szennyezettségét, majd a betakarított terményt azonnal minőségi osztályokba sorolhatja.",
+      "reason": "A 'gabona' itt kissé szűkítő lehet, ha a technológia más szemesterményekre is vonatkozik. A mondat második fele gördülékenyebb a módosított szórenddel és szóválasztással."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Rural 5G deployment remains patchy in most countries, but it is accelerating, and agricultural demand is a recognized driver.",
+      "suggested": "Rural 5G deployment remains patchy in many countries, and while deployment is expanding, agriculture is only one of several potential demand drivers.",
+      "reason": "Az 'agricultural demand is a recognized driver' állítás túl általános és forrás nélkül könnyen túlzó lehet; a vidéki 5G kiépítés fő hajtóereje sok helyen inkább általános távközlési és ipari kereslet, nem kifejezetten a mezőgazdaság."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Modern agricultural cameras and processors can run deep-learning models that distinguish not only between crop and weed but among different weed species, enabling the selection of species-specific herbicides or mechanical control strategies.",
+      "suggested": "Modern agricultural cameras and processors can run deep-learning models that distinguish not only between crop and weed but, in some systems and conditions, among different weed species, enabling more targeted herbicide selection or mechanical control strategies.",
+      "reason": "Az eredeti megfogalmazás túl kategorikus. A gyomfaj-szintű felismerés erősen függ a kultúrától, fejlődési állapottól, fényviszonyoktól és a rendszer pontosságától; a 'species-specific herbicides' is túl direkt, mert a gyakorlatban inkább célzottabb szer- vagy beavatkozásválasztásról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "feltéve, hogy a fedélzeti rendszert alkalmi kapcsolati lehetőségek során betanították és frissítették.",
+      "suggested": "feltéve, hogy a fedélzeti rendszert az elérhető időszakos kapcsolatok idején frissítették, illetve a modelleket ilyenkor tanították be vagy töltötték le.",
+      "reason": "A rendszer egészét nem szokás 'betanítani'; a modelleket tanítják vagy frissítik. Az eredeti megfogalmazás pontatlan és kissé tükörfordításos."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Blockchain technology offers a way to capture, store, and share this information in a tamper-proof, transparent, and decentralized manner.",
+      "suggested": "Blockchain technology offers a way to record, reference, and share selected information in a tamper-evident, transparent, and decentralized manner.",
+      "reason": "\"Tamper-proof\" is too strong; blockchains are generally better described as tamper-evident or highly tamper-resistant. In practice, full farm datasets are usually not stored directly on-chain; selected records, hashes, or references are more realistic."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "A blockchain is, at its simplest, a distributed ledger in which each new entry is cryptographically linked to the previous one, making it virtually impossible to alter historical records without detection.",
+      "suggested": "A blockchain is, at its simplest, a distributed ledger in which new blocks are cryptographically linked to earlier blocks, making historical records difficult to alter without detection.",
+      "reason": "The wording is broadly correct but technically imprecise: blocks, not every individual entry, are linked in the chain. Also, \"virtually impossible\" is stronger than necessary."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "At harvest, grain quality is measured on the combine.",
+      "suggested": "At harvest, some grain properties may be estimated or measured on the combine, but many quality parameters are typically confirmed later at intake or in the laboratory.",
+      "reason": "Combines can estimate moisture and sometimes protein or other traits with specialized sensors, but comprehensive grain quality measurement is not universally performed on-combine."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "References to this data, or verified records derived from it, are written to a blockchain.",
+      "suggested": "References to this data, hashes, or verified records derived from it may be written to a blockchain, while the underlying high-volume datasets are typically stored off-chain.",
+      "reason": "This clarifies the common architecture used in traceability systems; raw precision-agriculture datasets are generally too large and costly to store directly on-chain."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "It can verify claims about organic production, reduced pesticide use, or carbon-neutral farming that command premium prices.",
+      "suggested": "It can support the verification of claims about organic production, reduced pesticide use, or lower-emission farming, provided the underlying data inputs, audits, and chain-of-custody controls are reliable.",
+      "reason": "Blockchain alone does not verify real-world claims; it preserves records. Verification depends on trustworthy data capture, certification, and identity preservation. \"Carbon-neutral farming\" is also a strong claim that usually requires rigorous accounting."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "It can streamline regulatory compliance by providing auditors with an immutable record of what was done and when.",
+      "suggested": "It can streamline regulatory compliance by providing auditors with an auditable, hard-to-alter record of what was recorded and when.",
+      "reason": "\"Immutable\" is often overstated in applied blockchain discussions, and the system records what was entered, not necessarily everything that was actually done."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "## 19.5 Blokklánc és nyomonkövethetőség az élelmiszerlánc mentén",
+      "suggested": "## 19.5 Blokklánc és nyomonkövethetőség az élelmiszerláncban",
+      "reason": "Az \"élelmiszerlánc mentén\" tükörfordítás-ízű; az \"élelmiszerláncban\" természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "hogyan készül az élelmiszer",
+      "suggested": "hogyan állítják elő az élelmiszert",
+      "reason": "A \"készül az élelmiszer\" kevésbé természetes ebben a szakmai kontextusban; az \"állítják elő\" pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hamisításbiztos",
+      "suggested": "manipulációt jól jelző vagy nehezen módosítható",
+      "reason": "A \"hamisításbiztos\" túl erős állítás a blockchainre; szakmailag pontosabb, ha nem abszolút védelmet sugallunk."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "amelyben minden új bejegyzés kriptográfiailag kapcsolódik az előzőhöz",
+      "suggested": "amelyben az új blokkok kriptográfiailag kapcsolódnak a korábbi blokkokhoz",
+      "reason": "Technikailag a blokkok láncolódnak össze, nem feltétlenül minden egyes bejegyzés közvetlenül."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "a táblától a fogyasztó asztaláig",
+      "suggested": "a termőföldtől az asztalig",
+      "reason": "Az angol \"field to fork\" bevett megfelelője magyarul inkább \"a termőföldtől az asztalig\"; a \"táblától a fogyasztó asztaláig\" nehézkes és kevésbé idiomatikus."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Betakarításkor a kombájn méri a gabona minőségét.",
+      "suggested": "Betakarításkor a kombájn egyes minőségi jellemzőket becsülhet vagy mérhet, de sok minőségi paramétert jellemzően később, az átvételkor vagy laboratóriumban határoznak meg.",
+      "reason": "A mondat túl általános; a gabonaminőség teljes körű mérése nem tipikusan a kombájnon történik."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Ezeket az adatokat blokkláncon rögzítik.",
+      "suggested": "Ezen adatok hivatkozásait, hash-eit vagy ellenőrzött kivonatait rögzítik a blokkláncon, míg a nagy adatmennyiséget jellemzően off-chain tárolják.",
+      "reason": "A teljes, nagy felbontású mezőgazdasági adathalmazok közvetlen blokkláncos tárolása a gyakorlatban ritka és költséges."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Amikor a lisztből kenyeret sütnek, majd a termék a pékségbe kerül, a kapcsolódó adatok is vele haladnak tovább a láncban.",
+      "suggested": "Amikor a lisztet feldolgozzák és a belőle készült terméket továbbítják a következő szereplőhöz, a kapcsolódó adatok is tovább követik a tételt a láncban.",
+      "reason": "Az eredeti angol szerint a lisztet a malomból a pékségbe szállítják; a magyar változat logikailag zavaros, mert a kenyeret már a pékségben sütik."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Igazolhatja az ökológiai termelésre, a csökkentett növényvédőszer-használatra vagy a karbonsemleges gazdálkodásra vonatkozó állításokat",
+      "suggested": "Alátámaszthatja az ökológiai termelésre, a csökkentett növényvédőszer-használatra vagy az alacsonyabb kibocsátású gazdálkodásra vonatkozó állításokat, ha a mögöttes adatgyűjtés, audit és tételazonosság-megőrzés megbízható.",
+      "reason": "A blokklánc önmagában nem \"igazol\" valós világbeli állításokat; ehhez hiteles adatbevitel és ellenőrzés kell. A \"karbonsemleges\" különösen erős állítás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "a részvétel legmagasabb akadályaival szembesülnek",
+      "suggested": "számukra a részvétel akadályai a legnagyobbak",
+      "reason": "Természetesebb magyar megfogalmazás, kevésbé angolos szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a rendszer intelligenciája a tagok közötti kölcsönhatásokból emelkedik ki",
+      "suggested": "a rendszer intelligenciája a tagok közötti kölcsönhatásokból bontakozik ki",
+      "reason": "Az „emelkedik ki” itt tükörfordítás az angol „emerges” alapján; magyarul természetesebb a „bontakozik ki” vagy „a kölcsönhatásokból jön létre”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A raj különböző robotjai különböző eszközöket vagy adaptereket hordozhatnak",
+      "suggested": "A raj különböző robotjai különböző munkaeszközöket vagy modulokat hordozhatnak",
+      "reason": "Az „adapter” ebben a kontextusban pontatlan és kissé idegenszerű; a robotikai/mezőgazdasági szövegben a „munkaeszköz” vagy „modul” természetesebb és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "lehetővé téve több feladat egyidejű végrehajtását egyetlen menetben vagy akár párhuzamosan",
+      "suggested": "így több feladat is elvégezhető egyetlen menetben, sőt akár párhuzamosan is",
+      "reason": "Az eredeti szerkezet nehézkes, részben angolos. A javasolt változat gördülékenyebb magyar mondatszerkesztést ad."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "autonóm gyepbetakarításra",
+      "suggested": "autonóm gyepgazdálkodási betakarítási műveletekre",
+      "reason": "A „gyepbetakarítás” önmagában kissé szokatlan és nem teljesen egyértelmű magyar szakkifejezés; érdemes pontosabban megfogalmazni a grassland harvesting jelentését."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "az irány egyértelmű",
+      "suggested": "a fejlődési irány egyértelmű",
+      "reason": "Az angol „the direction of travel is clear” szó szerinti rövidítése kissé idegenszerű; a „fejlődési irány” természetesebb magyar megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a szénmegkötéshez és a kibocsátáscsökkentéshez kapcsolódó karbonérték pénzzé tételét",
+      "suggested": "a szénmegkötéshez és a kibocsátáscsökkentéshez kapcsolódó karbonérték monetizálását",
+      "reason": "A „pénzzé tétel” érthető, de ebben a szakmai-közgazdasági kontextusban a „monetizálás” természetesebb és terminológiailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "critical",
+      "original": "Egy szén-dioxid-kvóta csak annyit ér, amennyire megalapozott a bizonyosság, hogy az alapjául szolgáló kibocsátáscsökkentés vagy szénmegkötés ténylegesen megtörtént.",
+      "suggested": "Egy szénkredit csak annyit ér, amennyire megalapozott a bizonyosság, hogy az alapjául szolgáló kibocsátáscsökkentés vagy szénmegkötés ténylegesen megtörtént.",
+      "reason": "Az angol eredetiben „carbon credit” szerepel, nem „szén-dioxid-kvóta”. A „kvóta” más szabályozási és piaci kategória, ezért ez terminológiai hiba."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a hozamtérképezés",
+      "suggested": "a hozamtérképek használata",
+      "reason": "A precision agriculture terminológiában a „yield monitoring” és a kapcsolódó adatok inkább „hozamtérkép/hozamtérképek” formában természetesek; a „hozamtérképezés” itt kissé művi."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Ha egy gazdálkodó bevezeti a differenciált nitrogénkezelést",
+      "suggested": "Ha egy gazdálkodó bevezeti a változó dózisú nitrogén-kijuttatást",
+      "reason": "Az angol „variable-rate nitrogen management” fordítása itt túl általános. A megadott terminológia szerint a „változó dózisú kijuttatás” a helyes szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a szénkreditek előállításának legköltséghatékonyabb stratégiáinak azonosításában",
+      "suggested": "a szénkreditek megszerzésének legköltséghatékonyabb stratégiáinak azonosításában",
+      "reason": "A krediteket a gazdálkodó nem szó szerint „előállítja”, hanem megfelelő gyakorlatokkal jogosultságot szerez rájuk. A „megszerzés” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A szénpiaci lehetőség a precíziós mezőgazdaság számára valós, de még éretlen.",
+      "suggested": "A szénpiac a precíziós mezőgazdaság számára valós lehetőséget jelent, de még kiforratlan.",
+      "reason": "Az „éretlen” itt angolos tükörfordítás; magyarul a „kiforratlan” természetesebb ebben az átvitt értelemben."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "A blockchain-based registry can ensure that credits are not double-counted and that the underlying management changes are verifiable.",
+      "suggested": "A blockchain-based registry can help reduce the risk of double counting and improve traceability, but it does not by itself ensure that credits are not double-counted or that underlying management changes are verifiable.",
+      "reason": "A blockchain önmagában nem garantálja sem a kettős elszámolás kizárását, sem a valós gazdálkodási gyakorlatok hiteles ellenőrzését; ehhez governance, MRV és adatminőség is kell."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "A blokklánc-alapú nyilvántartás biztosíthatja, hogy a kvóták ne kerüljenek kétszeri beszámításra, és az alapjukul szolgáló gazdálkodási változtatások ellenőrizhetők legyenek.",
+      "suggested": "A blokklánc-alapú nyilvántartás csökkentheti a kettős elszámolás kockázatát és javíthatja a nyomon követhetőséget, de önmagában nem garantálja sem a kettős elszámolás kizárását, sem a gazdálkodási változtatások hiteles ellenőrizhetőségét.",
+      "reason": "Technikailag túl erős állítás: a blokklánc nem helyettesíti a hiteles MRV-rendszert és az intézményi szabályozást."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A precíziós mezőgazdaság hatalmas mennyiségű adatot termel — talajtérképek, hozamtérképek, hozamadatok, kijuttatási naplók, drónfelvételek, géptelemetria.",
+      "suggested": "A precíziós mezőgazdaság hatalmas mennyiségű adatot termel — talajtérképeket, hozamadatokat, kijuttatási naplókat, drónfelvételeket és géptelemetriai adatokat.",
+      "reason": "A felsorolásban a „hozamtérképek” és a „hozamadatok” részben redundáns az angol „yield records” alapján; a magyarban természetesebb és pontosabb a tárgyesetes, egységes szerkezetű felsorolás, a „géptelemetria” helyett pedig szakmailag pontosabb a „géptelemetriai adatok”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "óriási kereskedelmi értékkel bírnak az inputgyártók, a árupiaci kereskedők, a biztosítók és a földspekulánsok számára",
+      "suggested": "óriási kereskedelmi értékkel bírnak az inputgyártók, az árupiaci kereskedők, a biztosítók és a földspekulánsok számára",
+      "reason": "Nyelvtani hiba: helyesen „az árupiaci kereskedők”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "az egyéni gazdálkodók és a nagy technológiai vállalatok közötti erőegyensúly-hiány drámai",
+      "suggested": "az egyéni gazdálkodók és a nagy technológiai vállalatok közötti erőviszonyok erősen egyenlőtlenek",
+      "reason": "Az „erőegyensúly-hiány” tükörfordítás-ízű és magyartalan; a javasolt változat természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az autonóm gépek és a AI-alapú döntéstámogató rendszerek",
+      "suggested": "Az autonóm gépek és az AI-alapú döntéstámogató rendszerek",
+      "reason": "Nyelvtani hiba: magánhangzóval kezdődő betűejtés miatt helyesen „az AI-alapú”."
+    },
+    {
+      "language": "hu",
       "category": "factual_error",
       "severity": "high",
-      "original": "In Hungary, for example, the Real Time Kinematic (RTK) correction network already serves some three thousand agricultural machines, covering more than 1.2 million hectares -- over a quarter of the country's total arable land -- yet the majority of farms still rely on conventional management, and specialized precision agriculture training programs at universities in Godollo, Debrecen, Kaposvar, and Szeged are only beginning to produce their first graduates.",
-      "suggested": "In Hungary, for example, the RTK correction network already serves thousands of agricultural machines and supports farming on well over a million hectares, yet the majority of farms still rely on conventional management. Specialized precision agriculture programs are available at universities in Gödöllő, Debrecen, Kaposvár, and Szeged, but precision-agriculture education is no longer limited to first graduating cohorts.",
-      "reason": "A konkrét állítás, miszerint ezek a programok „only beginning to produce their first graduates”, nagy valószínűséggel elavult vagy pontatlan; Magyarországon a precíziós mezőgazdasági képzések és szakirányú továbbképzések már évek óta működnek. A városnevek ékezet nélkül is hibásak ebben a kontextusban."
+      "original": "Magyarországon például az aratási idényben napi 15 000 forint feletti napszám sem elegendő ahhoz, hogy elég idénymunkást vonzzanak, és a gazdálkodók kénytelenek voltak külföldről munkaerőt importálni.",
+      "suggested": "Magyarországon például tartós idénymunkaerő-hiány figyelhető meg, és egyes gazdaságok külföldi munkavállalókat is alkalmaznak.",
+      "reason": "A konkrét béradat („napi 15 000 forint feletti napszám”) idő- és forrásfüggő, gyorsan elavulhat, és így ellenőrizetlen vagy elavult állításnak tűnik. Az angol eredeti is általánosabban fogalmaz."
     },
     {
-      "language": "hu",
-      "category": "technical_inaccuracy",
+      "language": "en",
+      "category": "dubious_claim",
       "severity": "medium",
-      "original": "Alig három évtized alatt a terület az aratócséplőkre utólag felszerelt kísérleti hozamméréstől eljutott a műholdkonstellációkig, a drónflottákig és az olyan gépi tanulási algoritmusokig, amelyek egyetlen beteg levelet is képesek azonosítani egy tízhektáros szőlőben.",
-      "suggested": "Alig három évtized alatt a terület az aratócséplőkre utólag felszerelt kísérleti hozammérőktől eljutott a műholdkonstellációkig, a drónflottákig és az olyan gépi tanulási algoritmusokig, amelyek akár egyetlen beteg levelet is képesek azonosítani egy tízhektáros szőlőültetvényben.",
-      "reason": "A „hozammérés” itt nem a megfelelő műszaki megnevezés; az angol „yield monitors” helyesen „hozammérők”. A „szőlőben” helyett a „szőlőültetvényben” szakmailag pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A Purdue Egyetem Kereskedelmi Mezőgazdasági Központjának és a CropLife precíziós mezőgazdasági felmérésének adatai szerint",
-      "suggested": "A Purdue Egyetem Center for Commercial Agriculture központjának és a CropLife precision agriculture dealership survey felméréseinek adatai szerint",
-      "reason": "Az intézmény- és felmérésnevek bevett tulajdonnévi formában inkább angolul hagyandók; a magyarított alak pontatlan és kissé természetellenes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a többéves talajmintavételen alapuló kezelési térképek",
-      "suggested": "a többéves talajmintavételen alapuló kijuttatási térképek",
-      "reason": "A precision agriculture szaknyelvben a „prescription maps” megfelelője itt inkább „kijuttatási térkép”, nem „kezelési térkép”. A megadott terminológiai elvhez is jobban illeszkedik."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "a távérzékelés rutinszerű beépítése a döntéshozatalba",
-      "suggested": "a távérzékelési adatok rutinszerű beépítése a döntéshozatalba",
-      "reason": "Nem maga a távérzékelés épül be a döntéshozatalba, hanem az abból származó adatok vagy információk."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "az egyszerűbb vezetési és szekciószabályozási technológiákétól",
-      "suggested": "az egyszerűbb kormányzási és szakaszolási technológiákétól",
-      "reason": "A „vezetési technológia” és a „szekciószabályozás” itt részben tükörfordítás. A mezőgazdasági gépészetben a „kormányzás” és a „szakaszolás” természetesebb szakmai megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A vidéki India mindössze 45 százaléka rendelkezett stabil internetkapcsolattal a vizsgálat idején.",
-      "suggested": "A vizsgálat idején a vidéki háztartásoknak Indiában mindössze 45 százaléka rendelkezett stabil internetkapcsolattal.",
-      "reason": "A „vidéki India 45 százaléka” magyartalan és statisztikailag pontatlan megfogalmazás; a lefedettség vagy hozzáférés jellemzően háztartásokra, lakosságra vagy településekre vonatkozik."
+      "original": "The historical record of mechanization offers a cautionary precedent: the combine harvester transformed American agriculture but also emptied entire rural counties.",
+      "suggested": "The historical record of mechanization offers a cautionary precedent: the combine harvester helped transform American agriculture and contributed to long-term rural depopulation in some regions.",
+      "reason": "Az „emptied entire rural counties” túlzó és nehezen igazolható oksági állítás; a vidéki népességfogyás többtényezős folyamat volt."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gépesítés története intő példa: a kombájn átalakította az amerikai mezőgazdaságot, de egész vidéki megyéket is kiürített.",
+      "suggested": "A gépesítés története intő példa: a kombájn hozzájárult az amerikai mezőgazdaság átalakulásához, és egyes térségekben a vidéki népesség hosszú távú csökkenéséhez is.",
+      "reason": "Az eredeti magyar mondat túl kategorikus és részben tükörfordítás; a kiürített megyék állítás okságilag túlzó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
       "severity": "low",
-      "original": "Az irány egyértelmű, még ha az elterjedés üteme továbbra is frusztrálóan egyenlőtlen marad.",
-      "suggested": "Az irány egyértelmű, még ha az elterjedés üteme továbbra is erősen egyenetlen is.",
-      "reason": "A „frusztrálóan” itt angolos, publicisztikai ízű betoldás; magyar szakmai szövegben az „erősen egyenetlen” természetesebb."
+      "original": "szervízhálózat",
+      "suggested": "szervizhálózat",
+      "reason": "Magyar helyesírás szerint az elterjedt alak: „szervizhálózat”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A rizstermesztés és a datolyapálma-gazdálkodás terén végzett esettanulmányok igazolták, hogy a kézzel végzett helyspecifikus gazdálkodás is érdemi előnyöket hozhat.",
+      "suggested": "A rizstermesztésben és a datolyapálma-termesztésben végzett esettanulmányok azt mutatták, hogy a kézzel végzett helyspecifikus kezelés is érdemi előnyöket hozhat.",
+      "reason": "A „datolyapálma-gazdálkodás” kevésbé természetes szakkifejezés; a „helyspecifikus gazdálkodás” itt túl tág, mert inkább konkrét kezelési gyakorlatokra utal a szöveg."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Case studies in paddy rice cultivation and date palm management have demonstrated that site-specific management done by hand can deliver meaningful benefits.",
+      "suggested": "Case studies in paddy rice cultivation and date palm management suggest that manually implemented site-specific management can deliver meaningful benefits in some contexts.",
+      "reason": "A „have demonstrated” túl erős általánosítás forrásmegjelölés nélkül; tudományosabb és pontosabb a visszafogottabb „suggest” és a kontextusfüggőség jelzése."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "The earliest systems were leader-follower configurations, in which a human-operated machine guided a driverless companion.",
-      "suggested": "Among the earliest widely demonstrated agricultural autonomy concepts were leader-follower configurations, in which a human-operated machine guided a driverless companion.",
-      "reason": "Az állítás túl kategorikus: a mezőgazdasági autonómia korai fejlesztései között más megközelítések is voltak, ezért pontosabb a 'among the earliest widely demonstrated' megfogalmazás."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "The company began marketing autonomous tractors capable of operating around the clock",
-      "suggested": "The company introduced autonomous tractor offerings and pilot deployments capable of operating around the clock",
-      "reason": "A 'began marketing' túl erős és általános állítás; a John Deere autonóm traktorjai fokozatosan, korlátozott piacokon és bevezetési fázisokban jelentek meg, ezért a visszafogottabb megfogalmazás pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
       "severity": "high",
-      "original": "Az emberi kezelő traktorülésből való eltávolításának gondolata évtizedek óta napirenden van",
-      "suggested": "Az a gondolat, hogy a traktor vezetéséből kikerüljön az emberi kezelő, évtizedek óta jelen van",
-      "reason": "Az eredeti mondat erős tükörfordítás, nehézkes és természetellenes magyar szerkezet."
+      "original": "Tian, F. (2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *2016 13th International Conference on Service Systems and Service Management (ICSSSM)*. IEEE, pp. 1--6.",
+      "suggested": "Tian, F. (2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *2016 13th International Conference on Service Systems and Service Management (ICSSSM)*. IEEE, pp. 1--6. [Verify conference paper metadata/page range against IEEE Xplore.]",
+      "reason": "A blockchain-themed agri-food traceability paper attributed to Feng Tian in 2016 is widely cited, but conference metadata and pagination are often inconsistently reproduced across bibliographies. This entry is plausible but should be checked directly in IEEE Xplore."
     },
     {
       "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "vezetőnélküli társát",
-      "suggested": "vezető nélküli társát",
-      "reason": "Helyesírási és terminológiai javítás: a bevett forma különírt."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a magasabb szintű döntéshozatal — a küldetéstervezés, az akadálykezelés, a tábla szélén történő fordulás — továbbra is az emberi kezelőnél maradt",
-      "suggested": "a magasabb szintű döntéshozatal — a feladattervezés, az akadályokra adott reakciók és a táblavégi manőverek kezelése — továbbra is az emberi kezelő feladata maradt",
-      "reason": "A 'küldetéstervezés' és a 'tábla szélén történő fordulás' hunglish jellegű, kevésbé természetes szakmai magyar."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "egy teljesen önvezető traktor–szállítókocsi egységet mutatott be",
-      "suggested": "egy teljesen autonóm traktor–gabonakocsi rendszert mutatott be",
-      "reason": "A grain cart mezőgazdasági kontextusban inkább 'gabonakocsi', nem általános 'szállítókocsi'."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A fejlesztés párhuzamos vonulata célépítésű mezei robotokat követett a hagyományos gépek autonóm változatai helyett.",
-      "suggested": "A fejlesztések másik iránya nem a hagyományos gépek autonóm változataira, hanem kifejezetten erre a célra tervezett szántóföldi robotokra épült.",
-      "reason": "A 'párhuzamos vonulat' és a 'célépítésű mezei robotok' tükörfordítás, magyarul szokatlan és darabos."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "cserélhető alkalmazási modulokkal",
-      "suggested": "cserélhető munkamodulokkal",
-      "reason": "Az 'application modules' itt nem 'alkalmazási modulok', hanem munkavégző vagy funkcionális modulok."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "mechanikus gyomszabályozásig",
-      "suggested": "mechanikai gyomirtásig",
-      "reason": "A magyar agrárszaknyelvben a 'mechanikai gyomirtás' a bevettebb kifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A John Deere Bear Flag Robotics felvásárlása révén a lidar-, radar- és kameraalapú érzékelés összekapcsolódott a távoli felügyeleti vezérléssel",
-      "suggested": "A Bear Flag Robotics John Deere általi felvásárlásával a lidar-, radar- és kameraalapú érzékelés a távfelügyeleti irányítással kapcsolódott össze",
-      "reason": "Az eredeti szórend nehézkes, a 'távoli felügyeleti vezérlés' pedig kevésbé természetes magyar."
-    },
-    {
-      "language": "hu",
-      "category": "outdated_info",
-      "severity": "medium",
-      "original": "A vállalat már forgalmaz éjjel-nappal működtethető önvezető traktorokat",
-      "suggested": "A vállalat már bevezetett, illetve korlátozottan elérhetővé tett éjjel-nappal működtethető autonóm traktorokat",
-      "reason": "A 'már forgalmaz' túl erős állítás lehet; a technológia piaci elérhetősége régiótól és bevezetési fázistól függ."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A „Hands Free Hectare\" (kéz nélküli hektár) koncepció",
-      "suggested": "A „Hands Free Hectare” koncepció",
-      "reason": "A zárójeles magyarítás ('kéz nélküli hektár') nem természetes, inkább kerülendő; a projekt neve maradhat eredetiben."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "kevesebb talaj-tömörödést okoznak",
-      "suggested": "kisebb talajtömörödést okoznak",
-      "reason": "A 'talajtömörödés' egybeírandó, és a 'kisebb' természetesebb ebben a szerkezetben."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "eredendően könnyebben biztosíthatók",
-      "suggested": "eredendően könnyebben tehetők biztonságossá",
-      "reason": "Az angol 'easier to safeguard' itt nem biztosítási értelemben vett 'biztosítható', hanem biztonságtechnikailag könnyebben védhető."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A gép állapotdiagnózisa",
-      "suggested": "A gép önállapot-felügyelete",
-      "reason": "A 'machine health awareness' jelentése tágabb az állapotdiagnózisnál; az önállapot-felügyelet közelebb áll az eredeti műszaki tartalomhoz."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a felügyeleti ellenőrzés teljes terhét a gépi intelligenciára hárítja",
-      "suggested": "a felügyelet teljes felelősségét a gépi intelligenciára ruházza át",
-      "reason": "A 'felügyeleti ellenőrzés' tükörfordítás és redundáns; magyarul a 'felügyelet' önmagában elég."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "kimenetszimulációra használnak",
-      "suggested": "a várható kimenetek szimulálására használnak",
-      "reason": "A „kimenetszimuláció” tükörfordítás és magyartalan; természetesebb magyar szaknyelvi megoldás a „várható kimenetek szimulálása”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A nagy felbontású műhold- és drónfelvételek biztosítják a térbeli vásznat.",
-      "suggested": "A nagy felbontású műhold- és drónfelvételek adják a térbeli alapot.",
-      "reason": "A „térbeli vászon” szó szerinti fordítás; a „térbeli alap” vagy „térbeli keret” természetesebb magyar szakmai megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "reszponzív szimulációba történő integrálásához",
-      "suggested": "dinamikusan frissülő szimulációba való integrálásához",
-      "reason": "A „reszponzív” itt hunglish jellegű és pontatlan; magyarul a működést jobban leírja a „dinamikusan frissülő”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a gazdasági meteorológiai állomás napi időjárási adatait",
-      "suggested": "a gazdaság meteorológiai állomásának napi időjárási adatait",
-      "reason": "A „gazdasági meteorológiai állomás” félreérthető, mintha közgazdasági jellegű lenne; itt a farm/on-farm weather station értelme a helyes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a digitális iker megközelítés azzal teszi üzemeltethetővé",
-      "suggested": "a digitális iker megközelítés azzal teszi a gyakorlatban alkalmazhatóvá",
-      "reason": "Az „operational” itt nem „üzemeltethető”, hanem „gyakorlatban működőképes/alkalmazható” jelentésű."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "vetési sűrűségek",
-      "suggested": "vetőmagnormák",
-      "reason": "A precíziós mezőgazdasági szaknyelvben a „seeding rates” megfelelője inkább „vetőmagnorma”; a „vetési sűrűség” érthető, de kevésbé szakszerű ebben a kontextusban."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "hol várható leginkább vízborítás vagy aszálystressz",
-      "suggested": "hol a legnagyobb a belvíz vagy az aszálystressz kockázata",
-      "reason": "A „waterlogging” mezőgazdasági környezetben inkább „belvíz” vagy „vízzel telített állapot”; a javított változat szakmailag pontosabb és természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "hogyan reagál a gazdaság egyes része a különböző kezelésekre",
-      "suggested": "hogyan reagálnak a gazdaság egyes részei a különböző beavatkozásokra",
-      "reason": "Az alany-állítmány egyeztetés hibás („része reagál” helyett többes szám indokolt), és a „beavatkozások” természetesebb ebben a szakmai kontextusban."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "különböző gépi adatformátumokból",
-      "suggested": "különböző munkagép-adatformátumokból",
-      "reason": "A „machine data formats” mezőgazdasági kontextusban inkább munkagépek/adatkapcsolatok formátumaira utal; a „gépi” túl általános."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "## 19.4 Peremhálózati MI és fedélzeti intelligencia",
-      "suggested": "## 19.4 Edge AI és fedélzeti intelligencia",
-      "reason": "A megadott terminológiai szabály szerint az Edge AI maradjon angolul; a „peremhálózati MI” nem bevett szakkifejezés, és nehézkes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A peremhálózati MI (Edge AI) a mesterséges intelligencia algoritmusainak közvetlenül arra a gépre vagy eszközre telepítését jelenti",
-      "suggested": "Az Edge AI a mesterségesintelligencia-algoritmusok közvetlen telepítését jelenti arra a gépre vagy eszközre",
-      "reason": "Az Edge AI-t angolul kell hagyni; emellett a magyar mondatszerkezet természetesebb így."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A valós idejű válaszokat igénylő alkalmazásoknál azonban a felhőbe és visszaút elfogadhatatlan késleltetést okoz.",
-      "suggested": "A valós idejű válaszokat igénylő alkalmazásoknál azonban a felhőig tartó oda-vissza adatút elfogadhatatlan késleltetést okoz.",
-      "reason": "A „felhőbe és visszaút” szerkezet magyartalan; az „oda-vissza adatút” pontosabb és természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "például előírásos térkép készítése műholdfelvételekből",
-      "suggested": "például kijuttatási térkép készítése műholdfelvételek alapján",
-      "reason": "Az „előírásos térkép” tükörfordítás; a precíziós mezőgazdaságban a „kijuttatási térkép” a bevett magyar szakkifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A következmények mélyrehatóak.",
-      "suggested": "Ennek jelentős következményei vannak.",
-      "reason": "A „mélyrehatóak” itt angolos, publicisztikai hatású; a javasolt változat természetesebb szakmai magyar nyelven."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "kereskedelmi foltpermetező rendszerek",
-      "suggested": "kereskedelmi forgalomban kapható foltkezelő permetezőrendszerek",
-      "reason": "A „spot-spraying” magyarul inkább „foltkezelés” vagy „foltszerű permetezés”; a „foltpermetező” kevésbé bevett és kissé nyers tükörfordítás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "mechanikus gyomszabályozási stratégiák",
-      "suggested": "mechanikai gyomszabályozási stratégiák",
-      "reason": "A magyar agrárszaknyelvben a „mechanikai gyomszabályozás” a bevett forma, nem a „mechanikus”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A peremhálózati számítástechnika és az 5G-kapcsolat kombinációja",
-      "suggested": "Az edge computing és az 5G-kapcsolat kombinációja",
-      "reason": "A megadott terminológiai szabály szerint az edge computing maradjon angolul."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "míg a gazdagabb, de kevésbé sürgős elemzéseket a felhőbe továbbítják",
-      "suggested": "míg az összetettebb, de kevésbé sürgős elemzéseket a felhőbe helyezik át",
-      "reason": "A „gazdagabb elemzések” angolos tükörfordítás; itt az „összetettebb” vagy „részletesebb” a természetes magyar megfelelő."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "A peremhálózati MI egy könnyen szem elől téveszthető következménye",
-      "suggested": "Az Edge AI egyik könnyen figyelmen kívül hagyható következménye",
-      "reason": "A jelenlegi szerkezet nehézkes és angolos; a javasolt változat természetesebb, és az Edge AI terminológiailag is megfelelő."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "hozamminőség-érzékelésből",
-      "suggested": "a termény minőségének érzékeléséből",
-      "reason": "A „yield quality sensing” itt nem „hozamminőség”, hanem a betakarított termény minőségi jellemzőinek mérése; a jelenlegi alak félrevezető."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "olyan megszakítatlan felügyeleti láncot hozva létre, amelyet valamennyi résztvevő ellenőrizhet",
-      "suggested": "megszakítatlan nyomonkövetési láncot hozva létre, amelyet valamennyi résztvevő ellenőrizhet",
-      "reason": "A \"chain of custody\" ebben a kontextusban nem \"felügyeleti lánc\", hanem nyomonkövetési/őrzési lánc; a jelen fejezet terminológiájához a \"nyomonkövetési lánc\" illeszkedik jobban."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "rögzíti a differenciált műtrágyázást",
-      "suggested": "rögzíti a változó dózisú műtrágya-kijuttatást",
-      "reason": "A precíziós mezőgazdaságban a bevett szakkifejezés a \"változó dózisú kijuttatás\"; a \"differenciált műtrágyázás\" kevésbé pontos."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Amikor a lisztből kenyér készül és egy pékségbe kerül, az adatok követik az alapanyagot.",
-      "suggested": "Amikor a lisztből kenyeret sütnek, majd a termék a pékségbe kerül, a kapcsolódó adatok is vele haladnak tovább a láncban.",
-      "reason": "Az eredeti mondat részben tükörfordítás (\"those records follow\" → \"az adatok követik\"), magyarul természetesebb az adatáramlást így megfogalmazni."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "Egy fogyasztó, aki egy kenyér csomagolásán lévő QR-kódot olvas be, elvileg visszakövetheti az összetevőket egészen konkrét táblákig és konkrét gazdálkodási gyakorlatokig.",
-      "suggested": "Egy fogyasztó, aki beolvassa a kenyér csomagolásán lévő QR-kódot, elvileg egészen konkrét táblákig és gazdálkodási gyakorlatokig visszakövetheti az összetevőket.",
-      "reason": "Természetesebb magyar szórend és gördülékenyebb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a szennyeződési gócok gyors beazonosítását",
-      "suggested": "a szennyeződés forrásának gyors azonosítását",
-      "reason": "A \"contamination outbreaks\" itt nem \"szennyeződési gócok\", hanem a szennyeződés/élelmiszerbiztonsági incidens forrásának felderítésére utal; a javasolt változat szakmailag pontosabb és természetesebb."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "This data is written to a blockchain.",
-      "suggested": "References to this data, or verified records derived from it, are written to a blockchain.",
-      "reason": "A gyakorlatban a nagy mennyiségű, nagy felbontású mezőgazdasági adatot jellemzően nem közvetlenül on-chain tárolják, hanem csak hivatkozásokat, hash-eket vagy hitelesített rekordokat."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "A consumer scanning a QR code on a loaf of bread could, in principle, trace the ingredients back to specific fields and specific management practices.",
-      "suggested": "A consumer scanning a QR code on a loaf of bread could, in principle, trace the product back to documented source fields and recorded management practices, provided identity preservation is maintained through processing.",
-      "reason": "Flour from multiple fields or batches is often commingled during storage, milling, and baking, so tracing bread ingredients back to specific fields is only feasible under identity-preserved supply chains."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A mezőgazdasági gépesítés hagyományos modellje egyetlen ember által működtetett nagy gépre épül: egy traktor, egy munkagéppel, végighaladva a táblán.",
-      "suggested": "A mezőgazdasági gépesítés hagyományos modellje egyetlen ember által üzemeltetett nagy gépre épül: egy traktor egy munkagéppel halad végig a táblán.",
-      "reason": "Az eredeti mondat szórendje és központozása darabos, az „egy traktor, egy munkagéppel, végighaladva” szerkezet nem természetes magyarul."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az autonóm robotika egy alapvetően más modell lehetőségét nyitja meg, amelyben sok kis gép működik együtt kooperatívan",
-      "suggested": "Az autonóm robotika egy alapvetően eltérő modell lehetőségét teremti meg, amelyben sok kis gép működik együtt",
-      "reason": "A „megnyitja a lehetőségét” és a „kooperatívan” tükörfordítás-ízű; magyarul természetesebb a tömörebb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A fő gondolat az, hogy lokális szabályokat követő egyszerű ágensek csoportszinten összetett, adaptív viselkedést produkálhatnak központi irányító nélkül.",
-      "suggested": "A lényeg az, hogy helyi szabályokat követő egyszerű ágensek csoportszinten összetett, adaptív viselkedést hozhatnak létre központi irányítás nélkül.",
-      "reason": "A „lokális” és különösen a „produkálhatnak” kevésbé természetes ebben a szakmai magyar szövegben; a „központi irányító” helyett a „központi irányítás” pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a rendszer intelligenciája a tagjai közötti interakciókból emergál",
-      "suggested": "a rendszer intelligenciája a tagok közötti kölcsönhatásokból emelkedik ki",
-      "reason": "Az „emergál” hunglish jellegű, magyar szaknyelvben kerülendő; a „kölcsönhatás” természetesebb, mint az „interakció” ebben a kontextusban."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "lényegesen kisebb talaj-tömörödést okoz",
-      "suggested": "lényegesen kisebb talajtömörödést okoz",
-      "reason": "A helyes magyar szakkifejezés egybeírandó: „talajtömörödés”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a rendszer fokozatosan degradálódik, ahelyett hogy katasztrofálisan leállna",
-      "suggested": "a rendszer teljesítménye fokozatosan romlik, nem pedig hirtelen áll le",
-      "reason": "A „degradálódik” és a „katasztrofálisan” tükörfordítás-szerű, magyarul természetesebb a funkcionális leírás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A raj különböző robotjai különböző munkagépeket viselhetnek",
-      "suggested": "A raj különböző robotjai különböző eszközöket vagy adaptereket hordozhatnak",
-      "reason": "A „munkagép” mezőgazdaságban általában vontatott vagy függesztett implementet jelent; robotplatformok esetén itt pontosabb az „eszköz” vagy „adapter”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "célzott mikrodózisú trágyát juttat ki",
-      "suggested": "célzott, kis dózisú tápanyagot juttat ki",
-      "reason": "A „mikrodózisú trágya” magyartalan és szakmailag sem a legszerencsésebb; a kijuttatás tárgya itt általánosabban és természetesebben „kis dózisú tápanyag”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A BoniRob platform moduláris architektúrája ugyanebbe az irányba mutatott: ha a cserélhető alkalmazási modulok egyetlen roboton felcserélhetők",
-      "suggested": "A BoniRob platform moduláris felépítése ugyanebbe az irányba mutatott: ha a cserélhető munkamodulok egyetlen roboton is gyorsan cserélhetők",
-      "reason": "Az „architektúra” és különösen az „alkalmazási modulok” itt angolos; a „moduláris felépítés” és „munkamodulok” természetesebb magyar szaknyelvi megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Végül a gazdaságosságnak is meg kell valósulnia",
-      "suggested": "Emellett gazdaságilag is életképesnek kell lennie a megoldásnak",
-      "reason": "A „meg kell valósulnia” ebben a formában merev és tükörfordítás-szerű; a javasolt változat természetesebb."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "applying only the nitrogen that a given zone of a field can productively use",
-      "suggested": "applying only the amount of nitrogen that a given management zone of a field can productively use",
-      "reason": "In precision agriculture, 'management zone' is the more precise technical term than the generic 'zone of a field'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a hitelesített szén-dioxid-kvóták iránti kereslet gyorsan nő",
-      "suggested": "a hitelesített szénkreditek iránti kereslet gyorsan nő",
-      "reason": "A 'carbon credit' nem 'szén-dioxid-kvóta' ebben a piaci kontextusban, hanem 'szénkredit'. A 'kvóta' inkább szabályozott kibocsátási egységre utal."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a szén monetizálását",
-      "suggested": "a szénmegkötéshez és a kibocsátáscsökkentéshez kapcsolódó karbonérték pénzzé tételét",
-      "reason": "A 'szén monetizálása' tükörfordítás és szakmailag pontatlan; nem magát a szenet, hanem a karbonkreditekben megjelenő értéket hasznosítják pénzügyileg."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A precíziós mezőgazdaság két okból áll ennek a folyamatnak a középpontjában.",
-      "suggested": "A precíziós mezőgazdaság két okból is e folyamat középpontjában áll.",
-      "reason": "Az eredeti mondat angolos szerkezetet tükröz ('is central to this story') és magyarul nehézkes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a differenciált nitrogénkezelés",
-      "suggested": "a változó dózisú nitrogén-kijuttatás",
-      "reason": "A precíziós mezőgazdaság bevett magyar szakkifejezése a 'változó dózisú kijuttatás'; a 'nitrogénkezelés' pontatlan és nem természetes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "hozammérés",
-      "suggested": "hozamtérképezés",
-      "reason": "A precision agriculture context here refers not merely to measuring yield but to yield monitoring/mapping as part of carbon accounting evidence."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "amit a precíziós mezőgazdaság rutinszerűen produkál",
-      "suggested": "amelyeket a precíziós mezőgazdaság rutinszerűen előállít",
-      "reason": "A 'produkál' ebben a szakmai szövegben idegenszerű, kevésbé természetes szóhasználat."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A digitális ikrek és a blokklánc-alapú nyomonkövetés tovább erősíti ezt az összekapcsolódást.",
-      "suggested": "A digitális ikrek és a blokklánc-alapú nyomon követhetőség tovább erősítik ezt a kapcsolatot.",
-      "reason": "Egyeztetési hiba van ('erősíti' helyett 'erősítik'), továbbá a 'nyomon követhetőség' természetesebb szakmai kifejezés, mint a 'nyomonkövetés' ebben a mondatban."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "különböző kezelési forgatókönyvek mellett",
-      "suggested": "különböző gazdálkodási forgatókönyvek mellett",
-      "reason": "A 'management scenarios' itt nem kezelési, hanem gazdálkodási/üzemeltetési forgatókönyvekre utal."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a kvótagenerálás legköltséghatékonyabb stratégiáinak azonosításában",
-      "suggested": "a szénkreditek előállításának legköltséghatékonyabb stratégiáinak azonosításában",
-      "reason": "A 'kvótagenerálás' hunglish jellegű és szakmailag pontatlan; a piaci termék itt a szénkredit."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A mezőgazdasági szén-dioxid-kvóták számszerűsítésére szolgáló módszertanok fejlődnek.",
-      "suggested": "A mezőgazdasági szénkreditek számszerűsítésére szolgáló módszertanok még fejlődnek.",
-      "reason": "A 'szén-dioxid-kvóták' helyett itt is 'szénkreditek' a helyes terminus; a 'még fejlődnek' természetesebb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "a részvétel életképessé tételéhez",
-      "suggested": "ahhoz, hogy a részvétel gazdaságilag is életképes legyen",
-      "reason": "Az eredeti fordulat tükörfordítás; magyarul természetesebb és pontosabb a gazdasági életképesség explicitté tétele."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a zöldre mosás eszközeivé válhatnak",
-      "suggested": "a greenwashing eszközeivé válhatnak",
-      "reason": "A megadott terminológiai szabály szerint az angol szakkifejezés maradjon angolul."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "medium",
-      "original": "In Hungary, for example, daily wages above 15,000 forints during harvest season are insufficient to attract enough seasonal workers, and farmers have resorted to importing labor from abroad.",
-      "suggested": "In Hungary, for example, seasonal labor shortages have persisted despite rising harvest-time wages, and some farmers have turned to hiring foreign workers.",
-      "reason": "A 15,000 HUF/day threshold is time-sensitive and may be outdated or too specific without a source; the broader claim is safer and more durable."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Ugyanazok az eszközök, amelyek az egyik csoportot felruházzák, a másikat marginalizálhatják",
-      "suggested": "Ugyanazok az eszközök, amelyek az egyik csoportot megerősítik, a másikat háttérbe szoríthatják",
-      "reason": "A „felruházzák” és a „marginalizálhatják” itt angolos, nehézkes megfogalmazás; a javasolt változat természetesebb magyar szaknyelvi stílus."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "A szakterület érlelődésével azok az etikai kérdések, amelyek egykor a technikai vita perifériáján helyezkedtek el, központi jelentőségűvé válnak.",
-      "suggested": "Ahogy a szakterület érik, az egykor a technikai vita perifériájára szorult etikai kérdések egyre inkább központi jelentőségűvé válnak.",
-      "reason": "Az eredeti mondat nehézkes és kissé tükörfordítás-szerű; a javasolt változat gördülékenyebb magyar szórendet használ."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "hozamnyilvántartások",
-      "suggested": "hozamtérképek, hozamadatok",
-      "reason": "A „yield records” precíziós mezőgazdasági kontextusban inkább hozamadatokra vagy hozamtérképekre utal; a „hozamnyilvántartások” kevésbé bevett szakkifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "szervizüzemeltetők",
-      "suggested": "szolgáltató vállalatok",
-      "reason": "A „service companies” fordítása itt nem „szervizüzemeltetők”; ez félrevezető és nem természetes magyar szakmai szóhasználat."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "nyersanyag-kereskedők",
-      "suggested": "árupiaci kereskedők",
-      "reason": "A „commodity traders” mezőgazdasági-gazdasági kontextusban pontosabban „árupiaci kereskedők”, nem általános „nyersanyag-kereskedők”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "adatkormányzási keretrendszereket",
-      "suggested": "adatirányítási keretrendszereket",
-      "reason": "A „data governance” magyar szaknyelvi megfelelője inkább „adatirányítás”, az „adatkormányzás” kevésbé bevett és idegenszerű."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "erőasszimetria",
-      "suggested": "erőegyensúly-hiány",
-      "reason": "A „power asymmetry” fordítása az „erőasszimetria” helyett természetesebben „erőegyensúly-hiány” vagy „egyenlőtlen erőviszonyok”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "low",
-      "original": "MI-vezérelt döntéstámogató rendszerek",
-      "suggested": "AI-alapú döntéstámogató rendszerek",
-      "reason": "A megadott terminológiai elv szerint az AI maradjon angolul."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A számítás azonban más",
-      "suggested": "Más a helyzet azonban",
-      "reason": "A „calculus is different” tükörfordítása; magyarul ebben a jelentésben a „Más a helyzet” természetes."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A gépesítés történelmi példája intő előzmény",
-      "suggested": "A gépesítés története intő példa",
-      "reason": "Az eredeti szerkezet angolos és nehézkes; a javasolt változat idiomatikusabb magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "helyspecifikus kezelés",
-      "suggested": "helyspecifikus gazdálkodás",
-      "reason": "A precision agriculture szaknyelvében a „site-specific management” általános kontextusban inkább „helyspecifikus gazdálkodás”, nem „kezelés”."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "kisléptékben, kézi módszerekkel is megvalósíthatók, a termelés hatékonyabbá és gazdaságosabbá tételével",
-      "suggested": "kisléptékben, kézi módszerekkel is megvalósíthatók, így a termelés hatékonyabbá és gazdaságosabbá tehető",
-      "reason": "Az eredeti mondatzárás nehézkes, eszközhatározós szerkezete angolos; a javasolt változat világosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "low",
-      "original": "méretarányos elterjesztéséhez",
-      "suggested": "széles körű elterjesztéséhez",
-      "reason": "A „scaling” itt nem „méretarányos”, hanem inkább szélesebb körű bevezetést, kiterjesztést jelent."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az etikai parancs egyértelmű",
-      "suggested": "Az etikai követelmény egyértelmű",
-      "reason": "Az „ethical imperative” szó szerinti fordítása itt kissé idegenszerű; a „követelmény” természetesebb magyar köznyelvi-szakmai megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "2040-re az autonóm gépek rutinszerű jelenléget képeznek a fejlett világ gazdaságaiban",
-      "suggested": "2040-re az autonóm gépek a fejlett világ gazdaságaiban mindennapos látvánnyá válnak",
-      "reason": "A „rutinszerű jelenléget képeznek” magyartalan, tükörfordításos szerkezet; a „routine presence” természetesebb magyar megfelelője a „mindennapos látvány/jelenlét”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "MI-alapú küldetéstervezők koordinálnak",
-      "suggested": "AI-alapú küldetéstervezők koordinálnak",
-      "reason": "A megadott terminológiai szabály szerint az AI maradjon angolul, ne legyen „MI”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "társalgási MI-felületeken",
-      "suggested": "konverzációs AI-felületeken",
-      "reason": "Az AI a terminológiai előírás szerint maradjon angolul; a „társalgási” helyett a szaknyelvben természetesebb a „konverzációs”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "gépi tanulási következtetésekre épülnek",
-      "suggested": "fizikai alapú modellekre és machine learning alapú következtetésekre épülnek",
-      "reason": "A „machine-learning inference” nem természetes „gépi tanulási következtetések”; a forrás értelméhez közelebb áll a „machine learning alapú következtetések”. A machine learning a megadott kivételek logikájához illeszkedve angolul is hagyható."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A peremhálózati MI",
-      "suggested": "Az edge AI",
-      "reason": "A megadott terminológiai szabály szerint az edge computing/cloud/deep learning maradjon angolul; itt az eredeti szakkifejezés „Edge AI”, ezért nem szerencsés a „peremhálózati MI”."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "kiválasztja a megfelelő szabályozási stratégiát",
-      "suggested": "kiválasztja a megfelelő védekezési stratégiát",
-      "reason": "A „control strategy” ebben a növényvédelmi kontextusban nem „szabályozási”, hanem „védekezési” stratégiát jelent."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Az aratógép folyamatos minőségelemzést végez",
-      "suggested": "A kombájn folyamatos minőségelemzést végez",
-      "reason": "A gabonabetakarítási kontextusban a „harvester” pontosabb magyar megfelelője a „kombájn”, nem az általános „aratógép”."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "különböző silókba irányítja",
-      "suggested": "különböző tárolótartályokba irányítja",
-      "reason": "A gépen belüli vagy közvetlen betakarításkori szétválasztásnál a „storage bins” nem feltétlenül „silók”; a „tárolótartályok” vagy „külön tárolók” pontosabb és kevésbé félrevezető."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "minőségi tanúsítványokat állít elő blokkláncon",
-      "suggested": "blokklánc-alapú minőségi tanúsítványokat állít elő automatikusan",
-      "reason": "A „via blockchain” jelentése nem az, hogy „blokkláncon” fizikailag állítja elő, hanem hogy blokklánc-alapú módon vagy blokklánc segítségével."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "A 2040-re megvalósuló talán legfontosabb fejlemény",
-      "suggested": "2040-re talán a legfontosabb fejlemény",
-      "reason": "Az eredeti szórend nehézkes és kissé körülményes; a javasolt változat természetesebb magyar mondatkezdés."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "visszavezethetetlen természeti változékonyságú rendszerben működik",
-      "suggested": "redukálhatatlan természeti változékonysággal jellemezhető rendszerben működik",
-      "reason": "Az „irreducible natural variability” fordítása itt magyartalan; a „visszavezethetetlen” nem idiomatikus ebben a jelentésben."
-    },
-    {
-      "language": "en",
       "category": "technical_inaccuracy",
       "severity": "high",
       "original": "Tian, F. (2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *Proceedings of the 13th International Conference on Service Systems and Service Management (ICSSSM)*. IEEE, pp. 1--6.",
-      "suggested": "Tian, F. (2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *2016 13th International Conference on Service Systems and Service Management (ICSSSM)*. IEEE, pp. 1--6.",
-      "reason": "A konferenciakötet hivatalos címe jellemzően tartalmazza az évet ('2016 13th International Conference...'); a jelenlegi forma bibliográfiailag pontatlan."
+      "suggested": "Tian, F. (2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *2016 13th International Conference on Service Systems and Service Management (ICSSSM)*. IEEE, pp. 1--6. [Ellenőrizendő az IEEE Xplore alapján.]",
+      "reason": "A tétel valószínűleg helyes, de ennek a sokat idézett konferenciacikknek a címleírása gyakran eltérő formában jelenik meg. Érdemes az IEEE hivatalos rekordjához igazítani a konferencianevet és az oldalszámokat."
     },
     {
       "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "Vertesy, L. (2023) *Precizios mezogazdasag helyzetkep* [Precision Agriculture Situation Report]. Budapest: MATE Korforgasos Gazdasag Elemzo Kozpont.",
-      "suggested": "Vértesy, L. (2023) *Precíziós mezőgazdaság helyzetkép* [Precision Agriculture Situation Report]. Budapest: MATE Körforgásos Gazdaságelemző Központ.",
-      "reason": "A magyar tulajdonnév és cím ékezetek nélkül hibás; ez név- és címhiba, nem puszta stilisztikai eltérés."
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Lowenberg-DeBoer, J. and Erickson, B. (2019) 'Setting the record straight on precision agriculture adoption', *Agronomy Journal*, 111, 1--18.",
+      "suggested": "Lowenberg-DeBoer, J. and Erickson, B. (2019) 'Setting the record straight on precision agriculture adoption', *Agronomy Journal*, 111, 1552--1569.",
+      "reason": "The journal, year, and title match a known paper, but the page range '1--18' is very likely incorrect/incomplete for the final published version."
     },
     {
       "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "Vertesy, L. (2023) *Precizios mezogazdasag helyzetkep* [Precision Agriculture Situation Report]. Budapest: MATE Korforgasos Gazdasag Elemzo Kozpont.",
-      "suggested": "Vértesy, L. (2023) *Precíziós mezőgazdaság helyzetkép* [Precision Agriculture Situation Report]. Budapest: MATE Körforgásos Gazdaságelemző Központ.",
-      "reason": "A magyar referencia magyar nyelvi elemei hibásan, ékezetek nélkül szerepelnek; ez helyesírási és intézménynév-pontossági hiba."
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Lowenberg-DeBoer, J. and Erickson, B. (2019) 'Setting the record straight on precision agriculture adoption', *Agronomy Journal*, 111, 1--18.",
+      "suggested": "Lowenberg-DeBoer, J. and Erickson, B. (2019) 'Setting the record straight on precision agriculture adoption', *Agronomy Journal*, 111, 1552--1569.",
+      "reason": "A cím és az év stimmel, de az '1--18' oldaltartomány nagy valószínűséggel nem a végleges folyóiratbeli oldalszám."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Shamshiri, R.R., Weltzien, C., Hameed, I.A., et al. (2018) 'Research and development in agricultural robotics: a perspective of digital farming', *International Journal of Agricultural and Biological Engineering*, 11(4), 1--14.",
+      "suggested": "Shamshiri, R.R., Weltzien, C., Hameed, I.A., et al. (2018) 'Research and development in agricultural robotics: a perspective of digital farming', *International Journal of Agricultural and Biological Engineering*, 11(4), 1--14. [Verify author list and pagination in the final journal version.]",
+      "reason": "This is a real and well-known review, but bibliographic records for this paper are often truncated with 'et al.' and sometimes vary in author sequence/details. Check against the journal's official citation format."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Shamshiri, R.R., Weltzien, C., Hameed, I.A., et al. (2018) 'Research and development in agricultural robotics: a perspective of digital farming', *International Journal of Agricultural and Biological Engineering*, 11(4), 1--14.",
+      "suggested": "Shamshiri, R.R., Weltzien, C., Hameed, I.A., et al. (2018) 'Research and development in agricultural robotics: a perspective of digital farming', *International Journal of Agricultural and Biological Engineering*, 11(4), 1--14. [Ellenőrizendő a teljes szerzőlista és a végleges folyóiratrekord.]",
+      "reason": "Valós tétel, de a bibliográfiai leírásokban ennél a cikknél gyakori az eltérés a szerzőlista és a rekord részletei terén."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Sri, D.D., Saikumar, P., Pranati, J., Kumar, C.V.S., and Sharma, I. (2025) 'Smart farming -- trends, innovation and challenges', in Fiaz, S. et al. (eds.) *Artificial Intelligence and Data Sciences for Precision Agriculture*. Cham: Springer, pp. 211--240.",
+      "suggested": "Sri, D.D., Saikumar, P., Pranati, J., Kumar, C.V.S., and Sharma, I. (2025) 'Smart farming -- trends, innovation and challenges', in Fiaz, S. et al. (eds.) *Artificial Intelligence and Data Sciences for Precision Agriculture*. Cham: Springer, pp. 211--240. [Verify publication status/year.]",
+      "reason": "A 2025 book chapter may be correct, but future-dated or online-first Springer chapters are often cited inconsistently before final publication. Confirm whether 2025 is the official print/publication year."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Sri, D.D., Saikumar, P., Pranati, J., Kumar, C.V.S., and Sharma, I. (2025) 'Smart farming -- trends, innovation and challenges', in Fiaz, S. et al. (eds.) *Artificial Intelligence and Data Sciences for Precision Agriculture*. Cham: Springer, pp. 211--240.",
+      "suggested": "Sri, D.D., Saikumar, P., Pranati, J., Kumar, C.V.S., and Sharma, I. (2025) 'Smart farming -- trends, innovation and challenges', in Fiaz, S. et al. (eds.) *Artificial Intelligence and Data Sciences for Precision Agriculture*. Cham: Springer, pp. 211--240. [Ellenőrizendő a megjelenési státusz és a hivatalos évszám.]",
+      "reason": "A 2025-ös Springer-fejezet valószínűleg létezik, de az előmegjelenéses és a végleges évszám gyakran eltér."
     }
   ]
 }

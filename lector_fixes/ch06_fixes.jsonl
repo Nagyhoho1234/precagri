@@ -1,1062 +1,766 @@
 {
   "chapter": "ch06",
-  "total_issues": 132,
+  "total_issues": 95,
   "fixes": [
     {
       "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "# 6. fejezet: Közeli és tábla szintű érzékelők",
-      "suggested": "# 6. fejezet: Közeli és táblán belüli érzékelők",
-      "reason": "A \"tábla szintű\" itt hunglish jellegű és pontatlan; az \"in-field\" természetesebb magyar megfelelője a \"táblán belüli\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A közeli érzékelők --- a célpontjuktól legfeljebb néhány méterre elhelyezett műszerek --- lehetőséget kínálnak e szakadék áthidalására.",
-      "suggested": "A közeli érzékelők --- vagyis a célpontjuktól legfeljebb néhány méterre működő műszerek --- lehetőséget kínálnak ennek az eltérésnek a áthidalására.",
-      "reason": "Az \"elhelyezett\" kissé merev, az \"e szakadék\" képszerű, de magyarul kevésbé természetes ebben a szakmai szövegkörnyezetben. Az \"eltérés\" pontosabban adja vissza a jelentést. (Stilisztikailag még jobb: \"...lehetőséget kínálnak ennek az eltérésnek a kezelésére.\")"
-    },
-    {
-      "language": "hu",
       "category": "word_order",
       "severity": "medium",
-      "original": "A több száz kilométeres magasságban keringő műholdakkal szemben ezek az érzékelők traktorokra szerelve, a talajba telepítve vagy permetezőgépek szórófejkeretén haladnak, és sűrű, nagy felbontású adatokat gyűjtenek arról a területről, amelyet a gazdálkodó kezelni készül.",
-      "suggested": "A több száz kilométeres magasságban keringő műholdakkal szemben ezek az érzékelők traktorokra szerelve, a talajba telepítve vagy a permetezőgépek szórókeretére felszerelve működnek, és nagy sűrűségű, nagy felbontású adatokat gyűjtenek arról a területről, amelyet a gazdálkodó hamarosan kezelni fog.",
-      "reason": "A \"szórófejkeretén haladnak\" szerkezet hibás, mert nem az érzékelő \"halad\" a kereten. A \"szórókeret\" a bevett szakkifejezés. A mondat így természetesebb és pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "az elektromos vezetőképességet mérő szánkóktól az állományszenzor-alapú reflexiómérésig",
-      "suggested": "az elektromos vezetőképességet mérő szánkóktól a növényállomány-reflektanciaérzékelőkig",
-      "reason": "Az angol \"crop canopy reflectance sensors\" nem \"állományszenzor-alapú reflexiómérés\", hanem a növényállomány reflektanciáját mérő érzékelőkre utal. A jelenlegi fordítás körülményes és terminológiailag pontatlan."
+      "original": "lehetőséget kínálnak ennek az eltérésnek a áthidalására",
+      "suggested": "lehetőséget kínálnak ennek az eltérésnek az áthidalására",
+      "reason": "Nyelvtani hiba: helyesen „az áthidalására”."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "a gamma-sugár spektrométerekig",
-      "suggested": "a gamma-spektrométerekig",
-      "reason": "A magyar szaknyelvben a \"gamma-spektrométer\" természetesebb és bevettebb forma, mint a \"gamma-sugár spektrométer\"."
+      "original": "Közeli és táblán belüli érzékelők",
+      "suggested": "Közeli és in-field érzékelők",
+      "reason": "A „proximal and in-field sensors” fordításában a „táblán belüli” érthető, de szakmailag természetesebb az „in-field” megtartása vagy a „táblaszintű/terepi” pontosítása. A jelenlegi cím kissé tükörfordítás jellegű."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Ezek a technológiák együttesen alkotják a precíziós gazdálkodás érzékelő idegrendszerét.",
-      "suggested": "Ezek a technológiák együtt a precíziós gazdálkodás érzékelői idegrendszerét alkotják.",
-      "reason": "Az eredeti mondat érthető, de az \"érzékelő idegrendszer\" enyhén tükörfordítás-ízű. Az \"érzékelői idegrendszer\" természetesebben kapcsolja az érzékelés funkcióját a metaforához."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A „tábla szintű érzékelők\" kifejezés némileg tágabb fogalom",
-      "suggested": "A „területen belüli érzékelők” vagy „helyben telepített érzékelők” kifejezés némileg tágabb fogalom",
-      "reason": "Az angol „in-field sensors” nem „tábla szintű érzékelők”, hanem a táblán/területen belül működő, helyben telepített érzékelőkre utal."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az agyagtartalom, a szervesanyag-tartalom és a sótartalom bonyolult termékenységi és korlátozó mozaikot hoznak létre",
-      "suggested": "az agyagtartalom, a szervesanyag-tartalom és a sótartalom a termékenységet és a termesztést korlátozó tényezők összetett térbeli mintázatát alakítják ki",
-      "reason": "A „fertility and constraint mosaics” tükörfordítása magyarul természetellenes; a javított változat szakmailag és stilisztikailag természetesebb."
+      "original": "a rajta növekvő növényzet",
+      "suggested": "a rajta termesztett növényállomány",
+      "reason": "A „vegetation” itt mezőgazdasági kontextusban nem általános „növényzet”, hanem inkább termesztett növényállomány."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "rácsmintázás",
-      "suggested": "rácshálós mintavétel",
-      "reason": "A „grid sampling” bevett magyar megfelelője a „rácshálós mintavétel”, a „rácsmintázás” nem szokásos szakkifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "miközben a jármű átvág a táblán",
-      "suggested": "miközben a jármű végighalad a táblán",
-      "reason": "Az „átvág a táblán” köznyelvi és kissé pontatlan; a „végighalad” semlegesebb és szakmai szövegben természetesebb."
+      "original": "a közeli és tábla szintű érzékelés elveit",
+      "suggested": "a közeli és táblán belüli érzékelés elveit",
+      "reason": "A „tábla szintű érzékelés” itt nem teljesen természetes magyar szakkifejezés; a címhez is igazodva a „táblán belüli érzékelés” következetesebb."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "ültetőgépbe, illetve permetezőgépbe integrálva",
-      "suggested": "vetőgépbe, illetve permetezőgépbe integrálva",
-      "reason": "Az angol „planter” magyar mezőgazdasági szaknyelvben általában „vetőgép”; az „ültetőgép” más műveletre utal."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "a traktorra szerelt állományszenzor-alapú reflexióérzékelők",
-      "suggested": "a traktorra szerelt növényállomány-reflektanciaérzékelők",
-      "reason": "Az eredeti angol „tractor-mounted crop canopy reflectance sensors”; a fordítás körülményes és pontatlan, a „reflexióérzékelő” itt nem bevett."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A **megállás-mérés** rendszereknél",
-      "suggested": "A **stop-and-go** rendszereknél",
-      "reason": "A „stop-and-go” ebben a formában bevett technikai kategórianév; a „megállás-mérés” erőltetett és nem szokásos."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A **telepített** érzékelőket",
-      "suggested": "A **helyhez kötött** vagy **állandó helyen telepített** érzékelőket",
-      "reason": "A fejezetben a kategória a „stationary”; a puszta „telepített” nem adja vissza egyértelműen a rögzített helyzet jelentését."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "critical",
-      "original": "A passzív állományszenzoruk például a visszavert napfényt mérik",
-      "suggested": "A passzív növényállomány-érzékelők például a visszavert napfényt mérik",
-      "reason": "Nyelvtani hiba („szenzoruk”), valamint félrefordítás; az alany többes számú, a szakkifejezés is pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A passzív gamma-sugár érzékelők",
-      "suggested": "A passzív gamma-sugárzás-érzékelők",
-      "reason": "Magyarul a „gamma-sugárzás-érzékelő” a természetesebb és pontosabb forma."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "reflexiós kalibrációs panelek",
-      "suggested": "reflektancia-kalibrációs panelek",
-      "reason": "A „reflectance calibration panels” bevett magyar megfelelője a „reflektancia-kalibrációs panel”; a „reflexiós” itt nem pontos."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "egy adótekerccsel elsődleges mágneses teret keltenek",
-      "suggested": "egy adótekerccsel elsődleges mágneses teret hoznak létre",
-      "reason": "A „hoznak létre” természetesebb műszaki megfogalmazás magyarul."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
       "severity": "low",
-      "original": "konzisztensebb, megismételhetőbb eredményeket adnak",
-      "suggested": "egyenletesebb, jobban reprodukálható eredményeket adnak",
-      "reason": "A „konzisztens” és „megismételhető” itt angolos hatású; a javított változat természetesebb szakmai magyar."
+      "original": "elektromos vezetőképességet mérő szánkóktól",
+      "suggested": "talaj elektromos vezetőképességét mérő szánkóktól",
+      "reason": "Szakmailag pontosabb, mert nem általános elektromos vezetőképességről, hanem jellemzően a talaj vezetőképességéről van szó."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a precíziós gazdálkodás érzékelői idegrendszerét alkotják",
+      "suggested": "a precíziós gazdálkodás érzékelői hálózatát alkotják",
+      "reason": "Az „sensory nervous system” képi fordítása magyarul kissé erőltetett; a „érzékelői hálózat” természetesebb és szakmailag letisztultabb."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "Mit mérnek valójában a közeli érzékelők?",
-      "suggested": "Mit mérnek valójában a proximális érzékelők?",
-      "reason": "A \"proximal sensors\" szakszerű magyar megfelelője a precíziós mezőgazdasági szaknyelvben inkább \"proximális érzékelők\" vagy \"közeli hatótávolságú érzékelők\"; a puszta \"közeli érzékelők\" pontatlan és nem bevett terminus."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "a talaj elektromos töltésvezetési képességét érzékeli",
-      "suggested": "a talaj elektromos vezetőképességét méri",
-      "reason": "Az angol szövegben \"conduct an electrical charge\" szerepel, de a szakszerű magyar megfogalmazás itt \"elektromos vezetőképesség\"; a \"töltésvezetési képesség\" nem természetes és szakmailag sem szerencsés."
+      "original": "## 6.1 Mik azok a közeli érzékelők?",
+      "suggested": "## 6.1 Mik azok a proximális érzékelők?",
+      "reason": "A precíziós mezőgazdasági szaknyelvben a „proximal sensing” bevett megfelelője inkább a „proximális érzékelés”, mint a szó szerinti „közeli érzékelés”, amely kissé tükörfordítás-ízű."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Az érzékelő jelét az érdekelt tulajdonsággal összekötő következtetés",
-      "suggested": "Az érzékelőjel és a vizsgált tulajdonság közötti kapcsolat értelmezése",
-      "reason": "Az \"érdekelt tulajdonság\" tükörfordítás az \"of interest\" alapján, magyarul ebben a kontextusban inkább \"vizsgált\" vagy \"érdekes\" helyett \"célzott\" tulajdonság természetes. A teljes szerkezet is nehézkes."
+      "original": "Közeli érzékelésnek nevezzük a talaj vagy a növényzet tulajdonságainak mérését olyan műszerekkel, amelyeket a célponttól körülbelül két méteres távolságon belül helyezünk el",
+      "suggested": "Proximális érzékelésnek nevezzük a talaj vagy a növényzet tulajdonságainak mérését olyan műszerekkel, amelyeket a vizsgált objektum közelében, jellemzően legfeljebb mintegy két méterre helyeznek el",
+      "reason": "A „célpont” és a „két méteres távolságon belül” szerkezet angolos, műszaki magyarban természetesebb a „vizsgált objektum” és a gördülékenyebb megfogalmazás."
     },
     {
       "language": "hu",
-      "category": "word_order",
+      "category": "terminology",
       "severity": "medium",
-      "original": "változhat a helyszínnel, az évszakkal vagy a talajállapottal",
-      "suggested": "helytől, évszaktól és a talaj állapotától függően változhat",
-      "reason": "A jelenlegi szerkezet angolos. A javasolt változat természetesebb magyar szórendű és gördülékenyebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "az érzékelőadatok terepi ellenőrzéséhez",
-      "suggested": "az érzékelőadatok helyszíni hitelesítéséhez",
-      "reason": "A \"ground-truth\" nem egyszerűen \"terepi ellenőrzés\", hanem inkább helyszíni referencia- vagy hitelesítő mérés. A \"helyszíni hitelesítés\" pontosabb szakmai megoldás."
+      "original": "A „területen belüli érzékelők” vagy „helyben telepített érzékelők” kifejezés némileg tágabb fogalom",
+      "suggested": "Az „in-field sensors” kifejezés némileg tágabb kategória",
+      "reason": "Az eredeti angol terminus szakmailag ismertebb, a magyar körülírás nehézkes. A „fogalom” helyett itt a „kategória” is természetesebb."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "A megfelelő kalibráció --- jellemzően hagyományos talajmintavétel kiválasztott pontokon az érzékelőadatok terepi ellenőrzéséhez --- nélkülözhetetlen marad.",
-      "suggested": "A megfelelő kalibráció továbbra is nélkülözhetetlen; ez jellemzően kiválasztott pontokon végzett hagyományos talajmintavételt jelent az érzékelőadatok helyszíni hitelesítéséhez.",
-      "reason": "Az eredeti mondat túlterhelt, angolos közbevetéssel. A javasolt változat természetesebb, világosabb magyar mondatszerkezetet ad."
+      "original": "A közeli érzékelőket aszerint osztályozhatjuk, hogyan haladnak át a területen.",
+      "suggested": "A proximális érzékelőket aszerint osztályozhatjuk, hogyan mozognak a területen.",
+      "reason": "A „haladnak át a területen” kissé idegenszerű; a „mozognak a területen” természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A **stop-and-go** rendszereknél a hordozó jármű az egyes mérési pontokon megáll az adatgyűjtés idejére",
+      "suggested": "A **stop-and-go** rendszereknél a platform az egyes mérési pontokon megáll a mérés idejére",
+      "reason": "Az angol „platform” nem feltétlenül jármű; lehet kézi vagy más hordozóegység is. A „mérés idejére” itt pontosabb, mint az „adatgyűjtés idejére”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A passzív növényállomány-érzékelők például a visszavert napfényt mérik, ami azt jelenti, hogy értékeiket befolyásolja a felhőzet, a napmagasság és a pára.",
+      "suggested": "A passzív növényállomány-érzékelők például a visszavert napfényt mérik, ezért mérésüket befolyásolja a felhőzet, a napállás és a légköri pára.",
+      "reason": "A „napmagasság” itt nem hibás, de a „sun angle” tágabb megfelelője a „napállás”. Az „értékeiket befolyásolja” szerkezet nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A GreenSeeker állományszenzor például modulált vörös és közeli infravörös impulzusokat bocsát ki",
+      "suggested": "A GreenSeeker növényállomány-érzékelő például modulált vörös és közeli infravörös fényimpulzusokat bocsát ki",
+      "reason": "A „fényimpulzus” pontosabb, az „állományszenzor” részben idegen hangzású; a „növényállomány-érzékelő” magyarosabb és szakmailag világos."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Active sensors generally offer more consistent, repeatable readings because they are less affected by ambient conditions.",
+      "suggested": "Active sensors generally offer more consistent, repeatable readings in optical applications because they are less affected by ambient illumination, although instrument setup, target geometry, and environmental conditions can still influence measurements.",
+      "reason": "Az állítás így túl általános. Az „active” előny különösen az optikai érzékelőknél igaz a környezeti megvilágításra, de nem minden aktív szenzorra és nem minden környezeti hatásra általánosítható."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a legtöbb közeli érzékelő nem közvetlenül az agronómiai szempontból fontos talajtulajdonságot méri",
+      "suggested": "a legtöbb proximális érzékelő nem közvetlenül az agronómiai szempontból fontos talajtulajdonságot méri",
+      "reason": "A 'proximal sensors' szakszerű magyar megfelelője ebben a szövegkörnyezetben inkább 'proximális érzékelők', nem pedig 'közeli érzékelők'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A közeli infravörös spektrométer nem a szervesanyag-tartalmat méri",
+      "suggested": "A közeli infravörös (NIR) spektrométer nem a szervesanyag-tartalmat méri",
+      "reason": "A 'near-infrared' bevett magyar megfelelője 'közeli infravörös', de a rövidítés (NIR) feltüntetése szakmailag hasznos és megszokott."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az érzékelőjel és a vizsgált tulajdonság közötti kapcsolat értelmezése gyakran helyfüggő",
+      "suggested": "Az érzékelő jele és a vizsgált tulajdonság közötti összefüggés gyakran helyspecifikus",
+      "reason": "Az 'inference linking' tükörfordítás-szerűen lett visszaadva. Magyarul természetesebb az 'összefüggés', a 'site-specific' megfelelője pedig ebben a szakmai kontextusban inkább 'helyspecifikus'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "az érzékelőadatok helyszíni hitelesítéséhez",
+      "suggested": "az érzékelőadatok terepi ellenőrzéséhez",
+      "reason": "A 'ground-truth' magyarítása itt nem szerencsés 'helyszíni hitelesítés'. A precíziós mezőgazdasági és távérzékelési szaknyelvben a 'terepi ellenőrzés' természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A megfelelő kalibráció --- jellemzően hagyományos talajmintavétel kiválasztott pontokon az érzékelőadatok helyszíni hitelesítéséhez --- nélkülözhetetlen marad.",
+      "suggested": "A megfelelő kalibráció --- amelyhez jellemzően kiválasztott pontokon végzett hagyományos talajmintavétel szolgál --- továbbra is nélkülözhetetlen.",
+      "reason": "Az eredeti mondat nehézkes és angolos szerkezetű. Az átrendezett változat gördülékenyebb magyar mondatot ad."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "Following the four-point Wheatstone bridge principle, this arrangement is more accurate in highly resistive media like soil than a simple two-electrode ohmmeter.",
-      "suggested": "Using a four-electrode resistivity measurement principle, this arrangement is more reliable in highly resistive media like soil than a simple two-electrode measurement.",
-      "reason": "A Veris-type system uses a four-electrode resistivity method; calling it a 'Wheatstone bridge principle' is technically imprecise."
+      "original": "The EM38 has been available since 1980",
+      "suggested": "The EM38 was introduced around 1980 and has since been used extensively in both agricultural and environmental investigations.",
+      "reason": "The exact market introduction year is often given as circa 1980; phrasing it less absolutely is safer unless a primary manufacturer source is cited."
     },
     {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A közeli talajérzékelők közül a látszólagos elektromos vezetőképességet (ECa) mérő műszerek terjedtek el a legszélesebb körben a precíziós mezőgazdaságban.",
-      "suggested": "A proximális talajszenzorok közül a látszólagos elektromos vezetőképességet (ECa) mérő műszerek terjedtek el a legszélesebb körben a precíziós mezőgazdaságban.",
-      "reason": "A 'közeli talajérzékelők' hunglish jellegű tükörfordítás; a szaknyelvben a 'proximális talajszenzorok' bevett."
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "In the standard configuration with one-metre coil spacing, the horizontal coplanar (HCP) mode provides an effective exploration depth of about 1.5 metres, while the vertical coplanar (VCP) mode is shallower, reaching about 0.75 metres.",
+      "suggested": "In the standard configuration with one-metre coil spacing, the vertical dipole orientation is typically associated with a deeper response (about 1.5 m), while the horizontal dipole orientation is shallower (about 0.75 m). Because terminology such as HCP/VCP is used inconsistently in the literature, it is best to define the coil orientation explicitly.",
+      "reason": "The depth ordering is correct for EM38 orientations, but the HCP/VCP labels are frequently used inconsistently across sources and can easily be reversed. Explicit dipole-orientation wording is technically safer."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A magas ECa-jú zónákban gyakran nehezebb agyagos talajok vagy szikes körülmények uralkodnak; az alacsony ECa-jú területek homokos szövetre vagy jó vízelvezető adottságokra utalhatnak.",
-      "suggested": "A magas ECa-jú zónákban gyakran kötöttebb, agyagos talajok vagy szikes/sós viszonyok fordulnak elő; az alacsony ECa-jú területek homokos talajtextúrára vagy jó vízelvezetésű fekvésre utalhatnak.",
-      "reason": "A 'nehezebb agyagos talajok' és különösen a 'homokos szövet' nem szerencsés szakkifejezések; a talajtani szaknyelvben a 'kötöttebb', 'talajtextúra' és 'jó vízelvezetésű fekvés' természetesebb."
+      "original": "A szabványos, egy méteres tekercstávolságú konfigurációban a horizontális koplanáris (HCP) üzemmód kb. 1,5 méteres effektív vizsgálati mélységet biztosít, míg a vertikális koplanáris (VCP) üzemmód sekélyebb, kb. 0,75 méteres mélységet ér el.",
+      "suggested": "A szabványos, egy méteres tekercstávolságú konfigurációban a vertikális dipólus-orientációhoz általában mélyebb érzékelési tartomány (kb. 1,5 m), míg a horizontális dipólus-orientációhoz sekélyebb tartomány (kb. 0,75 m) tartozik. Mivel a szakirodalomban a HCP/VCP jelölést nem mindig következetesen használják, célszerű az orientációt egyértelműen megnevezni.",
+      "reason": "A magyar szöveg átveszi a potenciálisan félreérthető HCP/VCP megnevezést. Az EM38 esetében biztonságosabb az orientáció explicit leírása, mert a rövidítések használata forrásonként eltérhet."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "A másodlagos és az elsődleges tér aránya szolgáltatja a látszólagos talajvezetőképesség mérését.",
+      "suggested": "A másodlagos és az elsődleges tér arányából becsülhető a látszólagos talajvezetőképesség.",
+      "reason": "A jelenlegi megfogalmazás angolos és kissé nehézkes. A műszer nem közvetlenül az arányt 'szolgáltatja mérésként', hanem abból becslik az ECa-t."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A magas ECa-jú zónákban gyakran kötöttebb, agyagos talajok vagy szikes/sós viszonyok fordulnak elő; az alacsony ECa-jú területek homokos talajtextúrára vagy jó vízelvezetésű fekvésre utalhatnak.",
+      "suggested": "A magas ECa-jú zónákban gyakran kötöttebb, agyagos talajok vagy szikes/sós viszonyok fordulnak elő; az alacsony ECa-jú területek homokos talajra vagy jó vízelvezetésű fekvésre utalhatnak.",
+      "reason": "A 'homokos talajtextúra' tükörfordítás-szerű, magyarul természetesebb a 'homokos talaj' vagy 'durvább szemcseösszetételű talaj'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "ahol a coulter-alapú rendszerek nehézségekkel küzdhetnének",
+      "suggested": "ahol a tárcsás elektródás rendszerek nehezebben használhatók",
+      "reason": "A 'coulter-alapú' feleslegesen angolos. Magyar szaknyelvben itt természetesebb a funkcionális leírás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az egyenáramú ellenállásmérés és az EMI-módszerek ugyanazt az alapvető fizikai tulajdonságot mérik, ellentétes irányból --- az egyik áramot vezet a talajba és feszültséget mér, a másik mágneses úton kelt áramot.",
+      "suggested": "Az egyenáramú rezisztivitásmérés és az EMI-módszerek ugyanannak az alapvető fizikai jellemzőnek a meghatározására szolgálnak, eltérő elven: az egyik áramot juttat a talajba és feszültséget mér, a másik elektromágneses indukcióval hoz létre áramokat.",
+      "reason": "Az előző mondatban a szöveg a „rezisztivitás” terminust használja, ezért az „ellenállásmérés” terminológiailag pontatlan. A „mágneses úton kelt áramot” hunglish-szerű és szakmailag kevésbé precíz; az EMI esetén az elektromágneses indukció a bevett megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az alkalmazott érzékelőtől függetlenül az ECa-térkép mintázati térkép, nem pedig egyetlen talajtulajdonság közvetlen mérése.",
+      "suggested": "Az alkalmazott érzékelőtől függetlenül az ECa-térkép a térbeli mintázatot mutatja, nem pedig egyetlen talajtulajdonság közvetlen mérésének eredménye.",
+      "reason": "A „mintázati térkép” tükörfordítás-ízű és magyarul kevésbé természetes. A javasolt változat gördülékenyebb és szakmailag egyértelműbb."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "A természetes terepviszonyok között mért elektromos vezetőképességet „látszólagos\" vezetőképességnek nevezzük, mert az e komplex keverék összesített viselkedését tükrözi, nem egyetlen fázis vezetőképességét.",
-      "suggested": "A természetes terepviszonyok között mért elektromos vezetőképességet „látszólagos” vezetőképességnek nevezzük, mert ez a komplex keverék összesített viselkedését tükrözi, nem pedig valamelyik egyedi fázis vezetőképességét.",
-      "reason": "Az 'az e komplex keverék' szerkezet magyartalan; a javított szórend gördülékenyebb."
+      "original": "Olyan táblákban, ahol csak egyetlen talajtulajdonság mutat jelentős változékonyságot --- például a sótartalom egy egyébként egynemű talajban ---, az ECa közvetlenül korrelálhat az adott tulajdonsággal.",
+      "suggested": "Azokon a táblákon, ahol lényegében csak egyetlen talajtulajdonság változik számottevően --- például a sótartalom egy egyébként egynemű talajban ---, az ECa közvetlen összefüggést mutathat az adott tulajdonsággal.",
+      "reason": "A „közvetlenül korrelálhat” anglicizáló megfogalmazás; a „közvetlen összefüggést mutathat” természetesebb magyar szaknyelvi fordulat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "domborzatmodellekkel",
+      "suggested": "DEM-ekkel",
+      "reason": "A fejlesztői utasítás szerint a DEM terminus maradjon angolul; ezért a „domborzatmodellek” helyett a „DEM-ek” használata következetesebb."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Multiple years of experience have shown that management zones defined with the help of ECa maps, particularly when combined with yield maps, satellite imagery, and grower knowledge, are more stable and reliable than zones based on any single data layer alone (Franzen et al., 2011).",
+      "suggested": "Field experience and published studies suggest that management zones defined with the help of ECa maps, particularly when combined with yield maps, satellite imagery, and grower knowledge, can be more stable and reliable than zones based on any single data layer alone (e.g., Franzen et al., 2011).",
+      "reason": "Az eredeti megfogalmazás túl kategorikus. Az ilyen általános állítás hely- és célfüggő, ezért óvatosabb, kevésbé univerzális megfogalmazás indokoltabb, hacsak a hivatkozás nem támasztja alá egyértelműen ezt az erős következtetést."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The most successful on-the-go soil chemistry sensor to date is the **Veris pH Manager** (Veris Technologies), which uses ion-selective electrodes (ISEs) to measure soil pH.",
+      "suggested": "One of the most widely adopted commercial on-the-go soil chemistry sensors is the **Veris pH Manager** (Veris Technologies), which uses ion-selective electrodes (ISEs) to measure soil pH.",
+      "reason": "A \"most successful\" állítás nehezen ellenőrizhető és forrásfüggő; biztonságosabb a kevésbé abszolút megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The system operates by scooping small soil samples (5--10 g) from approximately 10 cm depth using a sampling mechanism on a toolbar-mounted shank.",
+      "suggested": "The system operates by collecting small soil samples from shallow subsurface depth using a toolbar-mounted sampling shank.",
+      "reason": "Az 5--10 g és a kb. 10 cm mélység konkrét értékei típustól és beállítástól függhetnek; ilyen pontossággal forrás nélkül kockázatosak."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "An agro-economic analysis showed that higher-resolution pH maps from on-the-go sensing resulted in approximately six dollars per hectare higher net return over the cost of liming across a four-year corn-soybean rotation, compared to conventional grid sampling at one-hectare density (Adamchuk et al., 2001).",
+      "suggested": "An agro-economic analysis reported that higher-resolution pH maps from on-the-go sensing were associated with about six dollars per hectare higher net return over liming cost in a four-year corn-soybean rotation, compared with conventional one-hectare grid sampling (Adamchuk et al., as cited in later reviews).",
+      "reason": "Az Adamchuk et al., 2001 hivatkozás ehhez a konkrét gazdasági eredményhez gyanús lehet; a korai Adamchuk-munkák inkább szenzortechnikára fókuszáltak. A pontos forrás ellenőrzése indokolt."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Laboratory experiments with flat-surface combination electrodes for pH, potassium, and nitrate have shown that all sensors achieve similar repeatability, with a root mean squared error of approximately 0.25 on the log scale of ion activity.",
+      "suggested": "Laboratory experiments with flat-surface combination electrodes for pH, potassium, and nitrate have shown broadly similar repeatability, with reported errors on the order of 0.25 in log ion activity units.",
+      "reason": "Az RMSE megnevezés és a \"log scale of ion activity\" megfogalmazás így kissé pontatlan; a szakmailag tisztább forma a log ion activity units."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A hagyományos talajvizsgálat megköveteli a fizikai minta begyűjtését",
+      "suggested": "A hagyományos talajvizsgálat talajminta vételét igényli",
+      "reason": "A \"fizikai minta\" tükörfordítás-szerű és magyarul szakmailag természetellenes."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "high",
-      "original": "Az ECa mérésének egyik módja az, hogy fémből készült elektródákon keresztül elektromos áramot juttatnak közvetlenül a talajba, amelyek fizikai kontaktusban vannak a felszínnel.",
-      "suggested": "Az ECa mérésének egyik módja, hogy a talajjal közvetlen érintkezésben lévő fémelektródákon keresztül elektromos áramot vezetnek a talajba.",
-      "reason": "A mondat eredetileg nehézkes és részben tükörfordításos; a 'fizikai kontaktusban vannak a felszínnel' helyett a 'közvetlen érintkezésben lévő' természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Acél tárcsás coulterekből áll, amelyeket egy eszköztartóra szerelnek és a táblán átvontatnak.",
-      "suggested": "Acél tárcsás csoroszlyákból áll, amelyeket egy vontatott keretre szerelnek, és a táblán végighúznak.",
-      "reason": "A 'coulter' indokolatlanul angolos, a magyar mezőgazdasági műszaki terminus inkább 'csoroszlya'; az 'eszköztartó' is bizonytalan ebben a kontextusban."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A négypontos Wheatstone-híd elve alapján ez az elrendezés pontosabb, mint egy egyszerű kételektródás ohmmérő az olyan nagy ellenállású közegben, mint a talaj.",
-      "suggested": "A négyelektródás ellenállásmérési elv miatt ez az elrendezés megbízhatóbb, mint egy egyszerű kételektródás mérés az olyan nagy ellenállású közegben, mint a talaj.",
-      "reason": "A 'Wheatstone-híd' itt technikailag pontatlan, és a magyar szövegben is érdemes a helyes mérési elvre utalni."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A Veris 3100 egyidejűleg két különböző elektródatávolságot alkalmaz, így két különböző effektív talajmélységben mér --- jellemzően egy sekély (kb. 0--30 cm) és egy mélyebb (0--90 cm) leolvasást biztosít.",
-      "suggested": "A Veris 3100 egyidejűleg két különböző elektródatávolságot alkalmaz, így két eltérő effektív vizsgálati mélységre ad becslést --- jellemzően egy sekély (kb. 0--30 cm) és egy mélyebb (0--90 cm) értéket.",
-      "reason": "A műszer nem szó szerint egy adott mélységben 'mér', hanem eltérő mélységi érzékenységű integrált jelet ad; a 'leolvasás' itt kevésbé szakszerű."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A szabványos, egy méteres tekercstávolságú konfigurációban a horizontális koplanáris (HCP) üzemmód kb. 1,5 méteres effektív kutatási mélységet biztosít, míg a vertikális koplanáris (VCP) üzemmód sekélyebb, kb. 0,75 méteres mélységet ér el.",
-      "suggested": "A szabványos, egy méteres tekercstávolságú konfigurációban a horizontális koplanáris (HCP) üzemmód kb. 1,5 méteres effektív vizsgálati mélységet biztosít, míg a vertikális koplanáris (VCP) üzemmód sekélyebb, kb. 0,75 méteres mélységet ér el.",
-      "reason": "A 'kutatási mélység' ebben a műszaki kontextusban nem természetes magyar terminus; a 'vizsgálati mélység' bevettebb."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "Az EMI-műszereket azonban zavarhatják a közelben lévő fémes tárgyak (kerítések, elföldelt csövek, maga a vontatójármű), és gondos nullázást, illetve kalibrációt igényelnek.",
-      "suggested": "Az EMI-műszereket azonban zavarhatják a közelben lévő fémtárgyak (kerítések, föld alatti csővezetékek, maga a vontatójármű), ezért gondos nullázást és kalibrációt igényelnek.",
-      "reason": "A 'buried pipes' fordítása nem 'elföldelt csövek', hanem 'föld alatti csővezetékek'; a 'fémes tárgyak' helyett a 'fémtárgyak' természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Az elektromos érzékelők harmadik csoportja az egyenáramú (DC) ellenállásmérő módszert alkalmazza többszörös elektróda-elrendezéssel.",
-      "suggested": "Az elektromos érzékelők harmadik csoportja az egyenáramú (DC) rezisztivitásmérési módszert alkalmazza több elektródából álló elrendezéssel.",
-      "reason": "A szakasz angolul a DC resistivity rendszerekről szól; a magyar „ellenállásmérő” félrevezető lehet, mert itt fajlagos ellenállás (rezisztivitás) alapú talajtérképezésről van szó, nem egyszerű ellenállásmérésről."
+      "original": "egy eszköztartóra szerelt kés mintavételi mechanizmusával",
+      "suggested": "egy eszközgerendelyre szerelt mintavevő kés segítségével",
+      "reason": "Az \"eszköztartó\" és a szerkezet egész megfogalmazása hunglish jellegű; a \"toolbar-mounted shank\" mezőgazdasági műszaki szövegben inkább \"eszközgerendelyre szerelt mintavevő kés / késes szár\"."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "high",
-      "original": "Mivel az elektródák galvanikus kontaktusban vannak a talajjal, a módszer közvetlenül az elektromos ellenállást méri (az ellenállás a vezetőképesség reciproka).",
-      "suggested": "Mivel az elektródák galvanikus kapcsolatban vannak a talajjal, a módszer közvetlenül az elektromos rezisztivitást méri (a rezisztivitás a vezetőképesség reciproka).",
-      "reason": "Az angol eredetiben „electrical resistivity” szerepel. Az „ellenállás” és „vezetőképesség reciproka” ebben a kontextusban szakmailag pontatlan; a helyes pár a rezisztivitás és a vezetőképesség."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az egyik áramot injektál és feszültséget mér, a másik mágneses úton indukál áramot",
-      "suggested": "az egyik áramot vezet a talajba és feszültséget mér, a másik mágneses úton kelt áramot",
-      "reason": "Az „áramot injektál” hunglish jellegű tükörfordítás; magyar műszaki szövegben természetesebb a „talajba vezet áramot” vagy „áramot juttat a talajba”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Többváltozós táblákban --- ami a szokásos helyzet --- az ECa az agyag, a nedvesség, a sótartalom, a szervesanyag és más tényezők együttes hatására reagál.",
-      "suggested": "Több tényező által meghatározott táblákban --- ami a gyakoribb helyzet --- az ECa az agyagtartalom, a talajnedvesség, a sótartalom, a szervesanyag-tartalom és más tényezők együttes hatására reagál.",
-      "reason": "A „multivariable fields” itt nem szó szerint „többváltozós táblák”, hanem olyan táblák, ahol több talajtényező változik. A javított változat természetesebb és szakmailag pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "más adatrétegek --- például hozamtérképek, terepmodellek és célzott talajminták --- segítségével kell értelmezni",
-      "suggested": "más adatrétegekkel --- például hozamtérképekkel, domborzatmodellekkel és célzott talajmintavétellel --- együtt kell értelmezni",
-      "reason": "A „targeted soil sampling” helyesen „célzott talajmintavétel”, nem „talajminták”. A „elevation models” precízebb megfelelője ebben a kontextusban a „domborzatmodellek” vagy DEM."
+      "original": "hektáronként mintegy hat dollárral magasabb nettó hozamot eredményeztek a meszezés költségén felül",
+      "suggested": "hektáronként mintegy 6 USD-vel nagyobb nettó megtérülést eredményeztek a meszezés költségéhez viszonyítva",
+      "reason": "A \"net return\" itt nem \"nettó hozam\", hanem gazdasági megtérülés / nettó jövedelem jellegű mutató."
     },
     {
       "language": "hu",
       "category": "word_order",
-      "severity": "low",
-      "original": "Az ECa-adatok legtermékenyebb felhasználási módja a kezelési zónák kijelölése --- a tábla azon részeinek lehatárolása, amelyek talajtulajdonságaikban és növényreakciójukban viszonylag homogének.",
-      "suggested": "Az ECa-adatok egyik leghasznosabb felhasználása a kezelési zónák lehatárolása --- vagyis a tábla olyan részeinek elkülönítése, amelyek talajtulajdonságaik és növényi reakcióik alapján viszonylag homogének.",
-      "reason": "A „legtermékenyebb felhasználási mód” angolos és szokatlan ebben a szakmai kontextusban; a „leghasznosabb felhasználás” természetesebb magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A közeli talajkémiai érzékelés víziója",
-      "suggested": "A proximális talajkémiai érzékelés célja",
-      "reason": "A 'közeli' tükörfordítás a proximal sensing szakkifejezésre; a precíziós mezőgazdaságban a 'proximális' a bevett terminus."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "hektáronként százszor végrehajtott megismétlése",
-      "suggested": "táblánként akár több száz alkalommal történő megismétlése",
-      "reason": "Az angol 'hundreds of times per field' jelentése 'táblánként több százszor', nem 'hektáronként százszor'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "egy eszköztartóra szerelt szár mintavételi mechanizmusával",
-      "suggested": "egy eszköztartóra szerelt kés mintavételi mechanizmusával",
-      "reason": "A 'shank' ebben a gépészeti kontextusban inkább kés/késes elem, nem 'szár', ami félrevezető."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
       "severity": "medium",
-      "original": "agro-ökonómiai elemzés",
-      "suggested": "agrárökonómiai elemzés",
-      "reason": "Magyar szaknyelvben az 'agrárökonómiai' természetesebb és bevettebb forma."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az egy hektáros sűrűségű hagyományos rácsháló mintavételhez képest",
-      "suggested": "a hagyományos, 1 hektáros rácshálós talajmintavételhez képest",
-      "reason": "A jelenlegi szerkezet angolos; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "critical",
-      "original": "ionszelektív térvezérlésű tranzisztorok (ISFET-ek)",
-      "suggested": "ionszelektív térhatás-tranzisztorok (ISFET-ek)",
-      "reason": "Az ISFET magyar megfelelője 'térhatás-tranzisztor', nem 'térvezérlésű tranzisztor'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a kalibráció gyorsabban sodródik",
-      "suggested": "a kalibráció gyorsabban eltolódik",
-      "reason": "A 'drift' ilyen fordítása magyarul hunglish hatású; az 'eltolódik' vagy 'instabilabb' természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "0,25 négyzetes középhibával",
+      "original": "körülbelül körülbelül 0,25 RMSE-értékkel",
       "suggested": "körülbelül 0,25 RMSE-értékkel",
-      "reason": "A 'root mean squared error' bevett rövidítése az RMSE; a 'négyzetes középhiba' itt pontatlan és szokatlan szakmai megfogalmazás."
+      "reason": "Duplikációs hiba."
     },
     {
       "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "telepített tápanyagelektródák",
-      "suggested": "terepi alkalmazású tápanyagelektródák",
-      "reason": "A 'field-deployed' itt nem fizikai telepítést, hanem terepi használatot jelent."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "The direct soil measurement (DSM) approach, in which electrodes contact naturally moist soil without chemical extraction, reveals the ion activity in the soil as it exists at that moment.",
-      "suggested": "The direct soil measurement (DSM) approach, in which electrodes contact naturally moist soil without chemical extraction, estimates the activity of target ions at the soil-electrode interface under the prevailing moisture conditions.",
-      "reason": "The original wording is slightly too absolute; ISE-based DSM does not directly reveal the full in-situ soil ion status, but an interface-dependent electrochemical response under specific moisture/contact conditions."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "This approach leverages the well-established relationship between soil colour, NIR reflectance, and organic carbon content.",
-      "suggested": "This approach leverages the well-established relationship between VIS-NIR spectral response and soil organic carbon or organic matter content, typically using calibration models rather than colour alone.",
-      "reason": "A talaj szervesanyag-/szervesszén-becslése nem pusztán a talajszín és a NIR-reflektancia egyszerű kapcsolatán alapul, hanem kalibrált spektroszkópiai modelleken; a 'soil colour' itt leegyszerűsítő és technikailag pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A menet közbeni talajjellemzés másik módja az optikai spektroszkópia.",
-      "suggested": "A menet közbeni talajjellemzés egyik alternatívája az optikai spektroszkópia.",
-      "reason": "A 'másik módja' kissé tükörfordításos; a magyar szaknyelvben természetesebb az 'egyik alternatívája'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
+      "category": "mirror_translation",
       "severity": "high",
-      "original": "A Veris OpticMapper egy közeli infravörös (NIR) detektort épít be egy talajba vágó szárba, amely a talajfelszín alatt friss metszetet tár a belső fényforrás és a spektrométer elé.",
-      "suggested": "A Veris OpticMapper egy közeli infravörös (NIR) érzékelőt épít egy, a talajba hatoló késes szárba, amely friss talajfelületet tár a belső fényforrás és a spektrométer elé.",
-      "reason": "A 'detektor' helyett itt természetesebb az 'érzékelő'; a 'talajba vágó szár' és a 'friss metszetet tár' hunglish jellegű, műszakilag és stilisztikailag is jobb a 'talajba hatoló késes szár' és 'friss talajfelület'."
+      "original": "a terepi körülmények között terepi alkalmazású tápanyagelektródák gyakorlati értéke további kutatást igényel",
+      "suggested": "a szántóföldön alkalmazott tápanyagszenzorok gyakorlati hasznossága további vizsgálatot igényel",
+      "reason": "Erős tükörfordítás és szóismétlés; magyarul nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "az adott pillanatban fennálló ionaktivitást mutatja ki",
+      "suggested": "a célionok aktivitását becsli a talaj--elektród határfelületen, az aktuális nedvességi állapot mellett",
+      "reason": "Az angol eredeti pontosabban a célionok aktivitásának becsléséről és a talaj--elektród határfelületről szól; a magyar változat ezt leegyszerűsíti."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "ECa-érzékelőkkel",
+      "suggested": "ECa-szenzorokkal",
+      "reason": "A szakterületen a \"szenzor\" természetesebb és következetesebb terminus ebben a kontextusban."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "high",
-      "original": "folyamatosan méri a felszín alatti talaj reflexióját",
-      "suggested": "folyamatosan méri a felszín alatti talaj reflektanciáját",
-      "reason": "Az optikai szakszó itt nem 'reflexió', hanem 'reflektancia'."
+      "original": "Ez a megközelítés a talajszín, a NIR-reflexió és a szerves szén tartalma közötti jól ismert összefüggésen alapul.",
+      "suggested": "Ez a megközelítés a VIS-NIR spektrális válasz és a talaj szerves szén- vagy szervesanyag-tartalma közötti jól ismert összefüggést használja ki, jellemzően kalibrációs modellekre támaszkodva, nem pusztán a talajszínre.",
+      "reason": "Az angol szöveg nem a talajszínre épülő egyszerű kapcsolatról beszél, hanem a VIS-NIR spektrális válasz és a SOC/SOM közötti összefüggésről, kalibrációs modellekkel. A magyar változat ezt leegyszerűsíti és részben félrefordítja."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "a szerves szén tartalom közötti jól ismert összefüggésen alapul",
-      "suggested": "a szerves szén tartalma közötti jól ismert összefüggésen alapul",
-      "reason": "Hiányzik a birtokos szerkezet helyes alakja: 'szerves szén tartalma'."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "ezért eloszlásának sűrű térbeli térképe agronómiailag rendkívül értékes",
-      "suggested": "ezért agronómiai szempontból rendkívül értékes az eloszlását nagy térbeli felbontásban bemutató térkép",
-      "reason": "A 'sűrű térbeli térkép' magyartalan és nehézkes; a javított változat természetesebb szakmai magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "Az OpticMapper-megközelítés ECa-térképezéssel kombinálva, egyetlen platformon, a többérzékelős talajjellemzés ideálja felé mozdítja el a gyakorlatot egyetlen terepi átvonulás során.",
-      "suggested": "Az OpticMapper ECa-térképezéssel ugyanazon a platformon kombinálva közelebb visz a többérzékelős talajjellemzés ideáljához, mindezt egyetlen menettel a táblán.",
-      "reason": "Az eredeti mondat erősen tükörfordításos és nehézkes; a javított változat természetesebb magyar szórenddel és mezőgazdasági szóhasználattal él. Az 'átvonulás' helyett a 'menet' szakmailag idiomatikusabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "## 6.4 Állományszenzor-alapú növényérzékelők",
-      "suggested": "## 6.4 Növényállomány-érzékelő szenzorok",
-      "reason": "Az „állományszenzor-alapú növényérzékelők” nehézkes és hunglish jellegű szerkezet. A fejezet a crop canopy sensors témájáról szól, ennek természetesebb magyar megfelelője a „növényállomány-érzékelő szenzorok” vagy röviden „állományszenzorok”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Az állomány reflexiós érzékelésének fiziológiai alapja a levelek optikai tulajdonságaiban rejlik.",
-      "suggested": "Az állomány reflektanciaalapú érzékelésének fiziológiai alapja a levelek optikai tulajdonságaiban rejlik.",
-      "reason": "A „reflexiós érzékelés” kevésbé bevett szakkifejezés; a canopy sensing és NDVI kontextusában a „reflektancia” a pontosabb terminus."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a vörös reflexió nő, a NIR-reflexió pedig csökken",
-      "suggested": "a vörös reflektancia nő, a NIR-reflektancia pedig csökken",
-      "reason": "A „reflexió” itt nem a mért spektrális jellemző szokásos magyar megfelelője; a szaknyelvben a „reflektancia” pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A NIR és a vörös reflexió aránya, illetve az abból származtatott indexek ezért a növény egészségi állapotának érzékeny mutatói.",
-      "suggested": "A NIR- és vörös reflektancia aránya, illetve az ezekből származtatott indexek ezért a növényállapot érzékeny mutatói.",
-      "reason": "A „reflexió” helyett „reflektancia” javasolt, továbbá a „növény egészségi állapota” helyett a precíziós mezőgazdaságban általánosabb és természetesebb a „növényállapot”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A távérzékelésben és a közeli érzékelésben egyaránt legszélesebb körben alkalmazott reflexiós index",
-      "suggested": "A távérzékelésben és a proximális érzékelésben egyaránt legszélesebb körben alkalmazott reflektanciaindex",
-      "reason": "A „közeli érzékelés” tükörfordítás; a szaknyelvben a „proximális érzékelés” használatosabb. A „reflexiós index” helyett „reflektanciaindex” pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "amelyet a következőképpen határoznak meg:",
-      "suggested": "amelynek képlete:",
-      "reason": "Matematikai definíció bevezetésére magyarul természetesebb és tömörebb az „amelynek képlete”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a műtrágyaadagokat valós időben állítják a szórószerkezet táblán való haladása közben",
-      "suggested": "a műtrágya dózisát valós időben szabályozzák a kijuttató gép tábla feletti haladása közben",
-      "reason": "A „szórószerkezet” pontatlan és esetlen; a rendszer lehet különféle kijuttató gép. A „műtrágyaadagokat állítják” helyett a „dózist szabályozzák” szakmailag természetesebb."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "The original GreenSeeker-based variable-rate nitrogen application system was developed from the recognition that nitrogen status in Bermuda grass and winter wheat varied at spatial scales smaller than one metre",
-      "suggested": "The original GreenSeeker-based variable-rate nitrogen application system was developed from the recognition that nitrogen status in bermudagrass and winter wheat varied at sub-metre spatial scales",
-      "reason": "A növény neve köznévként általában „bermudagrass”, nem „Bermuda grass”. A „sub-metre spatial scales” a szakterületen bevettebb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "factual_error",
-      "severity": "critical",
-      "original": "a csenkeszfű és az őszi búza nitrogénállapota",
-      "suggested": "a bermudafű és az őszi búza nitrogénállapota",
-      "reason": "A „Bermuda grass” nem „csenkeszfű”, hanem bermudafű (Cynodon dactylon). Ez tényhiba és hibás növényazonosítás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az INSEY-t a táblán mérve, és egy nitrogénben gazdag referenciacsík leolvasásaival összevetve, valós idejű nitrogéndózis-számítás készül",
-      "suggested": "Az INSEY értékét a táblán mérik, majd a nitrogénnel jól ellátott referenciacsík méréseivel vetik össze; ez alapján valós időben számítják ki a nitrogéndózist",
-      "reason": "Az eredeti mondat nehézkes, részben tükörfordítás, és a „készül” személytelen szerkezet is gyenge. A javított változat természetesebb és egyértelműbb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a nitrogénre adott növényválaszt",
-      "suggested": "a nitrogénre adott növényi választ",
-      "reason": "A „növényválasz” ebben a formában szokatlan; a „növényi válasz” a természetes szakmai megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "több mint 15 százalékkal javította a nitrogén-hatékonyságot",
-      "suggested": "több mint 15 százalékkal javította a nitrogénhasznosítás hatékonyságát",
-      "reason": "A „nitrogén-hatékonyság” pongyola; a szakmailag pontosabb kifejezés a „nitrogénhasznosítás hatékonysága” vagy „nitrogénfelhasználás hatékonysága”."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "The second generation, the **N-Sensor ALS** (Active Light Source), replaced passive illumination with a xenon flashlight, converting the system to an active sensor.",
-      "suggested": "The second generation, the **N-Sensor ALS** (Active Light Source), replaced passive illumination with a xenon flash lamp, converting the system to an active sensor.",
-      "reason": "In this technical context, 'xenon flash lamp' is the standard term; 'flashlight' usually means a handheld torch and is imprecise."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "beleértve a spektrum vörös határ (red-edge) tartományát (730 nm körül) hasznosító indexeket",
-      "suggested": "beleértve a spektrum red-edge tartományát (730 nm körül) hasznosító indexeket",
-      "reason": "A 'vörös határ' tükörfordítás és nem bevett magyar precíziós mezőgazdasági szakkifejezés; a megadott terminológiai elv szerint a red-edge maradjon angolul."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A vörös határ, ahol a reflexió a klorofill elnyelési mélypont és a NIR-plató között meredeken emelkedik",
-      "suggested": "A red-edge tartományban a reflektancia a klorofill-elnyelési minimum és a NIR-plató között meredeken emelkedik",
-      "reason": "A 'vörös határ' helyett célszerű a red-edge használata, és a 'reflektancia' pontosabb szakkifejezés, mint a 'reflexió'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A CropCircle-megközelítés jellegzetes vonása a „virtuális referencia\" fogalom alkalmazása.",
-      "suggested": "A CropCircle-megközelítés jellegzetes eleme a „virtuális referencia” koncepciója.",
-      "reason": "A 'fogalom alkalmazása' nehézkes, kevésbé természetes magyar megoldás; a 'koncepciója' gördülékenyebb szakmai szövegben."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A tábla fizikai nitrogéngazdag referenciasávja helyett a rendszer a szórási menet során talált legzöldebb területet használja belső etalonként",
-      "suggested": "A rendszer a tábla fizikai, nitrogénnel jól ellátott referenciasávja helyett a kijuttatás során észlelt legzöldebb területet használja belső etalonként",
-      "reason": "A mondat szórendje és jelzős szerkezete magyarul természetesebb így; a 'szórási menet' helyett a 'kijuttatás során' általánosabb és szakmailag gördülékenyebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A szenzor négy hullámhosszból határozta meg a vörös határ inflexiós pontját (REIP)",
-      "suggested": "A szenzor négy hullámsáv alapján határozta meg a red-edge inflexiós pontot (REIP)",
-      "reason": "A REIP wavebandsből számított mutató, ezért a 'hullámsáv' pontosabb; a 'vörös határ' itt is tükörfordítás."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "Az N-Sensor növényfaj-specifikus algoritmusokkal rendelkezik gabonafejtrágyázáshoz, repcéhez és burgonya deszikkáláshoz",
-      "suggested": "Az N-Sensor növényspecifikus algoritmusokkal rendelkezik gabonák fejtrágyázásához, repce állománykezeléséhez és burgonya deszikkálásához",
-      "reason": "The English source says 'side-dressing canola', not just 'canola'; the Hungarian omits the operation. Also 'növényspecifikus' and explicit parallel structure are more natural."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "az online állományleolvasásokat kiegészítő előírásos térképekkel egyesítse",
-      "suggested": "az online állományméréseket kiegészítő kijuttatási térképekkel egyesítse",
-      "reason": "Az 'előírásos térkép' hunglish; a hazai szaknyelvben a 'kijuttatási térkép' vagy 'prescription map' használatos. Az 'állománymérés' természetesebb, mint az 'állományleolvasás'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A reflexión túl a **klorofill-fluoreszcencia** kiegészítő információt nyújt.",
-      "suggested": "A reflektancián túl a **klorofill-fluoreszcencia** kiegészítő információt nyújt.",
-      "reason": "Itt nem általános 'reflexióról', hanem reflektanciaalapú mérésről van szó; ez a pontos optikai szakkifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az energia egy része a fotoszintézis helyett fluoreszcencia formájában sugárzódik vissza",
-      "suggested": "az energia egy része nem a fotoszintézist szolgálja, hanem fluoreszcencia formájában újra kibocsátódik",
-      "reason": "A 'sugárzódik vissza' tükörfordítás-ízű és pontatlan; a fluoreszcencia lényege az újrakibocsátás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Az állomány reflexiómérésének azonban korlátai is vannak",
-      "suggested": "Az állomány reflektanciamérésének azonban korlátai is vannak",
-      "reason": "A 'reflektanciamérés' a helyes szakmai terminus."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "low",
-      "original": "vetés időpontja, fejlődési fázis, fajta, talajtípus és hőösszeg",
-      "suggested": "vetésidő, fenológiai állapot, fajta, talajtípus és hőösszeg",
-      "reason": "A felsorolás szakmailag egységesebb és természetesebb magyar agronómiai terminológiát használ."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "critical",
-      "original": "### 6.6.1 A talajvíz jelentősége",
-      "suggested": "### 6.6.1 A talajnedvesség jelentősége",
-      "reason": "Az angol eredetiben a \"Soil Water\" ebben a kontextusban talajnedvességet jelent, nem talajvizet. A \"talajvíz\" magyarul a felszín alatti víz egyik típusa, ezért szakterminológiailag hibás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A világ mezőgazdasági területeinek nagy részén a víz az egyetlen legjobban korlátozó tényező a növénytermesztésben.",
-      "suggested": "A világ mezőgazdasági területeinek nagy részén a víz a növénytermesztés leginkább korlátozó tényezője.",
-      "reason": "Az \"egyetlen legjobban korlátozó\" tükörfordítás és magyarul természetellenes, logikailag is sántít."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Még csapadékra utalt rendszerekben is",
-      "suggested": "Még csapadékra alapozott rendszerekben is",
-      "reason": "A \"rain-fed systems\" magyar megfelelője nem \"csapadékra utalt\", hanem inkább \"csapadékra alapozott\" vagy \"esővízre alapozott\" rendszer."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "az utazási időt elsősorban a talajnedvesség-tartalom szabja meg",
-      "suggested": "a terjedési időt elsősorban a talaj nedvességtartalma határozza meg",
-      "reason": "Az \"utazási idő\" műszaki szövegben nem megfelelő; a bevett kifejezés a \"terjedési idő\". A \"talajnedvesség-tartalom\" helyett természetesebb a \"talaj nedvességtartalma\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "meghatározható a talaj tömeg-dielektromos állandója",
-      "suggested": "meghatározható a talaj látszólagos dielektromos állandója",
-      "reason": "A \"bulk dielectric constant\" helyes magyar műszaki megfelelője itt a \"látszólagos dielektromos állandó\", nem a \"tömeg-dielektromos állandó\"."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a talajnedvesség-mérés referencia-standardjának tekintik őket",
-      "suggested": "a talajnedvesség-mérés referencia-módszerének tekintik",
-      "reason": "A \"reference standard\" szó szerinti fordítása magyartalan; szakmailag természetesebb a \"referencia-módszer\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "frekvenciatartomány-reflektometria",
-      "suggested": "frekvenciatartományú reflektometria",
-      "reason": "A magyar szaknyelvben természetesebb a \"frekvenciatartományú reflektometria\" forma."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Az FDR-szenzorok frekvenciatartományt pásztáznak a rezonanciafrekvencia megtalálásához",
-      "suggested": "Az FDR-szenzorok egy frekvenciatartományban vizsgálják a válaszjelet a rezonanciapont meghatározásához",
-      "reason": "A \"pásztáznak\" kissé pongyola, a \"rezonanciafrekvencia megtalálása\" pedig leegyszerűsítő; a működés lényege a frekvenciafüggő válasz alapján a rezonanciapont meghatározása."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "vagy az állomány adott mélységekben vonja ki",
-      "suggested": "vagy a növényállomány adott mélységekből vonja-e ki",
-      "reason": "Hiányos és nyelvtanilag hibás szerkezet; az angol eredeti azt jelenti, hogy a növény adott mélységekből vesz fel vizet."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "megállás-mérés jellegű mérésre",
-      "suggested": "megállásos vagy pontszerű mérésre",
-      "reason": "A \"stop-and-go\" tükörfordítása hibás és magyartalan. A \"megállásos\" vagy \"szakaszos\" mérés természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "egy dielektromos érzékelőt építenek be egy műanyag blokkba",
-      "suggested": "egy dielektromos érzékelőt építenek be egy nejlonblokkba",
-      "reason": "Az angol eredeti konkrétan \"nylon block\"-ot említ; a \"műanyag blokk\" túl általános, technikailag pontatlanabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "műszeres szárra",
-      "suggested": "műszerezett késre",
-      "reason": "Az angol \"instrumented tine\" mezőgazdasági eszköznél inkább \"műszerezett kés\" vagy \"kapa/késes szár\", a sima \"szár\" félrevezető."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "szövetváltozékonyság",
-      "suggested": "textúraváltozékonyság",
-      "reason": "A soil texture magyarul \"talajtextúra\", nem \"szövet\" ebben a szakterminológiai környezetben."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "reflexiós mintázatait",
-      "suggested": "visszaverődési mintázatait",
-      "reason": "A \"reflection patterns\" magyarul természetesebben \"visszaverődési mintázatok\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "vízelvezető mintázatok",
-      "suggested": "vízelvezetési mintázatok",
-      "reason": "A \"drainage patterns\" helyesebb magyar megfelelője a \"vízelvezetési mintázatok\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "az **öntözésütemező szenzor-hálózat**",
-      "suggested": "az **öntözés ütemezését támogató szenzorhálózatok**",
-      "reason": "Az eredeti kifejezés hunglish és terminológiailag pontatlan. Az angol 'sensor networks for irrigation scheduling' nem egyetlen 'öntözésütemező szenzor-hálózatot', hanem az öntözés ütemezését szolgáló szenzorhálózatokat jelenti."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A tábla (vagy öntözési zóna) reprezentatív pontjaira több érzékelőt telepítenek, amelyek egy vagy több mélységben mérik a talaj víztartalmát.",
-      "suggested": "A tábla vagy az öntözési zóna reprezentatív pontjaira több érzékelőt telepítenek; ezek egy vagy több mélységben mérik a talaj víztartalmát.",
-      "reason": "A mondat így természetesebb magyar szórendű és egyértelműbb; a zárójeles szerkezet itt nehézkes."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Kutatások kimutatták, hogy a szenzor-hálózat adatain alapuló optimalizált öntözés jelentősen csökkentheti a vízfelhasználást, miközben a hozamokat fenntartja vagy javítja",
-      "suggested": "Kutatások szerint a szenzorhálózatok adataira alapozott öntözésoptimalizálás jelentősen csökkentheti a vízfelhasználást, miközben a hozam változatlan marad vagy javul",
-      "reason": "Az eredeti részben tükörfordítás ('adatain alapuló optimalizált öntözés'), és a 'hozamokat fenntartja' kevésbé természetes magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "gazdálkodási feltételeket",
-      "suggested": "művelési és gazdálkodási körülményeket",
-      "reason": "A 'management conditions' fordítására a 'gazdálkodási feltételek' önmagában kissé szűk és bizonytalan; a javasolt változat szakmailag pontosabb ebben a kontextusban."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "ahelyett, hogy egyetlen szenzorra hagyatkoznánk a teljes tábla jellemzésében",
-      "suggested": "ahelyett, hogy a teljes táblát egyetlen szenzor mérései alapján jellemeznénk",
-      "reason": "Az eredeti szerkezet angolos és nehézkes; a javasolt változat természetesebb magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A közeli talaj- és növényérzékelés számára több újszerű spektroszkópiai módszert is fejlesztenek:",
-      "suggested": "A közeli talaj- és növényérzékeléshez több új spektroszkópiai módszer is fejlesztés alatt áll:",
-      "reason": "A „számára” itt idegenszerű, a „közeli” tükörfordítás-ízű a proximal megfelelőjeként. A „fejlesztés alatt áll” természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A **lézer indukált plazma spektroszkópia (LIBS)** nagy energiájú lézerimpulzust fókuszál a talajmintára, és a keletkező plazma optikai emissziós spektruma felfedi az elemi összetételt.",
-      "suggested": "A **lézerindukált plazmaspektroszkópia (LIBS)** során egy nagy energiájú lézerimpulzust a talajmintára fókuszálnak, és a keletkező plazma optikai emissziós spektruma feltárja az elemi összetételt.",
-      "reason": "A szakkifejezés magyarul egybeírandó. Az eredeti mondat alanya hibásan maga a módszer, ezért a szerkezet pontatlan."
+      "original": "A Veris OpticMapper egy közeli infravörös (NIR) detektort épít be egy talajba vágó szárba",
+      "suggested": "A Veris OpticMapper egy közeli infravörös (NIR) érzékelőt integrál egy, a talajba hatoló késes szárba",
+      "reason": "A \"detektor\" és a \"talajba vágó szár\" itt kevésbé természetes magyar műszaki megfogalmazás; az \"érzékelő\" és a \"késes szár\"/\"a talajba hatoló\" szakmailag és stilisztikailag gördülékenyebb."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "Friss mintákban azonban a víz erősen befolyásolja a mennyiségi meghatározást, ami jelenleg korlátozza a terepi alkalmazást.",
-      "suggested": "Friss mintákban azonban a víztartalom erősen befolyásolja a mennyiségi meghatározást, ezért ez a módszer jelenleg korlátozottan alkalmazható terepi körülmények között.",
-      "reason": "A „víztartalom” pontosabb szakmai megfogalmazás, a javított mondat gördülékenyebb és természetesebb magyar szórendű."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "A **röntgenfluoreszcens (XRF) spektroszkópia** nagy energiájú röntgensugarakkal gerjeszt az egyes elemekre jellemző másodlagos sugárzást.",
-      "suggested": "A **röntgenfluoreszcens spektroszkópia (XRF)** nagy energiájú röntgensugárzással gerjeszti az egyes elemekre jellemző másodlagos, karakterisztikus sugárzást.",
-      "reason": "Az eredeti magyar mondat nyelvtanilag hibás („gerjeszt az ... sugárzást”). A „karakterisztikus” itt bevett szakmai jelző."
+      "original": "Az OpticMapper ECa-térképezéssel ugyanazon a platformon kombinálva közelebb visz a többérzékelős talajjellemzés ideáljához, mindezt egyetlen menettel a táblán.",
+      "suggested": "Az ECa-térképezéssel ugyanazon a platformon kombinált OpticMapper közelebb visz a többérzékelős talajjellemzés ideáljához, egyetlen táblamenetben.",
+      "reason": "Az eredeti mondat szórendje kissé nehézkes; a javított változat természetesebb és tömörebb magyar szaknyelvi megfogalmazás."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "Portable XRF analysers are commercially available and can provide in situ elemental analysis of soils, though they are limited to elements with atomic numbers above 12 (magnesium) and require calibration for moisture and matrix effects.",
-      "suggested": "Portable XRF analysers are commercially available and can provide in situ elemental analysis of soils, though they are generally limited to elements with atomic numbers of about 12 (magnesium) and above, and they require calibration or correction for moisture and matrix effects.",
-      "reason": "The original phrasing \"above 12\" excludes magnesium while naming it as the threshold element. \"About 12 and above\" is technically consistent and better reflects practical pXRF limitations."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "bár a 12-nél (magnézium) alacsonyabb rendszámú elemekre korlátozódnak, és nedvesség- és mátrixhatás-kalibrációt igényelnek.",
-      "suggested": "bár jellemzően a 12-es (magnézium) vagy annál nagyobb rendszámú elemek kimutatására alkalmasak, és a nedvesség- valamint mátrixhatások figyelembevételéhez kalibrációt vagy korrekciót igényelnek.",
-      "reason": "Az angol eredeti logikája pontatlan volt; a magyar mondat ezt félrefordítva tovább torzítja. A „mátrixhatás-kalibráció” nehézkes és nem természetes magyar szaknyelvi megoldás."
+      "original": "When a plant is stressed --- by nitrogen deficiency, drought, disease, or other factors --- chlorophyll concentration declines, red reflectance increases, and NIR reflectance decreases.",
+      "suggested": "When a plant is stressed --- for example by nitrogen deficiency, drought, disease, or other factors --- chlorophyll concentration often declines, red reflectance often increases, and NIR reflectance may decrease, although the spectral response depends on the type and severity of stress.",
+      "reason": "This is too categorical. Increased red reflectance is common with chlorophyll loss, but NIR response is stress-dependent and does not always decrease in a simple or immediate way."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Az eltolt gerjesztésű Raman-differencia spektroszkópia fejlesztése e korlát leküzdésére irányul.",
-      "suggested": "A shifted excitation Raman difference spectroscopy (SERDS) módszert e korlát mérséklésére fejlesztik.",
-      "reason": "A teljes magyarítás nehézkes és nem bevett; ennél a speciális módszernél célszerű az angol terminust megtartani. A „mérséklésére” óvatosabb és szakmailag pontosabb, mint a teljes „leküzdés”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A vis-NIR spektrométer becsli a szervesanyag-tartalmat és a szövetet, de a felvehető tápanyagokkal nehezen boldogul.",
-      "suggested": "A vis-NIR spektrométer a szervesanyag-tartalmat és a talaj textúráját becsli, de a felvehető tápanyagok meghatározásában korlátozott.",
-      "reason": "A „szövet” hibás tükörfordítás a soil texture megfelelőjeként; helyesen „talaj textúrája” vagy „mechanikai összetétele”. A „nehezen boldogul” nem szakszerű megfogalmazás."
+      "original": "A NIR- és vörös reflektancia aránya, illetve az ezekből származtatott indexek ezért a növényállapot érzékeny mutatói.",
+      "suggested": "A NIR- és a vörös reflektanciából képzett arányok, illetve egyéb származtatott indexek ezért a növényállapot érzékeny mutatói.",
+      "reason": "NDVI is not a simple ratio but a normalized difference index. The Hungarian wording should not imply that the key metric is only the direct ratio."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A **szenzor-adatok fúziója** --- a több érzékelőből származó mérések szisztematikus kombinálása --- áthidalja az egyes műszerek korlátait.",
-      "suggested": "A **szenzoradat-fúzió** --- a több érzékelőből származó mérések szisztematikus egyesítése --- kiküszöböli az egyes műszerek korlátait.",
-      "reason": "A „szenzor-adatok fúziója” és az „áthidalja a korlátait” angolos, nehézkes szerkezet; a „szenzoradat-fúzió” és „kiküszöböli” természetesebb szakmai magyar."
+      "original": "a kijuttató gép tábla feletti haladása közben",
+      "suggested": "miközben a kijuttató gép végighalad a táblán",
+      "reason": "The original is a stiff calque from English ('moves through the field'). The suggested version is more natural Hungarian."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "közeli növényszenzorok",
+      "suggested": "proximális növényszenzorok",
+      "reason": "In this technical context, 'proximal sensing' is better rendered as 'proximális érzékelés'; 'közeli' sounds less terminological and less precise."
     },
     {
       "language": "hu",
       "category": "word_order",
-      "severity": "medium",
-      "original": "A szenzorfúzió gyakorlati megvalósítása a **többérzékelős platform**: egyetlen hordozóeszköz, amely több szenzort visz magával, és egyetlen táblaátvonulás során együtt regisztrált adatokat gyűjt.",
-      "suggested": "A szenzorfúzió gyakorlati megvalósítása a **többérzékelős platform**: egyetlen hordozóeszköz, amely több szenzort hordoz, és egyetlen menettel együtt regisztrált adatokat gyűjt.",
-      "reason": "A „visz magával” és a „táblaátvonulás” kevésbé természetes szakmai magyar; a „hordoz” és „egyetlen menettel” bevettebb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Kereskedelmi példa a Veris platform, amely galvanikus kontakt ECa-érzékelőket két mélységben, optikai (NIR) szenzort a szervesanyag-tartalomhoz és pH-elektród rendszert kombinálhat.",
-      "suggested": "Kereskedelmi példa a Veris platform, amely két mérési mélységben működő galvanikus kontakt ECa-érzékelőket, a szervesanyag-tartalom becslésére szolgáló optikai (NIR) szenzort és pH-elektródás rendszert kombinálhat.",
-      "reason": "A „két mélységben” pontatlan, mert nem a szenzor fizikailag két mélységben van, hanem két mélységtartományra érzékeny. A „szervesanyag-tartalomhoz” nyelvtanilag és szakmailag ügyetlen."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "Kutatási platformok tovább mentek, gamma-sugár spektrométert, elektromágneses indukciós szenzort, vis-NIR spektrométert, penetrométert és RTK-GNSS vevőt integrálva egyetlen járműre.",
-      "suggested": "A kutatási platformok ennél is tovább mentek: gamma-spektrométert, elektromágneses indukciós szenzort, vis-NIR spektrométert, penetrométert és RTK-GNSS vevőt integráltak egyetlen járműre.",
-      "reason": "A „gamma-sugár spektrométer” helyett a szaknyelvben természetesebb a „gamma-spektrométer”. Az eredeti mondat függő szerkezete nehézkes."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Viscarra Rossel és Adamchuk (2013) lépcsős többszörös lineáris regresszióval modellezte a talaj szerves szén tartalmát egy többérzékelős platform adataiból, amely gamma-sugár spektrométert, ECa-szenzort, vis-NIR spektrométert és nagy pontosságú GNSS-t tartalmazott.",
-      "suggested": "Viscarra Rossel és Adamchuk (2013) lépcsőzetes többszörös lineáris regresszióval modellezte a talaj szervesszén-tartalmát egy olyan többérzékelős platform adatai alapján, amely gamma-spektrométert, ECa-szenzort, vis-NIR spektrométert és nagy pontosságú GNSS-t tartalmazott.",
-      "reason": "A „lépcsős” helyett a statisztikai szaknyelvben a „lépcsőzetes” bevettebb. A „talaj szerves szén tartalma” helyett a „szervesszén-tartalom” tömörebb és szakszerűbb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Ji et al. (2015) parciális legkisebb négyzetek regresszióját használva fúzionálta a gamma-sugár, EMI, vis-NIR, galvanikus ECa, penetrométer és topográfiai adatokat tizenkét talajtulajdonság egyidejű előrejelzéséhez.",
-      "suggested": "Ji et al. (2015) parciális legkisebb négyzetek regresszióját alkalmazva egyesítette a gamma-, EMI-, vis-NIR-, galvanikus ECa-, penetrométeres és topográfiai adatokat tizenkét talajtulajdonság egyidejű becslésére.",
-      "reason": "A „fúzionálta” kerülendő hunglish. A felsorolásban a „gamma-sugár” itt hiányos, önmagában nem adatforrás; a „gamma-” vagy „gamma-spektrometriás” természetesebb. Az „előrejelzés” helyett itt inkább „becslés” illik."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Például a talajmagokból gyűjtött vis-NIR spektrumokat az ugyanazon magok laboratóriumi elemzéseivel párba állítják.",
-      "suggested": "Például a talajmintákból mért vis-NIR spektrumokat ugyanazon minták laboratóriumi elemzési eredményeivel vetik össze.",
-      "reason": "A „talajmag” nem általános megfelelő itt a soil cores fordítására, különösen ebben a kontextusban; a „talajminta” biztonságosabb és természetesebb. A „párba állítják” tükörfordítás."
+      "severity": "low",
+      "original": "LED-sorokból modulált vörös (660 nm) és NIR (770 nm) fényimpulzusokat bocsát ki",
+      "suggested": "LED-sorokból vörös (660 nm) és NIR (770 nm) modulált fényimpulzusokat bocsát ki",
+      "reason": "More natural Hungarian word order; the original is understandable but slightly awkward."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Egy helyszínen (vagy egy spektrális könyvtárban) kidolgozott kalibrációs modellt új helyszínre viszik át, és egy kis számú helyi referenciamintával módosítják.",
-      "suggested": "Az egyik helyszínen vagy spektrális könyvtár alapján kidolgozott kalibrációs modellt másik helyszínre ültetik át, majd néhány helyi referenciaminta alapján illesztik.",
-      "reason": "A „viszik át” és „kis számú” angolos; az „ültetik át” és „néhány” természetesebb. Az „illesztik” szakmailag pontosabb, mint az általános „módosítják”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Ez gyakori az ECa-alapú kezelésizóna-kijelölésnél, ahol a zónákat azon képességük alapján validálják, hogy megragadják-e a hozamváltozékonyságot, nem pedig egy adott talajtulajdonsággal való közvetlen összehasonlítással.",
-      "suggested": "Ez gyakori az ECa-alapú kezelési zóna lehatárolásánál, ahol a zónákat aszerint validálják, hogy mennyire írják le a hozamváltozékonyságot, nem pedig egy adott talajtulajdonsággal való közvetlen összevetés alapján.",
-      "reason": "A „kezelésizóna-kijelölés” hibás egybeírás és kevésbé bevett terminus; a kért terminológia szerint „kezelési zóna”. A „megragadják” tükörfordítás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A keresztvalidáció, amelyben az adatpontokat egymás után kihagyják és megjósolják, hasznos megközelítés, amikor az összes referenciaminta száma korlátozott.",
-      "suggested": "A keresztvalidáció, amely során az egyes adatpontokat sorban kihagyják, majd a modellt ezekre is lefuttatják, hasznos megközelítés, ha kevés a referenciaminta.",
-      "reason": "A „megjósolják” ebben a formában angolos és pontatlan; a keresztvalidáció lényege a kihagyott mintákra adott becslés. A mondat egyszerűsíthető és természetesebbé tehető."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Nemcsak a determinációs együttható (R²), hanem a becslés négyzetes középhibája és a teljesítmény-szórás arány közlése is segíti a felhasználókat annak megítélésében, hogy egy modell megfelelő-e a gyakorlati döntéshozatalhoz.",
-      "suggested": "Nemcsak a determinációs együttható (R²), hanem a becslés gyökös átlagos négyzetes hibájának (RMSE) és a teljesítmény–szórás aránynak a közlése is segíti a felhasználókat annak megítélésében, hogy a modell megfelelő-e a gyakorlati döntéshozatalhoz.",
-      "reason": "Az angol szövegben „root mean squared error” szerepel, ennek megfelelője a „gyökös átlagos négyzetes hiba”, nem a „négyzetes középhiba”. Ez részben terminológiai pontatlanság."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "### 6.8.4 Adatminőség és műtermékek kezelése",
-      "suggested": "### 6.8.4 Adatminőség és mérési műhibák kezelése",
-      "reason": "A „műtermék” itt hunglish jellegű tükörfordítás az angol artefact szóra. Műszaki/mérési kontextusban a „mérési műhiba” vagy „artefaktum” természetesebb és pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A GPS-jelek ugranak, ha változik a műholdgeometria, vagy a jármű épületek vagy fák közelében halad.",
-      "suggested": "A GNSS-jelek pozíciója ugrálhat, ha változik a műholdgeometria, vagy a jármű épületek vagy fák közelében halad.",
-      "reason": "Az angol forrás is GNSS-t használ a minőségbiztosítási pontokban; szakmailag pontosabb a GNSS, mert nem csak GPS-ről lehet szó."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Az átlagtól három szórásnál többel eltérő statisztikai kiugró értékek kiszűrése.",
-      "suggested": "A helyi átlagtól három szórásnál nagyobb mértékben eltérő kiugró értékek kiszűrése.",
-      "reason": "Az angol szövegben „local means” szerepel, a magyarból a „helyi” elveszett. Emellett a javított szórend természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Sodródáskorrekció",
-      "suggested": "Driftkorrekció",
-      "reason": "A szaknyelvben a „drift” bevett terminus; a „sodródás” itt kevésbé természetes műszeres mérési kontextusban."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A legtöbb közeli érzékelési alkalmazáshoz a szubméteres pontosság elegendő",
-      "suggested": "A legtöbb közeli szenzoros alkalmazásban a szubméteres pontosság elegendő",
-      "reason": "A „közeli érzékelési alkalmazás” tükörfordítás-ízű. A „közeli szenzoros alkalmazás” vagy „proximális szenzoros alkalmazás” természetesebb magyar szaknyelvi megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A közeli szenzoradatok értéke végső soron nem magukban a térképekben rejlik",
-      "suggested": "A proximális szenzoradatok értéke végső soron nem magukban a térképekben rejlik",
-      "reason": "A „közeli szenzoradatok” nem bevett szakkifejezés; a „proximális szenzoradatok” pontosabb a proximal sensor data fordítására."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "meghatározhatja a változó dózisú műtrágya-, vetőmag- és mészkijuttatás kezelési zónáit",
-      "suggested": "kijelölheti a műtrágya, a vetőmag és a mész változó dózisú kijuttatásához tartozó kezelési zónákat",
-      "reason": "Az eredeti szerkezet nehézkes és jelzőhalmozó. A „mészkijuttatás” kevésbé természetes, a mezőgazdasági szaknyelvben a „mész” vagy „meszezés” használata jobb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Egy menet közbeni pH-térkép helyfüggő meszezési előírásokat nyújthat.",
-      "suggested": "Egy menet közben készített pH-térkép helyspecifikus meszezési előírásokat alapozhat meg.",
-      "reason": "A „helyfüggő” itt kevésbé bevett, a precíziós mezőgazdaságban a „helyspecifikus” természetesebb. A „nyújthat” helyett az „alapozhat meg” szakmailag pontosabb, mert a térkép önmagában nem előírás, hanem annak alapja."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Egy valós idejű állományszenzor-érték a kijuttató haladása közben módosíthatja a nitrogénadagokat.",
-      "suggested": "A valós idejű állományszenzor-jelek alapján a kijuttató menet közben módosíthatja a nitrogénadagokat.",
-      "reason": "Az eredeti mondat alanya logikailag hibás: nem a szenzorérték módosít, hanem a rendszer/gép a szenzorjelek alapján. A javított változat természetesebb és pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Egy talajnedvesség szenzor-hálózat az optimális pillanatban indíthatja az öntözést.",
-      "suggested": "Egy talajnedvesség-szenzorhálózat az optimális időpontban indíthatja az öntözést.",
-      "reason": "Helyesebb az egybeírás/kötőjelezés, és az „optimális időpont” természetesebb magyar megfogalmazás."
+      "severity": "low",
+      "original": "Ez a „vonalkód\" jellegű megközelítés",
+      "suggested": "Ez a „vonalkódszerű” megoldás",
+      "reason": "The original is somewhat literal and stylistically heavy; the suggested phrasing is more idiomatic Hungarian."
     },
     {
       "language": "en",
-      "category": "factual_error",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "They are unaffected by cloud cover, sun angle, haze, or time of day.",
+      "suggested": "They are far less affected by cloud cover, sun angle, haze, or time of day than passive systems, because they use their own illumination.",
+      "reason": "Active optical sensors are not completely unaffected by atmospheric/ambient conditions; they are primarily less dependent on them than passive systems. The absolute claim is too strong."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "A red-edge tartományban a reflektancia a klorofill-elnyelési minimum és a NIR-plató között meredeken emelkedik, különösen érzékeny a klorofill-koncentrációra, és ezáltal a nitrogénállapotra.",
+      "suggested": "A red-edge tartományban a reflektancia a klorofill-elnyelési minimum és a NIR-plató között meredeken emelkedik; ez a tartomány különösen érzékeny a klorofill-koncentrációra, és ezáltal a nitrogénállapotra.",
+      "reason": "A magyar mondat jelenlegi alakjában nyelvtanilag hibás/lebegő szerkezetű: úgy hangzik, mintha maga a reflektancia lenne érzékeny. A javítás egyértelműsíti, hogy a tartományról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az **ISARIA** szenzor (Fritzmeier, Németország) négy LED-del határozza meg a vörös határ inflexiós pontját",
+      "suggested": "Az **ISARIA** szenzor (Fritzmeier, Németország) négy LED segítségével határozza meg a red-edge inflexiós pontot",
+      "reason": "A \"vörös határ\" tükörfordítás, a szakterminológiában a red-edge használata természetesebb és összhangban van a megadott terminológiai elvvel."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "mint a reflexiós érzékelők",
+      "suggested": "mint a reflektanciaalapú érzékelők",
+      "reason": "A \"reflectance sensors\" magyar megfelelője itt inkább \"reflektanciaalapú érzékelők\"; a \"reflexiós\" kevésbé pontos szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "repce állománykezeléséhez",
+      "suggested": "repce fejtrágyázásához",
+      "reason": "Az angol \"side-dressing canola\" itt nitrogén-kijuttatási műveletre utal, nem általános \"állománykezelésre\". A jelenlegi fordítás túl tág és pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Nem befolyásolja őket a felhőzet, a napmagasság, a pára, sem a napszak.",
+      "suggested": "Nem befolyásolja őket érdemben a felhőzet, a napmagasság, a pára vagy a napszak.",
+      "reason": "A \"sem\" itt kissé darabos, és az angol állítás abszolút jellegét is érdemes enyhíteni. A javított változat természetesebb magyar mondat."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "TDR instruments operate at very high frequencies (0.5--1 GHz, in the radar range) and are considered a reference standard for soil moisture measurement.",
+      "suggested": "TDR instruments use very fast electromagnetic pulses with effective frequency components often extending into the hundreds of MHz to about 1 GHz or higher, and they are widely regarded as a reference method for soil moisture measurement.",
+      "reason": "A TDR nem egyetlen, fix üzemi frekvencián működik; impulzusalapú módszer, széles spektrumú frekvenciakomponensekkel. Az 0.5--1 GHz túl kategorikus és részben leegyszerűsítő."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "### 6.6.2 Időtartomány-reflektometria",
+      "suggested": "### 6.6.2 Időtartományi reflektometria",
+      "reason": "A bevett magyar szakkifejezés inkább az „időtartományi reflektometria”, nem az „időtartomány-reflektometria”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "### 6.6.3 Frekvenciatartomány-reflektometria és kapacitív szondák",
+      "suggested": "### 6.6.3 Frekvenciatartományi reflektometria és kapacitív szondák",
+      "reason": "Magyarul természetesebb és szakmailag bevettebb a „frekvenciatartományi reflektometria” forma."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Míg a legtöbb talajnedvesség-érzékelőt telepített, pontszerű vagy megállásos vagy pontszerű mérésre tervezték, kutatók dinamikus rendszereket is kifejlesztettek a folyamatos, menet közbeni nedvességtérképezésre.",
+      "suggested": "Míg a legtöbb talajnedvesség-érzékelőt telepített, helyhez kötött vagy megállásos pontmérésre tervezték, a kutatók dinamikus rendszereket is kifejlesztettek a folyamatos, menet közbeni nedvességtérképezéshez.",
+      "reason": "A „megállásos vagy pontszerű” szerkezet hibásan ismétel, a mondat hunglish jellegű és nehézkes. A „helyhez kötött vagy megállásos pontmérés” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Ezek jellemzően egy dielektromos érzékelőt építenek be egy nejlonblokkba, amelyet a talajba húzott műszerezett késre szerelnek",
+      "suggested": "Ezek jellemzően egy dielektromos érzékelőt építenek be egy nejlonblokkba, amelyet egy műszerezett, a talajban húzott késre szerelnek",
+      "reason": "Az eredeti magyar mondat szórendje bizonytalan; úgy hangzik, mintha a kést húznák a talajba, nem pedig a talajban. A javított változat egyértelműbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Ahogy a szár halad a táblán, állandó mélységben rögzíti a nedvességet, térképet rajzolva a talaj víztartalmáról.",
+      "suggested": "Ahogy a kés halad a táblán, állandó mélységben méri a nedvességet, és térképet készít a talaj víztartalmáról.",
+      "reason": "Az angol „tine” itt nem „szár”, hanem inkább kés/késes szerszám vagy csoroszlyaszerű elem. A „szár” műszakilag félrevezető."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A **talajradar (GPR)** roncsolásmentes módszert biztosít a talajnedvesség térképezésére nagyobb talajvolumenben.",
+      "suggested": "A **talajradar (GPR)** roncsolásmentes módszert kínál a talajnedvesség nagyobb talajtérfogatban történő térképezésére.",
+      "reason": "A „biztosít” és a „talajvolumen” tükörfordítás-ízű; a „kínál” és „talajtérfogat” természetesebb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A világ mezőgazdasági területeinek nagy részén a víz a növénytermesztés leginkább korlátozó tényezője.",
+      "suggested": "A világ mezőgazdasági területeinek nagy részén a víz a növénytermesztést leginkább korlátozó tényező.",
+      "reason": "A javított szerkezet magyarosabb és gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "### 6.6.6 Szenzor-hálózatok az öntözés irányításához",
+      "suggested": "### 6.6.6 Szenzorhálózatok az öntözés irányításához",
+      "reason": "A magyar helyesírásban az ilyen összetétel kötőjel nélkül természetesebb: „szenzorhálózatok”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A talajnedvesség-érzékelők leggyakoribb gyakorlati alkalmazása az **öntözés ütemezését támogató szenzorhálózatok**.",
+      "suggested": "A talajnedvesség-érzékelők leggyakoribb gyakorlati alkalmazása az **öntözés ütemezését támogató szenzorhálózatok használata**.",
+      "reason": "Az eredeti szerkezet kissé töredékes; a „használata” pontosabbá és természetesebbé teszi a mondatot."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Kutatások szerint a szenzorhálózatok adataira alapozott öntözésoptimalizálás jelentősen csökkentheti a vízfelhasználást, miközben a hozam változatlan marad vagy javul (Pan et al., 2013).",
+      "suggested": "Kutatások szerint a szenzorhálózatok adataira épülő öntözésoptimalizálás jelentősen csökkentheti a vízfelhasználást, miközben a hozamok változatlanok maradnak vagy akár javulnak (Pan et al., 2013).",
+      "reason": "Az „alapozott” itt enyhén tükörfordítás-ízű, az „épülő” természetesebb. A „hozam” helyett többes szám („hozamok”) is gördülékenyebb általános megfogalmazásban."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A siker kulcsa az érzékelők elhelyezése olyan pontokra, amelyek az egyes öntözési zónákon belül a meghatározó talajtípusokat és művelési és gazdálkodási körülményeket reprezentálják, ahelyett, hogy a teljes táblát egyetlen szenzor mérései alapján jellemeznénk.",
+      "suggested": "A siker kulcsa, hogy az érzékelőket olyan pontokra helyezzük, amelyek az egyes öntözési zónákon belül jól képviselik a meghatározó talajtípusokat és a jellemző művelési, illetve gazdálkodási körülményeket, ahelyett hogy a teljes táblát egyetlen szenzor mérései alapján jellemeznénk.",
+      "reason": "A „reprezentálják” anglicizáló hatású; a „jól képviselik” természetesebb magyarul. A „művelési és gazdálkodási körülmények” szerkezet stilárisan nehézkes, az „illetve” és a jelzők rendezése javítja az olvashatóságot."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The most common practical application of soil moisture sensors is in **sensor networks for irrigation scheduling**.",
+      "suggested": "One of the most common practical applications of soil moisture sensors is in **sensor networks for irrigation scheduling**.",
+      "reason": "A „the most common” erős, nehezen általánosítható állítás forrás nélkül. Az „one of the most common” óvatosabb és szakmailag védhetőbb megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The three principal naturally occurring radioactive isotopes detectable in agricultural soils are potassium-40 (40K), uranium-238 (238U, and its decay products), and thorium-232 (232Th).",
+      "suggested": "The three principal naturally occurring radionuclide series/components used in soil gamma-ray spectrometry are potassium-40 (40K), the uranium-238 decay series (typically inferred via daughter products such as 214Bi), and the thorium-232 decay series (typically inferred via daughter products such as 208Tl).",
+      "reason": "Gamma-ray spectrometry usually detects characteristic gamma emissions from 40K and from daughter nuclides in the U and Th decay series rather than directly measuring 238U and 232Th themselves. The original wording is somewhat imprecise technically."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A mezőgazdasági talajokban három fő természetesen előforduló radioaktív izotóp mutatható ki: a kálium-40 (40K), az urán-238 (238U és bomlástermékei) és a tórium-232 (232Th).",
+      "suggested": "A mezőgazdasági talajok gamma-spektrometriás vizsgálatában három fő természetes radionuklid-komponenst használnak: a kálium-40-et (40K), az urán-238 bomlási sorát (jellemzően leányelemei alapján) és a tórium-232 bomlási sorát (szintén jellemzően leányelemei alapján).",
+      "reason": "Szakmailag pontosabb a bomlási sorokra és a leányelemek alapján történő becslésre utalni, nem pedig azt sugallni, hogy közvetlenül magát a 238U-t és 232Th-t mérik."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A **gamma-sugár spektrométerek** a talajban lévő elemek természetes radioaktív bomlása során kibocsátott gamma-sugárzás intenzitását és energiáját mérik.",
+      "suggested": "A **gamma-spektrométerek** a talaj elemeinek természetes radioaktív bomlása során kibocsátott gamma-sugárzás intenzitását és energiáját mérik.",
+      "reason": "A „gamma-sugár spektrométer” tükörfordítás-szerű és nehézkes; a magyar szaknyelvben a „gamma-spektrométer” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Mezőgazdasági alkalmazásokban a gamma-sugár spektrometriát a talajszövet változékonyságának",
+      "suggested": "Mezőgazdasági alkalmazásokban a gamma-spektrometriát a talaj textúrájának változékonysága",
+      "reason": "A „soil texture” bevett magyar megfelelője itt inkább „talajtextúra”, nem „talajszövet”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Az olyan tápanyagok, mint az oldható foszfor és a kálium, kis koncentrációban vannak jelen",
+      "suggested": "Az olyan tápanyagok, mint az extrahálható foszfor és kálium, kis koncentrációban vannak jelen",
+      "reason": "Az angol „extractable phosphorus and potassium” nem „oldható”, hanem talajvizsgálati értelemben „extrahálható”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Terepen telepített vis-NIR érzékelők megállás-mérés módban",
+      "suggested": "A terepi vis-NIR érzékelők stop-and-go üzemmódban",
+      "reason": "A „megállás-mérés mód” erőltetett tükörfordítás; a „stop-and-go üzemmód” vagy „szakaszos üzemmód” természetesebb szakmai megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "felszínre hozott talajminták szkennelésekor",
+      "suggested": "kiemelt talajmagok vizsgálatakor",
+      "reason": "Az angol „soil cores” jelentése inkább „talajmagok”, nem általánosan „talajminták”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "amely a szervesanyag-tartalomról, az agyagtartalomról, a vas-oxidokról, a nedvességről, a karbonátásványokról és más összetevőkről egyaránt kódol",
+      "suggested": "amely a szervesanyag-tartalomra, az agyagtartalomra, a vas-oxidokra, a nedvességre, a karbonátásványokra és más összetevőkre vonatkozó információt is kódol",
+      "reason": "Az eredeti szerkezet magyarul nehézkes; a javított változat gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "véletlenerdő-módszer",
+      "suggested": "random forest modellek",
+      "reason": "A fejlesztői utasítás szerint a machine learning terminusok angolul maradhatnak; a „véletlenerdő-módszer” kevésbé bevett és nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A közeli talaj- és növényérzékeléshez több új spektroszkópiai módszer is fejlesztés alatt áll:",
+      "suggested": "A proximális talaj- és növényérzékeléshez több új spektroszkópiai módszer is fejlesztés alatt áll:",
+      "reason": "A 'proximal sensing' szakterületi megfelelője inkább 'proximális érzékelés', a 'közeli' itt kissé tükörfordítás-jellegű és kevésbé terminológiailag pontos."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A **lézerindukált plazmaspektroszkópia (LIBS)** során egy nagy energiájú lézerimpulzust a talajmintára fókuszálnak, és a keletkező plazma optikai emissziós spektruma feltárja az elemi összetételt.",
+      "suggested": "A **lézerindukált plazmaspektroszkópia (LIBS)** során egy nagy energiájú lézerimpulzust fókuszálnak a talajmintára, és a keletkező plazma optikai emissziós spektruma feltárja az elemi összetételt.",
+      "reason": "A magyar szórend természetesebb így; az eredeti mondat enyhén angolos szerkezetű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "helyszíni talajelemzést tesznek lehetővé",
+      "suggested": "in situ elemanalízist tesznek lehetővé talajokban",
+      "reason": "Az angol eredeti 'in situ elemental analysis of soils', vagyis nem általános talajelemzésről, hanem elemanalízisről van szó. A jelenlegi magyar változat jelentésszűkítő és kevésbé pontos."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "a nedvesség- valamint mátrixhatások figyelembevételéhez kalibrációt vagy korrekciót igényelnek",
+      "suggested": "a nedvesség- és mátrixhatások miatt kalibrációt vagy korrekciót igényelnek",
+      "reason": "A 'figyelembevételéhez' itt nehézkes, tükörfordítás-szerű megoldás; a javított változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A shifted excitation Raman difference spectroscopy (SERDS) módszert e korlát mérséklésére fejlesztik.",
+      "suggested": "A shifted excitation Raman difference spectroscopy (SERDS) eljárást ennek a korlátnak a mérséklésére fejlesztik.",
+      "reason": "Az 'eljárás' itt természetesebb szaknyelvi választás, és az 'e korlát' helyett az 'ennek a korlátnak' gördülékenyebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Egyetlen közeli érzékelő sem ad teljes képet a talaj vagy az állomány változékonyságáról.",
+      "suggested": "Egyetlen közeli hatótávolságú érzékelő sem ad teljes képet a talaj vagy az állomány változékonyságáról.",
+      "reason": "A 'proximal sensor' szakkifejezésre a 'közeli érzékelő' tükörfordításosan hangzik; a 'közeli hatótávolságú érzékelő' vagy a 'proximal szenzor' szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "egyik helyszínen vagy spektrális könyvtár alapján kidolgozott kalibrációs modellt másik helyszínre ültetik át",
+      "suggested": "egyik helyszínen vagy spektrális könyvtár alapján kidolgozott kalibrációs modellt egy másik helyszínre viszik át",
+      "reason": "Az 'ültetik át' itt angolos, metaforikus tükörfordítás; műszaki-szakmai szövegben a 'viszik át' természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A nyers érzékelőjelek érdemi talaj- vagy növénytulajdonságokká való átfordítása kalibrációt igényel",
+      "suggested": "A nyers érzékelőjelek értelmezhető talaj- vagy növénytulajdonságokká alakítása kalibrációt igényel",
+      "reason": "Az 'átfordítása' hunglish jellegű; az 'alakítása' természetesebb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "egyetlen menettel együtt regisztrált adatokat gyűjt",
+      "suggested": "egyetlen menetben együtt regisztrált adatokat gyűjt",
+      "reason": "A 'single field pass' megfelelőbb magyarítása az 'egyetlen menetben', nem az 'egyetlen menettel'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a talaj textúráját becsli",
+      "suggested": "a talaj mechanikai összetételét becsli",
+      "reason": "A 'soil texture' magyar talajtani szakszóhasználatban gyakran 'mechanikai összetétel'; a 'textúra' érthető, de kevésbé szabatos."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a teljesítmény–szórás aránynak a közlése",
+      "suggested": "a teljesítmény és a szórás arányának (RPD) közlése",
+      "reason": "A 'ratio of performance to deviation' bevett rövidítése RPD; a jelenlegi forma kissé nehézkes, a pontosabb feloldás természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az elektrokémiai érzékelők (pH-elektródák, ISFET-ek) egy felmérés során sodródhatnak.",
+      "suggested": "Az elektrokémiai érzékelők (pH-elektródák, ISFET-ek) jele egy felmérés során eldriftelhet, illetve idővel eltolódhat.",
+      "reason": "A „sodródhatnak” itt tükörfordítás jellegű és műszaki magyarban szokatlan. A drift műszerjel-eltolódást jelent, nem fizikai sodródást."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A legtöbb közeli szenzoros alkalmazásban a szubméteres pontosság elegendő",
+      "suggested": "A legtöbb proximális szenzoros alkalmazásban a szubméteres pontosság elegendő",
+      "reason": "A „közeli szenzoros” hunglish jellegű fordulat; a szakterminus a precíziós mezőgazdaságban inkább „proximális szenzoros”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A GNSS-jelek pozíciója ugrálhat, ha változik a műholdgeometria",
+      "suggested": "A GNSS-alapú pozíció ugrálhat, ha változik a műholdgeometria",
+      "reason": "Nem a „jel pozíciója” ugrál, hanem a meghatározott pozíció. A javított változat természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "Egy menet közben készített pH-térkép helyspecifikus meszezési előírásokat alapozhat meg.",
+      "suggested": "Egy menet közben készített pH-térkép helyspecifikus meszezési kijuttatási tervet alapozhat meg.",
+      "reason": "Az „előírás” érthető, de agronómiai/üzemeltetési kontextusban a „kijuttatási terv” vagy „recepttérkép” természetesebb szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A valós idejű állományszenzor-jelek alapján a kijuttató menet közben módosíthatja a nitrogénadagokat.",
+      "suggested": "A valós idejű állományszenzor-jelek alapján a kijuttatógép menet közben módosíthatja a nitrogéndózist.",
+      "reason": "A „kijuttató” önmagában kissé bizonytalan alany, a „nitrogénadagok” helyett a szaknyelvben gyakrabban „nitrogéndózis” szerepel."
+    },
+    {
+      "language": "hu",
+      "category": "wrong_date",
       "severity": "high",
       "original": "Corwin, D.L. and Lesch, S.M. (2001) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *Agronomy Journal*, 95, pp. 455--471.",
       "suggested": "Corwin, D.L. and Lesch, S.M. (2003) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *Agronomy Journal*, 95, pp. 455--471.",
-      "reason": "A cikk az *Agronomy Journal* 95. kötetében jelent meg, ami 2003-as évfolyam; a 2001-es évszám hibás."
+      "reason": "A hivatkozás évszáma hibás a magyar listában. Az *Agronomy Journal* 95. kötete és a megadott oldalszámok 2003-as publikációnak felelnek meg, nem 2001-esnek."
     }
   ]
 }

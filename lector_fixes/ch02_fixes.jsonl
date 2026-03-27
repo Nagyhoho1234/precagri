@@ -1,902 +1,838 @@
 {
   "chapter": "ch02",
-  "total_issues": 112,
+  "total_issues": 104,
   "fixes": [
     {
       "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Az egyik sarok már egy kisebb eső után is megáll vízben, míg a szemközti dombtetőn egy hét csapadékmentes időszak után porzik a föld.",
-      "suggested": "Az egyik sarokban már egy kisebb eső után is megáll a víz, míg a szemközti dombtetőn egy hét csapadékmentes időszak után porzik a föld.",
-      "reason": "A magyarban természetesebb a helyhatározós forma ('sarokban'), és a 'megáll a víz' szórend idiomatikusabb."
-    },
-    {
-      "language": "hu",
       "category": "terminology",
-      "severity": "medium",
-      "original": "A régi kerítés mentén húzódó sáv sötét, morzsalékos, szervesanyagban gazdag talajt rejt, néhány száz méterrel arrébb viszont halvány, kemény agyagot fordít ki az eke.",
-      "suggested": "A régi kerítés mentén húzódó sávban sötét, morzsalékos, szervesanyagban gazdag talaj található, néhány száz méterrel arrébb viszont az eke világos, tömör agyagtalajt fordít ki.",
-      "reason": "A 'talajt rejt' kissé irodalmi és pontatlan ebben a szakmai kontextusban; a 'világos, tömör agyagtalaj' természetesebb és szakszerűbb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "low",
-      "original": "Ezek a különbségek nem véletlenszerű kellemetlenségek: a mezőgazdaság alapvető valóságát képezik, és megértésük az első lépés afelé, hogy a földet ne egységesen, hanem célzottan kezeljük.",
-      "suggested": "Ezek a különbségek nem véletlenszerű kellemetlenségek: a mezőgazdaság alapvető sajátosságai, és megértésük az első lépés ahhoz, hogy a földet ne egységesen, hanem helyspecifikusan kezeljük.",
-      "reason": "Az 'alapvető valóságát képezik' angolos szerkezet, a 'célzottan' pedig a precíziós mezőgazdaságban kevésbé pontos, mint a 'helyspecifikusan'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Ez a fejezet alulról építkezve mutatja be a mezőgazdasági tájat.",
-      "suggested": "Ez a fejezet az alapoktól kiindulva mutatja be a mezőgazdasági tájat.",
-      "reason": "Az 'alulról építkezve' tükörfordítás jellegű és kissé modoros; az 'az alapoktól kiindulva' természetesebb magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "Végül nyomon követjük azt a szemléletváltást, amelynek során a táblát egységes egységből sokféle igényű, elkülönült zónák mozaikjaként kezdjük kezelni.",
-      "suggested": "Végül nyomon követjük azt a szemléletváltást, amelynek során a táblára már nem egységes egészként, hanem eltérő igényű kezelési zónák mozaikjaként tekintünk.",
-      "reason": "Az 'egységes egységből' tautologikus és nehézkes, az 'elkülönült zónák' helyett a precíziós mezőgazdaságban a 'kezelési zónák' a bevett szakkifejezés."
+      "severity": "high",
+      "original": "a domborzat / a felszínmagasság",
+      "suggested": "a domborzat és a felszínmagasság",
+      "reason": "A perjeles megoldás szerkesztetlen, bizonytalan terminológiát jelez. Itt nem alternatívák, hanem két külön, bár összefüggő tényező szerepel az angol 'elevation' fordítására; természetesebb és pontosabb kötőszóval vagy egyetlen következetes terminussal fordítani."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "high",
-      "original": "a tengerszint feletti magasság",
-      "suggested": "a domborzat / a felszínmagasság",
-      "reason": "Az angol 'elevation' ebben a talajtani–mezőgazdasági kontextusban nem feltétlenül tengerszint feletti magasságot jelent, hanem helyi felszínmagasságot, domborzati különbségeket. A 'tengerszint feletti magasság' itt túl szó szerinti és félrevezető lehet."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "az alapkőzet",
-      "suggested": "a kiinduló kőzetanyag / az anyakőzet",
-      "reason": "Hans Jenny 'parent material' fogalma talajtanban nem azonos az 'alapkőzet'-tel. Ide tartozhat laza üledék, glaciális hordalék stb. A 'kiinduló kőzetanyag' vagy 'anyakőzet' szakmailag pontosabb."
+      "original": "a kiinduló kőzetanyag / az anyakőzet",
+      "suggested": "a kiinduló anyag",
+      "reason": "A talajtanban Hans Jenny 'parent material' tényezőjének bevett magyar megfelelője a 'kiinduló anyag'. Az 'anykőzet/alapkőzet' túl szűk, mert a parent material nem csak kőzet lehet, hanem pl. glaciális vagy alluviális üledék is."
     },
     {
       "language": "hu",
       "category": "mistranslation",
+      "severity": "critical",
+      "original": "Az alapkőzet a geológiai kiindulópont.",
+      "suggested": "A kiinduló anyag a talajképződés geológiai kiindulópontja.",
+      "reason": "Az angol 'Parent material is the geological starting point' hibásan lett 'alapkőzet'-re fordítva. Ez szakmailag pontatlan, mert a szöveg később épp üledékekről beszél, nem kizárólag alapkőzetről."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
       "severity": "medium",
-      "original": "egyetlen tábla talaja akár két vagy több alapkőzetből is fejlődhetett ki",
-      "suggested": "egyetlen táblán belül a talaj akár két vagy több különböző kiinduló kőzetanyagból is kialakulhatott",
-      "reason": "Az angol eredeti nem egyetlen 'tábla talajáról' mint egységről beszél, hanem a táblán belüli eltérő talajokról. A javított változat pontosabban adja vissza a jelentést és a talajtani terminológiát."
+      "original": "vályogot",
+      "suggested": "iszapos vályogot vagy vályogos üledéket",
+      "reason": "Az angol 'loams' talajtani-texturális kategória; a puszta 'vályog' érthető, de ebben a lerakódási kontextusban pontosabb az üledékjellegre is utalni."
     },
     {
       "language": "hu",
       "category": "word_order",
-      "severity": "low",
-      "original": "A jégkorszaki eljegesedés által formált területeken, mint az amerikai Középnyugat",
-      "suggested": "A jégkorszaki eljegesedés által formált területeken, például az amerikai Középnyugaton",
-      "reason": "A 'mint' itt angol mintájú szerkezet. A 'például' természetesebb magyar megoldás."
+      "severity": "medium",
+      "original": "Az üledékes kőzetekre települt régiókban",
+      "suggested": "Az üledékes kőzetek által meghatározott régiókban",
+      "reason": "A 'települt' itt nehézkes, kissé tükörfordításos megoldás; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "rendkívül tagolt örökséget hagytak hátra",
-      "suggested": "rendkívül mozaikos talajtani örökséget hagytak hátra",
-      "reason": "A 'patchy legacy' tükörfordítása stilárisan gyenge. A 'mozaikos' ebben a földtani-talajtani kontextusban természetesebb és pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "akár néhány centiméteres szintkülönbség",
-      "suggested": "akár néhány centiméteres, sőt helyenként ennél kisebb szintkülönbség",
-      "reason": "Az angol eredeti 'an inch or less' kb. 2,5 cm vagy annál kisebb eltérést jelent. A magyar 'néhány centiméteres' ezt kissé felfelé tolja; a javítás közelebb viszi az eredeti állításhoz."
+      "original": "más-más tengerszint feletti magasságban bukkanhatnak felszínre ugyanazon a táblán",
+      "suggested": "a tábla különböző magassági helyzeteiben bukkanhatnak felszínre",
+      "reason": "Az angol 'at different elevations within the same field' nem feltétlenül igényli a 'tengerszint feletti magasság' kifejezést; ez magyarul túl szó szerinti és nehézkes ebben a mikrodomborzati kontextusban."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "before modern agriculture began around 1800",
-      "suggested": "before intensive cultivation began around 1800",
-      "reason": "\"Modern agriculture\" beginning around 1800 is historically imprecise; in this context the claim refers more specifically to the onset of cultivation/ploughing of prairie soils rather than modern agriculture in the broader technological sense."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A táblaszintű változékonyságnak nem kizárólag a természet a szerzője.",
-      "suggested": "A táblán belüli változékonyságot nem kizárólag a természet alakítja.",
-      "reason": "A \"szerzője\" tükörfordítás-szerű és stilárisan idegen magyarul; az \"alakítja\" természetesebb szakmai megfogalmazás."
+      "original": "the five classical soil-forming factors identified by Hans Jenny in 1941: parent material, topography, climate, biological activity, and time",
+      "suggested": "the five classical soil-forming factors formalized by Hans Jenny in 1941: climate, organisms, relief (topography), parent material, and time",
+      "reason": "Jenny 1941-ben a CLORPT-modellt formalizálta; a klasszikus felsorolásban 'organisms' és 'relief' szerepel. A 'biological activity' és a sorrend nem súlyos hiba, de kevésbé pontos a kanonikus megfogalmazáshoz képest."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "eltávolították a sűrű, évelő gyepet",
-      "suggested": "feltörték a sűrű, évelő füves növényzetet",
-      "reason": "Az angol \"stripped away the dense perennial grasslands\" jelentése inkább a prérinövényzet felszámolása/feltörése, nem egyszerű eltávolítás; a \"gyep\" itt kissé szűkítő."
+      "original": "a biológiai tevékenység",
+      "suggested": "az élővilág (organizmusok)",
+      "reason": "Hans Jenny klasszikus tényezői között nem általában 'biológiai tevékenység', hanem az élő szervezetek/organizmusok szerepelnek. A magyar fordításban ez pontosabban adja vissza a talajtani fogalmat."
     },
     {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a humuszos rétegektől",
-      "suggested": "a feltalajtól",
-      "reason": "Az angol \"topsoil\" szakszerű magyar megfelelője itt \"feltalaj\"; a \"humuszos réteg\" nem teljesen azonos jelentésű."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a humuszos réteg vastagsága viszonylag egyenletes volt a tábla egészén; 1999-re az erózió átlagosan tizenhét centimétert pusztított le, és a humuszos réteg vastagságának változékonysága rendkívüli mértékben megnőtt. Ahol a humuszos feltalaj a legvékonyabb volt",
-      "suggested": "a feltalaj vastagsága viszonylag egyenletes volt a tábla egészén; 1999-re az erózió átlagosan tizenhét centiméter talajt távolított el, és a feltalaj vastagságának változékonysága jelentősen megnőtt. Ahol a feltalaj a legvékonyabb volt",
-      "reason": "Keveredik a \"humuszos réteg\" és a \"feltalaj\"; egységes terminológia szükséges. A \"pusztított le\" kevésbé tárgyszerű, mint a \"talajt távolított el\"."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
+      "language": "en",
+      "category": "dubious_claim",
       "severity": "medium",
-      "original": "talajkémiájukban évtizedekig tartó „emlékhatást\" hordoznak",
-      "suggested": "talajkémiai állapotukban évtizedekig fennmaradó „emlékhatás” figyelhető meg",
-      "reason": "A \"hordoznak\" itt angolos szerkezet; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "nem természeti formákhoz",
-      "suggested": "nem természetes terepi adottságokhoz",
-      "reason": "A \"natural feature\" ebben az összefüggésben nem \"természeti forma\", hanem inkább természetes terepi/tájképi adottság."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a régi tanyahelyek és állattartó telepek környéke",
-      "suggested": "a régi gazdasági udvarok és állattartó telepek környéke",
-      "reason": "Az angol \"old farmsteads\" jelentése közelebb áll a gazdasági udvarhoz/farmközponthoz; a \"tanyahely\" regionálisan szűkebb és félrevihet."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "-- az átfedő menetek, a hézagok vagy a szóróberendezés következetlen működése miatt --",
-      "suggested": "-- az átfedések, a kihagyások vagy a szóróberendezés egyenetlen teljesítménye miatt --",
-      "reason": "Az angol felsorolás szakmailag pontosabban adható vissza így; a \"gaps between passes\" inkább \"kihagyások\", az \"inconsistent spreader performance\" pedig nem pusztán működésbeli következetlenség."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "keskeny sorokba koncentrálják",
-      "suggested": "keskeny sávokban juttatják ki",
-      "reason": "A \"banded fertilizer applications\" szakszerű magyar megfelelője a sávos kijuttatás; a \"sorokba koncentrálják\" kevésbé pontos."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "amelyek külön-külön még ésszerűen kezelhetők voltak egységes egységként",
-      "suggested": "amelyek külön-külön még ésszerűen kezelhetők voltak egységes táblaként",
-      "reason": "Az \"uniform unit\" fordítása itt redundáns lett (\"egységes egységként\"); a \"táblaként\" természetesebb és szakmailag pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A talaj az a közeg, amelyben a növények megkapaszkodnak, amelyből vizet és tápanyagokat nyernek, és amelyen keresztül a tágabb környezettel kölcsönhatásba lépnek.",
-      "suggested": "A talaj az a közeg, amelyben a növények gyökerei rögzülnek, ahonnan vizet és tápanyagokat vesznek fel, és amelyen keresztül kapcsolatba lépnek a tágabb környezettel.",
-      "reason": "A „megkapaszkodnak” és a „nyernek” kevésbé szakszerű ebben a kontextusban; a gyökerek rögzülése és a víz/tápanyag felvétele pontosabb agronómiai megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "A gazdálkodó, aki ismeri talajának legfontosabb fizikai és kémiai tulajdonságait, jobban tudja azt kezelni -- és jobban ki tudja használni a precíziós mezőgazdaság nyújtotta lehetőségeket.",
-      "suggested": "Az a gazdálkodó, aki ismeri talajának legfontosabb fizikai és kémiai tulajdonságait, jobban tudja kezelni azt, és eredményesebben használhatja ki a precíziós mezőgazdaság nyújtotta lehetőségeket.",
-      "reason": "Természetesebb magyar szórend és gördülékenyebb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A talaj textúrája a homok-, iszap- és agyagszemcsék arányát jelenti.",
-      "suggested": "A talaj textúrája a homok-, iszap- és agyagfrakció arányát jelenti.",
-      "reason": "A talajtani szaknyelvben a „frakció” pontosabb, mint a „szemcsék”, mert nem egyedi szemcsékre, hanem szemcseméret-kategóriákra utal."
+      "original": "before intensive cultivation began around 1800",
+      "suggested": "before intensive cultivation began in the nineteenth century",
+      "reason": "\"Around 1800\" is likely too early or too specific for intensive cultivation in much of Missouri and the American Midwest; settlement and widespread prairie cultivation generally expanded later in the nineteenth century. Safer to avoid a precise date unless the cited study explicitly supports it."
     },
     {
       "language": "hu",
       "category": "mistranslation",
-      "severity": "medium",
-      "original": "A homokos talaj nagyrészt nagy szemcsékből áll, amelyek között tág pórusok húzódnak.",
-      "suggested": "A homoktalaj többnyire nagyobb szemcsékből áll, amelyek között nagy pórusok találhatók.",
-      "reason": "A „tág pórusok húzódnak” kissé idegenszerű; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A legtöbb mezőgazdasági talaj mindhárom szemcseméret keveréke, amelyet olyan textúraosztályokba sorolnak, mint a homokos vályog, az iszapos vályog, az agyagos vályog és így tovább.",
-      "suggested": "A legtöbb mezőgazdasági talaj mindhárom szemcsefrakció keveréke; ezeket olyan textúraosztályokba sorolják, mint a homokos vályog, az iszapos vályog vagy az agyagos vályog.",
-      "reason": "A „szemcseméret keveréke” pontatlan, mert nem a méretek, hanem a frakciók keverednek; a mondat szerkezete is feszesebb így."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
       "severity": "high",
-      "original": "Az amerikai kukoricaövezetben a szél által lerakott iszapréteg (lösz) borítja a glaciális üledéket.",
-      "suggested": "Az amerikai kukoricaövezet egyes részein szél által lerakott lösz fedi a glaciális üledéket.",
-      "reason": "A lösz nem egyszerűen „iszapréteg”, hanem önálló földtani-talajtani fogalom; az eredeti megoldás leegyszerűsítő és terminológiailag pontatlan."
+      "original": "mielőtt 1800 körül megkezdődött a modern gazdálkodás",
+      "suggested": "mielőtt a tizenkilencedik században megkezdődött az intenzív művelés",
+      "reason": "A \"modern gazdálkodás\" nem felel meg az angol \"intensive cultivation\" jelentésének, és az 1800 körüli dátum túl határozott, valószínűleg pontatlan állítás."
     },
     {
       "language": "hu",
-      "category": "terminology",
+      "category": "word_order",
       "severity": "medium",
-      "original": "A textúra azért kulcsfontosságú a precíziós mezőgazdaság számára, mert meghatározza a talaj vízvisszatartó képességét -- amely csapadékra támaszkodó gazdálkodási rendszerekben gyakran egyetlen legfontosabb hozambefolyásoló tényező.",
-      "suggested": "A textúra azért kulcsfontosságú a precíziós mezőgazdaságban, mert meghatározza a talaj víztartó képességét, amely a csapadékra alapozott termesztési rendszerekben gyakran a legfontosabb termést befolyásoló tényező.",
-      "reason": "A „precíziós mezőgazdaság számára” és a „csapadékra támaszkodó gazdálkodási rendszerek” nehézkes; a „víztartó képesség” és „csapadékra alapozott termesztési rendszerek” természetesebb szaknyelvi megoldás."
+      "original": "Azok a táblák, amelyeket egykor kisebb, eltérően művelt egységekre osztottak, talajkémiai állapotukban évtizedekig fennmaradó „emlékhatás” figyelhető meg",
+      "suggested": "Azokon a táblákon, amelyeket egykor kisebb, eltérően művelt egységekre osztottak, a talajkémiai állapotban évtizedekig fennmaradó „emlékhatás” figyelhető meg",
+      "reason": "A mondat eredeti szórendje hibás, nehezen értelmezhető."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
-      "severity": "high",
-      "original": "Kut atások kimutatták, hogy a kukorica tenyészidőszakában mért kumulatív evapotranszspiráció ugyanazon táblán belül, eltérő talajtípusok között akár háromszáz milliméterrel is különbözhet, elsősorban a textúra- és szervesanyag-tartalom-különbségek miatt.",
-      "suggested": "Kutatások szerint ugyanazon a táblán belül, eltérő talajtípusokon a kukorica tenyészidőszaka alatti összes evapotranszspiráció akár 300 mm-rel is eltérhet, elsősorban a textúra és a szervesanyag-tartalom különbségei miatt.",
-      "reason": "A „kumulatív” és a kötőjeles jelzőhalmozás tükörfordítás-ízű; az „összes evapotranszspiráció” és a feloldott szerkezet magyarosabb."
+      "severity": "medium",
+      "original": "rendszeres változékonyságot okoznak",
+      "suggested": "szisztematikus változékonyságot okoznak",
+      "reason": "Az angol \"systematic variability\" tükörfordítása itt félrevisz; a \"rendszeres\" inkább időbeli ismétlődésre utal, a \"szisztematikus\" a mintázatszerű térbeli eltérést adja vissza."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "Egy ilyen tábla egységes öntözése, vetőmagnormája vagy nitrogénadagolása eredendően nem hatékony.",
-      "suggested": "Egy ilyen táblán az egységes öntözés, a vetési norma vagy a nitrogén-kijuttatás eleve nem hatékony.",
-      "reason": "A „tábla vetőmagnormája” szerkezet hibás, a „vetési norma” a bevett szakkifejezés, a „nitrogén-kijuttatás” pedig természetesebb agronómiai terminus."
+      "severity": "medium",
+      "original": "a lejtők felső részét",
+      "suggested": "a vállhelyzeteket",
+      "reason": "Az angol \"shoulder positions\" domborzati-szaktani kifejezés; a \"lejtők felső része\" érthető, de kevésbé precíz a talajtani/topográfiai kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "olyan örökséget hagy, amely évekig megnehezíti a talajmintavételt",
+      "suggested": "olyan tartós hatást hagy maga után, amely még évek múltán is megnehezíti a talajmintavételt",
+      "reason": "Az \"örökséget hagy\" kissé idegenszerű ebben a műszaki-szakmai szövegben; a \"tartós hatást hagy maga után\" természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Studies have shown that differences in cumulative evapotranspiration during a maize growing season can be as large as three hundred millimetres between different soil types within the same field, driven primarily by differences in texture and organic matter content.",
+      "suggested": "Studies have shown that cumulative crop water use and evapotranspiration during a maize growing season can differ substantially between soils within the same field, largely because of differences in texture, rooting depth, and organic matter content; in some cases, the difference may reach on the order of hundreds of millimetres.",
+      "reason": "A 300 mm within-field ET difference is plausible only under specific conditions, but the statement is too precise and source-like without citation. Rooting depth and profile characteristics also strongly affect the difference, not only texture and organic matter."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "A nátrium által érintett (szódás) talajok szemléletes példái a szerkezet összeomlásának",
-      "suggested": "A nátrium által terhelt (szikes, pontosabban szódikus) talajok szemléletes példái a szerkezet összeomlásának",
-      "reason": "A „szódás talaj” pontatlan és nem szakszerű. Talajtani értelemben a sodic soils magyarul inkább „szódikus” vagy tágabban „szikes” talajok; a „szódás” köznyelvi, félrevezető."
+      "severity": "medium",
+      "original": "A talaj textúrája a homok-, iszap- és agyagfrakció arányát jelenti.",
+      "suggested": "A talaj szemcseösszetétele a homok-, iszap- és agyagfrakció arányát jelenti.",
+      "reason": "A magyar szöveg elején már bevezeti a 'szemcseösszetétel (textúra)' alakot; szakmailag és stilárisan következetesebb a 'szemcseösszetétel' használata fő terminusként."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a talaj minden lényeges tulajdonságát meghatározza",
+      "suggested": "a talaj legtöbb fontos tulajdonságát meghatározza",
+      "reason": "Az angol 'all the soil's relevant properties' tükörfordításban túl kategorikus. Magyarul természetesebb és szakmailag óvatosabb a 'legtöbb fontos tulajdonságát'."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A textúra azért kulcsfontosságú a precíziós mezőgazdaságban, mert meghatározza a talaj víztartó képességét, amely a csapadékra alapozott termesztési rendszerekben gyakran a legfontosabb termést befolyásoló tényező.",
+      "suggested": "A szemcseösszetétel azért kulcsfontosságú a precíziós mezőgazdaságban, mert meghatározza a talaj víztartó képességét, amely a csapadékra alapozott termesztési rendszerekben gyakran a termést leginkább befolyásoló tényező.",
+      "reason": "Természetesebb magyar szórend és terminológiai következetesség."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a vetési norma",
+      "suggested": "a vetőmagnorma",
+      "reason": "A 'seeding rate' magyar szaknyelvi megfelelője inkább 'vetőmagnorma' vagy 'vetési tőszám', mint a kissé anglicizáló 'vetési norma'."
     },
     {
       "language": "hu",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "Az eredmény szétiszapolt, csaknem vízzáró talaj",
-      "suggested": "Az eredmény diszpergált, csaknem vízzáró talaj",
-      "reason": "A „dispersed soil” szakszerű megfelelője itt a „diszpergált”, nem a „szétiszapolt”, amely képszerű, de talajtani szempontból pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Az eróziótól megfosztott dombtetők és lejtőváll-helyzetek jellemzően alacsony szervesanyag-tartalommal rendelkeznek",
-      "suggested": "Az erózió miatt lepusztult dombtetőkön és lejtővállakon jellemzően alacsony a szervesanyag-tartalom",
-      "reason": "Az eredeti megfogalmazás nehézkes és részben tükörfordításos. A „lejtőváll-helyzetek” is idegenszerű; magyarul természetesebb a „lejtővállakon”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "térbeli mintázata a talajminőség hasznos összesítő mutatója és a differenciált kezelési döntések kulcsfontosságú bemenő adata",
-      "suggested": "térbeli mintázata a talajminőség hasznos összesítő mutatója, és fontos bemenet a differenciált kezelési döntésekhez",
-      "reason": "A „bemenő adat” és a „differenciált kezelési döntések” ebben a formában angolos, nehézkes. A javított változat természetesebb magyar szaknyelv."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A precíziós gazdálkodás keretében ezek a gyakorlatok célzottan azokra a területekre irányíthatók",
-      "suggested": "A precíziós mezőgazdaságban ezek a gyakorlatok célzottan azokon a területeken alkalmazhatók",
-      "reason": "Az „irányíthatók” itt nem szerencsés szóválasztás; a gyakorlatokat nem „irányítják” területekre, hanem alkalmazzák. A terminológia is egységesebb a megadott szakterületi szóhasználattal."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A kationcserélő képesség (T-érték, angolul CEC)",
-      "suggested": "A kationcsere-kapacitás (CEC)",
-      "reason": "A CEC magyar megfelelője a szaknyelvben inkább „kationcsere-kapacitás”; a „T-érték” nem általános és félrevezető lehet, mert más talajtani mutatókra is használatos."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a talajoldat hidrogénion-koncentrációjának mértéke",
-      "suggested": "a talajoldat hidrogénion-aktivitását kifejező mutató",
-      "reason": "A pH szigorúan véve nem koncentrációt, hanem aktivitást fejez ki; ez szakmailag pontosabb megfogalmazás."
+      "original": "Az agyagtalaj ennek az ellentéte: apró szemcséi szorosan összetapadnak, a vizet erősen visszatartják és a tápanyagokat töltéssel rendelkező felszínükön megkötik",
+      "suggested": "Az agyagtalaj ennek az ellentéte: finom szemcséi miatt sok vizet tart vissza, és a tápanyagokat nagy fajlagos felületű, töltéssel rendelkező felszínén megköti",
+      "reason": "Az eredeti megfogalmazás leegyszerűsítő: nem pusztán arról van szó, hogy a szemcsék 'szorosan összetapadnak', hanem a finom szemcseméretből, nagy fajlagos felületből és felületi töltésekből következnek a tulajdonságok."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "The same principle applies to the application of sulphur to alkaline areas.",
-      "suggested": "A similar principle can apply to the site-specific application of acidifying amendments, such as elemental sulphur, in localized alkaline areas where economically and agronomically justified.",
-      "reason": "Az állítás túl általános. Alkalikus talajok kezelése elemi kénnel nem olyan általánosan alkalmazott és nem olyan egyértelműen analóg gyakorlat, mint a meszezés; erősen talaj-, mésztartalom- és gazdaságosságfüggő."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "Ugyanez az elv vonatkozik a kén kijuttatására a lúgos területeken.",
-      "suggested": "Hasonló elv érvényesülhet a savanyító hatású anyagok, például az elemi kén helyspecifikus kijuttatásánál a lúgos foltokban, ha ez talajtani és gazdaságossági szempontból indokolt.",
-      "reason": "A magyar szöveg az angol túláltalánosító állítását szó szerint viszi át; szakmailag pontosítani kell, mert ez nem univerzális gyakorlat."
+      "original": "In low-sodium, higher-calcium soils, by contrast, the clay particles bind into regularly structured micro- and macro-aggregates with shear planes that allow both water and roots to penetrate.",
+      "suggested": "In low-sodium, calcium-dominated soils, by contrast, clay particles are more likely to flocculate and form stable micro- and macro-aggregates, creating pore networks and structural planes that allow both water and roots to penetrate.",
+      "reason": "\"Shear planes\" is not the most appropriate general soil-structure term here; pore networks, cracks, and structural planes are more standard. Calcium promotes flocculation and aggregate stability, but the original wording is overly specific and slightly awkward technically."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "a kijuttatott kálium nagy részét a kicserélődési helyek megkötik",
-      "suggested": "a kijuttatott kálium nagy része a kationcserélő helyeken adszorbeálódik",
-      "reason": "A „kicserélődési helyek” és a „megkötik” kevésbé szakszerű; a talajtani terminológiában a „kationcserélő helyek” és az „adszorbeálódik” pontosabb."
+      "original": "A nátrium által terhelt (szikes, pontosabban szódikus) talajok szemléletes példái a szerkezet összeomlásának",
+      "suggested": "A nátrium által dominált kicserélhető kationösszetételű, azaz szódikus talajok szemléletes példái a szerkezet összeomlásának",
+      "reason": "A \"szikes\" gyűjtőfogalom, nem pontos megfelelője a \"sodic\" kifejezésnek. Szakmailag pontosabb a \"szódikus talaj\" használata, szükség esetén rövid magyarázattal."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A talajszerkezet arra utal, hogy az egyes homok-, iszap- és agyagszemcsék hogyan tömörülnek nagyobb egységekké, úgynevezett aggregátumokká.",
+      "suggested": "A talajszerkezet azt jelenti, hogy az egyes homok-, iszap- és agyagszemcsék hogyan kapcsolódnak össze nagyobb egységekké, úgynevezett aggregátumokká.",
+      "reason": "A \"tömörülnek\" itt félrevezető, mert nem egyszerű tömörödésről, hanem aggregálódásról van szó. A \"kapcsolódnak össze\" természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A rossz szerkezetű talaj lehet tömör (nincs látható aggregálódás)",
+      "suggested": "A rossz szerkezetű talaj lehet tömbös vagy szerkezet nélküli, azaz masszív (nincs látható aggregálódás)",
+      "reason": "Az angol \"massive\" talajtani értelemben nem egyszerűen \"tömör\". A \"masszív\" vagy \"szerkezet nélküli\" pontosabb szakkifejezés."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "a levelek elsárgulása az elégtelen vasfelvétel miatt",
-      "suggested": "a levelek elégtelen vasfelvétel miatti sárgulása",
-      "reason": "Természetesebb magyar szórend és tömörebb megfogalmazás."
+      "original": "Javítható szervesanyag-bevitellel, takarónövények termesztésével, a talajművelés csökkentésével és a járműforgalom kezelésével; és lerontható túlzott műveléssel",
+      "suggested": "Szervesanyag-bevitellel, takarónövények termesztésével, a talajművelés csökkentésével és a járműforgalom szabályozásával javítható; túlzott műveléssel viszont rontható",
+      "reason": "A mondat szórendje és a pontosvessző utáni \"és\" angolos. A javított változat gördülékenyebb magyarul."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a gyökérzet térhódítását",
+      "suggested": "a gyökerek terjedését",
+      "reason": "A \"root exploration\" itt nem \"térhódítás\", hanem a gyökerek talajban való terjedése, behálózása."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A szervesanyag fontos szerepet játszik a növényvédő szerek talajbeli sorsának meghatározásában is",
+      "suggested": "A szervesanyag fontos szerepet játszik abban is, hogy a növényvédő szerek hogyan viselkednek és milyen sorsra jutnak a talajban",
+      "reason": "A \"talajbeli sorsának meghatározásában\" érthető, de angolos és nehézkes. A javított változat természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "fontos bemenet a differenciált kezelési döntésekhez",
+      "suggested": "fontos input a differenciált kijuttatási és kezelési döntésekhez",
+      "reason": "A \"management decisions\" itt nem általános \"kezelési döntések\" csupán; precíziós mezőgazdasági kontextusban a kijuttatási/területkezelési döntésekre utal. Az \"input\" terminus is bevett ebben a szaknyelvben."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "low",
+      "original": "Although it typically constitutes only two to six per cent of the topsoil by weight in temperate arable soils",
+      "suggested": "Although it often constitutes only a few per cent of the topsoil by weight in temperate arable soils",
+      "reason": "The 2–6% range is plausible, but strongly soil- and management-dependent. Softening the claim avoids presenting a variable rule-of-thumb as a universal range."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "low",
+      "original": "Conservation tillage --- which leaves at least thirty per cent of plant residues on the soil surface and minimizes mechanical disturbance --- can reverse this trend.",
+      "suggested": "Conservation tillage --- often defined as leaving at least thirty per cent of crop residue on the soil surface and minimizing mechanical disturbance --- can help slow or, over time, reverse this trend.",
+      "reason": "The 30% residue threshold is a common definition, especially in U.S. usage, but definitions vary. Also, reversal of organic matter decline is usually gradual and context-dependent, so \"can help slow or, over time, reverse\" is more defensible."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "A DEM is a numerical representation of the land surface created from elevation data collected by GPS-equipped farm equipment, survey instruments, or remote sensing (such as lidar).",
-      "suggested": "A DEM is a numerical representation of the land surface created from elevation data collected by GNSS-equipped farm equipment, survey instruments, or remote sensing (such as lidar).",
-      "reason": "In precision agriculture, GNSS is the technically broader and more accurate term than GPS, since elevation data may come from multiple satellite constellations."
+      "original": "Soil pH is a measure of the concentration of hydrogen ions in the soil solution, expressed on a logarithmic scale from 0 (extremely acid) to 14 (extremely alkaline), with 7 being neutral.",
+      "suggested": "Soil pH is a measure related to the activity of hydrogen ions in the soil solution, expressed on a logarithmic scale in which 7 is neutral, lower values are more acidic, and higher values are more alkaline.",
+      "reason": "Strictly, pH is defined in terms of hydrogen ion activity rather than concentration. Also, presenting soil pH as a full 0–14 range is chemically generic but somewhat misleading in a soil context, where actual values usually occupy a narrower range."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "a tengerszint feletti magasság, a lejtőszög, a kitettség és a görbület",
-      "suggested": "a magasság, a lejtőszög, a kitettség és a görbület",
-      "reason": "A DEM-alapú topográfiai leírásban az elevation magyarul általában egyszerűen „magasság”; a „tengerszint feletti magasság” túl szűk és kissé nehézkes ebben a kontextusban."
+      "original": "A talaj pH-ja a talajoldat hidrogénion-aktivitását kifejező mutató, logaritmikus skálán kifejezve 0-tól (szélsőségesen savas) 14-ig (szélsőségesen lúgos), ahol a 7 a semleges érték.",
+      "suggested": "A talaj pH-ja a talajoldat hidrogénion-aktivitásával összefüggő mutató; logaritmikus skálán fejezzük ki, ahol a 7 a semleges érték, az ennél kisebb értékek savasabb, a nagyobbak lúgosabb kémhatást jeleznek.",
+      "reason": "A magyar szöveg ugyan pontosabb az 'aktivitás' szó miatt, de a 0–14-es teljes skála talajokra vonatkoztatva félrevezető lehet. A javítás szakmailag pontosabb és természetesebb."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a vízhozzáférhetőség rendszeres mintázata alakul ki a tájban",
-      "suggested": "a vízellátottság jellegzetes térbeli mintázata alakul ki a tájban",
-      "reason": "A „vízhozzáférhetőség” és a „rendszeres mintázat” angolos, kevésbé természetes magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a lejtőlábak, lejtőtalpak és mélyedések lefolyó vizet kapnak",
-      "suggested": "a lejtőlábak, lejtőtalpak és mélyedések összegyülekező vagy ráfolyó vizet kapnak",
-      "reason": "A „run-on water” nem egyszerűen „lefolyó víz”, hanem a magasabb térszínekről ráfolyó, ott összegyülekező víz."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "mélyebb tájhelyzeti pozíciókban",
-      "suggested": "alacsonyabban fekvő tájhelyzetekben",
-      "reason": "A „tájhelyzeti pozíciók” tükörfordítás; magyarul természetesebb az „alacsonyabban fekvő tájhelyzetek”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A meredek lejtők és a hosszú, megszakítatlan lejtőhosszak nagyobb lefolyási sebességet és eróziós erőt termelnek.",
-      "suggested": "A meredek lejtők és a hosszú, megszakítatlan lejtők nagyobb lefolyási sebességet és nagyobb eróziós hatást eredményeznek.",
-      "reason": "A „lejtőhossz” mint többes számú „lejtőhosszak” nehézkes, a „termelnek” pedig nem természetes ebben a műszaki kontextusban."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A domború (szétterítő) lejtők szétoszlatják a vizet, míg a homorú (összeterítő) lejtők koncentrálják",
-      "suggested": "A domború (divergens) lejtők szétterítik a vizet, míg a homorú (konvergens) lejtők összegyűjtik azt",
-      "reason": "A „divergens/konvergens” bevett geomorfológiai szakkifejezések; a jelenlegi megoldás magyarázó jellegű, de kevésbé szakszerű."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "Az erodált dombtetőkön az eke altalajt fordíthat ki -- amely gyakran meszes, szervesanyagban szegény és rossz szerkezetű --, kérgesedésre hajlamos, aszályérzékeny felszínt hagyva, amely rosszul terem.",
-      "suggested": "Az erodált dombtetőkön az eke altalajt fordíthat a felszínre -- ez gyakran meszes, szervesanyagban szegény és rossz szerkezetű --, így kérgesedésre hajlamos, gyorsan kiszáradó felszín alakul ki, amely gyenge termést ad.",
-      "reason": "A „droughty surface” nem egyszerűen „aszályérzékeny”, hanem inkább gyorsan kiszáradó, gyenge víztartó képességű felszínt jelent. A mondat szerkezete is természetesebb így."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
       "severity": "low",
-      "original": "Az alatta fekvő felhalmozódási övezetben mély, sötét, jó szerkezetű feltalaj biztosítja az erőteljes növekedést.",
-      "suggested": "Az alatta fekvő felhalmozódási övezetekben a mély, sötét, jó szerkezetű feltalaj erőteljes növekedést tesz lehetővé.",
-      "reason": "Az angol többes számú „zones” jelentése itt általánosabb; a magyar mondat így gördülékenyebb és kevésbé szó szerinti."
+      "original": "a tápanyag-hozzáférhetőséget",
+      "suggested": "a tápanyagok hozzáférhetőségét",
+      "reason": "A kötőjeles forma itt kissé tükörfordítás-ízű és nehézkes; a javított változat természetesebb magyar szaknyelvi megoldás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A DDM a felszín numerikus ábrázolása",
-      "suggested": "A DDM a felszín numerikus modellje",
-      "reason": "A „digital elevation model” magyar megfelelője bevett szaknyelvben inkább „digitális domborzatmodell”, ezért a definícióban is természetesebb a „numerikus modellje”."
+      "original": "A differenciált meszezés a precíziós mezőgazdaság egyik legrégebbi és legszélesebb körben alkalmazott gyakorlata.",
+      "suggested": "A változó dózisú meszezés a precíziós mezőgazdaság egyik legrégebbi és legszélesebb körben alkalmazott gyakorlata.",
+      "reason": "A 'variable-rate liming' bevett magyar megfelelője inkább 'változó dózisú meszezés'; ez jobban illeszkedik a precíziós mezőgazdasági terminológiához."
     },
     {
       "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "gyakran használják őket a kezelési zónák lehatárolásának bemenő adataiként",
-      "suggested": "gyakran használják őket a kezelési zónák lehatárolásához bemenő adatként",
-      "reason": "A „bemenő adataiként” erős tükörfordítás; magyar szaknyelvben a „bemenő adatként” vagy „inputadatként” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Az átlagos hőmérsékleti viszonyok, a fagymentes időszak hossza, valamint a csapadék mennyisége és eloszlása határozza meg, mely növények és fajták alkalmasak egy adott régióban.",
-      "suggested": "Az átlagos hőmérsékleti viszonyok, a fagymentes időszak hossza, valamint a csapadék mennyisége és eloszlása határozzák meg, mely növények és fajták alkalmasak egy adott régióban.",
-      "reason": "Az alany halmozott, ezért az állítmánynak többes számban kell állnia."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A csapadékra támaszkodó rendszerekben",
-      "suggested": "Öntözés nélküli termesztési rendszerekben",
-      "reason": "A 'rain-fed systems' magyar szaknyelvi megfelelője természetesebben az 'öntözés nélküli termesztési rendszerek', a jelenlegi megoldás tükörfordítás jellegű."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "A tenyészidőszak során kibontakozó hőmérsékleti, felhőzeti és csapadékmintázatok döntik el, hogy a termés eléri-e a lehetőségeit, vagy elmarad attól.",
-      "suggested": "A tenyészidőszak során alakuló hőmérsékleti, felhőzeti és csapadékviszonyok döntik el, hogy az állomány eléri-e a benne rejlő terméspotenciált, vagy elmarad attól.",
-      "reason": "A 'crop achieves its potential' nem a 'termés lehetőségeire', hanem a növényállomány terméspotenciáljára utal; a jelenlegi fordítás magyartalan és pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Egy víztaszító dombtetőn aszály idején a legrosszabb, árvizes évben pedig a legjobb lehet a hozam.",
-      "suggested": "Egy gyorsan lefolyó vizű dombtető aszály idején a tábla leggyengébben teljesítő része lehet, csapadékos évben viszont akár a legjobb is.",
-      "reason": "A 'hilltop that sheds water' itt nem 'víztaszító', hanem olyan fekvésű terület, ahonnan gyorsan lefolyik a víz. Az 'árvizes év' is túl erős, a 'flood year' mezőgazdasági szövegben inkább rendkívül csapadékos/nedves évként adható vissza."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a képlet G x E_ST x M alakot ölt",
-      "suggested": "a képlet G x E_ST x M formára bővül",
-      "reason": "Az 'alakot ölt' itt angolos, kevésbé természetes megfogalmazás; a 'formára bővül' vagy 'így írható fel' szakmailag és stilárisan jobb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A mélyedések hajlamosabbak a fagyra, mint a magasabb helyzetek",
-      "suggested": "A mélyebben fekvő területek fagyveszélyesebbek, mint a magasabban fekvő részek",
-      "reason": "A 'higher positions' fordítása magyarul természetesebben 'magasabban fekvő részek', a 'hajlamosabbak a fagyra' pedig kevésbé szakszerű."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A hőmérsékleti és nedvességi adatokat felhasználó modellek -- hőösszeg (GDD) vagy hidrotermális idő (HTT) formájában -- képesek előre jelezni",
-      "suggested": "A hőmérsékleti és nedvességi adatokra épülő modellek -- például a growing degree days (GDD) vagy a hidrotermális idő (HTT) alapján -- képesek előre jelezni",
-      "reason": "A GDD-t nem célszerű 'hőösszeg'ként visszafordítani, mert a megadott terminológiai elv szerint az angol rövidítés maradjon; a 'formájában' szerkezet is pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Több éves és évtizedes csapadék-, hőmérsékleti és szélsőséges események gyakoriságában bekövetkező ingadozások befolyásolják a mezőgazdasági termelékenységet.",
-      "suggested": "A csapadék, a hőmérséklet és a szélsőséges események gyakoriságának többéves és több évtizedes ingadozásai befolyásolják a mezőgazdasági termelékenységet.",
-      "reason": "A jelenlegi szerkezet nehézkes és szórendileg hibás; a javított változat világosabb és természetesebb magyar mondat."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A precíziós mezőgazdaság, amely a beavatkozások térben és időben történő, feltételekhez igazított alkalmazására épül, eredendően jobban felkészült ennek a megnövekedett változékonyságnak a kezelésére, mint az egységes gazdálkodás.",
-      "suggested": "A precíziós mezőgazdaság, amely a beavatkozások helyspecifikus, időben is összehangolt alkalmazására épül, eleve alkalmasabb e megnövekedett változékonyság kezelésére, mint az egységes kezelés.",
-      "reason": "Az 'uniform management' magyar szaknyelvi megfelelője itt inkább 'egységes kezelés', és a mondat a jelenlegi formában túl körülményes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A szántóföldi növény fejlődési stádiumok sorozatán halad végig -- csírázás, vegetatív növekedés, virágzás, szemtelítődés és érés --, amelyek mindegyike eltérő hőmérsékleti, víz-, fény- és tápanyagigénnyel rendelkezik.",
-      "suggested": "A kultúrnövény fejlődési szakaszok sorozatán megy keresztül -- csírázás, vegetatív növekedés, virágzás, szemkitelítődés és érés --, amelyek mindegyikének eltérő a hőmérséklet-, víz-, fény- és tápanyagigénye.",
-      "reason": "A „szemtelítődés” kevésbé bevett szakkifejezés, a „szemkitelítődés” természetesebb. A mondat szerkezete is gördülékenyebb így."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A hozam annak eredménye, hogy a növény milyen sikeresen fogja be a fényt, alakítja biomasszává, és osztja el azt a betakarított szervbe (szem, gumó, gyümölcs vagy rost).",
-      "suggested": "A hozam attól függ, hogy a növény milyen hatékonyan hasznosítja a fényt, alakítja azt biomasszává, majd a biomasszát milyen arányban irányítja a betakarított növényi részbe (szemtermésbe, gumóba, termésbe vagy rostba).",
-      "reason": "A „fogja be a fényt” és az „osztja el azt a betakarított szervbe” tükörfordítás-szerű, magyarul kevésbé természetes megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A betakarított termék és a teljes föld feletti biomassza arányát betakarítási indexnek (HI) nevezik.",
-      "suggested": "A betakarított termés és a teljes föld feletti biomassza arányát harvest indexnek (HI) nevezik.",
-      "reason": "A „betakarított termék” itt pontatlanabb; agronómiai szövegben a „betakarított termés” természetesebb. A terminus magyar megfelelője használható, de a szakirodalomban a „harvest index” is gyakori; ez pontosabb kapcsolódást ad az angol rövidítéshez."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A közép-missouri-i agyagpados talajokon az agyagréteg mélysége a termékenység elsődleges meghatározója: minél sekélyebb az agyagréteg, annál kisebb a gyökérzóna, annál kevesebb a növény számára hozzáférhető víz, és annál kiszolgáltatottabb a növény a nyári aszálynak.",
-      "suggested": "Közép-Missouri claypan talajain a claypan mélysége a növénytermesztési potenciál elsődleges meghatározója: minél sekélyebb ez a réteg, annál kisebb a gyökérzóna, annál kevesebb a növény számára hozzáférhető víz, és annál érzékenyebb az állomány a tenyészidőszaki aszályra.",
-      "reason": "A „termékenység” nem pontos megfelelője a „crop productivity”-nek; itt inkább termőképességről vagy termesztési potenciálról van szó. Az „agyagpad/agyaréteg” a claypan speciális talajtani jelentését csak részben adja vissza, ezért a terminus megtartása indokolt lehet."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Egyes táblákon az agyagréteg mélysége kevesebb mint húsz centimétertől több mint egy méterig terjed, ami hatalmas táblán belüli hozamkülönbséget eredményez, amely évről évre stabil, mivel egy állandó talajtulajdonság szabályozza.",
-      "suggested": "Egyes táblákon e réteg mélysége kevesebb mint húsz centimétertől több mint egy méterig változik, ami nagy, táblán belül is tartósan fennmaradó hozamkülönbségeket okoz, mivel azokat egy állandó talajtulajdonság határozza meg.",
-      "reason": "A „szabályozza” itt tükörfordítás-szerű; a „határozza meg” természetesebb. A mondat tömörebb és szakmailag gördülékenyebb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
+      "category": "passive_voice",
       "severity": "low",
-      "original": "Ezek a biotikus stresszek maguk is térben változóak -- a gyompopulációk foltosak, a rovarkárosítás a tábla szélein vagy bizonyos mikroklímájú területeken koncentrálódhat, a talajeredetű betegségek pedig gyakran meghatározott talajtípusokhoz vagy vízháztartási viszonyokhoz kötődnek.",
-      "suggested": "Ezek a biotikus stresszek térben is változók -- a gyompopulációk többnyire foltszerűek, a rovarfertőzések a tábla szélein vagy bizonyos mikroklímájú területeken összpontosulhatnak, a talajeredetű betegségek pedig gyakran meghatározott talajtípusokhoz vagy vízelvezetési viszonyokhoz kötődnek.",
-      "reason": "A „maguk is térben változóak” kissé nehézkes. Az angol „drainage conditions” pontosabb megfelelője itt a „vízelvezetési viszonyok”, nem általában a „vízháztartási viszonyok”."
+      "original": "amelyet rácshálós mintavételezésből vagy menet közbeni pH-szenzorokból állítanak elő",
+      "suggested": "amely rácshálós mintavételezésből vagy menet közbeni pH-szenzorok adataiból készül",
+      "reason": "Az eredeti szerkezet személytelenebb és nehézkesebb. A javított változat gördülékenyebb, természetesebb magyar megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Mivel a biotikus stresszeket élő szervezetek okozzák, időben is változóak: populációik az időjárás, a gazdálkodás (vetésforgó, növényvédőszer-kezelések) és a fajok közötti biológiai kölcsönhatások függvényében ingadoznak.",
-      "suggested": "Mivel a biotikus stresszeket élő szervezetek okozzák, időben is változnak: populációik az időjárás, a termesztési gyakorlat (vetésforgó, növényvédőszer-kijuttatás) és a fajok közötti biológiai kölcsönhatások hatására ingadoznak.",
-      "reason": "A „gazdálkodás” túl tág, a „termesztési gyakorlat” pontosabb. A „növényvédőszer-kezelések” helyett a „növényvédőszer-kijuttatás” szakmailag természetesebb."
+      "original": "a cél-pH-ra hozza",
+      "suggested": "a célzott pH-értékre állítsa be",
+      "reason": "A 'cél-pH' érthető, de kissé anglicizáló rövidítés. A 'célzott pH-érték' vagy 'kívánt pH-érték' természetesebb magyar szaknyelvi forma."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Az abiotikus stresszek -- az élettelen tényezők kedvezőtlen hatásai -- közé tartoznak a szélsőséges hőmérsékletek (fagy vagy hőstressz a virágzás idején), az aszály, a belvíz, a jégverés, a szélkár, a szikesedés, a tápanyaghiány vagy -toxicitás, a talaj tömörödése és a kedvezőtlen pH.",
-      "suggested": "Az abiotikus stresszek -- vagyis az élettelen környezeti tényezők kedvezőtlen hatásai -- közé tartoznak a szélsőséges hőmérsékletek (például fagy vagy hőstressz virágzáskor), az aszály, a vízborítás vagy belvíz, a jégverés, a szélkár, a sóstressz, a tápanyaghiány vagy -toxicitás, a talajtömörödés és a kedvezőtlen pH.",
-      "reason": "A „salinity” nem minden esetben azonos a „szikesedés”-sel; növényélettani kontextusban a „sóstressz” tágabb és pontosabb. A „waterlogging” megfelelője inkább „vízborítás” vagy „tartós víztelítettség”, a „belvíz” csak részben fedi."
+      "original": "A kationcsere-kapacitás (CEC)",
+      "suggested": "A kationcserélő képesség (CEC)",
+      "reason": "A fejezetcímben már a 'Kationcserélő képesség' szerepel, és ez a bevettebb magyar szakkifejezés. A szövegen belüli terminológiát érdemes egységesíteni."
     },
     {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A precíziós mezőgazdaság a térben stabil abiotikus stresszeket olyan gyakorlatokkal kezeli, mint a vetőmagnorma csökkentése az aszályérzékeny dombtetőkön, meszezés a savas zónákban vagy a vízelvezetés javítása a belvizes területeken.",
-      "suggested": "A precíziós mezőgazdaság a térben stabil abiotikus stresszekre olyan beavatkozásokkal reagál, mint a vetési norma csökkentése az aszályérzékeny dombtetőkön, a savanyú zónák meszezése vagy a vízelvezetés javítása a víznyomásos területeken.",
-      "reason": "A „vetőmagnorma” érthető, de a „vetési norma” természetesebb. A „savas zónák” helyett talajtani kontextusban a „savanyú zónák” bevettebb. A „kezeli” itt kissé mechanikus, a „reagál” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a léptékek folytonos tartományában jelentkezik",
-      "suggested": "a léptékek folytonos skáláján jelenik meg",
-      "reason": "A \"folytonos tartomány\" tükörfordításízű; a \"folytonos skála\" természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
+      "language": "en",
+      "category": "dubious_claim",
       "severity": "high",
-      "original": "fúrómaggal vett minták",
-      "suggested": "fúróval vett minták",
-      "reason": "Az angol \"auger samples\" nem feltétlenül magmintát jelent; a \"fúrómag\" félrevezető lehet, mert inkább magfúrásos mintára utal."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A talajt az egyik nagy feltáratlan végvidéknek nevezték",
-      "suggested": "A talajt gyakran az egyik utolsó feltáratlan határterületként említik",
-      "reason": "A \"feltáratlan végvidék\" hunglish jellegű, nehézkes fordulat; a \"határterület\" idiomatikusabb magyar megfelelő."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Az a lépték, amelyen egy tulajdonság változik, gyakorlati következményekkel jár arra nézve, milyen sűrűn kell mintázni, és milyen finoman lehet a gazdálkodást igazítani.",
-      "suggested": "Az a lépték, amelyen egy tulajdonság változik, gyakorlati szempontból meghatározza, milyen sűrűn kell mintát venni, és milyen finoman lehet a beavatkozásokat igazítani.",
-      "reason": "A mondat jelenlegi formája nehézkes; a \"mintázni\" itt kevésbé természetes, a \"gazdálkodást igazítani\" pedig pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "a geofizikai szenzorok -- amelyek nagy térbeli sűrűségben gyűjtenek méréseket, miközben a táblán áthúzzák őket --",
-      "suggested": "a geofizikai szenzorok -- amelyek nagy térbeli sűrűségben gyűjtenek méréseket, miközben végighúzzák őket a táblán --",
-      "reason": "Az \"áthúzzák őket\" itt ügyetlen és kissé félreérthető; a \"végighúzzák\" jobban visszaadja a vontatott terepi mérés jelentését."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A növényi tápanyagok hozzáférhetősége erősen időben változó tulajdonság.",
-      "suggested": "A növényi tápanyagok hozzáférhetősége erősen időben változó jellemző.",
-      "reason": "A \"tulajdonság\" itt kissé merev; a \"jellemző\" természetesebb magyar szaknyelvi megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A nitrogén még változékonyabb az időben",
-      "suggested": "A nitrogén időbeli változékonysága még nagyobb",
-      "reason": "Szakmailag és stilisztikailag pontosabb megfogalmazás, jobban illeszkedik a fejezet terminológiájához."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az egyetlen tenyészidőszakon belüli hőösszeg-felhalmozódás (GDD) hasznos mértéke a termikus környezet időbeli változékonyságának.",
-      "suggested": "Az egy tenyészidőszakon belüli hőösszeg-felhalmozódás (GDD) jól jellemzi a hőviszonyok időbeli változékonyságát.",
-      "reason": "Az \"egyetlen tenyészidőszakon belüli\" és a \"termikus környezet\" tükörfordításízű; a javasolt változat természetesebb magyar szaknyelv."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a növény vízellátottságát határozzák meg",
-      "suggested": "a növényállomány vízellátását alapvetően meghatározzák",
-      "reason": "A crop itt inkább állományra vagy termesztett növényre utal, nem egyetlen növényre; a \"növényállomány\" pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A gazdálkodók által megfigyelt összetett hozammintázatokat éppen a térben változó táblák és az időben változó időjárás kölcsönhatása hozza létre.",
-      "suggested": "A gazdálkodók által megfigyelt összetett hozammintázatokat éppen a táblán belüli térbeli változékonyság és az időben változó időjárás kölcsönhatása hozza létre.",
-      "reason": "A „térben változó táblák” pontatlan és kissé tükörfordítás-szerű; szakszerűbben a táblán belüli térbeli változékonyságra kell utalni."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Egy térben stabil talajtulajdonság (mint a textúra vagy egy korlátozó réteg mélysége) az adott év időjárásától függően különbözőképpen befolyásolja a hozamot.",
-      "suggested": "Egy térben stabil talajtulajdonság (például a talajtextúra vagy egy gyökérkorlátozó réteg mélysége) az adott év időjárásától függően eltérően befolyásolja a hozamot.",
-      "reason": "A „textúra” önmagában kevésbé természetes, a „korlátozó réteg” pedig túl szó szerinti; a talajtani szaknyelvben pontosabb a „talajtextúra” és a „gyökérkorlátozó réteg”."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "Ezt a kölcsönhatást ragadja meg a kiterjesztett hozamfüggvény: Hozam = f(G_ST x E_ST x M_ST), ahol a genetikai, környezeti és gazdálkodási komponensek mind a térben és az időben változnak.",
-      "suggested": "Ezt a kölcsönhatást a kiterjesztett hozamfüggvény ragadja meg: Hozam = f(G_ST x E_ST x M_ST), ahol a genetikai, környezeti és gazdálkodási tényezők egyaránt térben és időben változnak.",
-      "reason": "A javított szórend gördülékenyebb, a „tényezők” pedig természetesebb ebben a kontextusban, mint a „komponensek”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A térbeli és időbeli tényezők összes kombinációja által létrehozott egyedi növekedési kimenetek száma csillagászati, és ez az oka annak, hogy a hozam előrejelzése és egy adott hely-idő kombináció optimális gazdálkodásának meghatározása továbbra is ilyen nehéz feladat.",
-      "suggested": "A térbeli és időbeli tényezők összes kombinációja mellett kialakuló egyedi növekedési kimenetek száma szinte beláthatatlan, ezért továbbra is rendkívül nehéz előre jelezni a hozamot, és meghatározni az adott helyhez és időponthoz illeszkedő optimális gazdálkodási stratégiát.",
-      "reason": "Az eredeti mondat több ponton angolos szerkezetet követ („által létrehozott”, „hely-idő kombináció optimális gazdálkodása”); a javítás természetesebb magyar megfogalmazást ad."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A precíziós mezőgazdaság éppen ezeket a hozambefolyásoló kölcsönhatásokat tárja fel és kezeli, a genetikai és gazdálkodási döntéseket a környezet térbeli és időbeli változékonyságához igazítva.",
-      "suggested": "A precíziós mezőgazdaság éppen ezeket, a hozamot befolyásoló kölcsönhatásokat tárja fel és kezeli, a genetikai és a gazdálkodási döntéseket a környezet térbeli és időbeli változékonyságához igazítva.",
-      "reason": "A „hozambefolyásoló” jelzős összetétel nehézkes; a „hozamot befolyásoló” természetesebb és stilárisan tisztább."
+      "original": "Studies in the North American Great Plains have documented the loss of an average of six inches (fifteen centimetres) of topsoil from half of the cropland in some states, with devastating consequences for productivity.",
+      "suggested": "Studies in parts of the North American Great Plains have documented substantial topsoil loss from many cultivated hilltops and upper slopes, in some cases on the order of several inches, with major consequences for productivity.",
+      "reason": "The original gives a very specific statistic ('an average of six inches' from 'half of the cropland in some states') without citation and is likely too broad or source-dependent. This should be softened or sourced explicitly."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "A pivotal moment came in the early 1980s, when yield meters were first mounted on combine harvesters and farmers discovered that wheat yields varied by as much as ten tonnes per hectare within a single field.",
-      "suggested": "A pivotal period came in the late 1980s to early 1990s, when practical yield monitors began to be adopted on combine harvesters and farmers documented substantial within-field yield variation, sometimes amounting to several tonnes per hectare in wheat.",
-      "reason": "Az időzítés és a megfogalmazás túl kategorikus. A gyakorlati, szélesebb körben használt hozammérők inkább a késő 1980-as és korai 1990-es években terjedtek el, és a \"first mounted\" illetve a \"ten tonnes per hectare\" állítás túlzottan konkrét, forrás nélkül könnyen pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
       "severity": "medium",
-      "original": "Az egységes gazdálkodástól a differenciált kezelésig",
-      "suggested": "Az egységes gazdálkodástól a változó kezelésig",
-      "reason": "A fejezetcímben a \"variable management\" precíziós mezőgazdasági szövegkörnyezetben természetesebben adható vissza \"változó kezelés\" formában; a fejlesztői terminológiai elvárás is ezt támogatja."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "és az egész táblán egységes adagban juttatták ki az anyagokat",
-      "suggested": "és a teljes táblára egységes dózisban juttatták ki a kijuttatott anyagokat",
-      "reason": "Az \"adag\" itt kevésbé szakszerű, a precíziós agronómiai nyelvben a \"dózis\" a bevett kifejezés. Az \"anyagok\" önmagában túl általános."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Ennek a megközelítésnek megvolt az egyszerűség előnye",
-      "suggested": "Ennek a megközelítésnek az egyszerűség volt az előnye",
-      "reason": "Az eredeti megfogalmazás angolos, nehézkes szerkezet; a javasolt változat természetesebb magyar."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "inputot kapnak",
-      "suggested": "ráfordítást kapnak",
-      "reason": "Az \"input\" ebben a mondatban fölöslegesen anglicizáló; magyar szaknyelvben a \"ráfordítás\" természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A GPS ezt követő elérhetővé válásával a hozamadatok térbeli koordinátákhoz rendelhetők lettek, megszületve az első hozamtérképek, amelyek a termelés térbeli mintázatát jelenítették meg a táblán belül.",
-      "suggested": "A GPS későbbi elérhetővé válásával a hozamadatokat térbeli koordinátákhoz lehetett rendelni, így megszülettek az első hozamtérképek, amelyek megmutatták a termelés térbeli mintázatát a táblán belül.",
-      "reason": "A \"megszületve\" szerkezet tükörfordításos és nehézkes; a teljes mondat magyarosabb szórendet és igeszerkezetet igényel."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Talajtérképek, rácshálós mintavételezés és közelségi szenzorok a talajról és a tájról újabb térbeli információs rétegeket adtak.",
-      "suggested": "A talajfelvételezések, a rácshálós talajmintavétel és a proximális szenzorok újabb térbeli információrétegekkel egészítették ki a talajról és a tájról rendelkezésre álló adatokat.",
-      "reason": "A \"közelségi szenzorok\" kevésbé bevett, a \"proximális szenzorok\" szakmailag pontosabb. A mondat eredeti formája szórendileg is darabos."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Ahelyett, hogy bármely inputból egységes adagot juttatna ki az egész táblán",
-      "suggested": "Ahelyett, hogy bármely inputot egységes dózisban juttatnánk ki az egész táblára",
-      "reason": "Az „input” magyar szakszövegben itt inkább tárgyként természetes, az „adagot juttatna ki” szerkezet nehézkes. A „dózis” a precíziós mezőgazdasági terminológiában bevett."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "a beavatkozásokat -- műtrágyát, vetőmagot, növényvédő szert, meszet, öntözővizet -- akkor, ott és olyan mennyiségben alkalmazza",
-      "suggested": "az inputokat -- műtrágyát, vetőmagot, növényvédő szert, mészanyagot, öntözővizet -- akkor, ott és olyan mennyiségben juttassa ki",
-      "reason": "Az angol eredetiben az „inputs ... apply” szerepel; magyar agrárszaknyelvben a „kijuttat” pontosabb, mint az „alkalmaz”. A „mész” helyett a „mészanyag” vagy „meszezőanyag” szakmailag természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A kezelési zóna a táblán belüli olyan alterület",
-      "suggested": "A kezelési zóna a táblán belüli olyan részterület",
-      "reason": "Az „alterület” itt hunglish hatású és kevésbé természetes; a „részterület” a bevett magyar szakmai megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "mivel a terméshozam a talajtan, a biológia, az emberi tevékenység, a domborzat és a meteorológia komplex kölcsönhatásának eredménye",
-      "suggested": "mivel a terméshozam a talajtani, biológiai, antropogén, domborzati és meteorológiai tényezők összetett kölcsönhatásának eredménye",
-      "reason": "Az angol felsorolás tényezőtípusokra utal („edaphic, biological, anthropogenic...”), nem tudományterületekre. A jelenlegi fordítás jelentéseltolódást okoz."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A foszfor- és káliumkezelési zónák",
-      "suggested": "A foszfor- és kálium-kijuttatási zónák",
-      "reason": "A „management zones” itt az adott input kezelésére/kijuttatására szolgáló zónákat jelenti; a „kezelési zóna” önmagában rendben van, de összetételben a „kijuttatási zóna” természetesebb és pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a vetőmagnorma-zónák pedig a korábbi hozamtérképeken és a feltalaj vastagságán alapulnak",
-      "suggested": "a vetési norma zónái pedig a többéves hozamtérképeken és a termőréteg vastagságán alapulnak",
-      "reason": "A „vetőmagnorma-zóna” nehézkes tükörfordítás. A „topsoil depth” magyarul inkább „termőréteg vastagsága” vagy „feltalaj mélysége”; itt a „vastagság” a természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "egy gipszkezelésre kijelölt zóna, amelynek célja a kicserélhető nátrium csökkentése",
-      "suggested": "egy gipsz kijuttatására kijelölt zóna, amelynek célja a kicserélhető nátrium arányának csökkentése a kicserélőhelyeken",
-      "reason": "Az angol eredeti konkrétan az exchange sites-ra utal, ez a fordításból kimaradt. Emellett a szikes/szódikus talajok javításánál a gipsz nem közvetlenül a teljes nátriumtartalmat, hanem a kicserélhető nátrium arányát csökkenti."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A növény számára hozzáférhető vízkészlet",
-      "suggested": "A növények számára felvehető vízkészlet",
-      "reason": "A „plant available water capacity” bevett magyar megfelelője inkább „növények számára felvehető vízkészlet” vagy „hasznosítható vízkészlet”; a jelenlegi változat kevésbé szakszerű."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "a GPS a térbeli hivatkozáshoz, közelségi és távérzékelő szenzorok",
-      "suggested": "GPS a helymeghatározáshoz, valamint proximális és távérzékelési szenzorok",
-      "reason": "A „spatial referencing” itt nem „térbeli hivatkozás” a természetes magyar megfelelő. A „közelségi szenzor” félreérthető; a szaknyelvben a „proximális szenzor” bevettebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "differenciált kijuttatási (VRT) berendezések",
-      "suggested": "változó dózisú kijuttatást megvalósító (VRT) berendezések",
-      "reason": "A megadott terminológiai elvárás szerint a „változó dózisú kijuttatás” használandó."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A több szenzorból származó adatoknak a gazdálkodó tudásával és tapasztalatával való integrálása egy döntéstámogató rendszerbe -- ez az, ami a nyers információt cselekvőképes gazdálkodási ajánlásokká alakítja.",
-      "suggested": "A több szenzorból származó adatok gazdálkodói tudással és tapasztalattal való, döntéstámogató rendszerben történő integrálása alakítja a nyers információt gyakorlati gazdálkodási ajánlásokká.",
-      "reason": "Az eredeti mondat szórendje és szerkezete nehézkes, angolos. A javított változat gördülékenyebb és természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "cselekvőképes gazdálkodási ajánlásokká",
-      "suggested": "gyakorlati gazdálkodási ajánlásokká",
-      "reason": "Az „actionable” tükörfordítása („cselekvőképes”) magyartalan ebben a kontextusban; a „gyakorlati” vagy „közvetlenül alkalmazható” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Egyik fő akadály a talaj- és növényinformáció ritka volta a kezelt rendszerek összetettségéhez képest.",
-      "suggested": "Az egyik fő akadály, hogy a rendelkezésre álló talaj- és növényadatok sűrűsége nem arányos a kezelt rendszerek összetettségével.",
-      "reason": "A „ritka volta” és a „kezelt rendszerek” ebben a formában nehézkes, részben tükörfordításos megoldás. Az „adatok sűrűsége” természetesebb szakmai megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A geostatisztikai eljárások, különösen a krigelés, a precíziós mezőgazdaság központi eszközeivé váltak",
-      "suggested": "A geostatisztikai eljárások, különösen a kriging, a precíziós mezőgazdaság alapvető eszközeivé váltak",
-      "reason": "A „krigelés” kevésbé szabványos és idegenül hat; a szaknyelvben gyakoribb a „kriging”. A „központi eszközök” helyett az „alapvető eszközök” természetesebb magyar megfogalmazás."
+      "original": "Nitrogen, in the form of nitrate, is highly mobile in water and tends to accumulate in lower landscape positions where water converges.",
+      "suggested": "Nitrogen, especially in the form of nitrate, is highly mobile in water; depending on drainage and redox conditions, it may leach downward, move laterally toward lower landscape positions, or be lost there through denitrification rather than simply accumulate.",
+      "reason": "Saying nitrate 'tends to accumulate' in lower positions is an oversimplification. In wet lower positions nitrate is often reduced and lost via denitrification, so accumulation is not universal."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "A precíziós mezőgazdaság nem egyszerűsíti ezt a bonyolultságot; hanem eszközöket és keretet biztosít annak megértéséhez és az arra való reagáláshoz.",
-      "suggested": "A precíziós mezőgazdaság nem egyszerűsíti ezt a bonyolultságot, hanem eszközöket és keretet ad a megértéséhez és a rá adott válaszok kialakításához.",
-      "reason": "A pontosvessző utáni „hanem” itt szórendileg és stilárisan darabos. Az „arra való reagálás” tükörfordításos; a javított változat gördülékenyebb."
+      "original": "és hajlamos a alacsonyabban fekvő tájhelyzetekben felhalmozódni",
+      "suggested": "és hajlamos az alacsonyabban fekvő tájhelyzetekben felhalmozódni",
+      "reason": "Nyelvtani hiba: 'a alacsonyabban' helyett 'az alacsonyabban'."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "amelyekkel a változékonyság ismerete jobb mezőgazdasággá alakítható",
-      "suggested": "amelyek révén a változékonyságról szerzett ismeretek hatékonyabb gazdálkodási döntésekké alakíthatók",
-      "reason": "A „jobb mezőgazdasággá alakítható” szó szerinti, angolos megoldás. A magyar szaknyelvben természetesebb a tudás döntésekké vagy gyakorlatokká alakításának hangsúlyozása."
+      "original": "a tájhelyzeti pozícióhoz",
+      "suggested": "a tájhelyzethez",
+      "reason": "A 'tájhelyzeti pozíció' tükörfordítás-szerű és redundáns; magyarul természetesebb a 'tájhelyzet'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A domborzat fontossága a precíziós mezőgazdaság számára a digitális domborzatmodellek (DDM, angolul DEM) széles körű elterjedéséhez vezetett.",
+      "suggested": "A domborzat jelentősége miatt a precíziós mezőgazdaságban széles körben használják a digitális domborzatmodelleket (DEM).",
+      "reason": "A mondat nehézkes, és a developer utasítás szerint a DEM maradjon angolul. A 'DDM' rövidítés itt nem szükséges."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A DDM a felszín numerikus modellje, amelyet GPS-sel felszerelt mezőgazdasági gépekkel, geodéziai műszerekkel vagy távérzékeléssel (például lidar technológiával) gyűjtött magassági adatokból állítanak elő.",
+      "suggested": "A DEM a felszín numerikus reprezentációja, amelyet GNSS-szel felszerelt mezőgazdasági gépekkel, geodéziai műszerekkel vagy távérzékeléssel (például lidarral) gyűjtött magassági adatokból állítanak elő.",
+      "reason": "A developer utasítás szerint a GNSS maradjon angolul; a 'lidar technológiával' körülményes, a 'numerikus reprezentáció' közelebb áll a szakmai szóhasználathoz."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "lefolyás-felhalmozódás",
+      "suggested": "vízgyűjtő terület / flow accumulation",
+      "reason": "A 'flow accumulation' bevett GIS-kifejezés, a 'lefolyás-felhalmozódás' szokatlan és nehézkes magyarítás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "gyakran használják őket a kezelési zónák lehatárolásához bemenő adatként",
+      "suggested": "gyakran használják őket a kezelési zónák lehatárolásának bemenő adataiként",
+      "reason": "A 'bemenő adatként' angolos szerkezet; magyarul természetesebb a 'bemenő adataiként' vagy 'inputjaként'."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Precision agriculture, with its emphasis on matching inputs to conditions in space and time, is inherently better suited to coping with this increased variability than uniform management.",
+      "suggested": "Precision agriculture, with its emphasis on matching inputs to conditions in space and time, can be better suited to coping with increased variability than uniform management, depending on data quality, timeliness, and the management decisions implemented.",
+      "reason": "The original is too absolute. Precision agriculture often improves adaptation to spatial and temporal variability, but outcomes depend on sensing quality, decision rules, economics, and operational execution."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "száznapos érésűeket",
+      "suggested": "száznapos tenyészidejűeket",
+      "reason": "In Hungarian agronomic usage for maize, 'tenyészidejű' is more precise and natural than 'érésű' in this context."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "százhúsznapos érésűeket",
+      "suggested": "százhúsznapos tenyészidejűeket",
+      "reason": "Same terminology issue: 'tenyészidejű' is the standard agronomic phrasing here."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a változékonyság újabb rétegét képezi, amely a tábla és a táblán belüli léptékben hat",
+      "suggested": "a változékonyság egy további szintjét adja, amely táblaszinten és táblán belüli léptékben érvényesül",
+      "reason": "The original is understandable but slightly calqued from English ('introduces yet another layer'). The suggested version is more idiomatic Hungarian."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hidrotermális idő (HTT)",
+      "suggested": "hydrothermal time (HTT)",
+      "reason": "Per the terminology instruction, English technical terms such as GDD/HTT should remain in English rather than being partially translated."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "de pontosságuk azon múlik, hogy a táblán belüli mikroklíma-változékonyságot ragadják meg, nem csupán egy távoli meteorológiai állomás adatait",
+      "suggested": "de pontosságuk azon múlik, hogy megragadják-e a táblán belüli mikroklíma-változékonyságot, és ne csupán egy távoli meteorológiai állomás adataira támaszkodjanak",
+      "reason": "The original ending is slightly awkward in Hungarian because it mixes object structures. The suggested version is more fluent and syntactically balanced."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A precíziós mezőgazdaság, amely a beavatkozások helyspecifikus, időben is összehangolt alkalmazására épül",
+      "suggested": "A precíziós mezőgazdaság, amely a beavatkozások térben és időben a helyi viszonyokhoz igazított alkalmazására épül",
+      "reason": "This is more idiomatic and aligns better with standard Hungarian phrasing for precision agriculture than the somewhat literal 'helyspecifikus, időben is összehangolt'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A betakarított termés és a teljes föld feletti biomassza arányát harvest indexnek (HI) nevezik.",
+      "suggested": "A betakarított termés és a teljes föld feletti biomassza arányát betakarítási indexnek (HI) nevezik.",
+      "reason": "Indokolatlan angol terminus maradt a magyar szövegben; a „betakarítási index” bevett magyar szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Közép-Missouri claypan talajain a claypan mélysége a növénytermesztési potenciál elsődleges meghatározója:",
+      "suggested": "Közép-Missouri claypan talajain a claypan réteg mélysége a termőképesség elsődleges meghatározója:",
+      "reason": "A „növénytermesztési potenciál” itt tükörfordítás-szerű és nehézkes; a „termőképesség” természetesebb magyar agronómiai megfogalmazás. A második „claypan” előtt a „réteg” pontosítja a jelentést."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gyökérzet a szántóföldi növény rejtett fele, és a növény és a talaj közötti kritikus kapcsolódási felület.",
+      "suggested": "A gyökérzet a növény rejtett fele, és a növény valamint a talaj közötti kulcsfontosságú kapcsolódási zóna.",
+      "reason": "A „rejtett fele” és „kritikus kapcsolódási felület” angolos, merev megfogalmazás; a javított változat természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Bármi, ami korlátozza a gyökérnövekedést -- tömörödés, sekély agyagréteg, fragipán, belvíz, szikesedés, szélsőséges pH vagy alumíniumtoxicitás --, csökkenti a növény víz- és tápanyag-hozzáférését, és hozamveszteséget okoz.",
+      "suggested": "Bármi, ami korlátozza a gyökérnövekedést -- talajtömörödés, sekély agyagzáró réteg, fragipán, vízborítás, szikesedés, szélsőséges pH vagy alumíniumtoxicitás --, csökkenti a növény víz- és tápanyagfelvételi lehetőségeit, és terméscsökkenést okoz.",
+      "reason": "A „tömörödés” túl általános, a „sekély agyagréteg” nem pontos megfelelője a clay pannek, a „belvíz” nem minden esetben pontos fordítása a waterloggingnak, és a „hozamveszteség” helyett a „terméscsökkenés” gördülékenyebb ebben a mondatban."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A kultúrnövény fejlődési szakaszok sorozatán megy keresztül -- csírázás, vegetatív növekedés, virágzás, szemkitelítődés és érés --, amelyek mindegyikének eltérő a hőmérséklet-, víz-, fény- és tápanyagigénye.",
+      "suggested": "A kultúrnövény fejlődési szakaszok sorozatán megy keresztül -- csírázás, vegetatív növekedés, virágzás, szemtelítődés és érés --, és mindegyik szakasznak eltérő a hőmérséklet-, víz-, fény- és tápanyagigénye.",
+      "reason": "A „szemkitelítődés” helyett a „szemtelítődés” a bevettebb alak, és a mondatszerkezet a javított változatban természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a rovarfertőzések a tábla szélein vagy bizonyos mikroklímájú területeken összpontosulhatnak",
+      "suggested": "a rovar-kártevők fellépése a tábla szélein vagy bizonyos mikroklímájú területeken összpontosulhat",
+      "reason": "Az angol „insect infestations” nem feltétlenül „rovarfertőzés”; magyar agronómiai szövegben a „rovar-kártevők fellépése” vagy „kártétele” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a növényvédő szereket csak ott és akkor alkalmazza, ahol és amikor a kártevőpopulációk meghaladják a gazdasági küszöbértéket",
+      "suggested": "a növényvédő szereket csak ott és akkor juttatja ki, ahol és amikor a kártevő-populációk meghaladják a gazdasági kártételi küszöböt",
+      "reason": "A „kijuttatja” szakmailag pontosabb, és a „gazdasági kártételi küszöb” a bevett növényvédelmi terminus."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a vízelvezetés javítása a víznyomásos területeken",
+      "suggested": "a vízelvezetés javítása a vízállásos vagy tartósan vízzel telített területeken",
+      "reason": "A „víznyomásos terület” itt nem természetes magyar agronómiai kifejezés a waterlogged areas fordítására."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "The rate of progression through these stages is governed primarily by temperature, quantified as growing degree days.",
+      "suggested": "The rate of progression through these stages is governed primarily by temperature, often approximated using growing degree days, though photoperiod and vernalization are also important in many crops.",
+      "reason": "Az állítás túl általános: számos kultúrában a fotoperiódus és a vernalizáció is lényegesen befolyásolja a fejlődési ütemet, nem csak a hőmérséklet."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "low",
+      "original": "Decades of plant breeding have increased the harvest index of major crops --- most famously through the short-stemmed cereal varieties of the Green Revolution, which shifted energy from straw production to grain production.",
+      "suggested": "Decades of plant breeding increased the harvest index of many major crops, most famously through the semi-dwarf cereal varieties of the Green Revolution, which increased partitioning to grain and reduced lodging.",
+      "reason": "A „shifted energy” leegyszerűsítő megfogalmazás; a Green Revolution hatása pontosabban a szemtermésbe irányuló biomassza-allokáció és a megdőlés csökkenése révén írható le."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A mezőgazdasági táblák változékonyságát két alapvető dimenzió mentén írhatjuk le: a tér (hol jelentkezik) és az idő (mikor jelentkezik).",
+      "suggested": "A mezőgazdasági táblákon megfigyelhető változékonyságot két alapvető dimenzió mentén írhatjuk le: térben (hol jelentkezik) és időben (mikor jelentkezik).",
+      "reason": "A „a tér és az idő” ebben a formában kissé tükörfordítás-szerű; a magyar szaknyelvben természetesebb a „térben és időben” szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a talaj foszfor- és pH-értékei jellemzően tízes-százas métereken változnak",
+      "suggested": "a talaj foszfor-tartalma és pH-ja jellemzően több tíz-száz méteres léptékben változik",
+      "reason": "A „foszfor- és pH-értékei” szerkezet pontatlan és nehézkes; a „foszfor-tartalma és pH-ja” természetesebb magyar szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Ismét mások, mint a kiinduló kőzetanyag / az anyakőzet, az egész tábla kiterjedésén belül nem változnak számottevően.",
+      "suggested": "Megint más tulajdonságok, például a kiinduló kőzetanyag vagy az anyakőzet, a tábla teljes területén belül alig változnak.",
+      "reason": "Az eredeti mondat szórendje és a perjeles megoldás szerkesztetlen hatású; a javított változat gördülékenyebb és egységesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A valóságban a talajfolytonosság szomszédos elemei nem érzékelhetően különböznek egymástól, de a távolság növekedésével meglehetősen eltérővé válhatnak.",
+      "suggested": "A valóságban a talajfolytonosság egymás melletti részei szemmel láthatóan nem különülnek el, nagyobb távolságban viszont már jelentős különbségek mutatkozhatnak.",
+      "reason": "A „szomszédos elemei” és a „nem érzékelhetően különböznek” erősen angolos, nehézkes megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "a geofizikai szenzorok -- amelyek nagy térbeli sűrűségben gyűjtenek méréseket, miközben végighúzzák őket a táblán -- a legígéretesebb eszközök ennek megvalósítására",
+      "suggested": "a geofizikai szenzorok -- amelyek nagy térbeli felbontásban gyűjtenek adatokat, miközben végighalnak a táblán vagy végighúzzák őket rajta -- a legígéretesebb eszközök közé tartoznak ennek megvalósításában",
+      "reason": "A „végighúzzák őket” személytelen és ügyetlen, a „térbeli sűrűségben gyűjtenek méréseket” pedig kevéssé természetes magyar szaknyelvi fordulat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A növényi tápanyagok hozzáférhetősége erősen időben változó jellemző.",
+      "suggested": "A növényi tápanyagok hozzáférhetősége erősen időben változó tulajdonság.",
+      "reason": "A „jellemző” itt kevésbé pontos; a „tulajdonság” jobban illik a szöveg fogalomhasználatához."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A nitrogén időbeli változékonysága még nagyobb, mivel mineralizáció, nitrifikáció, denitrifikáció, kilúgzás és növényi felvétel egyaránt hatással van rá",
+      "suggested": "A nitrogén időbeli változékonysága még nagyobb, mivel a mineralizáció, a nitrifikáció, a denitrifikáció, a kimosódás és a növényi felvétel egyaránt befolyásolja",
+      "reason": "A „kilúgzás” érthető, de agronómiai magyarban a „kimosódás” gyakoribb; emellett a névelők és az igealak javítják a mondat természetességét."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "Az egy tenyészidőszakon belüli hőösszeg-felhalmozódás (GDD) jól jellemzi a hőviszonyok időbeli változékonyságát.",
+      "suggested": "Az egy tenyészidőszakon belüli hőösszeg-alakulás (GDD) jól jellemzi a hőviszonyok időbeli változékonyságát.",
+      "reason": "A „hőösszeg-felhalmozódás” érthető, de magyarul a „hőösszeg-alakulás” vagy egyszerűen „hőösszeg” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "nem lenne szükség differenciált gazdálkodásra",
+      "suggested": "nem lenne szükség helyspecifikus gazdálkodásra",
+      "reason": "A precíziós mezőgazdaság szaknyelvében a 'site-specific management' bevett magyar megfelelője inkább a 'helyspecifikus gazdálkodás'; a 'differenciált gazdálkodás' érthető, de kevésbé pontos terminus ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egy gyökérkorlátozó réteg mélysége",
+      "suggested": "a gyökérfejlődést korlátozó réteg mélysége",
+      "reason": "A 'gyökérkorlátozó réteg' kissé tükörfordítás-ízű; magyarul természetesebb és szakmailag pontosabb a 'gyökérfejlődést korlátozó réteg'."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "A térbeli és időbeli tényezők összes kombinációja mellett kialakuló egyedi növekedési kimenetek száma szinte beláthatatlan",
+      "suggested": "A térbeli és időbeli tényezők összes kombinációja mellett kialakuló egyedi növényfejlődési kimenetek száma szinte beláthatatlan",
+      "reason": "A 'növekedési kimenetek' angolos megfogalmazás; a 'növényfejlődési kimenetek' vagy 'növényállapotok' természetesebb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Ezt a kölcsönhatást a kiterjesztett hozamfüggvény ragadja meg",
+      "suggested": "Ezt a kölcsönhatást a kiterjesztett hozamfüggvény írja le",
+      "reason": "A 'ragadja meg' stilárisan elfogadható, de tudományos-szakkönyvi szövegben a 'írja le' természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "wrong_date",
+      "severity": "critical",
+      "original": "Fordulópontot jelentett az 1980-as évek eleje, amikor az első hozammérőket szerelték fel kombájnokra, és a gazdálkodók felfedezték, hogy a búzahozamok egyetlen táblán belül akár tíz tonna per hektárral is eltérhetnek.",
+      "suggested": "Fordulópontot jelentett az 1980-as évek vége és az 1990-es évek eleje, amikor a gyakorlatban is elterjedni kezdtek a kombájnokra szerelt hozammérők, és a gazdálkodók dokumentálták, hogy a táblán belüli hozamkülönbségek jelentősek lehetnek, búzában esetenként több tonna hektáronkénti eltéréssel.",
+      "reason": "Az angol szöveg is a late 1980s to early 1990s időszakot adja meg; az 1980-as évek eleje túl korai. A „tíz tonna per hektár” búzában erősen valószínűtlen és nincs benne a forrásszövegben; az angol csak „several tonnes per hectare”-t állít."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A GPS későbbi elérhetővé válásával a hozamadatokat térbeli koordinátákhoz lehetett rendelni, így megszülettek az első hozamtérképek, amelyek megmutatták a termelés térbeli mintázatát a táblán belül.",
+      "suggested": "A GPS későbbi elérhetőségével a hozamadatokat georeferálni lehetett, így létrejöttek az első hozamtérképek, amelyek megmutatták a termelés térbeli mintázatát a táblán belül.",
+      "reason": "A „térbeli koordinátákhoz lehetett rendelni” körülményes; a szakmailag bevett megfelelő a „georeferálni”. A terminológia pontosítása indokolt."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Átlagos tápanyag-ellátottság és pH meghatározásához kevert talajmintát vettek, és a teljes táblára egységes dózisban juttatták ki a kijuttatott anyagokat.",
+      "suggested": "Az átlagos tápanyag-ellátottság és pH meghatározásához összetett talajmintát vettek, majd a teljes táblán egységes dózisban juttatták ki a szükséges anyagokat.",
+      "reason": "A „kevert talajminta” helyett a magyar szaknyelvben gyakoribb az „összetett talajminta”. A „juttatták ki a kijuttatott anyagokat” tautologikus, stilárisan hibás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A terméshozamot a tábla teljes betakarításaként mérték, egyetlen számot kapva, amely semmit sem árult el a táblán belüli változékonyságról.",
+      "suggested": "A terméshozamot a teljes tábláról betakarított mennyiség alapján határozták meg, így csak egyetlen értéket kaptak, amely semmit sem mondott a táblán belüli változékonyságról.",
+      "reason": "A „a tábla teljes betakarításaként mérték” tükörfordítás-ízű és magyartalan; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A modern mezőgazdaság története részben arról szól, hogyan alakult át a kis, jól ismert parcellák gondos, egyéni gazdálkodása nagy, gépesített táblák egységes kezelésévé -- majd hogyan tér vissza a precíziós mezőgazdaság megjelenésével a differenciált gazdálkodás felé, immár nem a személyes tapasztalatra, hanem adatokra építve.",
+      "suggested": "A modern mezőgazdaság története részben annak a története, hogyan vált a kis, jól ismert parcellákon folytatott gondos, egyéni gazdálkodás nagy, gépesített táblák egységes kezelésévé -- majd a precíziós mezőgazdaság megjelenésével hogyan mozdult el ismét a differenciált gazdálkodás felé, immár nem személyes helyismeretre, hanem adatokra támaszkodva.",
+      "reason": "Az eredeti mondat kissé nehézkes és részben tükörfordításos; a javasolt változat gördülékenyebb, és a „personal knowledge” jelentését pontosabban adja vissza „személyes helyismeret”-ként."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A talajfelvételezések, a rácshálós talajmintavétel és a proximális szenzorok újabb térbeli információrétegekkel egészítették ki a talajról és a tájról rendelkezésre álló adatokat.",
+      "suggested": "A talajfelvételezés, a rácshálós talajmintavétel és a proximális szenzorok további térbeli információrétegekkel egészítették ki a talajról és a domborzatról rendelkezésre álló adatokat.",
+      "reason": "A „talajfelvételezések” itt kevésbé természetes, az egyes szám gyűjtőfogalomként jobb. Az angol „landscape” ebben a kontextusban inkább „domborzat”-ként adható vissza, mert a fejezet a termőhelyi térbeli változékonyság tényezőire utal."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Ahelyett, hogy bármely inputot egységes dózisban juttatnánk ki az egész táblára, az SSM célja, hogy az inputokat -- műtrágyát, vetőmagot, növényvédő szert, mészanyagot, öntözővizet -- akkor, ott és olyan mennyiségben juttassa ki, amennyire szükséges a terméshozam optimalizálásához a környezeti hatás minimalizálása mellett.",
+      "suggested": "Ahelyett, hogy bármely inputot egységes dózisban juttatnánk ki az egész táblára, az SSM célja, hogy az inputokat -- műtrágyát, vetőmagot, növényvédő szert, mészanyagot, öntözővizet -- akkor, oda és olyan mennyiségben juttassa ki, amikor, ahol és amennyire ez a terméshozam optimalizálásához szükséges, a környezeti hatások minimalizálása mellett.",
+      "reason": "Az „akkor, ott” ebben a szerkezetben kissé természetellenes; a magyar szaknyelvben a „amikor, ahol és amennyire szükséges” gördülékenyebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A kezelési zóna a táblán belüli olyan részterület, amely a hozamot korlátozó tényezők viszonylag homogén kombinációjával rendelkezik, és amelyhez egy adott inputból egyetlen adag rendelhető.",
+      "suggested": "A kezelési zóna a táblán belüli olyan részterület, amelyet a hozamot korlátozó tényezők viszonylag homogén kombinációja jellemez, és amelyen egy adott inputból egységes dózis alkalmazható.",
+      "reason": "Az „egyetlen adag rendelhető” tükörfordítás-ízű és agronómiai szövegben kevésbé természetes; az „egységes dózis alkalmazható” szakmailag és stilisztikailag jobb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A foszfor- és kálium-kijuttatási zónák például gyakran talajvizsgálati térképeken alapulnak, míg a nitrogén-kezelési zónákat a szervesanyag-tartalom, a hozammintázatok és a növényállomány-érzékelés kombinációjából vezethetik le.",
+      "suggested": "A foszfor- és kálium-kijuttatási zónák például gyakran talajvizsgálati térképeken alapulnak, míg a nitrogén-kezelési zónákat a szervesanyag-tartalom, a hozammintázatok és a növényállomány-érzékelés együttes figyelembevételével jelölik ki.",
+      "reason": "A „kombinációjából vezethetik le” angolos, nehézkes megfogalmazás; a „együttes figyelembevételével jelölik ki” természetesebb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A meszezési zónák pH-térképeken, az öntözési zónák a talajtextúrán és a domborzaton, a vetési norma zónái pedig a többéves hozamtérképeken és a termőréteg vastagságán alapulnak.",
+      "suggested": "A meszezési zónák pH-térképeken, az öntözési zónák a talajtextúrán és a domborzaton, a vetőmagnorma-zónák pedig a többéves hozamtérképeken és a feltalaj mélységén alapulnak.",
+      "reason": "A „vetési norma” kevésbé bevett, mint a „vetőmagnorma”, a „topsoil depth” pedig inkább „feltalaj mélysége”, nem általánosan „termőréteg vastagsága”."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Például egy gipsz kijuttatására kijelölt zóna, amelynek célja a kicserélhető nátrium arányának csökkentése a kicserélőhelyeken, irrelevánssá válik, miután a kezelés hatott.",
+      "suggested": "Például egy gipszkijuttatásra kijelölt zóna, amelynek célja a kicserélhető nátrium mennyiségének csökkentése a kationcserélő helyeken, irrelevánssá válik, miután a kezelés kifejtette hatását.",
+      "reason": "A „sodium on exchange sites” pontosabban „kicserélhető nátrium ... a kationcserélő helyeken”; az „arány” itt nem feltétlenül pontos, és a „kicserélőhelyek” terminológiailag pongyola."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A növények számára felvehető vízkészlet ezzel szemben a textúrától függ, amely mezőgazdasági szemszögből állandó, így az öntözési kezelési zónák igen stabilak az idő során.",
+      "suggested": "A növények számára felvehető vízkészlet ezzel szemben a talajtextúrától függ, amely mezőgazdasági szempontból állandónak tekinthető, így az öntözési zónák időben általában igen stabilak.",
+      "reason": "A „mezőgazdasági szemszögből” kevésbé természetes, az „öntözési kezelési zónák” redundáns, az „az idő során” pedig angolos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az egységes gazdálkodásról a differenciált kezelésre való áttérést technológiák sora tette lehetővé: GPS a helymeghatározáshoz, valamint proximális és távérzékelési szenzorok a talaj- és növénytulajdonságok nagy térbeli sűrűségű méréséhez, térinformatikai rendszerek (GIS) a térbeli adatok kezeléséhez és megjelenítéséhez, geostatisztikai módszerek a mérések közötti interpolációhoz és a bizonytalanság számszerűsítéséhez, valamint változó dózisú kijuttatást megvalósító (VRT) berendezések az inputok helyspecifikus adagolásához.",
+      "suggested": "Az egységes gazdálkodásról a változó kezelésre való áttérést technológiák sora tette lehetővé: GPS a helymeghatározáshoz, valamint proximális és távérzékelési szenzorok a talaj- és növénytulajdonságok nagy térbeli sűrűségű méréséhez, térinformatikai rendszerek (GIS) a térbeli adatok kezeléséhez és megjelenítéséhez, geostatisztikai módszerek a mérések közötti interpolációhoz és a bizonytalanság számszerűsítéséhez, valamint változó dózisú kijuttatást lehetővé tevő (VRT) berendezések az inputok helyspecifikus adagolásához.",
+      "reason": "A fejezet terminológiájához jobban illik a „variable management” = „változó kezelés”; a „megvalósító berendezések” helyett a „lehetővé tevő berendezések” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A közelségi szenzorok közül a talaj látszólagos elektromos vezetőképességét (ECa) mérők bizonyultak különösen sokoldalúnak.",
+      "suggested": "A proximális szenzorok közül a talaj látszólagos elektromos vezetőképességét (ECa) mérő eszközök bizonyultak különösen sokoldalúnak.",
+      "reason": "A megadott terminológiai elv szerint a „proximális” megtartandó; a „mérők” helyett az „eszközök” világosabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A több szenzorból származó adatok gazdálkodói tudással és tapasztalattal való, döntéstámogató rendszerben történő integrálása alakítja a nyers információt gyakorlati gazdálkodási ajánlásokká.",
+      "suggested": "A több szenzorból származó adatoknak a gazdálkodó tudásával és tapasztalatával, egy döntéstámogató rendszerben történő integrálása alakítja a nyers információt gyakorlati gazdálkodási ajánlásokká.",
+      "reason": "Az eredeti mondat nehezen követhető; az átrendezett szórend természetesebb és egyértelműbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A rendelkezésre álló technológiák ellenére a helyspecifikus gazdálkodás teljes potenciálja még nem valósult meg.",
+      "suggested": "A rendelkezésre álló technológiák ellenére a helyspecifikus gazdálkodásban rejlő teljes potenciált még nem sikerült kiaknázni.",
+      "reason": "A „teljes potenciálja még nem valósult meg” tükörfordítás-ízű és kevésbé természetes magyarul; a „kiaknázni” idiomatikusabb ebben a szakmai kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A hozamtérképek az adott év összes tényezőjének integrált eredményét mutatják",
+      "suggested": "A hozamtérképek azt mutatják meg, hogy az adott évben az összes hatótényező együttesen milyen eredményt adott",
+      "reason": "Az „integrált eredmény” itt angolos megfogalmazás; magyarul természetesebb az „együttes hatás eredménye” jellegű kifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az időjárás hatásának elválasztása a talaj, a gazdálkodás és a biológia hatásaitól továbbra is nehéz feladat.",
+      "suggested": "Az időjárás hatásának elkülönítése a talaj, a termesztéstechnológia és a biológiai tényezők hatásától továbbra is nehéz feladat.",
+      "reason": "A „gazdálkodás” túl általános az angol „management” fordítására; agronómiai szövegben a „termesztéstechnológia” vagy „kezelés” pontosabb. A „biológia” helyett a „biológiai tényezők” szakmailag természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "a talaj- és növényfolyamatokat a léptékek között összekötő jobb modelleket",
+      "suggested": "jobb modelleket, amelyek összekapcsolják a talaj- és növényfolyamatokat a különböző léptékek között",
+      "reason": "Az eredeti szerkezet nehézkes és angolos; az átfogalmazás gördülékenyebb magyar mondatszerkesztést ad."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a mintavételezetlen helyek értékeit jelzik előre",
+      "suggested": "a nem mintavételezett helyek értékeit becslik",
+      "reason": "A kriging szakmailag gyakran „becslésként” jelenik meg magyarul; a „mintavételezetlen” kevésbé természetes, a „nem mintavételezett” bevettebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A precíziós mezőgazdaság nem egyszerűsíti ezt a bonyolultságot",
+      "suggested": "A precíziós mezőgazdaság nem csökkenti ezt az összetettséget",
+      "reason": "A „bonyolultság” itt kissé nehézkes és az „egyszerűsíti” szóval együtt angolos hatású; az „összetettség” szakmai szövegben természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a rá adott válaszok kialakításához",
+      "suggested": "és ahhoz, hogy a gazdálkodó megfelelően reagáljon rá",
+      "reason": "A „rá adott válaszok kialakítása” tükörfordítás-ízű; a javasolt változat természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Corwin, D. L. and Lesch, S. M. (2005a) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, pp. 11--43.",
+      "suggested": "Corwin, D. L. and Lesch, S. M. (2005) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, pp. 11--43.",
+      "reason": "The suffix 'a' is normally used only when the same author-year combination appears multiple times in the reference list. No corresponding 2005b entry by Corwin and Lesch is present here."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Corwin, D. L., Lesch, S. M., Shouse, P. J., Soppe, R. and Ayars, J. E. (2003a) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *Agronomy Journal*, 95, pp. 352--364.",
+      "suggested": "Corwin, D. L., Lesch, S. M., Shouse, P. J., Soppe, R. and Ayars, J. E. (2003) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *Agronomy Journal*, 95, pp. 352--364.",
+      "reason": "The suffix 'a' appears unnecessary unless there is also a 2003b item for the same author-year set elsewhere in the chapter."
     },
     {
       "language": "en",
       "category": "factual_error",
       "severity": "high",
-      "original": "Birrel, S. J., Sudduth, K. A. and Borgelt, S. C. (1995) 'Crop yield mapping: comparison of yield monitors and mapping techniques'",
-      "suggested": "Birrell, S. J., Sudduth, K. A. and Borgelt, S. C. (1995) 'Crop yield mapping: comparison of yield monitors and mapping techniques'",
-      "reason": "The author surname is misspelled; the correct spelling is Birrell, not Birrel."
-    },
-    {
-      "language": "hu",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "Birrel, S. J., Sudduth, K. A. and Borgelt, S. C. (1995) 'Crop yield mapping: comparison of yield monitors and mapping techniques'",
-      "suggested": "Birrell, S. J., Sudduth, K. A. and Borgelt, S. C. (1995) 'Crop yield mapping: comparison of yield monitors and mapping techniques'",
-      "reason": "A szerző vezetékneve hibásan szerepel; a helyes alak: Birrell."
+      "original": "Nielsen, D. R., Biggar, J. W. and Erh, K. T. (1973) 'Spatial variability of field-measured soil-water properties', *Hilgardia*, 42, pp. 215--260.",
+      "suggested": "Nielsen, D. R., Biggar, J. W. and Erh, K. T. (1973) 'Spatial variability of field-measured soil-water properties', *Hilgardia*, 42, pp. 215--259.",
+      "reason": "This classic Hilgardia paper is commonly cited with the page range 215--259; 260 is likely an off-by-one bibliographic error."
     },
     {
       "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "Nielson, D. R., Biggar, J. W. and Erh, K. T. (1973) 'Spatial variability of field-measured soil-water properties'",
-      "suggested": "Nielsen, D. R., Biggar, J. W. and Erh, K. T. (1973) 'Spatial variability of field-measured soil-water properties'",
-      "reason": "The first author's surname is misspelled; the correct spelling is Nielsen, not Nielson."
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Verhagen, J., Bouma, J. and Steeg, J. (1995) 'Site-specific management: balancing three levels of input optimization', in P. C. Robert, R. H. Rust and W. E. Larson (eds) *Proceedings of the Second International Conference on Site-Specific Management for Agricultural Systems*, Madison, WI: ASA-CSSA-SSSA, pp. 247--262.",
+      "suggested": "Verhagen, J., Bouma, J. and Van Diepen, C. A. (1995) 'Site-specific management: balancing three levels of input optimization', in P. C. Robert, R. H. Rust and W. E. Larson (eds) *Proceedings of the Second International Conference on Site-Specific Management for Agricultural Systems*, Madison, WI: ASA-CSSA-SSSA, pp. 247--262.",
+      "reason": "The author 'Steeg, J.' looks suspicious for this well-known Dutch modeling literature. This entry may be misattributed or incomplete; the third author is often cited differently in related publications. It should be checked against the proceedings."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Corwin, D. L. and Lesch, S. M. (2005a) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, pp. 11--43.",
+      "suggested": "Corwin, D. L. and Lesch, S. M. (2005) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, pp. 11--43.",
+      "reason": "Az 'a' utótag csak akkor indokolt, ha ugyanettől a szerzőpárostól ugyanabban az évben több tétel is szerepel a fejezet irodalomjegyzékében. Itt ilyen nem látszik."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Corwin, D. L., Lesch, S. M., Shouse, P. J., Soppe, R. and Ayars, J. E. (2003a) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *Agronomy Journal*, 95, pp. 352--364.",
+      "suggested": "Corwin, D. L., Lesch, S. M., Shouse, P. J., Soppe, R. and Ayars, J. E. (2003) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *Agronomy Journal*, 95, pp. 352--364.",
+      "reason": "A '2003a' jelölés valószínűleg felesleges, hacsak nincs külön 2003b tétel is ugyanettől a szerzői kombinációtól."
     },
     {
       "language": "hu",
       "category": "factual_error",
       "severity": "high",
-      "original": "Nielson, D. R., Biggar, J. W. and Erh, K. T. (1973) 'Spatial variability of field-measured soil-water properties'",
-      "suggested": "Nielsen, D. R., Biggar, J. W. and Erh, K. T. (1973) 'Spatial variability of field-measured soil-water properties'",
-      "reason": "Az első szerző vezetékneve hibásan szerepel; a helyes alak: Nielsen."
+      "original": "Nielsen, D. R., Biggar, J. W. and Erh, K. T. (1973) 'Spatial variability of field-measured soil-water properties', *Hilgardia*, 42, pp. 215--260.",
+      "suggested": "Nielsen, D. R., Biggar, J. W. and Erh, K. T. (1973) 'Spatial variability of field-measured soil-water properties', *Hilgardia*, 42, pp. 215--259.",
+      "reason": "Ennek a gyakran hivatkozott cikknek a terjedelme jellemzően 215--259-ként szerepel; a 260 valószínűleg bibliográfiai hiba."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Verhagen, J., Bouma, J. and Steeg, J. (1995) 'Site-specific management: balancing three levels of input optimization', in P. C. Robert, R. H. Rust and W. E. Larson (eds) *Proceedings of the Second International Conference on Site-Specific Management for Agricultural Systems*, Madison, WI: ASA-CSSA-SSSA, pp. 247--262.",
+      "suggested": "Verhagen, J., Bouma, J. and [ellenőrizendő harmadik szerző] (1995) 'Site-specific management: balancing three levels of input optimization', in P. C. Robert, R. H. Rust and W. E. Larson (eds) *Proceedings of the Second International Conference on Site-Specific Management for Agricultural Systems*, Madison, WI: ASA-CSSA-SSSA, pp. 247--262.",
+      "reason": "A 'Steeg, J.' szerzőnév gyanús; érdemes az eredeti konferenciakötet alapján ellenőrizni, mert a tétel szerzői adatai valószínűleg pontatlanok."
     }
   ]
 }

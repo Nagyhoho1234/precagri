@@ -1,1174 +1,1126 @@
 {
   "chapter": "ch17",
-  "total_issues": 146,
+  "total_issues": 140,
   "fixes": [
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A precíziós mezőgazdaság ezt a rést ígéri bezárni azzal, hogy az inputokat a táblán belüli helyi adottságokhoz igazítja.",
-      "suggested": "A precíziós mezőgazdaság azt ígéri, hogy csökkenti ezt a veszteséget azáltal, hogy az inputokat a táblán belüli helyi adottságokhoz igazítja.",
-      "reason": "A „rést bezárni” angol mintájú, természetellenes megfogalmazás; magyarul itt a „veszteség csökkentése” vagy „különbség mérséklése” idiomatikusabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A változó vetőmagmennyiségű vetés a növénypopulációt a különböző talajzónák termőképességéhez igazítja.",
-      "suggested": "A változó dózisú vetés a vetőmagnormát, illetve a tőszámot a különböző talajzónák termőképességéhez igazítja.",
-      "reason": "A „változó vetőmagmennyiségű vetés” nehézkes és nem bevett szakkifejezés. Precíziós mezőgazdaságban a „változó dózisú vetés”, „vetőmagnorma” és „tőszám” használata pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Mindegyik esetben ugyanaz a gazdasági haszon érvényesül: a pazarlás csökkentése és az egyébként elvesző hozam kiaknázása.",
-      "suggested": "Mindegyik esetben ugyanaz az elv érvényesül gazdasági előnyként: csökken a pazarlás, és hasznosíthatóvá válik az a hozam, amely egyébként elveszne.",
-      "reason": "Az „elvesző hozam kiaknázása” szókapcsolat magyartalan és szemantikailag suta; a javított változat természetesebb."
+      "original": "A gazdálkodók mindenekelőtt üzletemberek.",
+      "suggested": "A gazdálkodók mindenekelőtt vállalkozók.",
+      "reason": "Az „üzletemberek” kissé idegenül hat mezőgazdasági szövegben; a „vállalkozók” természetesebb és szakmailag is pontosabb magyar megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Az automatizált kormányrendszerek például közvetlenül nem változtatják meg, hogy mit juttatnak a táblára, de csökkentik az átfedést a munkamenetek között, növelik a gépek effektív munkaszélességét, és lehetővé teszik, hogy az operátorok hosszabb ideig, kisebb fáradtsággal dolgozzanak.",
-      "suggested": "Az automatizált kormányzási rendszerek például közvetlenül nem változtatják meg a kijuttatott inputokat, de csökkentik az átfedést a menetek között, növelik a gépek tényleges munkaszélességének kihasználását, és lehetővé teszik, hogy a gépkezelők hosszabb ideig, kisebb fáradtsággal dolgozzanak.",
-      "reason": "A „kormányrendszer” és „operátor” itt kevésbé természetes; a „menetek között” és a „tényleges munkaszélesség kihasználása” szakmailag és stilárisan pontosabb."
+      "original": "A változó dózisú vetés a vetőmagnormát, illetve a tőszámot a különböző talajzónák termőképességéhez igazítja.",
+      "suggested": "A változó dózisú vetés a vetőmagnormát, illetve a tőszámot a különböző kezelési zónák termőképességéhez igazítja.",
+      "reason": "A megadott terminológia szerint a „kezelési zóna” a preferált szakkifejezés; a „talajzóna” itt szűkebb és kevésbé pontos."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A helyspecifikus dokumentáció jogi védelmet nyújt a növényvédőszer-felhasználási szabálytalanságra vonatkozó vádakkal szemben.",
-      "suggested": "A helyspecifikus dokumentáció jogi védelmet nyújthat a növényvédő szerek helytelen kijuttatására vonatkozó kifogásokkal vagy eljárásokkal szemben.",
-      "reason": "Az eredeti mondat tükörfordítás-ízű és nehézkes; a „chemical misapplication” magyarul nem feltétlenül „szabálytalanságra vonatkozó vád”, hanem helytelen kijuttatás miatti kifogás vagy jogvita."
+      "original": "A precíziós mezőgazdaság azt ígéri, hogy csökkenti ezt a veszteséget azáltal, hogy az inputokat a táblán belüli helyi adottságokhoz igazítja.",
+      "suggested": "A precíziós mezőgazdaság célja ennek a veszteségnek a mérséklése azáltal, hogy az inputokat a táblán belüli helyi adottságokhoz igazítja.",
+      "reason": "Az „azt ígéri” angolos, marketinges hangulatú fordulat; a „célja” vagy „lehetővé teszi” természetesebb tudományos-szakmai stílusban."
     },
     {
       "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "és erősíthetik a hiteligényléseket, mert következetes gazdálkodási minőséget igazolnak.",
-      "suggested": "és erősíthetik a hitelkérelmeket, mert igazolhatják a gazdálkodás következetességét és a menedzsment minőségét.",
-      "reason": "A „hiteligénylések erősítése” és a „gazdálkodási minőség” pontatlan. Az angol „loan applications” inkább „hitelkérelmek”, a „management quality” pedig „a menedzsment minősége” vagy „a gazdálkodás színvonala”."
+      "category": "word_order",
+      "severity": "low",
+      "original": "Mindegyik esetben ugyanaz az elv érvényesül gazdasági előnyként: csökken a pazarlás, és hasznosíthatóvá válik az a hozam, amely egyébként elveszne.",
+      "suggested": "Mindegyik esetben ugyanaz az elv érvényesül: csökken a pazarlás, és realizálható az a hozam, amely egyébként elveszne.",
+      "reason": "A „gazdasági előnyként” betoldás nehézkes, a „hasznosíthatóvá válik a hozam” pedig kevésbé idiomatikus; a „realizálható” szakmailag természetesebb."
     },
     {
       "language": "hu",
-      "category": "mistranslation",
+      "category": "terminology",
       "severity": "medium",
-      "original": "Ahogyan Griffin, Shockley és Mark amellett érvelt, a precíziós mezőgazdaságot nem csupán a jövedelmezőségre gyakorolt átlagos hatása, hanem a gazdálkodói jövedelem időbeli szóródásának csökkentési képessége alapján is értékelni kell.",
-      "suggested": "Ahogyan Griffin, Shockley és Mark is érveltek, a precíziós mezőgazdaságot nemcsak a jövedelmezőségre gyakorolt átlagos hatása, hanem az alapján is értékelni kell, hogy mennyire képes csökkenteni a gazdasági jövedelem időbeli ingadozását.",
-      "reason": "Az „amellett érvelt” szerkezet itt nem természetes, a „gazdálkodói jövedelem szóródása” pedig kevésbé idiomatikus, mint az „időbeli ingadozás”."
+      "original": "Az automatizált kormányzási rendszerek például közvetlenül nem változtatják meg a kijuttatott inputokat, de csökkentik az átfedést a menetek között, növelik a gépek tényleges munkaszélességének kihasználását, és lehetővé teszik, hogy a gépkezelők hosszabb ideig, kisebb fáradtsággal dolgozzanak.",
+      "suggested": "Az automatizált kormányzási rendszerek például közvetlenül nem változtatják meg a kijuttatott inputok mennyiségét, de csökkentik az átfedést a menetek között, javítják a munkaszélesség kihasználását, és lehetővé teszik, hogy a gépkezelők hosszabb ideig, kisebb fáradtsággal dolgozzanak.",
+      "reason": "A „megváltoztatják a kijuttatott inputokat” pontatlan; itt nem maguk az inputok, hanem azok mennyisége vagy kijuttatási mintázata a releváns."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A precíziós rendszerek által generált adatok javíthatják az értékesítési döntéseket, mivel pontosabb hozambecsléseket tesznek lehetővé betakarítás előtt, és erősíthetik a hitelkérelmeket, mert igazolhatják a gazdálkodás következetességét és a menedzsment minőségét.",
+      "suggested": "A precíziós rendszerekből származó adatok javíthatják az értékesítési döntéseket, mivel betakarítás előtt pontosabb hozambecslést tesznek lehetővé, és a hitelkérelmeket is alátámaszthatják, mert igazolhatják a gazdálkodás következetességét és az irányítás színvonalát.",
+      "reason": "A „generált adatok” és a „menedzsment minősége” tükörfordítás-ízű; a javasolt változat természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Ahogyan Griffin, Shockley és Mark is érveltek, a precíziós mezőgazdaságot nemcsak a jövedelmezőségre gyakorolt átlagos hatása, hanem az alapján is értékelni kell, hogy mennyire képes csökkenteni a gazdasági jövedelem időbeli ingadozását.",
+      "suggested": "Ahogyan Griffin, Shockley és Mark is érvelnek, a precíziós mezőgazdaságot nemcsak a jövedelmezőségre gyakorolt átlagos hatása, hanem az alapján is értékelni kell, hogy mennyire képes csökkenteni a gazdasági eredmény időbeli ingadozását.",
+      "reason": "A „gazdasági jövedelem” itt nem szerencsés terminus; a „gazdasági eredmény” vagy „üzemi jövedelem” természetesebb. Az igeidő is jobb jelen időben, ha általános szakirodalmi állításról van szó."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "since the first yield monitors appeared on combines in the early 1990s",
+      "suggested": "since yield monitors began to be adopted on combines in the late 1980s and early 1990s",
+      "reason": "Az „első”/korai elterjedés időzítése így pontosabb és kevésbé kategorikus; a hozammonitorok fejlesztése és megjelenése már a késő 1980-as években megindult, ezért az „early 1990s” mint kizárólagos kezdet vitatható."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "A high-accuracy RTK-GNSS guidance system may cost tens of thousands of dollars",
-      "suggested": "A high-accuracy RTK-GNSS guidance system can cost several thousand to tens of thousands of dollars, depending on whether it is purchased as a complete integrated package and whether RTK correction service or base-station infrastructure is included.",
-      "reason": "Az állítás túl általános és könnyen túlzónak hat: önmagában egy RTK-alapú automata kormányzási rendszer sok esetben nem feltétlenül kerül \"tens of thousands\" kategóriába, csak teljes rendszerrel, kijelzővel, vevővel, vezérléssel és korrekciós infrastruktúrával együtt."
+      "original": "A high-accuracy RTK-GNSS guidance system can cost several thousand to tens of thousands of dollars, depending on whether it is purchased as a complete integrated package and whether RTK correction service or base-station infrastructure is included., and a variable-rate planter can represent a significant fraction of a farm's annual revenue.",
+      "suggested": "A high-accuracy RTK-GNSS guidance system can cost from several thousand to tens of thousands of dollars, depending on whether it is purchased as a complete integrated package and whether RTK correction service or base-station infrastructure is included. A variable-rate planter can also represent a significant fraction of a farm's annual revenue.",
+      "reason": "The original contains a punctuation/structure error (\"included., and\") that makes the sentence technically malformed and obscures the cost comparison."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "hozammonitorokról",
-      "suggested": "hozamtérképező rendszerekről",
-      "reason": "A \"yield monitor\" magyar szaknyelvi megfelelője inkább \"hozamtérképező rendszer\" vagy \"hozammérő rendszer\"; a \"hozammonitor\" hunglish jellegű és kevésbé természetes."
+      "severity": "medium",
+      "original": "hozamtérképező rendszerekről",
+      "suggested": "hozammonitorokról",
+      "reason": "The English source says \"yield monitors,\" not \"yield mapping systems.\" In precision agriculture terminology, \"hozammonitor\" is the more accurate equivalent here."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "változó dózisú vezérlőkről",
-      "suggested": "változó dózisú kijuttatás vezérlőegységeiről",
-      "reason": "A \"variable-rate controllers\" fordítása így szakmailag pontosabb; önmagában a \"változó dózisú vezérlő\" hiányos és magyartalanul tömör."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "egy változó adagolású vetőgép",
-      "suggested": "egy változó dózisú kijuttatásra képes vetőgép",
-      "reason": "A megadott terminológia szerint a \"variable-rate\" megfelelője \"változó dózisú kijuttatás\"; a \"változó adagolású\" kevésbé egységes szakkifejezés."
+      "severity": "medium",
+      "original": "változó dózisú kijuttatás vezérlőegységeiről",
+      "suggested": "változó dózisú kijuttatást vezérlő egységekről",
+      "reason": "More natural Hungarian technical phrasing; avoids a slightly awkward compressed modifier chain."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "amely minden releváns költséget és hasznot megragad",
-      "suggested": "amely minden releváns költséget és hasznot figyelembe vesz",
-      "reason": "A \"megragad\" itt angolos tükörfordítás (captures); magyarul természetesebb a \"figyelembe vesz\"."
+      "original": "Éves előfizetési díjak műholdas korrekciós jelekre, szoftverlicencekre és felhőalapú adatplatformokra ma már általánosak.",
+      "suggested": "Ma már általánosak a műholdas korrekciós jelekhez, a szoftverlicencekhez és a felhőalapú adatplatformokhoz kapcsolódó éves előfizetési díjak.",
+      "reason": "The original is understandable but sounds like a literal English calque. The suggested version is more idiomatic Hungarian."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A precíziós mezőgazdasági technológiák hasznai ugyanilyen sokrétűek.",
-      "suggested": "A precíziós mezőgazdasági technológiák előnyei ugyanilyen sokrétűek.",
-      "reason": "Gazdasági szövegben a \"benefits\" lehet \"haszon\", de ebben a felsorolásban az \"előnyök\" természetesebb és stilárisan jobb, mert nem minden tétel közvetlen pénzügyi haszon."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A leggyakrabban használtak a nettó jelenérték (NPV) és a belső megtérülési ráta (IRR), amelyek mindketten figyelembe veszik a pénz időértékét",
-      "suggested": "A leggyakrabban használt eszközök a nettó jelenérték (NPV) és a belső megtérülési ráta (IRR), amelyek egyaránt figyelembe veszik a pénz időértékét",
-      "reason": "A \"használtak\" névszói használata és a \"mindketten\" tárgyakra vonatkoztatva magyartalan; az \"egyaránt\" természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "elvileg elfogadandó",
-      "suggested": "elvileg elfogadható",
-      "reason": "Az \"acceptable\" jelentésére az \"elfogadható\" természetesebb; az \"elfogadandó\" modoros és kissé tükörfordítás-szerű."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Mivel ez meghaladja a mezőgazdaságban szokásos tőkeköltséget, a beruházás indokoltnak tűnik.",
-      "suggested": "Mivel ez meghaladja a gazdálkodó tőkeköltségét, a beruházás megtérülőnek, illetve gazdaságilag indokoltnak tűnik.",
-      "reason": "Az angol eredetiben nem általános ágazati tőkeköltségről, hanem a farmer saját tőkeköltségéről van szó; a jelenlegi fordítás jelentést módosít."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "amely évtizedekre biztosítja a termékenységet",
-      "suggested": "amely évtizedeken át fenntartja a termelékenységet",
-      "reason": "Az angol eredetiben \"sustains productivity\" szerepel, ami inkább \"termelékenység\", nem \"termékenység\"."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Hasznos megkülönböztetés -- amelyet elsőként Griffin és munkatársai tettek --, hogy a precíziós technológiákat két nagy kategóriára osztják: automatizált technológiák és adatintenzív technológiák.",
-      "suggested": "Egy hasznos megkülönböztetésre, amelyet Griffin és munkatársai vezettek be, a precíziós technológiákat két nagy kategóriába sorolja: automatizált és adatintenzív technológiákra.",
-      "reason": "Az eredeti mondat angolos szerkezetű és nehézkes. A „tettek” itt tükörfordítás, a „vezettek be” természetesebb magyar szaknyelvi megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "GNSS-kormányzórendszerek (fénysáv és automata kormányzás)",
-      "suggested": "GNSS-alapú kormányzási rendszerek (lightbar/fénysáv és automata kormányzás)",
-      "reason": "A „kormányzórendszer” kevésbé bevett, a „GNSS-alapú kormányzási rendszerek” természetesebb szakmai megfogalmazás. A lightbar terminus megőrzése is indokolt lehet."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a legkonzisztensebben pozitív gazdaságossággal bírnak",
-      "suggested": "gazdaságosságuk mutatja a legkövetkezetesebben kedvező képet",
-      "reason": "A „konzisztensebben pozitív gazdaságosság” hunglish jellegű, magyarul körülményes és szokatlan."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "minimális többlet-gazdálkodási szakértelmet igényelnek",
-      "suggested": "kevés többletmenedzsmentet vagy kiegészítő szakértelmet igényelnek",
-      "reason": "A „többlet-gazdálkodási szakértelem” tükörfordítás, magyarul nem természetes ebben a jelentésben."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Egy fénysáv vagy automata kormányzórendszer csökkenti az átfedést a munkamenetek között",
-      "suggested": "Egy fénysávos rendszer vagy automata kormányzás csökkenti az átfedést a menetek között",
-      "reason": "A „munkamenetek” itt nem szokásos agrárszakmai kifejezés; a „menetek” a bevett terminus."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a kormányrendszereket a kereskedelmi bevezetés óta gyorsan fogadták el",
-      "suggested": "a kormányzási rendszerek a piaci megjelenésük óta gyorsan terjedtek",
-      "reason": "Az „elfogadták” az adoption tükörfordítása; magyar szaknyelvben a „terjedtek” vagy „széles körben elterjedtek” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "42 láb széles kultivátor",
-      "suggested": "42 láb munkaszélességű kultivátor",
-      "reason": "Műszaki szövegben a „munkaszélességű” pontosabb és természetesebb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "35 akkerrel több megművelt területet eredményezett",
-      "suggested": "35 acre-rel nagyobb megművelt területet eredményezett",
-      "reason": "Az „akker” nem bevett magyar szakmai alak; ha az eredeti mértékegység megőrzése a cél, az „acre” használata indokoltabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "tulajdonlási költségeket",
-      "suggested": "tőkeköltségeket vagy géptulajdonlási költségeket",
-      "reason": "A „tulajdonlási költség” önmagában idegenszerű; agrárközgazdasági szövegben pontosabb a „géptulajdonlási költség” vagy kontextustól függően a „tőkeköltség”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "fejfordulatokban és az ékalakú sorokban",
-      "suggested": "a fordulókban és az ék alakú táblarészeken",
-      "reason": "A „headlands” magyarul inkább „fordulók”, a „point rows” pedig nem „ékalakú sorok”, hanem ék alakú táblarészek/sorvégek; az eredeti fordítás szakmailag pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az adatgyűjtéshez, -feldolgozáshoz, -értelmezéshez és a cselekvéshez szükséges szakértelmet és időt is",
-      "suggested": "az adatok gyűjtéséhez, feldolgozásához, értelmezéséhez és a rájuk épülő döntésekhez szükséges szakértelmet és időt is",
-      "reason": "A „cselekvéshez” tükörfordítás az angol „act on data” szerkezetből; magyar szaknyelvben természetesebb a döntésekre vagy beavatkozásokra utalni."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A változó mennyiségű vetés kukoricánál volt jövedelmező.",
-      "suggested": "A változó dózisú vetés kukorica esetében bizonyult jövedelmezőnek.",
-      "reason": "A „változó mennyiségű vetés” nem bevett szakkifejezés; a precíziós mezőgazdaságban a „változó dózisú vetés” használatos."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "egy gyenge adatokon alapuló változó dózisú előirat",
-      "suggested": "egy gyenge minőségű adatokon alapuló változó dózisú kijuttatási terv",
-      "reason": "Az „előirat” itt hunglish jellegű, az angol „prescription” tükörfordítása; magyar szaknyelvben természetesebb a „kijuttatási terv” vagy „kijuttatási előírás”."
+      "original": "szemnedvesség",
+      "suggested": "szemtermés nedvességtartalma",
+      "reason": "\"Szemnedvesség\" is not the most standard agronomic phrasing in Hungarian; \"szemtermés nedvességtartalma\" is clearer and more professional."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "a nagyobb táblán belüli változékonyságú területek több lehetőséget kínálnak a változó dózisú gazdálkodás általi javulásra",
-      "suggested": "a táblán belül nagyobb változékonyságot mutató területek több lehetőséget kínálnak a változó dózisú gazdálkodással elérhető javulásra",
-      "reason": "Az eredeti megfogalmazás nehézkes és részben tükörfordításos; a javított változat természetesebb magyar szórendű."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a gazdálkodóktól származó gyakorlati tapasztalatok",
-      "suggested": "a gazdálkodók beszámolói",
-      "reason": "Az angol „anecdotal evidence” fordítására a „gyakorlati tapasztalatok” elfogadható, de itt a „gazdálkodók beszámolói” pontosabb és természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "a precíziós technológia legértékesebb előnyeiként",
-      "suggested": "a precíziós technológiák legértékesebb előnyeiként",
-      "reason": "Az angolban többes szám szerepel („PA technology” gyűjtőfogalomként), magyarul itt a többes szám természetesebb, és jobban illeszkedik a szövegkörnyezethez."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a jövedelmük szóródása",
-      "suggested": "a jövedelmük ingadozása",
-      "reason": "Az „income variability” magyar gazdasági szövegben természetesebben „jövedelemingadozás”-ként adható vissza; a „szóródás” statisztikai, de itt kevésbé idiomatikus."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "## 17.4 Az elfogadást elősegítő és gátló tényezők",
-      "suggested": "## 17.4 Az elterjedést ösztönző és gátló tényezők",
-      "reason": "Az adoption ebben a szakkontextusban természetesebben „elterjedés” vagy „bevezetés”, nem „elfogadás”."
+      "original": "Az üzemeltetési előnyök közé tartozik a csökkentett átfedés és kihagyás",
+      "suggested": "Az üzemeltetési előnyök közé tartozik az átfedések és kihagyások csökkenése",
+      "reason": "More natural Hungarian wording; the original mirrors English structure too closely."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Az elfogadást gazdasági, technológiai, társadalmi és intézményi tényezők összetett keveréke befolyásolja.",
-      "suggested": "Az elterjedést gazdasági, műszaki, társadalmi és intézményi tényezők összetett együttese befolyásolja.",
-      "reason": "Az „összetett keveréke” tükörfordítás-szerű; magyarul természetesebb az „összetett együttese”. A technical itt inkább „műszaki”, nem „technológiai”."
+      "original": "a kisebb, olcsóbb gépekkel való gazdálkodás lehetősége",
+      "suggested": "annak lehetősége, hogy kisebb, olcsóbb gépekkel dolgozzanak",
+      "reason": "\"gépekkel való gazdálkodás\" is awkward Hunglish-like phrasing; the suggested version is more idiomatic."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "### 17.4.1 Elősegítő tényezők",
-      "suggested": "### 17.4.1 Ösztönző tényezők",
-      "reason": "A drivers szakszerűbb megfelelője itt az „ösztönző tényezők” vagy „hajtóerők”, nem az általános „elősegítő tényezők”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "Az elfogadás elsődleges hajtóerői kézenfekvők: a várható jövedelmezőség, a csökkentett kockázat és az üzemeltetési kényelem.",
-      "suggested": "Az elterjedés elsődleges hajtóerői egyértelműek: a várható jövedelmezőség, a kisebb kockázat és a könnyebb üzemeltetés.",
-      "reason": "A „csökkentett kockázat” és az „üzemeltetési kényelem” angolos megfogalmazás; magyarul természetesebb a „kisebb kockázat” és „könnyebb üzemeltetés”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Az azonnali, nyilvánvaló megtérüléssel rendelkező technológiákat -- mint a GNSS-kormányzás -- gyorsan bevezetik.",
-      "suggested": "A nyilvánvaló és gyors megtérülést kínáló technológiák -- például a GNSS-alapú kormányzás -- gyorsan elterjednek.",
-      "reason": "A „GNSS-kormányzás” pontatlan/kevésbé bevett; természetesebb a „GNSS-alapú kormányzás”. A mondat alanya általános, ezért az „elterjednek” jobb, mint a személytelen „bevezetik”."
+      "severity": "medium",
+      "original": "kézi terepbejárást",
+      "suggested": "manuális állományfelvételezést",
+      "reason": "In precision agriculture context, \"manual scouting\" is better rendered as \"manuális állományfelvételezés\" or \"kézi állományellenőrzés\" than the more general \"terepbejárás\"."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A több tanulási és gazdálkodási szaktudást igénylő technológiákat lassabban fogadják el",
-      "suggested": "A nagyobb tanulási ráfordítást és több menedzsmentismeretet igénylő technológiák lassabban terjednek el",
-      "reason": "A „tanulási és gazdálkodási szaktudás” nehézkes tükörfordítás; a management skill itt inkább menedzsmentismeret/irányítási kompetencia."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az üzemméret az elfogadás egyik legerősebb prediktora.",
-      "suggested": "Az üzemméret az elterjedés egyik legerősebb előrejelző tényezője.",
-      "reason": "A „prediktor” indokolatlan idegen szó ebben a szövegben; magyar szaknyelvben természetesebb az „előrejelző tényező”."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Emellett általában nagyobb táblán belüli változékonyságuk van, többet nyerhetnek a hatékonysági fejlesztésekből, és nagyobb gazdálkodási kapacitásuk van az adatintenzív technológiák komplexitásának befogadására.",
-      "suggested": "Emellett a táblán belüli változékonyság is gyakran nagyobb náluk, többet nyerhetnek a hatékonyság javításával, és nagyobb a menedzsmentkapacitásuk az adatintenzív technológiák összetettségének kezelésére.",
-      "reason": "A jelenlegi mondat több ponton angolos és nehézkes; a „komplexitás befogadására” magyarul nem természetes."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "hosszabb időhorizont áll rendelkezésükre a befektetés megtérítésére",
-      "suggested": "hosszabb időtáv áll rendelkezésükre ahhoz, hogy befektetésük megtérüljön",
-      "reason": "A „befektetés megtérítésére” jelentésben pontatlan; nem ők térítik meg, hanem a befektetés térül meg."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a legkifinomultabb precíziós felhasználók",
-      "suggested": "a legfejlettebb precíziós technológiát alkalmazó gazdálkodók",
-      "reason": "A „precíziós felhasználók” magyartalan és homályos."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "egyetemi szaktanácsadó szolgálatokkal",
-      "suggested": "egyetemi extension szolgálatokkal",
-      "reason": "Az angol extension services intézménytípusnak nincs pontos magyar megfelelője; a jelenlegi fordítás félrevezető. A terminus magyarázattal vagy eredeti formában pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "### 17.4.2 Gátló tényezők",
-      "suggested": "### 17.4.2 Akadályok",
-      "reason": "A barriers legegyszerűbb és legtermészetesebb megfelelője itt az „akadályok”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Az elfogadás akadályai az elősegítő tényezők tükörképei.",
-      "suggested": "Az elterjedés akadályai az ösztönző tényezők ellenpárjai.",
-      "reason": "Az „elősegítő tényezők tükörképei” tükörfordítás-ízű; az „ellenpárjai” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "critical",
-      "original": "előiratkészítést",
-      "suggested": "kijuttatási terv készítését",
-      "reason": "Az „előiratkészítés” hibás/nem bevett szakkifejezés a prescription generation fordítására. Magyarul természetesebb a „kijuttatási terv készítése”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A bonyolultság és a tanulási görbe jelenti a második fő akadályt.",
-      "suggested": "A bonyolultság és a meredek tanulási görbe jelenti a második fő akadályt.",
-      "reason": "A learning curve önmagában magyarul kissé csonka; a bevett fordulat a „meredek tanulási görbe”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Az univerzális adatszabványok hiánya tovább súlyosbítja a problémát",
-      "suggested": "Az egységes adatszabványok hiánya tovább súlyosbítja a problémát",
-      "reason": "A universal data standards itt inkább „egységes”, nem „univerzális”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "hozammonitora",
-      "suggested": "hozamtérképező rendszere",
-      "reason": "A yield monitor bevett magyar megfelelője inkább „hozamtérképező rendszer” vagy „hozammérő rendszer”; a „hozammonitor” hunglish jellegű."
+      "original": "A környezeti hasznok, bár nem mindig közvetlenül monetarizálhatók",
+      "suggested": "A környezeti hasznok, bár nem mindig fejezhetők ki közvetlenül pénzben",
+      "reason": "\"monetarizálhatók\" is understandable but sounds like a direct calque; the suggested wording is more natural Hungarian."
     },
     {
       "language": "en",
-      "category": "outdated_info",
+      "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "In the United States, the Federal Communications Commission updated its broadband standard in 2015 to 25 Mbps download and 3 Mbps upload",
-      "suggested": "In the United States, the Federal Communications Commission updated its broadband benchmark in 2015 to 25 Mbps download and 3 Mbps upload; this benchmark was later raised to 100 Mbps download and 20 Mbps upload in 2024.",
-      "reason": "A 25/3 érték történetileg helyes 2015-re, de önmagában mára elavult kontextust ad; érdemes jelezni a későbbi módosítást."
-    },
-    {
-      "language": "hu",
-      "category": "outdated_info",
-      "severity": "medium",
-      "original": "Az Egyesült Államokban a Federal Communications Commission 2015-ben frissítette a szélessávú szabványt 25 Mbps letöltési és 3 Mbps feltöltési sebességre",
-      "suggested": "Az Egyesült Államokban a Federal Communications Commission 2015-ben 25 Mbps letöltési és 3 Mbps feltöltési értékre emelte a szélessávú küszöböt; ezt a referenciaértéket 2024-ben 100/20 Mbps-ra emelték.",
-      "reason": "A 2015-ös adat helyes, de mai olvasatban kiegészítés nélkül elavult."
+      "original": "The Net Present Value calculates the present-day worth of all future net cash flows from the investment, discounted at an appropriate interest rate, minus the initial investment.",
+      "suggested": "Net Present Value (NPV) is the present value of all expected future net cash flows from the investment, discounted at an appropriate rate, minus the initial investment.",
+      "reason": "Stylistically and technically more precise: NPV is not the thing that 'calculates' but the result of the calculation. 'Expected' is also preferable in investment analysis because future cash flows are projections."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A fejlődő országokban a kapcsolódási szakadék jóval szélesebb.",
-      "suggested": "A fejlődő országokban a digitális kapcsolódási szakadék ennél jóval nagyobb.",
-      "reason": "A „kapcsolódási szakadék” szó szerinti fordítás; magyarul a „digitális szakadék” vagy „kapcsolódási szakadék” jelzővel pontosítva természetesebb."
+      "original": "a standard befektetéselemzési eszközök alkalmazhatók",
+      "suggested": "a szokásos beruházásértékelési módszerek alkalmazhatók",
+      "reason": "A 'standard befektetéselemzési eszközök' hunglish jellegű és kevésbé természetes szakmai magyar. A 'beruházásértékelési módszerek' bevett, természetesebb kifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A nettó jelenérték a beruházásból származó összes jövőbeli nettó pénzáramlás mai értékét számítja ki, amelyet egy megfelelő kamatláb szerint diszkontálnak, majd levonják belőle a kezdeti beruházást.",
+      "suggested": "A nettó jelenérték a beruházásból származó összes várható jövőbeli nettó pénzáramlás jelenértéke, a megfelelő diszkontrátával számolva, mínusz a kezdeti beruházás.",
+      "reason": "A magyar mondat tükörfordításos és nehézkes. A 'jelenértéke' szakmailag pontosabb, a 'diszkontráta' itt természetesebb, mint a 'kamatláb'."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Szemléltetésképpen: tekintsünk egy 30 000 dollár kezdeti költségű és öt éves várható élettartamú precíziós technológiát.",
+      "suggested": "Szemléltetésképpen tekintsünk egy precíziós technológiát, amelynek kezdeti költsége 30 000 dollár, várható gazdasági élettartama pedig öt év.",
+      "reason": "Az eredeti szerkezet nehézkes és kissé angolos. Az átfogalmazott változat gördülékenyebb és pontosabban visszaadja az 'expected economic life' jelentését."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "ismétlődő költségek",
+      "suggested": "rendszeresen felmerülő költségek",
+      "reason": "Az 'ismétlődő költségek' érthető, de kevésbé természetes pénzügyi-szakmai magyarban. A 'rendszeresen felmerülő költségek' bevettebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A megtérülési idő -- azaz hány év szükséges ahhoz, hogy a kumulált haszon elérje a kezdeti beruházást -- egyszerűbben számolható, de kevésbé precíz",
+      "suggested": "A megtérülési idő -- vagyis az az idő, amely alatt a kumulált nettó pénzáramlás eléri a kezdeti beruházás összegét -- egyszerűbben számítható, de kevésbé megalapozott mutató",
+      "reason": "A payback period technikailag inkább kumulált pénzáramláshoz, nem általános 'haszonhoz' kötődik. A 'kevésbé precíz' helyett a 'kevésbé megalapozott mutató' szakmailag pontosabb ebben az összefüggésben."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Egy hasznos megkülönböztetésre, amelyet Griffin és munkatársai vezettek be, a precíziós technológiákat két nagy kategóriába sorolja: automatizált és adatintenzív technológiákra.",
+      "suggested": "Egy hasznos, Griffin és munkatársai által bevezetett megkülönböztetés a precíziós technológiákat két nagy kategóriába sorolja: automatizált és adatintenzív technológiákra.",
+      "reason": "Az eredeti magyar mondat nyelvtanilag hibás és tükörfordításos; hiányzik a mondat alanya, a szerkezet angolos."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "medium",
-      "original": "Az adattulajdonlással, adatvédelemmel és adatbiztonsággal kapcsolatos bizonytalanság növekvő aggodalom.",
-      "suggested": "Az adattulajdonlással, az adatvédelemmel és az adatbiztonsággal kapcsolatos bizonytalanság egyre nagyobb aggodalomra ad okot.",
-      "reason": "A jelenlegi mondat hiányos és angolos szerkezetű."
+      "original": "Az automatizált technológiák -- elsősorban a GNSS-alapú kormányzási rendszerek (lightbar/fénysáv és automata kormányzás) és az automatikus szekciókikapcsolás -- gazdaságosságuk mutatja a legkövetkezetesebben kedvező képet.",
+      "suggested": "Az automatizált technológiák -- elsősorban a GNSS-alapú kormányzási rendszerek (lightbar/fénysáv és automata kormányzás) és az automatikus szekciókikapcsolás -- mutatják a legkövetkezetesebben a kedvező gazdasági eredményeket.",
+      "reason": "Az eredeti szórend és szerkezet magyartalan; a „gazdaságosságuk mutatja” hibás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "automata kormányzás",
+      "suggested": "automatikus kormányzás",
+      "reason": "A szaknyelvben az „automatikus kormányzás” a természetesebb és pontosabb kifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "GNSS-vezérlés",
+      "suggested": "GNSS-alapú kormányzás",
+      "reason": "A guidance itt nem általános „vezérlés”, hanem kormányzási/nyomvonalvezetési funkció."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "kormányzási rendszerek",
+      "suggested": "nyomvonalvezető és automatikus kormányzási rendszerek",
+      "reason": "A guidance technologies tágabb kategória, mint a puszta „kormányzási rendszerek”; a lightbar is ide tartozik."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "egy 42 láb munkaszélességű kultivátor",
+      "suggested": "egy 42 láb névleges munkaszélességű szántóföldi kultivátor",
+      "reason": "A „field cultivator” pontosabban szántóföldi kultivátor; a kontextusban a névleges és a tényleges munkaszélesség különbsége fontos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "tőkeköltségeket vagy géptulajdonlási költségeket",
+      "suggested": "tulajdonlási költségeket",
+      "reason": "Az angol „ownership costs” fordítása itt egyszerűen „tulajdonlási költségek”; a kettős megoldás nehézkes és pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "például a a fordulókban és az ék alakú táblarészeken",
+      "suggested": "például a fordulókban és az ék alakú táblarészeken",
+      "reason": "Elütés: dupla „a”."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The empirical literature on precision agriculture profitability is vast and, on the whole, encouraging",
+      "suggested": "The empirical literature on precision agriculture profitability is extensive and often encouraging overall, though results vary substantially by technology, crop, field conditions, and management capacity",
+      "reason": "Az állítás túl általános; a jövedelmezőségre vonatkozó eredmények erősen heterogének, ezért érdemes óvatosabban fogalmazni."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "GNSS guidance systems (lightbars and auto-steer)",
+      "suggested": "GNSS-based guidance systems (including lightbars and auto-steer)",
+      "reason": "A lightbar önmagában nem teljes értékű „guidance system” ugyanabban az értelemben, mint az auto-steer; a pontosabb megfogalmazás elkerüli a kategóriazavart."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "A study from the University of Kentucky found that variable-rate fertilizer application could reduce fertilizer use by 12% while increasing yield by 9%, resulting in a net revenue increase of $20 to $35 per hectare.",
+      "suggested": "One study reported that variable-rate fertilizer application reduced fertilizer use by about 12% and increased yield by about 9%, with net revenue gains of roughly $20 to $35 per hectare, although these results are context-specific and should be cited to the original source.",
+      "reason": "The claim is very specific but no citation is given. Such exact percentages and revenue effects are highly study-specific and should not be presented as a general finding without a verifiable source."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "Research in Ethiopia -- a very different context -- found that precision soil testing and fertilizer recommendations could increase yields by 46% and net revenue by 51%, with a benefit-cost ratio of 4.9.",
+      "suggested": "A study in Ethiopia reported large gains from improved soil testing and fertilizer recommendations, but the exact effects depend strongly on crop, location, and baseline management; the original source should be cited before retaining the figures 46%, 51%, and 4.9.",
+      "reason": "The numerical claim is unusually large and highly context-dependent. Without a source, it is difficult to verify whether this was truly 'precision agriculture' in the narrow sense or a broader agronomic intervention."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "In Sweden, farms that adopted precision agriculture technologies experienced an average yield increase of approximately one metric ton per hectare (a 23.7% increase) and a roughly 4% reduction in income variability.",
+      "suggested": "One Swedish study reportedly found higher yields and lower income variability among adopters of precision agriculture technologies, but the exact figures should be checked against the original publication and interpreted cautiously because adoption studies may reflect selection effects.",
+      "reason": "This is another precise quantitative claim lacking citation. Farm-level adoption comparisons can be confounded by differences between adopters and non-adopters, so the causal wording may overstate the evidence."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "mogyoró",
+      "suggested": "földimogyoró",
+      "reason": "In the crop list, 'peanuts' should be translated as 'földimogyoró', not the more general 'mogyoró', which in Hungarian can refer to hazelnut."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A gazdálkodás gyakran többgenerációs tevékenység, amelyben a hagyományok és a felhalmozott tapasztalat nagy súllyal esnek latba.",
-      "suggested": "A gazdálkodás gyakran több generáción át folytatott tevékenység, amelyben a hagyományoknak és a felhalmozott tapasztalatnak nagy a súlya.",
-      "reason": "Az „esnek latba” itt kissé nehézkes; a javított változat természetesebb."
+      "original": "A néhány eset, ahol a VRT nem volt jövedelmező, specifikus növény-technológia kombinációkat érintett",
+      "suggested": "Az a néhány eset, amikor a VRT nem bizonyult jövedelmezőnek, meghatározott növény–technológia kombinációkhoz kapcsolódott",
+      "reason": "The original is slightly awkward and English-influenced. The suggested version is more idiomatic Hungarian."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "precíziós talajelemzés",
+      "suggested": "precíziós talajmintavétel és talajvizsgálat",
+      "reason": "The English source says 'precision soil testing'. In Hungarian agronomic usage, 'talajelemzés' alone is less precise here than 'talajmintavétel és talajvizsgálat'."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Svédországban a precíziós mezőgazdasági technológiákat bevezető gazdaságok átlagosan körülbelül egy tonnával nagyobb hektáronkénti hozamot értek el",
+      "suggested": "Svédországban a precíziós mezőgazdasági technológiákat bevezető gazdaságok átlagosan hektáronként körülbelül egy tonnával nagyobb hozamot értek el",
+      "reason": "The suggested word order is more natural in Hungarian."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "változó dózisú kijuttatási terv",
+      "suggested": "változó dózisú kijuttatási előírás",
+      "reason": "In precision agriculture, 'prescription' is more naturally rendered as 'kijuttatási előírás' than 'kijuttatási terv'."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A Kansas Farm Management Association 2015-ben kezdte gyűjteni az üzemi szintű precíziós mezőgazdasági alkalmazási adatokat, hogy tesztelje azt a hipotézist",
+      "suggested": "A Kansas Farm Management Association 2015-ben kezdte gyűjteni az üzemi szintű precíziós mezőgazdasági alkalmazásra vonatkozó adatokat, hogy ellenőrizze azt a hipotézist",
+      "reason": "'Tesztelje a hipotézist' is understandable but somewhat calqued; 'ellenőrizze' is more idiomatic in this context."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "Bár az átfogó eredmények még alakulóban vannak",
+      "suggested": "Bár az átfogó eredmények még nem állnak teljes körűen rendelkezésre",
+      "reason": "'Még alakulóban vannak' is a direct rendering of 'are still emerging' and sounds slightly unnatural in formal Hungarian."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A csökkentett vegyszerlemosódás a vízfolyásokba",
+      "suggested": "A vegyszerek vízfolyásokba jutásának csökkenése",
+      "reason": "The original phrase is somewhat stiff and less natural. The suggested version is clearer Hungarian."
+    },
+    {
+      "language": "en",
+      "category": "wrong_date",
+      "severity": "medium",
+      "original": "In the United States, the Federal Communications Commission updated its broadband benchmark in 2015 to 25 Mbps download and 3 Mbps upload; this benchmark was later raised to 100 Mbps download and 20 Mbps upload in 2024.,",
+      "suggested": "In the United States, the Federal Communications Commission updated its broadband benchmark in 2015 to 25 Mbps download and 3 Mbps upload; this benchmark was later raised to 100 Mbps download and 20 Mbps upload in 2024,",
+      "reason": "The date and figures are plausible, but the sentence contains a punctuation error ('2024.,')."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "egyetemi extension szolgálatokkal",
+      "suggested": "egyetemi szaktanácsadó szolgálatokkal",
+      "reason": "Az 'extension' angol terminus tükörfordítás nélkül maradt; magyar szaknyelvben természetesebb a 'szaktanácsadó szolgálat' vagy 'szaktanácsadási szolgálat'."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "az kijuttatási terv készítését",
+      "suggested": "a kijuttatási terv elkészítését",
+      "reason": "Nyelvtani hiba ('az kijuttatási') és stilárisan természetesebb az 'elkészítését'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hozamtérképező rendszere",
+      "suggested": "hozammérő rendszere",
+      "reason": "Az angol 'yield monitor' megfelelője inkább 'hozammérő', nem 'hozamtérképező rendszer'. A hozamtérkép a monitor adatából készül."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Végül az elfogadásnak van egy pszichológiai és kulturális dimenziója is.",
+      "suggested": "Végül az elterjedésnek pszichológiai és kulturális dimenziója is van.",
+      "reason": "Az 'adoption' ebben a szövegkörnyezetben következetesebben 'elterjedés' vagy 'bevezetés', nem 'elfogadás'; a mondatszerkezet is természetesebb így."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A fejlődő országokban a digitális kapcsolódási szakadék ennél jóval nagyobb.",
+      "suggested": "A fejlődő országokban a digitális szakadék ennél jóval nagyobb.",
+      "reason": "A 'digitális kapcsolódási szakadék' hunglish jellegű; a bevett magyar kifejezés a 'digitális szakadék'."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "a legfejlettebb precíziós technológiát alkalmazó gazdálkodók",
+      "suggested": "a legkifinomultabb precíziós megoldásokat alkalmazó gazdálkodók",
+      "reason": "Az angol 'sophisticated PA users' tükörfordítása kissé nehézkes; a magyarban természetesebb a 'kifinomultabb megoldásokat alkalmazó'."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "The threshold at which precision technologies become economically viable for owned equipment varies by technology and region but is commonly cited at around 100 hectares for the full suite of PA tools.",
+      "suggested": "The threshold at which precision technologies become economically viable for owned equipment varies widely by technology, cropping system, and region; for a broad package of PA tools, figures around 100 hectares are sometimes cited, but no universal threshold applies.",
+      "reason": "A 100-hectare threshold is not a universally established benchmark; profitability depends strongly on technology mix, machinery utilization, crop value, labor, service availability, and local cost structure."
     },
     {
       "language": "en",
       "category": "factual_error",
       "severity": "high",
-      "original": "Only about 25% of EU farms exceed the 100-hectare threshold at which precision technologies are commonly observed to spread.",
-      "suggested": "Only a very small share of EU farms exceed 100 hectares; the figure is far below 25%.",
-      "reason": "Az állítás számszerűen hibás. Az EU-ban a 100 hektár feletti gazdaságok aránya nagyságrendileg néhány százalék, nem kb. 25%. A 25% valószínűleg más méretkategóriára vagy területarányra vonatkozó adat téves átvétele."
+      "original": "In the European Union, 86% of farms are smaller than 20 hectares.",
+      "suggested": "In the European Union, a large majority of farms are smaller than 20 hectares; depending on the year, source, and whether very small holdings are included, the share is commonly reported at roughly four-fifths or more.",
+      "reason": "The exact 86% figure is time- and source-sensitive and may not hold across all Eurostat reference years or methodological definitions. It should be qualified unless a specific source/year is cited."
     },
     {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "Az uniós gazdaságoknak mindössze körülbelül 25%-a haladja meg a 100 hektáros küszöböt, amelynél a precíziós technológiák terjedése általánosan megfigyelhető.",
-      "suggested": "Az uniós gazdaságoknak csak igen kis hányada haladja meg a 100 hektárt; ez az arány messze elmarad a 25%-tól. Ezt a mérettartományt gyakran a precíziós technológiák szélesebb körű elterjedésének egyik küszöbeként említik.",
-      "reason": "Az angol eredetiben szereplő szám tényhibás, ezért a magyar fordítás is hibás adatot közöl."
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Only a very small share of EU farms exceed 100 hectares; the figure is far below 25%.",
+      "suggested": "Only a small minority of EU farms exceed 100 hectares.",
+      "reason": "\"Far below 25%\" is rhetorically true but imprecise and weakly informative; the actual share is much lower, so the sentence should be stated more directly or supported with a source."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "gazdasági életképesség",
-      "suggested": "gazdasági életképesség / gazdaságosság",
-      "reason": "Címben még elfogadható, de a szakasz tartalma inkább a gazdaságosságról és megtérülésről szól. A 'viability' itt részben 'életképesség', részben 'gazdaságosság'; érdemes következetesebben a megtérülési-gazdaságossági dimenzióhoz igazítani."
+      "original": "gazdasági életképesség / gazdaságosság",
+      "suggested": "gazdaságosság",
+      "reason": "A fejezetcímben a perjeles kettőzés bizonytalan. Ebben a kontextusban az economic viability legtermészetesebb magyar megfelelője inkább a „gazdaságosság”, esetleg „gazdasági életképesség”, de nem együtt."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "a precíziós eszközök teljes palettájára általában mintegy 100 hektár körül említik",
-      "suggested": "a precíziós technológiák teljes körére gyakran mintegy 100 hektár körüli küszöbértéket említenek",
-      "reason": "Az eredeti mondat hunglish jellegű és nehézkes. A 'teljes paletta' és az 'említik' szerkezet itt tükörfordítás-ízű."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "saját beruházásként gazdaságossá válnak",
-      "suggested": "saját tulajdonú eszközökkel történő bevezetés esetén gazdaságossá válnak",
-      "reason": "Az 'owned equipment' nem egyszerűen 'saját beruházás', hanem saját tulajdonú gép- és eszközállomány használata a szolgáltatói modellel szemben."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "talajegészség-monitoring",
-      "suggested": "talajállapot-monitoring",
-      "reason": "A 'soil health monitoring' magyar szaknyelvben gyakran 'talajállapot-monitoring' vagy 'talajegészségi monitoring'. A jelenlegi forma érthető, de kevésbé természetes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "low",
-      "original": "drénezés",
-      "suggested": "dréncsövezés vagy vízrendezés",
-      "reason": "A 'drainage' fordítására a 'drénezés' használatos, de magyar agrárszövegben sokszor természetesebb a 'dréncsövezés' vagy tágabb értelemben a 'vízrendezés', a konkrét kontextustól függően."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a beruházás haszna a következő bérlőnél csapódik le",
-      "suggested": "a beruházás haszna a következő bérlőnél jelentkezik",
-      "reason": "A 'csapódik le' itt kissé publicisztikai és tükörfordítás-ízű; a 'jelentkezik' vagy 'őt illeti' természetesebb szakmai megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "horizontprobléma",
-      "suggested": "időtávprobléma",
-      "reason": "A 'horizon problem' közvetlen átvétele kevésbé honos magyarul. Az 'időtávprobléma' vagy körülírással 'a rövid tervezési időtávból fakadó probléma' természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "Ez komoly kihívást jelent az európai mezőgazdaság, különösen Közép- és Kelet-Európa számára.",
-      "suggested": "Ez komoly kihívást jelent az európai mezőgazdaság számára, különösen Közép- és Kelet-Európában.",
-      "reason": "A mondat jelenlegi szerkezete kissé billeg; a javasolt szórend természetesebb magyarul."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "## 17.6 A szolgáltatói modell versus saját beruházás",
-      "suggested": "## 17.6 A szolgáltatói modell és a saját eszközberuházás összevetése",
-      "reason": "A 'versus' kerülendő anglicizmus, a címben a 'saját beruházás' túl általános; az angol 'Own Equipment' pontosabban saját eszközállományra/eszközberuházásra utal."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a szolgáltatói modell kínál alternatív bevezetési utat",
-      "suggested": "a szolgáltatói modell alternatív lehetőséget kínál a bevezetésre",
-      "reason": "A 'bevezetési út' tükörfordítás jellegű, magyarul természetesebb a 'lehetőséget kínál a bevezetésre'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "változó dózisú műtrágyázástól",
-      "suggested": "változó dózisú műtrágya-kijuttatásig",
-      "reason": "A precíziós mezőgazdaságban a bevett szakkifejezés a 'változó dózisú kijuttatás'; a 'műtrágyázás' itt kevésbé pontos."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "drónos növényfelmérésen át",
-      "suggested": "drónalapú állományfelmérésen át",
-      "reason": "A 'crop scouting' szakmailag inkább állományfelmérés/növényállomány-felmérés, mint általános 'növényfelmérés'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "hozammonitor-adatelemzést, és nagyjából egynegyedük hozammonitor-értékesítést vagy -támogatást",
-      "suggested": "hozamtérkép- és hozammonitor-adatok elemzését, és nagyjából egynegyedük hozammonitorok értékesítését vagy támogatását",
-      "reason": "A 'yield monitor data analysis' magyarul természetesebben 'hozammonitor-adatok elemzése'; a 'hozamtérkép' terminus is releváns. A kötőjeles 'hozammonitor-értékesítés' nehézkes."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "régen biztosítanak közös hozzáférést drága gépekhez",
-      "suggested": "hosszú ideje biztosítanak közös hozzáférést a drága gépekhez",
-      "reason": "A 'have long provided' fordítására a 'régen biztosítanak' magyartalan; a 'hosszú ideje' idiomatikus."
+      "original": "Az amerikai mezőgazdaság sikeres precíziós átállása nem kis részben az üzemszerkezetnek köszönhető",
+      "suggested": "Az, hogy az amerikai mezőgazdaságban sikeresen terjedt el a precíziós mezőgazdaság, nem kis részben az üzemszerkezetnek köszönhető",
+      "reason": "A „sikeres precíziós átállás” kissé tükörfordításos és homályos; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "medium",
-      "original": "A szolgáltatói modell gazdaságtana fontos tekintetekben eltér a saját beruházásétól.",
-      "suggested": "A szolgáltatói modell gazdasági logikája több fontos szempontból eltér a saját eszközberuházásétól.",
-      "reason": "A 'gazdaságtana' itt nehézkes, a 'fontos tekintetekben' kevésbé természetes; a javított változat gördülékenyebb és pontosabb."
+      "original": "nagy, összefüggő táblák, amelyeket egyetlen döntéshozó kezel, tőkéhez és infrastruktúrához való hozzáféréssel",
+      "suggested": "nagy, összefüggő táblák, amelyeket egyetlen döntéshozó művel, és amelyekhez rendelkezésre áll a szükséges tőke és infrastruktúra",
+      "reason": "Az eredeti szerkezet nehézkes, az „egyetlen döntéshozó kezel” és a „hozzáféréssel” kapcsolása magyartalan."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
-      "severity": "medium",
-      "original": "kiiktatja az új technológia elsajátításával járó tanulási görbét",
-      "suggested": "és mentesít az új technológia elsajátításának tanulási terhétől",
-      "reason": "A 'tanulási görbe' közvetlen átvétel, ebben a mondatban magyartalanul hat; a jelentés természetesebben körülírható."
+      "severity": "high",
+      "original": "saját tulajdonú eszközökkel történő bevezetés esetén gazdaságossá válnak",
+      "suggested": "saját tulajdonú gépekkel vagy eszközökkel alkalmazva gazdaságossá válnak",
+      "reason": "A „bevezetés esetén” itt angolos, mert nem a bevezetés, hanem a technológia saját tulajdonban való használata a lényeg."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "Az uniós gazdaságoknak csak igen kis hányada haladja meg a 100 hektárt; ez az arány messze elmarad a 25%-tól. Ezt a mérettartományt gyakran a precíziós technológiák szélesebb körű elterjedésének egyik küszöbeként említik.",
+      "suggested": "Az uniós gazdaságoknak csak kis hányada haladja meg a 100 hektárt. A 100 hektár körüli üzemméretet egyes elemzések a precíziós technológiák szélesebb körű, saját tulajdonú alkalmazásának egyik lehetséges küszöbeként említik.",
+      "reason": "Az eredeti betoldás megtöri a gondolatmenetet, és a „messze elmarad a 25%-tól” kerülő, gyenge megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "amelyet egyetlen gazdálkodónak sem lenne praktikus fenntartani",
-      "suggested": "amelynek fenntartása egyetlen gazdálkodó számára sem lenne ésszerű",
-      "reason": "A 'praktikus' itt anglicizmusízű; szakmai-szövegkörnyezetben az 'ésszerű' természetesebb."
+      "original": "szétaprózott birtokszerkezete",
+      "suggested": "széttagolt birtokszerkezete",
+      "reason": "A „széttagolt birtokszerkezet” a bevett szakmai kifejezés; a „szétaprózott” kevésbé terminologikus."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "talajállapot-monitoring",
+      "suggested": "talajállapot-monitorozás",
+      "reason": "A „monitoring” itt fölöslegesen idegen; a magyar szaknyelvben a „monitorozás” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "dréncsövezés vagy vízrendezés",
+      "suggested": "drénezés",
+      "reason": "Az angol drainage itt nem általános vízrendezést jelent, hanem mezőgazdasági drénezést; a jelenlegi fordítás túl tág és kissé bizonytalan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "ez a „időtávprobléma\"",
+      "suggested": "ez az „időtávprobléma”",
+      "reason": "Helytelen névelőhasználat: magánhangzóval kezdődő szó előtt „az” szükséges."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "high",
-      "original": "Az adattulajdonlás és az adatvédelem bonyolultabbá válik",
-      "suggested": "Az adattulajdon és az adatok bizalmas kezelése bonyolultabbá válik",
-      "reason": "Az angol 'Data ownership and confidentiality' nem 'adatvédelem' (ami inkább privacy/data protection), hanem adattulajdon és bizalmas kezelés."
+      "original": "a precíziós mezőgazdasági berendezések egyéni tulajdonlási modellje gazdaságilag nem életképes",
+      "suggested": "a precíziós mezőgazdasági eszközök egyéni tulajdonlására épülő modell gazdaságilag többnyire nem életképes",
+      "reason": "Az „individual-ownership model for precision agriculture equipment” jelentése nem a berendezések modellje, hanem a tulajdonlási konstrukció. A „berendezések ... modellje” félrefordítás-közeli."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "## 17.6 A szolgáltatói modell és a saját eszközberuházás összevetése",
+      "suggested": "## 17.6 A szolgáltatói modell és a saját eszközök használata",
+      "reason": "Az „own equipment” itt nem feltétlenül beruházási aktust, hanem saját tulajdonú eszközhasználatot jelent. Az „eszközberuházás összevetése” nehézkes és kissé hunglish."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "ami csökkenti a pénzügyi kockázatot és és mentesít az új technológia elsajátításának tanulási terhétől.",
+      "suggested": "ami csökkenti a pénzügyi kockázatot, és mentesít az új technológia elsajátításának terhétől.",
+      "reason": "Dupla „és” elütés, valamint a „tanulási teher” tükörfordítás-szerű és magyarul nehézkes."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
+      "severity": "medium",
+      "original": "A Purdue University felmérései szerint",
+      "suggested": "A Purdue Egyetem felmérései szerint",
+      "reason": "Magyar szövegben természetesebb az intézménynév magyarítása ebben a formában."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hozamtérkép- és hozammonitor-adatok elemzését",
+      "suggested": "hozammonitor-adatok és hozamtérképek elemzését",
+      "reason": "A jelenlegi szerkezet kissé bizonytalan és nehézkes; a javított változat világosabb és terminológiailag természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "közös hozzáférést a drága gépekhez",
+      "suggested": "megosztott hozzáférést a drága gépekhez",
+      "reason": "A „shared access” pontosabb magyar megfelelője itt a „megosztott hozzáférés”; a „közös hozzáférés” kevésbé idiomatikus."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gazdálkodó egy nagy fix költséget kisebb változó költségre cserél",
+      "suggested": "A gazdálkodó a magas fix költség helyett alacsonyabb változó költséget vállal",
+      "reason": "Az angol szerkezet szó szerinti átvétele helyett ez magyarul természetesebb és gazdasági szövegben is gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "előfordulhat, hogy a szolgáltató nem tud mindenkinek időben eleget tenni",
+      "suggested": "előfordulhat, hogy a szolgáltató nem tud minden igényt időben kielégíteni",
+      "reason": "Az „eleget tenni” itt kevésbé pontos; szolgáltatási kapacitásról van szó, ezért az „igények kielégítése” szakmailag és stilárisan jobb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
       "original": "GNSS-kormányzás",
-      "suggested": "GNSS-vezérlés",
-      "reason": "A precíziós mezőgazdaságban a bevett magyar szakkifejezés a 'GNSS-vezérlés' vagy 'automata kormányzás'; a 'kormányzás' itt kevésbé szabatos."
+      "suggested": "GNSS-alapú kormányzás",
+      "reason": "A szakmai magyarban a „GNSS-alapú kormányzás” pontosabb és természetesebb megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
+      "severity": "medium",
+      "original": "változó dózisú kijuttatási tervek készítése",
+      "suggested": "változó dózisú kijuttatási tervek készítése / prescription térképek készítése",
+      "reason": "A magyar változat önmagában elfogadható, de a precíziós mezőgazdasági szaknyelvben gyakran a „prescription térkép” is bevett; érdemes lehet a terminológiát a könyv egészében egységesíteni."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "low",
+      "original": "Surveys by Purdue University found that more than half of agricultural service providers offered yield monitor data analysis, and roughly one-quarter offered yield monitor sales or support.",
+      "suggested": "Surveys by Purdue University have found that more than half of agricultural service providers offered yield monitor data analysis, and roughly one-quarter offered yield monitor sales or support.",
+      "reason": "A claim may be valid, but it is time-sensitive and should ideally be tied to a specific survey year or citation. Without a date, it risks sounding overly general or current when it may reflect older survey data."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The 2023--2027 CAP can support precision agriculture through member-state CAP Strategic Plans, including eco-schemes and investment measures, but it does not uniformly or explicitly list precision farming as an EU-wide eco-scheme practice in the same way across all member states., recognizing its contribution to the objectives of the European Green Deal: reduced fertilizer and pesticide use, improved water management, lower greenhouse gas emissions, and enhanced biodiversity.",
+      "suggested": "The 2023--2027 CAP can support precision agriculture through member-state CAP Strategic Plans, including eco-schemes and investment measures, but precision agriculture is not uniformly defined as an EU-wide eco-scheme practice across all member states. This reflects its potential contribution to Green Deal-related objectives such as reduced fertilizer and pesticide use, improved water management, lower greenhouse gas emissions, and enhanced biodiversity.",
+      "reason": "The original sentence contains a punctuation error and overstates institutional uniformity. Under the CAP, implementation is largely member-state specific via Strategic Plans; precision agriculture is supported in various ways, but not as a single harmonized EU-wide eco-scheme practice."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A 2023--2027-es KAP keretében a tagállami Stratégiai Tervek többféle jogcímen is támogathatják a precíziós gazdálkodást, többek között az ökorendszerekben és beruházási intézkedésekben., elismerve a technológia hozzájárulását az Európai Zöld Megállapodás céljaihoz: a műtrágya- és növényvédőszer-használat csökkentéséhez, a vízgazdálkodás javításához, az alacsonyabb üvegházhatásúgáz-kibocsátáshoz és a biológiai sokféleség védelméhez.",
+      "suggested": "A 2023--2027-es KAP keretében a tagállami Stratégiai Tervek többféle jogcímen is támogathatják a precíziós gazdálkodást, többek között az ökorendszerek és a beruházási intézkedések révén, elismerve a technológia hozzájárulását az Európai Zöld Megállapodás céljaihoz: a műtrágya- és növényvédőszer-használat csökkentéséhez, a vízgazdálkodás javításához, az üvegházhatású gázok kibocsátásának mérsékléséhez és a biológiai sokféleség védelméhez.",
+      "reason": "A mondatban hibás központozás van, és az 'ökorendszerekben és beruházási intézkedésekben' szerkezet magyartalan. Az 'üvegházhatásúgáz-kibocsátás' egybeírása is kerülendő ebben a formában."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
       "severity": "high",
-      "original": "változó dózisú előiratkészítés",
-      "suggested": "változó dózisú kijuttatási tervek készítése",
-      "reason": "Az 'előiratkészítés' nem bevett magyar szakkifejezés a 'prescription generation' fordítására; a 'kijuttatási terv' szakmailag és nyelvileg természetesebb."
+      "original": "In Hungary, the VP2-4.1.8-21 grant program specifically supported the digital transformation of farms, providing funding for the purchase of GPS-equipped machinery, precision sprayer section control, yield monitoring hardware and software, agrometeorological sensors, and farm management information systems.",
+      "suggested": "In Hungary, the VP2-4.1.8-21 grant program supported the adoption of precision and digital farming technologies, including eligible investments such as GPS/GNSS-based machinery components, sprayer section control, yield monitoring systems, agrometeorological sensors, and farm management information systems.",
+      "reason": "The list of eligible items may be broadly correct, but the wording is too specific without qualification. Hungarian calls often define eligible expenditures in detailed legal/administrative terms; 'GPS-equipped machinery' may be imprecise or too broad compared with actual eligible components and systems."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "finanszírozva GPS-sel felszerelt gépek, permetezőgép-szakaszvezérlés, hozamtérképező rendszerek, agrometeorológiai szenzorok és gazdálkodási információs rendszerek beszerzését.",
+      "suggested": "támogatva GNSS/GPS-alapú gép- és eszközrendszerek, permetezőgép-szakaszvezérlés, hozammonitoring- és hozamtérképező rendszerek, agrometeorológiai szenzorok és gazdálkodási információs rendszerek beszerzését.",
+      "reason": "A 'GPS-sel felszerelt gépek' túl általános és kissé pongyola; a precíziós mezőgazdasági terminológiában pontosabb a GNSS/GPS-alapú rendszerek említése. A 'hozamtérképező rendszerek' mellé szakmailag indokolt a hozammonitoring megnevezése is."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "In Hungary, applications for precision agriculture subsidies exceeded the available budget approximately threefold, suggesting substantial latent demand that is constrained primarily by funding availability.",
+      "suggested": "In Hungary, applications for precision agriculture subsidies reportedly exceeded the available budget by roughly a factor of three, suggesting substantial demand; however, this should not be attributed primarily to funding constraints alone, because co-financing capacity, eligibility conditions, and managerial readiness also affect uptake.",
+      "reason": "The 'threefold' figure may be plausible, but the causal interpretation is too strong. Excess demand for a grant scheme does not by itself show that funding availability is the primary constraint."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "a precíziós gazdálkodás legjobban elérhető előnyeit",
-      "suggested": "a precíziós gazdálkodás legkönnyebben elérhető előnyeit",
-      "reason": "A 'most accessible benefits' fordítására a 'legjobban elérhető' tükörfordítás jellegű; a 'legkönnyebben elérhető' természetesebb."
+      "original": "ami jelentős lappangó keresletre utal, amelyet elsősorban a finanszírozási korlátok tartanak vissza.",
+      "suggested": "ami jelentős, eddig részben kielégítetlen keresletre utal; ennek érvényesülését azonban nemcsak a forráshiány, hanem az önrész előteremtése, a jogosultsági feltételek és a felkészültség is korlátozza.",
+      "reason": "A 'lappangó kereslet' itt közgazdaságilag érthető, de kissé tükörfordításízű és túl erős oksági állítással párosul. A javított változat természetesebb és pontosabb."
     },
     {
       "language": "en",
-      "category": "factual_error",
+      "category": "outdated_info",
       "severity": "high",
-      "original": "The 2023--2027 CAP explicitly includes precision farming among the agricultural practices eligible for support under eco-schemes",
-      "suggested": "The 2023--2027 CAP can support precision agriculture through member-state CAP Strategic Plans, including eco-schemes and investment measures, but it does not uniformly or explicitly list precision farming as an EU-wide eco-scheme practice in the same way across all member states.",
-      "reason": "A KAP végrehajtása tagállami Stratégiai Terveken keresztül történik; a precíziós gazdálkodás támogatása nem egységesen, mindenhol ugyanazon formában jelenik meg az ökorendszerekben, ezért az állítás túl kategorikus."
+      "original": "A significant legislative development occurred in 2021, when Senator Deb Fischer introduced the Precision Agriculture Loan Program Act.",
+      "suggested": "A notable legislative proposal was introduced in 2021, when Senator Deb Fischer introduced the Precision Agriculture Loan Program Act.",
+      "reason": "Calling it a 'significant legislative development' may overstate its practical impact if the bill did not become law. 'Proposal' is more accurate unless the text later clarifies enactment status."
     },
     {
       "language": "hu",
-      "category": "terminology",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Jelentős jogalkotási fejlemény volt 2021-ben, amikor Deb Fischer szenátor benyújtotta a Precision Agriculture Loan Program Act-et.",
+      "suggested": "Figyelemre méltó jogalkotási kezdeményezés volt 2021-ben, amikor Deb Fischer szenátor benyújtotta a Precision Agriculture Loan Program Act című törvényjavaslatot.",
+      "reason": "A 'jogalkotási fejlemény' azt sugallhatja, hogy ténylegesen elfogadott vagy hatályba lépett intézkedésről van szó. Itt pontosabb a 'kezdeményezés' és a 'törvényjavaslat'."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "A 2023--2027-es KAP kifejezetten a precíziós gazdálkodást is az ökorendszerek keretében támogatható mezőgazdasági gyakorlatok közé sorolja",
-      "suggested": "A 2023--2027-es KAP keretében a tagállami Stratégiai Tervek többféle jogcímen is támogathatják a precíziós gazdálkodást, többek között az ökorendszerekben és beruházási intézkedésekben.",
-      "reason": "Az eredeti megfogalmazás túlzottan kategorikus és uniós szinten egységes, kifejezett besorolást sugall; pontosabb a tagállami végrehajtásra utalni."
+      "original": "Under the proposed program, loans would have a maximum term of 12 years and a maximum aggregate amount of $500,000 per borrower.",
+      "suggested": "Under the proposed program, loans were to have a maximum term of up to 12 years and a maximum aggregate amount of $500,000 per borrower, subject to the bill's final legislative language and any subsequent amendments.",
+      "reason": "The numbers may be correct for the proposal, but because this was a bill rather than enacted law, the wording should reflect that these were proposed terms, not implemented program rules."
     },
     {
       "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a változó dózisú kijuttatókat",
-      "suggested": "a változó dózisú kijuttatásra alkalmas gépeket",
-      "reason": "A 'kijuttató' ebben a formában szűkebb és kissé műszaki zsargon; a magyar agrárszaknyelvben természetesebb a funkció szerinti megfogalmazás."
+      "category": "word_order",
+      "severity": "low",
+      "original": "A National Institute of Food and Agriculture (NIFA), az USA Mezőgazdasági Minisztériumának része, finanszírozza a precíziós mezőgazdasági kutatást, és együttműködik az agráregyetemekkel (land-grant universities) hogy segítsék a gazdálkodókat a precíziós technológiák fejlesztésében és bevezetésében.",
+      "suggested": "A National Institute of Food and Agriculture (NIFA), az USA Mezőgazdasági Minisztériumának egyik szervezete, finanszírozza a precíziós mezőgazdasági kutatásokat, és együttműködik a land-grant universities intézményeivel, hogy segítsék a gazdálkodókat a precíziós technológiák fejlesztésében és bevezetésében.",
+      "reason": "Hiányzik a vessző a 'hogy' előtt, az 'agráregyetemek' nem teljesen pontos megfelelője a land-grant universities fogalmának, és a többes szám ('kutatásokat') természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "Research has shown that PA adoption reduces income variability by approximately 4% on average and is closely associated with increased yields per hectare.",
+      "suggested": "Some studies suggest that PA adoption may reduce income variability and may be associated with higher yields per hectare, but the magnitude of these effects varies substantially by crop, region, and technology.",
+      "reason": "The specific \"approximately 4% on average\" figure is too precise without a cited source and is not a broadly established consensus value across precision agriculture literature."
     },
     {
       "language": "hu",
       "category": "mistranslation",
+      "severity": "high",
+      "original": "A kutatások kimutatták, hogy a precíziós technológiák bevezetése átlagosan mintegy 4%-kal csökkenti a jövedelem ingadozását, és szorosan összefügg a hektáronkénti hozamnövekedéssel.",
+      "suggested": "Egyes kutatások szerint a precíziós technológiák bevezetése csökkentheti a jövedelem ingadozását, és összefügghet a hektáronkénti hozam növekedésével, de ennek mértéke kultúránként, térségenként és technológiánként jelentősen eltérhet.",
+      "reason": "A magyar szöveg átvesz egy valószínűleg nem kellően alátámasztott, túl pontos angol állítást; óvatosabb, szakmailag védhetőbb megfogalmazás indokolt."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "Major agricultural lenders, such as Rabobank and the Farm Credit System in the United States, have recognized this potential and offer financing specifically for precision agriculture equipment and services.",
+      "suggested": "Major agricultural lenders, such as Rabobank and institutions within the U.S. Farm Credit System, have recognized this potential and may offer financing for precision agriculture equipment and related services.",
+      "reason": "The Farm Credit System is not a single bank but a network of borrower-owned lending institutions, and \"specifically\" may overstate the uniformity of dedicated PA financing products across all such lenders."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
       "severity": "medium",
-      "original": "precíziós permetezőgép-szekciókikapcsolás",
+      "original": "Az Egyesült Államok Farm Credit System-je",
+      "suggested": "az Egyesült Államok Farm Credit System hálózata",
+      "reason": "A Farm Credit System nem egyetlen intézmény; a \"-je\" forma és az egyes számú kezelés pontatlan. A \"hálózata\" szakmailag pontosabb."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "critical",
+      "original": "Estimates from international organizations suggest that substantial additional annual investment in agriculture will be needed to meet future food demand by 2050., and precision agriculture technology is expected to be a significant component of that investment.",
+      "suggested": "Estimates from international organizations suggest that substantial additional investment in agriculture will be needed to meet future food demand by 2050, but the exact annual amount depends on the source, methodology, and scope; precision agriculture technologies may form one component of that investment.",
+      "reason": "This sentence is vague in English, but the Hungarian version attributes a specific figure to the World Bank. Commonly cited estimates differ by institution and methodology, and the often-cited roughly USD 80 billion annual figure is more commonly associated with FAO-era investment discussions than a simple World Bank estimate. The claim needs source-specific verification."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "critical",
+      "original": "A Világbank becslése szerint a mezőgazdaságban évi 80 milliárd dollár többletfinanszírozásra lesz szükség ahhoz, hogy 2050-ig kielégíthető legyen a növekvő élelmiszer-kereslet., és a precíziós mezőgazdasági technológia várhatóan ennek jelentős részét teszi ki.",
+      "suggested": "Nemzetközi szervezetek becslései szerint 2050-ig jelentős többletberuházásra lesz szükség a mezőgazdaságban a növekvő élelmiszer-kereslet kielégítéséhez, de az éves összeg a forrástól és a módszertantól függ. A precíziós mezőgazdasági technológiák ennek egyik fontos elemét jelenthetik.",
+      "reason": "A \"Világbank\" + \"évi 80 milliárd dollár\" párosítás valószínűleg hibás vagy legalábbis forráskeveredés. Az állítás jelen formájában túl konkrét és ellenőrzésre szorul."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a precíziós bevezetés lehetővé tételében",
+      "suggested": "a precíziós mezőgazdaság bevezetésének elősegítésében",
+      "reason": "A \"precíziós bevezetés\" hunglish-szerű, hiányos szerkezet; magyarul természetesebb és pontosabb a teljes kifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "a a hitelhez jutást korlátozza",
+      "suggested": "a hitelhez jutást korlátozza",
+      "reason": "Elütés: duplázott névelő."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "precíziós mezőgazdasági berendezésekre és szolgáltatásokra kínálnak finanszírozást",
+      "suggested": "precíziós mezőgazdasági eszközök és kapcsolódó szolgáltatások finanszírozását kínálják",
+      "reason": "Stilisztikailag természetesebb és szaknyelvileg gördülékenyebb megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "a föld mint elsődleges fedezet",
+      "suggested": "a termőföld mint elsődleges fedezet",
+      "reason": "Agrárfinanszírozási kontextusban a \"termőföld\" pontosabb szakkifejezés, mint az általános \"föld\"."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Etiópiában kimutatták, hogy a talajvizsgálati eredmények és a kapcsolódó műtrágyázási ajánlások közlése a gazdálkodókkal 46%-kal növelheti a hozamot és 51%-kal a nettó jövedelmet, közel ötszörös haszon-költség arány mellett.",
+      "suggested": "Etiópiában egyes vizsgálatok jelentős előnyöket jeleztek a talajvizsgálatra alapozott műtrágyázási ajánlások alkalmazásából, de a hatás mértéke erősen függött a növénytől, a helyszíntől és a megvalósítás módjától; ezt az állítást pontos forrással kell alátámasztani vagy óvatosabban kell megfogalmazni.",
+      "reason": "A megadott 46%, 51% és közel ötszörös haszon-költség arány nagyon specifikus állítás, de az angol forrásváltozat kifejezetten óvatosságot javasol és nem közöl ilyen számokat. Forrás nélkül ez valószínűleg túlzott vagy félrevezető."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A talajelemzés és a helyspecifikus tápanyag-kijuttatási ajánlások például nem igényelnek drága hardvert.",
+      "suggested": "A talajvizsgálat és a helyspecifikus tápanyag-gazdálkodási ajánlások például nem igényelnek drága hardvert.",
+      "reason": "A 'talajvizsgálat' a bevett agrárszakmai kifejezés, és a 'tápanyag-gazdálkodási ajánlások' természetesebb, pontosabb terminus, mint a tükörszerű 'tápanyag-kijuttatási ajánlások'."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A szakirodalom a kisgazdaságokban történő precíziós mezőgazdasági bevezetés öt fő korlátját emeli ki: a kis táblaméretet, a magas bevezetési költség, a technológiai bonyolultság, a szaktámogatás hiánya és a támogató szakpolitika hiánya.",
+      "suggested": "A szakirodalom a precíziós mezőgazdaság kisgazdaságokban való bevezetésének öt fő korlátját emeli ki: a kis táblaméretet, a magas bevezetési költségeket, a technológiai bonyolultságot, a szakszerű támogatás hiányát és a támogató szakpolitika hiányát.",
+      "reason": "Nyelvtani hiba van a felsorolásban ('a magas bevezetési költség' helyett tárgyeset kell), és a mondatszerkezet magyarul gördülékenyebb a javított változatban."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "Azokban az országokban, ahol a szövetkezeti struktúrák erősek -- beleértve India, Kelet-Afrika és Latin-Amerika egyes részeit --, ez a modell már alkalmazás alatt áll.",
+      "suggested": "Azokban az országokban és térségekben, ahol erősek a szövetkezeti formák -- például India egyes részein, Kelet-Afrikában és Latin-Amerikában --, ezt a modellt már vizsgálják vagy alkalmazzák.",
+      "reason": "A 'szövetkezeti struktúrák' és az 'alkalmazás alatt áll' hunglish jellegű, nehézkes megfogalmazás. Emellett az angol eredeti óvatosabb ('is already being explored'), ezért a magyar állítás túl erős."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The five major constraints to PA adoption on small farms, as identified in the literature, are small field size, high adoption cost, technological complexity, lack of technical support, and absence of supportive policy.",
+      "suggested": "Commonly cited constraints to PA adoption on small farms include small field size, high adoption cost, technological complexity, lack of technical support, and limited supportive policy.",
+      "reason": "The formulation 'the five major constraints' sounds overly definitive unless tied to a specific review. In the literature, barrier lists vary by study and region, so a softer formulation is more accurate."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The global precision agriculture market was valued at approximately $8.16 billion in 2021 and is projected to exceed $26.8 billion by 2030, growing at a compound annual growth rate of about 14%.",
+      "suggested": "One market estimate valued the global precision agriculture market at about $8.16 billion in 2021 and projected it to exceed $26.8 billion by 2030, but such figures vary substantially across market research sources and should be cited explicitly.",
+      "reason": "Market size and CAGR figures differ widely by analyst depending on scope and definitions. The numbers may be plausible, but they require a specific source and should not be presented as uncontested fact."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "low",
+      "original": "The Asia-Pacific region is expected to be the fastest-growing market, driven by agricultural modernization in China, India, and Indonesia, and by government initiatives to promote precision farming technologies.",
+      "suggested": "Several market forecasts identify Asia-Pacific as the fastest-growing region, driven by agricultural modernization in countries such as China, India, and Indonesia and by government support for digital and precision farming technologies.",
+      "reason": "This is plausible but forecast-dependent; softening the claim avoids overstating certainty without a cited source."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Approximately 3,000 agricultural machines are connected to RTK (Real Time Kinematic) correction networks, and these systems are used on about 1.2 million hectares -- more than a quarter of Hungary's roughly 4.5 million hectares of agricultural land.",
+      "suggested": "Approximately 3,000 agricultural machines are connected to RTK (Real Time Kinematic) correction networks, and these systems are reportedly used on about 1.2 million hectares -- more than a quarter of Hungary's roughly 4.5 million hectares of agricultural land.",
+      "reason": "A 3,000 gép és 1,2 millió hektár konkrét statisztikai állítás, amely erősen forrásfüggő és időben gyorsan elavulhat. Óvatosabb megfogalmazás ('reportedly') indokolt, ha nincs pontos, ellenőrizhető primer forrás megadva."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "The RTK system provides positional accuracy to within 1--2 centimeters, which is sufficient for the most demanding precision applications.",
+      "suggested": "RTK typically provides horizontal positional accuracy on the order of 1--2 cm under suitable conditions, which is sufficient for many of the most demanding precision applications.",
+      "reason": "Az RTK pontossága feltételes: függ a bázishálózattól, jeltakarásoktól, korrekció minőségétől és attól is, hogy vízszintes vagy magassági pontosságról beszélünk. Az eredeti állítás túl kategorikus."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "KITE Zrt., Hungary's leading agricultural integrator, has developed a comprehensive Precision Farming System (PGR -- Precizios Gazdalkoasi Rendszer)",
+      "suggested": "KITE Zrt., one of Hungary's leading agricultural integrators, has developed a comprehensive Precision Farming System (PGR -- Precíziós Gazdálkodási Rendszer)",
+      "reason": "A 'leading' szuperlatívusz vitatható marketingjellegű állítás. Emellett a magyar név hibásan van átírva angolul: helyesen 'Precíziós Gazdálkodási Rendszer'."
+    },
+    {
+      "language": "en",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "PGR -- Precizios Gazdalkoasi Rendszer",
+      "suggested": "PGR -- Precíziós Gazdálkodási Rendszer",
+      "reason": "Elgépelés/ékezet- és helyesírási hiba: 'Gazdalkoasi' helyett 'Gazdálkodási'."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "On average, Hungarian agricultural companies reinvested about 17% of revenue in digitalization and related development.",
+      "suggested": "According to the cited K&H survey, respondents reported allocating about 17% on average to digitalization and related development.",
+      "reason": "A bevétel 17%-ának digitalizációra fordítása rendkívül magas aránynak tűnik, ezért gyanús vagy legalábbis pontosítást igényel, hogy ez valóban revenue-share volt-e, vagy inkább beruházási/fejlesztési keretre, illetve a válaszadók egy alcsoportjára vonatkozott."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "és bár az EU-támogatások segítenek csökkenteni a különbséget, de azt nem szüntetik meg teljesen.",
+      "suggested": "és bár az EU-támogatások segítenek csökkenteni a különbséget, azt nem szüntetik meg teljesen.",
+      "reason": "A 'bár ... de' szerkezet itt redundáns, magyarul stilárisan jobb a 'de' elhagyása."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "az ukrán gabona, különösen a búza, a kukorica és a napraforgó alacsonyabb költségű termeléséből fakadó verseny",
+      "suggested": "az ukrán gabona — különösen a búza, a kukorica és a napraforgó — alacsonyabb termelési költségeiből fakadó verseny",
+      "reason": "Az eredeti szerkezet nehézkes, angolos. Magyarul természetesebb, ha nem a 'termeléséből fakadó', hanem a 'termelési költségeiből fakadó' versenyről beszélünk."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A kukorica és a napraforgó terméshozama súlyosan visszaesett.",
+      "suggested": "A kukorica és a napraforgó hozama súlyosan visszaesett.",
+      "reason": "A 'terméshozam' nem hibás, de ebben a szakkontextusban a rövidebb 'hozam' természetesebb és bevettebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Új öntözőhálózatok kiépítése több éves, akár évtizedes projekt",
+      "suggested": "Új öntözőhálózatok kiépítése többéves, akár évtizedes folyamat",
+      "reason": "A 'több éves projekt' tükörfordítás-ízű; a 'többéves' egybeírandó, és a 'folyamat' természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "RTK (Real Time Kinematic) korrekciós hálózatokhoz",
+      "suggested": "RTK (Real-Time Kinematic) korrekciós hálózatokhoz",
+      "reason": "Az angol terminus szokásos írásmódja kötőjeles: 'Real-Time Kinematic'."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "Az RTK-rendszer 1-2 centiméteres pontosságú pozícionálást biztosít, ami a legigényesebb precíziós alkalmazásokhoz is elegendő.",
+      "suggested": "Az RTK-rendszer megfelelő körülmények között jellemzően 1-2 centiméteres vízszintes pontosságú pozícionálást biztosít, ami számos nagy pontosságot igénylő precíziós alkalmazáshoz elegendő.",
+      "reason": "Az eredeti túl általános és feltétlen állítás; a pontosság körülményfüggő, és célszerű jelezni, hogy tipikusan vízszintes pontosságról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ez a rendszer a mezőgazdasági adatvezérelt irányítás új generációját képviseli, a Big Data korszakára tervezve, ahol a gépek és szenzorok hatalmas mennyiségű adatot állítanak elő, amelyeket döntéstámogató információvá kell alakítani.",
+      "suggested": "Ez a rendszer az adatvezérelt mezőgazdasági irányítás új generációját képviseli: a Big Data korszakára készült, amelyben a gépek és a szenzorok hatalmas mennyiségű adatot termelnek, ezeket pedig döntéstámogató információvá kell alakítani.",
+      "reason": "Az eredeti mondat kissé nehézkes és angolos szerkezetű; a javított változat természetesebb magyar szórendű."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "A magyar mezőgazdasági vállalkozások átlagosan bevételük mintegy 17%-át fordították digitalizációra és kapcsolódó fejlesztésekre.",
+      "suggested": "A K&H Bank 2022-es felmérése szerint a válaszadók átlagosan mintegy 17%-ot fordítottak digitalizációra és kapcsolódó fejlesztésekre.",
+      "reason": "A 'bevételük 17%-a' nagyon erős és valószínűleg túlzó állításnak hat; ha a forrás nem egyértelműen revenue-share-t mond, jobb elhagyni a 'bevételük' pontosítást vagy ellenőrizni az eredeti mutatót."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Only 9.1% have tertiary-level agricultural education.",
+      "suggested": "Only 9.1% have higher-level agricultural qualifications.",
+      "reason": "\"Tertiary-level\" may overstate what the KSH category covers; Hungarian agricultural census categories are often framed as higher-level agricultural qualification rather than strictly university degree in the Anglo-American sense."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Mindössze 9,1%-uk rendelkezik egyetemi diplomával.",
+      "suggested": "Mindössze 9,1%-uk rendelkezik felsőfokú mezőgazdasági végzettséggel.",
+      "reason": "Az angol \"tertiary-level agricultural education\" nem feltétlenül csak egyetemi diplomát jelent; a magyar statisztikai kategória pontosabban \"felsőfokú mezőgazdasági végzettség\"."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Magyarország több egyetemen is precíziós mezőgazdasági képzések indításával és fejlesztésével reagált, több egyetemen is, köztük a MATE-n (Gödöllő, Kaposvár, Keszthely), a Debreceni Egyetemen és a Szegedi Tudományegyetemen.",
+      "suggested": "Magyarország több egyetemen is precíziós mezőgazdasági képzések indításával és fejlesztésével reagált, köztük a MATE-n (Gödöllő, Kaposvár, Keszthely), a Debreceni Egyetemen és a Szegedi Tudományegyetemen.",
+      "reason": "A \"több egyetemen is\" szókapcsolat kétszer szerepel, ami stilisztikai és szerkesztési hiba."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The University of Szeged emphasizes drone-based applications.",
+      "suggested": "The University of Szeged has training and research activity related to drone-based applications.",
+      "reason": "Az \"emphasizes\" állítás erős és intézményi szinten nehezen ellenőrizhető; óvatosabb megfogalmazás indokoltabb, ha nincs konkrét programleírás vagy tantervi forrás megadva."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A Szegedi Tudományegyetem a drónos alkalmazásokra helyezi a hangsúlyt.",
+      "suggested": "A Szegedi Tudományegyetemen a drónos alkalmazásokhoz kapcsolódó képzési és kutatási tevékenység is megjelent.",
+      "reason": "A \"helyezi a hangsúlyt\" itt kissé tükörfordítás-szerű és túl kategorikus; a javított változat óvatosabb és természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "Daily wages above 15,000 HUF are now common, yet many workers prefer to seek employment abroad.",
+      "suggested": "In some segments of Hungarian agriculture, daily wages above 15,000 HUF have become common, yet labor shortages persist and some workers seek employment abroad.",
+      "reason": "A bérszint idő- és szegmensfüggő, ezért a \"now common\" általánosító állítás forrás nélkül kockázatos. Az \"abroad\" ok-okozati kapcsolata is leegyszerűsítő lehet."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "A napi 15 000 HUF feletti bérek ma már általánosak, mégis sok munkavállaló inkább külföldön keres munkát.",
+      "suggested": "A mezőgazdaság egyes szegmenseiben a napi 15 000 HUF feletti bérek is gyakorivá váltak, a munkaerőhiány azonban továbbra is jelentős, és sok munkavállaló más ágazatokban vagy külföldön keres munkát.",
+      "reason": "Az eredeti mondat túl általános és időben gyorsan elavuló állítást tesz; a javított változat pontosabb és kevésbé kategorikus."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "the majority of Hungarian farms are far below the farm size often cited as a practical threshold for profitable ownership of certain PA equipment.",
+      "suggested": "the majority of Hungarian farms are below the farm size often cited in practice as a rough threshold for profitable ownership of certain PA equipment.",
+      "reason": "A \"far below\" és a küszöb implicit számszerűsége forrás nélkül túl erős. Az ilyen megtérülési küszöbök technológiától, szolgáltatási modelltől és üzemstruktúrától erősen függenek."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "a magyar gazdaságok többsége jóval elmarad attól a gyakran említett, mintegy 100 hektáros üzemmérettől, amelytől bizonyos precíziós eszközök saját tulajdonú beszerzése már megtérülhet.",
+      "suggested": "a magyar gazdaságok többsége elmarad attól a gyakorlatban gyakran emlegetett, hozzávetőleg 100 hektáros üzemmérettől, amely felett egyes precíziós eszközök saját tulajdonú beszerzése már megtérülhet.",
+      "reason": "A 100 hektáros küszöb nem univerzális, ezért óvatosabb megfogalmazás indokolt; a \"jóval elmarad\" is túl erős lehet forrás nélkül."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "személyzet nélküli vagy autonóm műveleteken keresztül",
+      "suggested": "autonóm vagy távfelügyelt műveletek révén",
+      "reason": "A \"személyzet nélküli\" ebben a kontextusban idegenszerű; az agrártechnológiai szaknyelvben az \"autonóm\" pontosabb, a \"távfelügyelt\" pedig természetesebb kiegészítés."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "The VP2-4.1.8-21 program provided approximately 212 billion HUF for precision agriculture development",
+      "suggested": "The VP2-4.1.8-21 call allocated roughly HUF 212 billion in available funding for precision agriculture investments, subject to the conditions of the call.",
+      "reason": "A 'provided' azt sugallja, hogy az összeg teljes egészében ténylegesen kifizetésre került. Pályázati konstrukciónál pontosabb az allocated/available funding megfogalmazás, hacsak nincs igazolt kifizetési adat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A VP2-4.1.8-21 felhívás mintegy 212 milliárd forintos keretösszeggel támogatta a precíziós mezőgazdasági fejlesztéseket",
+      "suggested": "A VP2-4.1.8-21 felhívás mintegy 212 milliárd forintos keretösszeget biztosított precíziós mezőgazdasági fejlesztések támogatására",
+      "reason": "A 'támogatta' itt kissé pontatlan, mert a keretösszeg rendelkezésre állását jelöli, nem feltétlenül a tényleges támogatáskifizetést."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "The 2023--2027 CAP Strategic Plan continues this support, with grants for farm-level digitalization plans covering equipment retrofitting, new precision machinery, agrometeorological stations, precision livestock technologies, autonomous robots, drones, farm management software, and digital transformation services.",
+      "suggested": "The 2023--2027 CAP Strategic Plan is intended to continue support for agricultural digitalization through calls that may cover farm-level digitalization plans, including equipment retrofitting, new precision machinery, agrometeorological stations, precision livestock technologies, autonomous robots, drones, farm management software, and digital transformation services, depending on the final call conditions.",
+      "reason": "A felsorolás nagyon konkrét, de az egyes támogatható tételek jogcím- és felhívásfüggők. Ha nincs pontos felhívásidézet, érdemes óvatosabban fogalmazni."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A 2023--2027-es KAP Stratégiai Terv tovább viszi ezt a támogatást, a gazdaságszintű digitalizációs tervekhez nyújtott pályázatokkal",
+      "suggested": "A 2023--2027-es KAP Stratégiai Terv várhatóan továbbra is támogatja a mezőgazdasági digitalizációt, többek között gazdaságszintű digitalizációs tervekhez kapcsolódó pályázatok révén",
+      "reason": "A 'tovább viszi ezt a támogatást' angolos, publicisztikai fordulat; a javasolt változat természetesebb szakmai magyar."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "GPS-sel felszerelt gépek helyspecifikus műveletekhez",
+      "suggested": "GNSS-alapú gépirányítási vagy helymeghatározó rendszerekkel felszerelt gépek helyspecifikus műveletekhez",
+      "reason": "A szaknyelvben a GPS gyakran gyűjtőfogalomként szerepel, de technikailag pontosabb a GNSS, mivel a mezőgazdasági rendszerek több műholdrendszert használnak."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "permetező szakaszolás",
       "suggested": "permetezőgép-szakaszvezérlés",
-      "reason": "A 'section control' bevett magyar megfelelője a 'szakaszvezérlés'; a 'szekciókikapcsolás' tükörfordítás-jellegű és kevésbé természetes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "agrometeorológiai szondák",
-      "suggested": "agrometeorológiai szenzorok",
-      "reason": "Az angol 'sensors' megfelelője itt inkább 'szenzorok'; a 'szonda' nem minden esetben pontos, és szűkebb jelentésű lehet."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "A KSH 2020-as mezőgazdasági összeírása szerint a gazdálkodók 61,3%-ának nincs semmilyen formális mezőgazdasági végzettsége",
-      "suggested": "A KSH 2020-as mezőgazdasági összeírása szerint a gazdálkodók 61,3%-a nem rendelkezik formális mezőgazdasági végzettséggel",
-      "reason": "A javított változat gördülékenyebb és természetesebb magyar mondatszerkesztés."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "low",
-      "original": "Ez az iskolázottsági deficit jelentős akadálya a még támogatott precíziós technológia hatékony felhasználásának is.",
-      "suggested": "Ez a képzettségi hiány még támogatás mellett is jelentős akadálya a precíziós technológiák hatékony alkalmazásának.",
-      "reason": "Az 'iskolázottsági deficit' anglicizáló, a 'még támogatott technológia' pedig nehézkes; a javított változat természetesebb magyar szaknyelv."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a gazdálkodók precíziós technológiák fejlesztésében és bevezetésében való segítésére",
-      "suggested": "hogy segítsék a gazdálkodókat a precíziós technológiák fejlesztésében és bevezetésében",
-      "reason": "Az eredeti szerkezet nehézkes, angolos főnévi szerkezet; a javított változat természetesebb magyar mondat."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "The World Bank has estimated that an additional $80 billion per year in agricultural financing will be needed to achieve the 70% increase in food production required to feed the world by 2050",
-      "suggested": "Estimates from international organizations suggest that substantial additional annual investment in agriculture will be needed to meet future food demand by 2050.",
-      "reason": "The combined claim is too specific and likely conflates separate figures often attributed to different sources. The widely cited '70% more food by 2050' figure is commonly linked to FAO and is itself debated or context-dependent, while the '$80 billion per year' investment figure has been attributed in various forms to FAO/World Bank-related discussions but not reliably as a single World Bank estimate tied exactly to that 70% claim."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "a precíziós bevezetés",
-      "suggested": "a precíziós mezőgazdaság bevezetése",
-      "reason": "A 'precíziós bevezetés' csonka, hunglish jellegű megfogalmazás; a szakterületi kifejezést teljesen ki kell írni."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a nyersanyagáraktól való függés",
-      "suggested": "a terményáraktól való függés",
-      "reason": "Agrárhitelezési kontextusban a 'commodity prices' természetesebb megfelelője itt a 'terményárak', nem a tágabb és kevésbé pontos 'nyersanyagárak'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a precíziós technológia bevezetése",
-      "suggested": "a precíziós technológiák bevezetése",
-      "reason": "Az angol többes számú 'PA technologies' jelentését pontosabban adja vissza a többes szám."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "a jövedelem szóródását",
-      "suggested": "a jövedelem ingadozását",
-      "reason": "A 'variability' gazdasági szövegben természetesebben 'ingadozás', a 'szóródás' itt statisztikai tükörfordításként hat."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "jobb információt nyújtanak a hitelfelvevő gazdálkodási minőségéről",
-      "suggested": "pontosabb képet adnak a hitelfelvevő gazdálkodási színvonaláról",
-      "reason": "A 'management quality' tükörfordítása ('gazdálkodási minőség') magyartalan; a 'gazdálkodási színvonal' természetesebb szakmai megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "hitelelérhetőséget",
-      "suggested": "a hitelhez jutást",
-      "reason": "A 'credit availability' magyarul természetesebben 'hitelhez jutás'; a 'hitelelérhetőség' nehézkes, kevéssé idiomatikus."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "A Világbank becslése szerint a globális élelmiszertermelés 2050-ig szükséges 70%-os növeléséhez évi 80 milliárd dollár többletfinanszírozásra lesz szükség a mezőgazdaságban",
-      "suggested": "A Világbank becslése szerint a mezőgazdaságban évi 80 milliárd dollár többletfinanszírozásra lesz szükség ahhoz, hogy 2050-ig kielégíthető legyen a növekvő élelmiszer-kereslet.",
-      "reason": "Az eredeti mondat szórendje nehézkes, és a mögöttes angol állítás is vitatható; a javított változat gördülékenyebb és óvatosabban fogalmaz."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "In Ethiopia, studies have shown that providing farmers with soil test results and corresponding fertilizer recommendations can increase yields by 46% and net income by 51%, with a benefit-cost ratio of nearly five to one.",
-      "suggested": "In Ethiopia, some studies have reported substantial gains from soil test-based fertilizer recommendations, but the magnitude of the effects varies by crop, location, and implementation; this claim should be sourced more precisely or qualified.",
-      "reason": "A very specific yield/income effect size and benefit-cost ratio is stated without citation. Such figures are highly context-dependent and should not be presented as a general finding for Ethiopia without a precise source."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a gazdagabb országok precíziós bevezetését lehetővé tevő oktatási és intézményi háttér",
-      "suggested": "a gazdagabb országokban a precíziós mezőgazdaság bevezetését lehetővé tevő oktatási és intézményi háttér",
-      "reason": "A 'precíziós bevezetés' pontatlan, hiányzik a 'mezőgazdaság' tárgya; így szakmailag és nyelvileg természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az egy-öt hektáros gazdaságok jelentik a normát",
-      "suggested": "az egy-öt hektáros gazdaságok a jellemzők",
-      "reason": "A 'jelentik a normát' angolos tükörfordítás; magyarul természetesebb a 'jellemzők' vagy 'szokásosak'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "helyspecifikus műtrágyázási ajánlások",
-      "suggested": "helyspecifikus tápanyag-kijuttatási ajánlások",
-      "reason": "A precíziós mezőgazdaságban a tágabb és szakmailag pontosabb megfogalmazás a tápanyag-kijuttatás, nem csak a műtrágyázás."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "Mobiltelefonos tanácsadó szolgáltatások minimális költséggel juttathatnak el időjárás-előrejelzést, kártevő-riasztást és piaci árinformációt a gazdálkodókhoz, segítve őket jobb döntések meghozatalában.",
-      "suggested": "A mobiltelefonos tanácsadó szolgáltatások minimális költséggel juttathatnak el a gazdálkodókhoz időjárás-előrejelzéseket, kártevőkkel kapcsolatos riasztásokat és piaci információkat, segítve a jobb döntéshozatalt.",
-      "reason": "Természetesebb magyar szórend és gördülékenyebb felsorolás; a 'piaci árinformáció' nehézkes, a 'jobb döntések meghozatalában' körülményes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A szakirodalomban a kis gazdaságok precíziós bevezetésének öt fő korlátját azonosították: a kis táblák mérete",
-      "suggested": "A szakirodalom a kisgazdaságokban történő precíziós mezőgazdasági bevezetés öt fő korlátját emeli ki: a kis táblaméretet",
-      "reason": "A 'kis táblák mérete' ügyetlen megfogalmazás; a 'kis táblaméret' a bevett szakmai forma. A 'precíziós bevezetés' itt is pontatlan."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A kollektív cselekvés ígéretes utat kínál.",
-      "suggested": "Az összefogás ígéretes megoldást kínál.",
-      "reason": "A 'kollektív cselekvés' ebben a kontextusban angolos és társadalomtudományos zsargon; magyar szakmai szövegben természetesebb az 'összefogás'."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "kedvezőbb árakat kialkudni az inputokra és az értékesítésre",
-      "suggested": "kedvezőbb árakat kialkudni a termelési inputok beszerzésénél és a termények értékesítésekor",
-      "reason": "Az 'inputokra és az értékesítésre' pontatlan és magyartalan; a mondat jelentése a beszerzési és értékesítési oldali alkuerőre utal."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "low",
-      "original": "a vidéki kapcsolódási lehetőségek és az oktatás fejlesztése",
-      "suggested": "a vidéki digitális kapcsolódás és az oktatás fejlesztése",
-      "reason": "A 'kapcsolódási lehetőségek' túl általános és tükörfordítás-szerű; itt inkább a connectivity, vagyis a digitális/informatikai elérhetőség a lényeg."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Approximately 3,000 agricultural machines are connected to RTK (Real Time Kinematic) correction networks, covering about 1.2 million hectares -- more than a quarter of Hungary's 4.5 million hectares of agricultural land.",
-      "suggested": "Approximately 3,000 agricultural machines are connected to RTK (Real Time Kinematic) correction networks, and these systems are used on about 1.2 million hectares -- more than a quarter of Hungary's roughly 4.5 million hectares of agricultural land.",
-      "reason": "Az RTK-hálózatok nem szó szerint hektárokat „fednek le” ebben az értelemben; pontosabb azt mondani, hogy a kapcsolódó gépeket ekkora területen használják."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "Magyarország tanulságos esettanulmányt kínál a precíziós mezőgazdaság közép-európai bevezetéséről.",
-      "suggested": "Magyarország tanulságos példa a precíziós mezőgazdaság közép-európai elterjedésére.",
-      "reason": "Az „esettanulmányt kínál” angolos, a „bevezetéséről” pedig itt kevésbé természetes; magyarul gördülékenyebb a „tanulságos példa” és az „elterjedés”."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "high",
-      "original": "Közepes méretű EU-tagállamként, amely jelentős mezőgazdasági szektorral, a kollektív gazdálkodás, majd a földprivatizáció örökségével, valamint nagy és kis gazdaságok egyaránt rendelkezik, Magyarország számos olyan gazdasági kihívással szembesül, amely a régióban általánosan jellemző.",
-      "suggested": "Magyarország közepes méretű EU-tagállam, jelentős mezőgazdasági ágazattal, a kollektív gazdálkodás, majd a földprivatizáció örökségével, valamint nagy- és kisgazdaságok együttes jelenlétével; ezért számos, a régióban általános gazdasági kihívással szembesül.",
-      "reason": "Az eredeti mondat szerkezete nehézkes és szórendileg terhelt; a javított változat természetesebb magyar mondatépítésű."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A magyar mezőgazdaságot nyomások összjátéka sújtja",
-      "suggested": "A magyar mezőgazdaság egyszerre több nyomásnak van kitéve",
-      "reason": "A „nyomások összjátéka sújtja” tükörfordítás-ízű és nehézkes; a javított változat idiomatikusabb."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "aggodalmakat ébresztett az ukrán gabona -- különösen a búza, a kukorica és a napraforgó -- versenyével kapcsolatban, amelyek alacsonyabb költséggel termelhetők",
-      "suggested": "aggodalmakat keltett az ukrán gabona, különösen a búza, a kukorica és a napraforgó alacsonyabb költségű termeléséből fakadó verseny",
-      "reason": "Az eredeti mondatban a vonatkozó névmás egyeztetése és a szerkezet bizonytalan; a javított változat egyértelműbb és szakmailag pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "segítenek szűkíteni a rést, teljesen nem zárják be",
-      "suggested": "segítenek csökkenteni a különbséget, de azt nem szüntetik meg teljesen",
-      "reason": "A „rést szűkíteni / bezárni” angolos metafora; magyar szaknyelvben természetesebb a „különbség csökkentése”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A klímaváltozás a második fontos hajtóerő.",
-      "suggested": "A klímaváltozás a második meghatározó tényező.",
-      "reason": "A „hajtóerő” itt kissé szó szerinti fordítás; a „meghatározó tényező” természetesebb szakmai megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "A kukorica- és napraforgóhozamokat súlyosan érintette.",
-      "suggested": "A kukorica és a napraforgó terméshozama súlyosan visszaesett.",
-      "reason": "Az eredeti mondat alanya hiányos/lebegő; magyarul természetesebb közvetlenül megnevezni a hozamcsökkenést."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A precíziós vízgazdálkodás -- szondák és adatok felhasználásával a rendelkezésre álló vízkészletek tábla- és résztáblaszintű optimalizálása -- gyorsabb és rugalmasabb választ kínál.",
-      "suggested": "A precíziós vízgazdálkodás -- szenzorok és adatok segítségével a rendelkezésre álló vízkészletek tábla- és résztáblaszintű felhasználásának optimalizálása -- gyorsabb és rugalmasabb megoldást kínál.",
-      "reason": "A „szondák” túl szűk és kevésbé természetes terminus ebben a kontextusban; a „szenzorok” bevett. A „vízkészletek optimalizálása” helyett pontosabb a felhasználás optimalizálása."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A bevezetés jelenlegi állása",
-      "suggested": "Az elterjedés jelenlegi állása",
-      "reason": "Az angol „state of adoption” itt inkább elterjedtséget/felhasználói átvételt jelent, nem bevezetést."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Körülbelül 3000 mezőgazdasági gép csatlakozik RTK (Real Time Kinematic) korrekciós hálózatokhoz, amelyek mintegy 1,2 millió hektárt fednek le",
-      "suggested": "Körülbelül 3000 mezőgazdasági gép csatlakozik RTK (Real Time Kinematic) korrekciós hálózatokhoz, és ezeket a rendszereket mintegy 1,2 millió hektáron használják",
-      "reason": "A hektárok „lefedése” itt pontatlan megfogalmazás; a használat területére érdemes utalni."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "amely hardvert, szoftvert és agronómiai tanácsadási szolgáltatásokat integrál egyetlen digitális platformon",
-      "suggested": "amely egyetlen digitális platformba integrálja a hardvert, a szoftvert és az agronómiai szaktanácsadást",
-      "reason": "A „tanácsadási szolgáltatások” nehézkes, a „szaktanácsadás” természetesebb agrárszakmai terminus."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Ez a rendszer a mezőgazdasági gazdálkodás új generációját képviseli",
-      "suggested": "Ez a rendszer a mezőgazdasági adatvezérelt irányítás új generációját képviseli",
-      "reason": "A „mezőgazdasági gazdálkodás új generációja” pongyola és angolos; a szövegkörnyezetben az adatvezérelt irányítás pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "amelyet a Big Data korszakára terveztek, amelyben a gépek és szondák hatalmas mennyiségű adatot generálnak, amelyeket döntéstámogató információvá kell feldolgozni",
-      "suggested": "a Big Data korszakára tervezve, ahol a gépek és szenzorok hatalmas mennyiségű adatot állítanak elő, amelyeket döntéstámogató információvá kell alakítani",
-      "reason": "Az eredetiben halmozott vonatkozó mellékmondatok és a „szondák” terminus nehézkessé teszik a mondatot."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "kezelte a digitális átállást alapvető stratégiai kérdésként",
-      "suggested": "tekintette a digitális átállást alapvető stratégiai kérdésnek",
-      "reason": "A „kezelte ... kérdésként” kevésbé természetes, mint a „tekintette ... kérdésnek”."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Only 9.1% have a university degree.",
-      "suggested": "Only 9.1% have tertiary-level agricultural education.",
-      "reason": "The agricultural census categories are typically reported by level/type of agricultural qualification rather than specifically 'university degree'; 'tertiary-level agricultural education' is more precise and less likely to overstate the exact credential type."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "the majority of Hungarian farms are far below the 100-hectare threshold commonly cited as the minimum for profitable PA equipment ownership.",
-      "suggested": "the majority of Hungarian farms are far below the farm size often cited as a practical threshold for profitable ownership of certain PA equipment.",
-      "reason": "A universal 100-hectare minimum is too absolute; profitability depends on crop mix, machinery strategy, service access, and which PA technology is considered."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Ez az iskolázottsági profil jelentős akadálya a precíziós bevezetésnek",
-      "suggested": "Ez az iskolázottsági helyzet jelentős akadálya a precíziós gazdálkodás elterjedésének",
-      "reason": "A 'precíziós bevezetés' hunglish-szerű és hiányos; magyar szaknyelvben természetesebb a 'precíziós gazdálkodás elterjedése'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "komplex téradatok értelmezési képességét",
-      "suggested": "összetett térbeli adatok értelmezésének képességét",
-      "reason": "Az 'értelmezési képesség' itt magyartalan; a javított szerkezet természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Magyarország precíziós mezőgazdasági képzési programok fejlesztésével reagált",
-      "suggested": "Magyarország több egyetemen is precíziós mezőgazdasági képzések indításával és fejlesztésével reagált",
-      "reason": "Az eredeti mondat angolos szerkezetű; a javított változat gördülékenyebb és pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A MATE precíziós gazdálkodási szakmérnöki programja",
-      "suggested": "A MATE precíziós mezőgazdasági szakmérnöki továbbképzése",
-      "reason": "A hivatalos magyar felsőoktatási terminológiában a 'szakmérnöki továbbképzés' természetesebb; a 'program' anglicizmus."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A precíziós mezőgazdaságban rejlő munkaerő-csökkentési lehetőség",
-      "suggested": "A precíziós mezőgazdaság munkaerőigényt csökkentő potenciálja",
-      "reason": "A javított változat tömörebb és természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "pilóta nélküli műveleteken",
-      "suggested": "személyzet nélküli vagy autonóm műveleteken",
-      "reason": "A 'pilóta nélküli' inkább légi járművekre illik; itt tágabb automatizálási kontextusról van szó."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "high",
-      "original": "A magyar birtokszerkezet, hasonlóan a legtöbb európai országéhoz, a kis gazdaságok túlsúlya jellemzi.",
-      "suggested": "A magyar birtokszerkezetet, a legtöbb európai országéhoz hasonlóan, a kis gazdaságok túlsúlya jellemzi.",
-      "reason": "Az eredeti mondat nyelvtanilag hibás; hiányzik a tárgyrag a 'birtokszerkezetet' szón."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "olyan méretben gazdálkodnak, ahol a precíziós technológia egyértelműen gazdaságos",
-      "suggested": "akkora területen gazdálkodnak, ahol a precíziós technológiák alkalmazása egyértelműen gazdaságos",
-      "reason": "A 'méretben gazdálkodnak' tükörfordítás; magyarul természetesebb a 'területen gazdálkodnak'."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "a saját beruházásként jövedelmező precíziós berendezések általánosan elfogadott 100 hektáros küszöbértéke alatt marad",
-      "suggested": "elmarad attól a gyakran említett, mintegy 100 hektáros üzemmérettől, amelytől bizonyos precíziós eszközök saját tulajdonú beszerzése már megtérülhet",
-      "reason": "Az eredeti szerkezet nehézkes és angolos; a javított változat világosabb, és szakmailag is óvatosabban fogalmaz."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "hogy önálló beruházásként igazolja a precíziós berendezéseket",
-      "suggested": "hogy önállóan is gazdaságossá tegye a precíziós berendezésekbe való beruházást",
-      "reason": "Az 'igazolja a berendezéseket' ebben a jelentésben nem természetes magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A KITE modell -- egy kereskedelmi integrátor, amely berendezéseket és tanácsadási szolgáltatásokat egyaránt nyújt -- az egyik intézményi válasz.",
-      "suggested": "A KITE-modell -- vagyis az az integrátori megközelítés, amely gépeket, technológiát és szaktanácsadást együtt kínál -- az egyik intézményi válasz.",
-      "reason": "A 'kereskedelmi integrátor' és a 'berendezések' itt kevésbé természetes; a magyar agrárszaknyelvben a 'gép', 'technológia', 'szaktanácsadás' bevettebb."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "The VP2-4.1.8-21 program provided approximately 400 billion HUF (roughly one billion euros) for precision agriculture development, with individual project support up to one million euros.",
-      "suggested": "The VP2-4.1.8-21 program provided approximately 212 billion HUF for precision agriculture development, with support intensity and maximum grant amounts defined in HUF under the call.",
-      "reason": "A 400 billion HUF keretösszeg és az 'individual project support up to one million euros' állítás nagy valószínűséggel pontatlan. A VP2-4.1.8-21 felhívás ismert keretösszege kb. 212 milliárd Ft volt, és a támogatási plafont jellemzően forintban határozták meg."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "A VP2-4.1.8-21 program megközelítőleg 400 milliárd forintot (nagyjából egymilliárd eurót) biztosított a precíziós mezőgazdaság fejlesztésére, projektenként legfeljebb egymillió eurós támogatással.",
-      "suggested": "A VP2-4.1.8-21 felhívás mintegy 212 milliárd forintos keretösszeggel támogatta a precíziós mezőgazdasági fejlesztéseket; a támogatási intenzitást és a maximális támogatási összeget a pályázati kiírás forintban határozta meg.",
-      "reason": "A számadat valószínűleg téves, és a 'projektenként legfeljebb egymillió eurós támogatás' nem illeszkedik a hazai pályázati terminológiához; a támogatási feltételeket jellemzően forintban adják meg."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "precíziós permetezőgép-szekciókikapcsolás",
-      "suggested": "permetező szakaszolás",
-      "reason": "A 'szekciókikapcsolás' tükörfordítás-jellegű és nehézkes; a magyar szaknyelvben a 'szakaszolás' a bevett kifejezés."
+      "reason": "A 'szakaszolás' érthető, de a bevett precíziós mezőgazdasági szakkifejezés inkább a 'szakaszvezérlés'."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
       "original": "hozammonitor-rendszerek",
-      "suggested": "hozamtérképező rendszerek",
-      "reason": "A precíziós mezőgazdasági magyar terminológiában a 'hozamtérképező rendszer' vagy 'hozammérő rendszer' természetesebb, mint a hunglish jellegű 'hozammonitor'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "talaj- és növényszondák",
-      "suggested": "talaj- és növényszenzorok",
-      "reason": "A 'sensor' fordítására ebben a szakterületen a 'szenzor' a bevettebb terminus; a 'szonda' szűkebb jelentésű."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "amelyek megtérülése konzisztens hozamoktól függ",
-      "suggested": "amelyek megtérülése kiszámítható termésszintektől függ",
-      "reason": "A 'konzisztens hozamok' angolos, tükörfordításos megoldás; magyarul a 'kiszámítható termésszint' természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a precíziós bevezetés mellett",
-      "suggested": "a precíziós technológiák bevezetése mellett",
-      "reason": "A 'precíziós bevezetés' hiányos és szakmailag pontatlan szerkezet; egyértelműsíteni kell, hogy technológiák vagy megoldások bevezetéséről van szó."
+      "suggested": "hozamtérképező vagy hozammérő rendszerek",
+      "reason": "A 'hozammonitor' hunglish jellegű; magyar szakmai szövegben természetesebb a hozammérő/hozamtérképező rendszer."
     },
     {
       "language": "en",
-      "category": "factual_error",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The global precision agriculture market's projected growth from $8.16 billion in 2021 to $26.8 billion by 2030",
+      "suggested": "One widely cited market forecast projects the global precision agriculture market to grow from about $8.16 billion in 2021 to around $26.8 billion by 2030.",
+      "reason": "Az ilyen piaci előrejelzések erősen forrásfüggők, és több eltérő becslés létezik. Forrásmegjelölés nélkül jobb jelezni, hogy ez egy forecast, nem tény."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "A globális precíziós mezőgazdasági piac 2021-es 8,16 milliárd dollárról 2030-ra 26,8 milliárd dollárra vetített növekedése",
+      "suggested": "Az egyik gyakran idézett előrejelzés szerint a globális precíziós mezőgazdasági piac értéke 2021-ben 8,16 milliárd dollár volt, és 2030-ra 26,8 milliárd dollárra nőhet",
+      "reason": "A piaci méretre és növekedésre vonatkozó számok becslések, nem egységesen elfogadott tények; ezt a magyar szövegben is érdemes jelezni."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A kihívás abban rejlik, hogy ezek az ösztönzők eljussanak a magyar mezőgazdaság gerincét alkotó sok kis és közepes méretű gazdasághoz is, és ne csak a legnagyobb, legjobban felszerelt üzemek profitáljanak belőlük.",
+      "suggested": "A kihívás az, hogy ezek az ösztönzők a magyar mezőgazdaság gerincét adó kis- és közepes méretű gazdaságokhoz is eljussanak, ne csak a legnagyobb és legjobb erőforrásokkal rendelkező üzemekhez.",
+      "reason": "Tömörebb, természetesebb magyar mondatszerkezet; a 'profitáljanak belőlük' helyett az eljutásra helyezi a hangsúlyt, ami jobban illeszkedik az előző tagmondathoz."
+    },
+    {
+      "language": "hu",
+      "category": "wrong_date",
       "severity": "high",
       "original": "Batte, M.T. and Ehsani, M.R. (2005) Precision profits: The economics of a precision agricultural sprayer system. Working Papers #204876. Ohio State University, Department of Agriculture, Environment, and Development Economics.",
       "suggested": "Batte, M.T. and Ehsani, M.R. (2006) Precision profits: The economics of a precision agricultural sprayer system. *Precision Agriculture*, 7, 359--371.",
-      "reason": "A widely cited bibliographic form for this work is the peer-reviewed journal article published in 2006 in *Precision Agriculture*, not an Ohio State working paper with the given identifier. The current entry is likely inaccurate or incomplete."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "Fischer, D. (2021) Precision Agriculture Loan Program Act of 2021. US Congress, Senate Bill 2750, 117th Congress.",
-      "suggested": "Fischer, D. (2021) Precision Agriculture Loan Program Act of 2021. U.S. Congress, S.2750, 117th Congress.",
-      "reason": "The bill designation format is imprecise; U.S. Senate bills are normally cited as 'S.2750'. Also, 'US Congress' should be styled 'U.S. Congress' in formal references."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "Gore, E. (2023) 'Precision Agriculture Loan Act' Unlocks New Financing for Climate Solutions. Environmental Defense Fund.",
-      "suggested": "Gore, E. (2023) 'Precision Agriculture Loan Act' unlocks new financing for climate solutions. Environmental Defense Fund blog/news item.",
-      "reason": "The title capitalization is inconsistent with standard sentence-style reference formatting, and the source type is incomplete. EDF items of this kind are typically blog or news posts, so the reference is bibliographically incomplete as given."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "Griffin, T.W. and Lowenberg-DeBoer, J. (2017) Impact of automated guidance for mechanical control of herbicide resistant weeds in corn. *Journal of Applied Farm Economics*, 1(2), 62--74.",
-      "suggested": "Griffin, T.W. and Lowenberg-DeBoer, J. (2017) Impact of automated guidance for mechanical control of herbicide-resistant weeds in corn. *Journal of Applied Farm Economics*, 1(2), 62--74.",
-      "reason": "In compound modifiers before a noun, 'herbicide-resistant' should be hyphenated. This is a technical/editorial correction in the article title."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "Precedence Research (2022) Report Scope of the Precision Farming Market. https://www.precedenceresearch.com/precision-farming-market.",
-      "suggested": "Precedence Research (2022) Precision Farming Market Size, Share, Growth, Trends Report. https://www.precedenceresearch.com/precision-farming-market",
-      "reason": "The cited title does not match the market page title convention and appears to be an internal section heading ('Report Scope') rather than the report title itself."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "critical",
-      "original": "Vertesy, L. (2023) *Precizios mezogazdasag: helyzetkep es gazdasagi megfontolosok* [Precision Agriculture: Status and Economic Considerations]. MATE Press, Godollo. ISBN 978-963-623-039-5. https://doi.org/10.54597/mate.0092.",
-      "suggested": "Vertesy, L. (2023) *Precíziós mezőgazdaság: helyzetkép és gazdasági megfontolások*. MATE Press, Gödöllő. ISBN 978-963-623-039-5. https://doi.org/10.54597/mate.0092.",
-      "reason": "Hungarian diacritics are missing from the author/title/place fields, which makes the bibliographic record incorrect. The bracketed English translation is optional, but the original-language title and place name should be given correctly."
+      "reason": "A magyar referenciasor itt eltér az angoltól, és nagy valószínűséggel egy korábbi working paper változat évét/adatát adja meg a végleges folyóiratcikk helyett. A széles körben hivatkozott, végleges bibliográfiai adat 2006-os folyóiratközlés a *Precision Agriculture*-ben."
     },
     {
       "language": "hu",
-      "category": "terminology",
-      "severity": "critical",
-      "original": "Vertesy, L. (2023) *Precizios mezogazdasag: helyzetkep es gazdasagi megfontolosok* [Precision Agriculture: Status and Economic Considerations]. MATE Press, Godollo. ISBN 978-963-623-039-5. https://doi.org/10.54597/mate.0092.",
-      "suggested": "Vertesy, L. (2023) *Precíziós mezőgazdaság: helyzetkép és gazdasági megfontolások*. MATE Press, Gödöllő. ISBN 978-963-623-039-5. https://doi.org/10.54597/mate.0092.",
-      "reason": "A magyar bibliográfiai tételben hibásak az ékezetek a címben és a kiadási helyben; ez nemcsak tipográfiai, hanem bibliográfiai pontatlanság is."
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Fischer, D. (2021) Precision Agriculture Loan Program Act of 2021. US Congress, Senate Bill 2750, 117th Congress.",
+      "suggested": "Fischer, D. (2021) Precision Agriculture Loan Program Act of 2021. U.S. Congress, S.2750, 117th Congress.",
+      "reason": "Az amerikai jogszabályhivatkozásoknál a bevett forma az „U.S. Congress” és az „S.2750”. A „Senate Bill 2750” nem feltétlenül hibás, de kevésbé szabványos bibliográfiai alak."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Gore, E. (2023) 'Precision Agriculture Loan Act' Unlocks New Financing for Climate Solutions. Environmental Defense Fund.",
+      "suggested": "Gore, E. (2023) 'Precision Agriculture Loan Act' unlocks new financing for climate solutions. Environmental Defense Fund blog/news item.",
+      "reason": "A cím nagybetűzése nem egységes az angol címnormával, és a forrástípus hiányzik. Ez nem könyv vagy jelentés, hanem EDF blog-/hírbejegyzés."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Precedence Research (2022) Report Scope of the Precision Farming Market. https://www.precedenceresearch.com/precision-farming-market.",
+      "suggested": "Precedence Research (2022) Precision Farming Market Size, Share, Growth, Trends Report. https://www.precedenceresearch.com/precision-farming-market",
+      "reason": "A „Report Scope of the Precision Farming Market” valószínűleg nem a tényleges cím, inkább egy oldalszakasz vagy SEO-szöveg. Az angol listában szereplő cím közelebb áll a publikáció tényleges megnevezéséhez."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "Precedence Research (2022) Precision Farming Market Size, Share, Growth, Trends Report. https://www.precedenceresearch.com/precision-farming-market",
+      "suggested": "Precedence Research (2022) Precision Farming Market Size, Share, Growth, Trends Report. Available at: https://www.precedenceresearch.com/precision-farming-market",
+      "reason": "Webes forrásnál célszerű jelölni, hogy online elérhető forrásról van szó; a jelenlegi alak nem hibás, de bibliográfiailag hiányos lehet."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "World Bank (2022) Agriculture Finance and Agriculture Insurance. Washington, DC.",
+      "suggested": "World Bank (2022) Agriculture Finance and Agriculture Insurance. World Bank, Washington, DC.",
+      "reason": "A kiadó/intézményi forma hiányos. Mivel a World Bank egyszerre szerző és intézmény, a bibliográfiai alak pontosítása indokolt."
     }
   ]
 }

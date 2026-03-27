@@ -1,1174 +1,886 @@
 {
   "chapter": "ch18",
-  "total_issues": 146,
+  "total_issues": 110,
   "fixes": [
     {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The term was first formalised in the early 2000s by researchers at KU Leuven, Belgium, who argued that every animal is a \"complex, individually different, time-varying and dynamic\" (CITD) system",
+      "suggested": "The concept of precision livestock farming was formalised in the early 2000s by European researchers, including work associated with KU Leuven, who described each animal as a \"complex, individually different, time-varying and dynamic\" (CITD) system.",
+      "reason": "A 'first formalised' claim is risky without a precise citation, and attributing it solely to KU Leuven may be too strong. The CITD framing is associated with PLF literature, but the exclusivity and priority claim should be softened unless sourced."
+    },
+    {
       "language": "hu",
       "category": "terminology",
-      "severity": "medium",
-      "original": "A precíziós állattenyésztés az egyedi állatok és környezetük automatikus, folyamatos és valós idejű nyomon követéseként határozható meg, amelynek célja a gazdálkodók jobb gazdálkodási döntéseinek támogatása.",
-      "suggested": "A precíziós állattenyésztés az egyes állatok és környezetük automatikus, folyamatos és valós idejű monitorozása, amely a gazdálkodók jobb menedzsmentdöntéseit támogatja.",
-      "reason": "A „nyomon követéseként határozható meg” nehézkes tükörfordítás, a „jobb gazdálkodási döntések” szóismétlő és kevésbé természetes szakmai megfogalmazás."
+      "severity": "high",
+      "original": "A fogalmat a 2000-es évek elején a belgiumi KU Leuven kutatói írták le/formálták meg először",
+      "suggested": "A fogalmat a 2000-es évek elején európai kutatók — többek között a KU Leuvenhez köthető munkákban — fogalmazták meg részletesebben",
+      "reason": "Az „írták le/formálták meg először” bizonytalan és pongyola; a 'first' állítás valószínűleg túl erős. A javítás pontosabb és természetesebb magyar megfogalmazás."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A fogalmat a 2000-es évek elején formalizálták a belgiumi KU Leuven kutatói",
-      "suggested": "A fogalmat a 2000-es évek elején a belgiumi KU Leuven kutatói írták le/formálták meg először",
-      "reason": "A „formalizálták” itt angolos, kevésbé természetes magyar megoldás."
+      "original": "A precíziós állattenyésztés az egyes állatok és környezetük automatikus, folyamatos és valós idejű monitorozása, amely a gazdálkodók jobb menedzsmentdöntéseit támogatja.",
+      "suggested": "A precíziós állattenyésztés az egyes állatok és környezetük automatikus, folyamatos, valós idejű megfigyelése, amely támogatja a gazdálkodókat a jobb állományirányítási döntések meghozatalában.",
+      "reason": "A „monitorozása” és a „menedzsmentdöntések” hunglish hatású; a „megfigyelése” és az „állományirányítási döntések” természetesebb szakmai magyar."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "magasabb állatjóléti standardok",
-      "suggested": "magasabb állatjóléti követelmények",
-      "reason": "A „standardok” ebben a kontextusban hunglish hatású; a „követelmények” természetesebb magyar szaknyelvi megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "teljes nyomon követhetőség a termőföldtől az asztalig",
-      "suggested": "teljes nyomon követhetőség a gazdaságtól az asztalig",
-      "reason": "Az angol „from farm to fork” jelentése nem „termőföldtől az asztalig”, különösen állattenyésztési kontextusban, hanem „gazdaságtól az asztalig”."
+      "original": "nyáj- vagy állományszintűekre",
+      "suggested": "csorda-, nyáj- vagy állományszintű adatokra",
+      "reason": "A livestock context species-dependent; a 'herd or flock' fordítása magyarul pontosabban 'csorda-, nyáj- vagy állományszintű'. Az eredeti kissé szűkítő."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "Először érzékelők gyűjtenek adatokat -- az állaton, a tejben, az istálló levegőjében vagy felülről, kamerával.",
-      "suggested": "Először az érzékelők adatokat gyűjtenek -- az állatról, a tejből, az istálló levegőjéből vagy felülről, kamerával.",
-      "reason": "Az „az állaton, a tejben” kevésbé természetes a magyarban; az adatforrás viszonyát az „-ról/-ből” szerkezet pontosabban adja vissza."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "automatikus választ indít el",
-      "suggested": "automatikus beavatkozást indít el",
-      "reason": "Az angol „automated response” szó szerinti fordítása itt kevésbé természetes; állattenyésztési-műszaki kontextusban a „beavatkozás” a megfelelőbb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "## 18.2 Érzékelők az állatmonitorizáláshoz",
-      "suggested": "## 18.2 Érzékelők az állatok monitorozásához",
-      "reason": "Az „állatmonitorizálás” hunglish jellegű, természetesebb és szakmailag bevett a „monitorozás” vagy „megfigyelés”."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "az állatra felhelyezett vagy beléjük juttatott eszközök",
-      "suggested": "az állatra rögzített vagy az állat testébe juttatott eszközök",
-      "reason": "A „beléjük” nyelvtanilag hibás, mert az állatra/állatba utalás keveredik; pontosabb az „állat testébe juttatott”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az állattól távoli érzékelők",
-      "suggested": "az állaton kívüli érzékelők",
-      "reason": "Az „off-animal sensors” tükörfordítása magyartalan; az „állaton kívüli érzékelők” természetesebb szakmai megoldás."
+      "original": "Ugyanakkor a „megfelelő input, megfelelő helyen, megfelelő időben\" alapelv az állattenyésztésben is ugyanolyan érvényes.",
+      "suggested": "Ugyanakkor a „megfelelő inputot a megfelelő helyre, a megfelelő időben” alapelv az állattenyésztésben is ugyanilyen érvényes.",
+      "reason": "Az eredeti szerkezet kissé idegenszerű; a javított változat magyarosabb és közelebb áll a bevett agrárszakmai formulához."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "jelmagnitúdó terület",
-      "suggested": "eredő gyorsulás területe",
-      "reason": "A „signal magnitude area” szó szerinti fordítása nehézkes és nem bevett; magyarul érthetőbb, ha az eredő gyorsulásból képzett mutatóként nevezzük meg."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a tejiparban",
-      "suggested": "a tejtermelő szarvasmarha-ágazatban",
-      "reason": "A szöveg állattartási alkalmazásról szól; a „tejipar” inkább feldolgozóipari kontextust idéz, ezért szakmailag pontatlanabb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A nyakörv-érzékelők nagyobb és nehezebb eszközöket, nagyobb akkumulátorokat és napelemeket is képesek hordozni",
-      "suggested": "A nyakörvre szerelt érzékelők esetében nagyobb és nehezebb eszközök, nagyobb akkumulátorok és akár napelemek is alkalmazhatók",
-      "reason": "Az eredeti mondatban az érzékelők „hordoznak”, ami szemantikailag ügyetlen; a javított változat természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a jelző megmaradását",
-      "suggested": "a füljelző megtartását",
-      "reason": "A „tag retention” fordítására a „megmaradás” nem szerencsés; a „füljelző megtartása” vagy „helyén maradása” pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "ami behatárolja a pozíciójavítások gyakoriságát az akkumulátor lemerülése nélkül. Sok rendszer csak néhány percenként vesz pozíciót",
-      "suggested": "ami behatárolja, milyen gyakran lehet pozíciót meghatározni az akkumulátor gyors lemerítése nélkül. Sok rendszer ezért csak néhány percenként rögzít pozíciót",
-      "reason": "A „position fix” nem „pozíciójavítás”, hanem pozíciómeghatározás vagy pozíciórögzítés."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "egyedi állatidentifikációt",
-      "suggested": "az egyes állatok egyedi azonosítását",
-      "reason": "Az „identifikáció” idegenszerű, a magyar szaknyelvben az „azonosítás” a bevett forma."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az aktív RFID-alapú vagy Bluetooth-alapú proximitásnaplózók továbblépnek",
-      "suggested": "Az aktív RFID- vagy Bluetooth-alapú közelségnaplózók ennél többre is képesek",
-      "reason": "A „továbblépnek” tükörfordítás, a „proximitásnaplózó” pedig nehézkes; a javított változat természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A bendő pH monitorozása",
-      "suggested": "A bendő pH-jának monitorozása",
-      "reason": "Magyarul birtokos szerkezetben természetesebb és nyelvtanilag pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "magas koncentrátumtartalmú takarmányon tartott szarvasmarháknál",
-      "suggested": "nagy abrakhányadú takarmányozásban részesülő szarvasmarháknál",
-      "reason": "A SARA kapcsán a magyar állattenyésztési szaknyelvben természetesebb az „abrakhányadú takarmányozás”, mint a tükörszerű „koncentrátumtartalmú takarmány”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A tympanikus (hallójárati) érzékelők",
-      "suggested": "A dobhártya közeli (hallójárati) érzékelők",
-      "reason": "A „tympanikus” hunglish jellegű, kevéssé természetes magyar szaknyelvi forma. A „dobhártya közeli” vagy egyszerűen „hallójárati” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A jövőre tekintve a vérösszetételt és metabolitokat monitorozó beültethető bioszenzorok fejlesztés alatt állnak a humán orvostudományban, és idővel alkalmazásra kerülhetnek nagy értékű állatokban is",
-      "suggested": "Előretekintve a vérkémiai paramétereket és metabolitokat monitorozó beültethető bioszenzorokat jelenleg a humán orvoslásban fejlesztik, és idővel a nagy értékű haszonállatoknál is megjelenhetnek",
-      "reason": "A „jövőre tekintve” tükörfordítás, az „alkalmazásra kerülhetnek” pedig kerülős, szenvedő szerkezet. A „vérösszetétel” itt pontatlanabb, a „blood chemistry” megfelelőbb magyarítása a „vérkémiai paraméterek”."
-    },
-    {
-      "language": "hu",
-      "category": "passive_voice",
-      "severity": "medium",
-      "original": "alkalmazásra kerülhetnek nagy értékű állatokban is",
-      "suggested": "a nagy értékű haszonállatoknál is megjelenhetnek",
-      "reason": "A „kerül + -ásra” szerkezet kerülendő; aktívabb, természetesebb magyar megfogalmazás javasolt."
+      "original": "az egyszerű gyorsulásmérős füljelzőtől",
+      "suggested": "az egyszerű, gyorsulásmérővel ellátott füljelzőtől",
+      "reason": "A „gyorsulásmérős füljelző” érthető, de kissé tömör és nyers összetétel; a javított forma természetesebb."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "medium",
-      "original": "az élelmiszerláncba kerüléssel kapcsolatos aggodalmak korlátozzák hústermelő állatokban való használatukat",
-      "suggested": "az élelmiszerlánc szennyeződésével kapcsolatos aggályok várhatóan korlátozzák alkalmazásukat a hústermelő állatoknál",
-      "reason": "Az angol „food-chain contamination” nem pusztán „élelmiszerláncba kerülést”, hanem szennyeződési kockázatot jelent."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "low",
-      "original": "a jelzőn vagy a nyakörven",
-      "suggested": "a füljelzőn vagy a nyakörven",
-      "reason": "A „tag” ebben a kontextusban tipikusan füljelző; a „jelző” önmagában túl általános."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "amely az állatok közelében elhelyezett rögzített antennákkal működő intenzív zárt rendszerekhez alkalmas",
-      "suggested": "amely olyan intenzív, zárt rendszerekben alkalmas, ahol az állatok rögzített antennák közelében haladnak el",
-      "reason": "Az eredeti mondatrész nehézkes és az angol szerkezetet követi. A javasolt változat természetesebb magyar szórendű és pontosabban adja vissza az értelmet."
+      "original": "beléjük juttatott",
+      "suggested": "az állat testébe helyezett",
+      "reason": "Az 'inserted into animals' fordítására a „beléjük juttatott” túl általános és kissé nyers; a javított változat szakmailag és stilárisan jobb."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "amelyet nemrégiben demonstráltak füljelzőről ausztráliai kísérletekben",
-      "suggested": "amelyet ausztráliai kísérletekben nemrég egy füljelzőről is bemutattak",
-      "reason": "A „demonstráltak füljelzőről” tükörfordítás és magyartalan. A javasolt változat gördülékenyebb."
+      "original": "## 18.2 Érzékelők az állatok monitorozásához",
+      "suggested": "## 18.2 Érzékelők az állatok megfigyelésére",
+      "reason": "A „monitorozás” elfogadott, de anglicizáló hatású; a „megfigyelés” természetesebb magyar szaknyelvi megoldás ebben a címben."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "Bár a passzív RFID-jelzők nem szolgáltatnak folyamatos adatokat, lehetővé teszik az az egyes állatok egyedi azonosítását a rögzített leolvasási pontokon",
+      "suggested": "Bár a passzív RFID-jelzők nem szolgáltatnak folyamatos adatokat, lehetővé teszik az egyes állatok egyedi azonosítását a rögzített leolvasási pontokon",
+      "reason": "Elütés és szórendi hiba: az „az az egyes” szerkezet hibás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "kiterjedt legelőrendszerekben",
-      "suggested": "extenzív legeltetési rendszerekben",
-      "reason": "Az „extensive grazing systems” bevett magyar megfelelője inkább „extenzív legeltetési rendszerek”, nem „kiterjedt legelőrendszerek”."
+      "original": "a fejőházban",
+      "suggested": "a fejőállásban",
+      "reason": "A „milking parlour” magyar mezőgazdasági szaknyelvben gyakrabban „fejőállás” vagy „fejőház”, de a felsorolásban a „fejőállás” pontosabb, ha konkrét leolvasási pontra utal."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "az állattól távoli technológiákat a további alfejezetek tárgyalják",
+      "suggested": "az állaton kívüli érzékelési technológiákat a következő alfejezetek tárgyalják",
+      "reason": "Az „off-animal sensing technologies” fordításában az „állattól távoli technológiák” tükörfordítás-szerű és pontatlan; az „állaton kívüli érzékelési technológiák” természetesebb és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "eredő gyorsulás területe",
+      "suggested": "jelmagnitúdó-terület",
+      "reason": "A „signal magnitude area” bevett szakmai megfelelője inkább a „jelmagnitúdó-terület”; az „eredő gyorsulás területe” nem természetes magyar szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A tejiparban a lábra rögzített érzékelőket több mint negyven éve használják",
+      "suggested": "A tejtermelő szarvasmarhatartásban a lábra rögzített érzékelőket több mint negyven éve használják",
+      "reason": "A „dairy industry” itt nem élelmiszeripart, hanem tejtermelő állattartást jelent; a „tejipar” félrevezető."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "leg-mounted sensors have been used for over forty years",
+      "suggested": "leg-mounted sensors have been used commercially since at least the 1980s",
+      "reason": "A „more than forty years” állítás valószínűleg igaz, de időben csúszhat a publikáció dátumától függően; a konkrétabb, óvatosabb megfogalmazás ellenőrizhetőbb."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "Infrared thermography (IRT) detects radiation in the long-infrared range (approximately 9000--14 000 nm)",
-      "suggested": "Infrared thermography (IRT) detects thermal radiation in the long-wave infrared (LWIR) range (approximately 8-14 µm, i.e. 8000-14 000 nm)",
-      "reason": "A thermographic camera used for animal-surface temperature monitoring is typically described as operating in the long-wave infrared (LWIR) band, commonly about 8-14 µm. The lower bound given as 9000 nm is narrower than the standard range and the terminology 'long-infrared' is less precise here than 'long-wave infrared'."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "## 18.3 Termális és akusztikus monitorozás",
-      "suggested": "## 18.3 Hőkamerás és akusztikus monitorozás",
-      "reason": "A 'termális' hunglish jellegű, az állattenyésztési/diagnosztikai kontextusban természetesebb a 'hőkamerás' vagy 'termográfiás'. A fejezet tartalma konkrétan infravörös termográfiáról szól."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A szarvasmarhánál önmagában az IRT-vel kimutatott állapotok listája impozáns",
-      "suggested": "Szarvasmarhában különösen sok kórállapotot mutattak ki IRT-vel",
-      "reason": "Az 'önmagában' és az 'impozáns' tükörfordítás-ízű, magyarul természetesebb és szakmaibb az egyszerűbb megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "szarvasmarha légzőszervi betegségkomplex (BRDC)",
-      "suggested": "szarvasmarha-légzőszervi betegségkomplex (BRDC)",
-      "reason": "Az összetett magyar szakkifejezés helyesírása kötőjeles."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "injekciós hely körüli léziók",
-      "suggested": "injekció helyén kialakuló elváltozások",
-      "reason": "A 'lézió' itt indokolatlanul idegenes, a magyar szaknyelvben természetesebb az 'elváltozás'."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A korai kutatók ezt úgy kezelték, hogy lineáris regressziót állapítottak meg a környezeti hőmérséklet és az átlagos testfelszíni hőmérséklet között",
-      "suggested": "A korai kutatók ezt úgy kezelték, hogy lineáris regressziós kapcsolatot írtak le a környezeti hőmérséklet és az átlagos testfelszíni hőmérséklet között",
-      "reason": "A 'regressziót állapítottak meg' angolos, magyarul a 'regressziós kapcsolatot írtak le / illesztettek' természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "reziduális kisugárzott hőmérséklettel",
-      "suggested": "reziduális sugárzási hőmérséklettel",
-      "reason": "A 'radiated temperature' magyar megfelelőjeként a 'sugárzási hőmérséklet' szakmailag természetesebb, mint a 'kisugárzott hőmérséklet'."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "Multispektrális 3D kamerák ma már a felszíni hőmérsékletet a felszín függvényében fejezik ki",
-      "suggested": "A multispektrális 3D kamerák ma már a felszíni hőmérséklet térbeli eloszlását a testfelület geometriájával együtt képesek leírni",
-      "reason": "Az eredeti mondat tükörfordítás és magyarul nehezen értelmezhető. A javított változat visszaadja a 3D felület + hőmérséklet kapcsolat lényegét."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "ahol RFID-jelzővel azonosított egyedi állatokról készítenek hőképeket evés közben",
-      "suggested": "ahol az RFID-azonosítóval azonosított egyedekről evés közben készülnek hőképek",
-      "reason": "A szórend és a 'jelző' szóhasználat darabos; az 'RFID-azonosítóval azonosított egyedek' természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "mozgásmérő pedométerekkel",
-      "suggested": "lépésszámláló pedométerekkel",
-      "reason": "A 'movement pedometers' magyarul nem 'mozgásmérő pedométer', hanem egyszerűen lépésszámláló/pedométer."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az antibiotikumokra való rászorultságot",
-      "suggested": "az antibiotikum-használatot",
-      "reason": "Az eredeti kifejezés angolos és körülményes; a szakmai üzenet lényege az antibiotikum-használat csökkentése."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "vokalizációkat",
-      "suggested": "hangadásokat",
-      "reason": "A 'vokalizáció' érthető, de magyar szakmai-ismeretterjesztő szövegben a 'hangadás' természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "harapásszám mérésére",
-      "suggested": "harapási gyakoriság mérésére",
-      "reason": "A 'bite rates' magyar megfelelője itt inkább 'harapási gyakoriság', mint a kissé nyers 'harapásszám'."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "low",
-      "original": "A rendszer bizonyítottan csökkenti az antibiotikum-felhasználást a korábbi és célzottabb beavatkozás révén.",
-      "suggested": "A rendszer a korábbi és célzottabb beavatkozás révén bizonyítottan csökkentheti az antibiotikum-felhasználást.",
-      "reason": "Óvatosabb, tudományosabb állítás; a jelenlegi megfogalmazás túl kategorikus lehet, ha a hatás vizsgálatfüggő."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "egy mérleghíd fölé szerelt 3D mélységkamera érintés nélkül becsülheti meg a tehén kondíciópontszámát.",
-      "suggested": "egy mérleghíd fölé szerelt 3D mélységkamera érintés nélkül becsülheti meg a tehén testkondíció-pontszámát.",
-      "reason": "A „body condition score” bevett magyar megfelelője a „testkondíció-pontszám” vagy „kondíciópontszám”; a „tehén kondíciópontszáma” helyett a teljes szakkifejezés pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "hagyományos képfeldolgozási csővezetékekre támaszkodtak",
-      "suggested": "hagyományos képfeldolgozási feldolgozási láncokra támaszkodtak",
-      "reason": "A „csővezeték” az angol „pipeline” tükörfordítása; szakmai magyar szövegben a „feldolgozási lánc” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "szín alapú szegmentálás, objektumdetekció és kézzel tervezett jellemzők kinyerése",
-      "suggested": "színalapú szegmentálás, objektumok detektálása és kézzel kialakított jellemzők kinyerése",
-      "reason": "A „szín alapú” helyesen egybeírandó; az „objektumdetekció” és a „kézzel tervezett jellemzők” kissé idegenszerű, magyarosabban fogalmazható."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A PLF-ben mélytanulással megoldott feladatok közé tartozik az egyedi állatidentifikáció",
-      "suggested": "A PLF-ben mélytanulással megoldott feladatok közé tartozik az egyedazonosítás",
-      "reason": "Az „egyedi állatidentifikáció” hunglish jellegű és nehézkes; az „egyedazonosítás” a bevett, tömörebb szakkifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a sántaság kimutatása járástanalízisből",
-      "suggested": "a sántaság kimutatása járáselemzés alapján",
-      "reason": "A „járástanalízis” anglicizáló; magyar szaknyelvben a „járáselemzés” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a valós idejű állatjóléti értékelés az állomány eloszlási mintázatai alapján baromfinál",
-      "suggested": "a valós idejű állatjóléti értékelés a baromfiállomány térbeli eloszlási mintázatai alapján",
-      "reason": "Az eredeti szórend nehézkes, és a „flock distribution patterns” jelentése itt inkább a baromfiállomány térbeli eloszlására utal."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A pózestimáció",
-      "suggested": "A testtartás-becslés",
-      "reason": "A „pose estimation” közvetlen átvétele idegenszerű; magyarul a „testtartás-becslés” vagy kontextustól függően „testpontbecslés” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "csak fáradságos kézi etológiai kódolással voltak hozzáférhetők",
-      "suggested": "korábban csak időigényes kézi etológiai megfigyeléssel és kódolással lehetett vizsgálni őket",
-      "reason": "A „hozzáférhetők voltak” az angol szerkezet tükörfordítása; a javított változat természetesebb magyar mondat."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Az okklúzió -- amikor az egyik állat eltakarja a másikat -- örökzöld probléma",
-      "suggested": "A kitakarás -- amikor az egyik állat eltakarja a másikat -- állandó probléma",
-      "reason": "Az „okklúzió” és az „örökzöld probléma” ebben a kontextusban idegenszerű; a „kitakarás” és „állandó probléma” magyarosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A valós idejű mélytanulási következtetés számítási igénye több videófolyamon meghaladhatja a gazdasági számítástechnikai kapacitást",
-      "suggested": "A több videófolyam valós idejű mélytanulási feldolgozásának számítási igénye meghaladhatja a gazdaság helyben rendelkezésre álló számítási kapacitását",
-      "reason": "A „következtetés” az „inference” tükörfordítása, itt a „feldolgozás” vagy „modellfuttatás” természetesebb; a „gazdasági számítástechnikai kapacitás” félreérthető, mintha pénzügyi jelentésű lenne."
+      "original": "The weight of ear-tag sensors is a critical design constraint: most commercial devices weigh less than 40 grams to avoid compromising animal welfare or tag retention.",
+      "suggested": "The weight of ear-tag sensors is a critical design constraint: commercial devices are typically kept as light as possible, often below a few tens of grams, to reduce risks to animal welfare and tag retention.",
+      "reason": "A „most commercial devices weigh less than 40 grams” küszöbérték túl kategorikus lehet, gyártónként és fajonként eltérő; óvatosabb megfogalmazás indokoltabb."
     },
     {
       "language": "en",
-      "category": "factual_error",
+      "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "The International Standards Organization has set a target of 80% sensitivity and 99% specificity for clinical mastitis detection in AMS",
-      "suggested": "The International Organization for Standardization (ISO) has specified performance targets for clinical mastitis detection in AMS, commonly cited as 80% sensitivity and 99% specificity.",
-      "reason": "A szervezet hivatalos angol neve hibás: nem 'International Standards Organization', hanem 'International Organization for Standardization'."
+      "original": "Intra-ruminal bolus sensors are swallowed by the animal and lodge in the reticulum. They can continuously measure rumen pH, temperature, and, in newer designs, acceleration.",
+      "suggested": "Intra-ruminal bolus sensors are swallowed by the animal and typically lodge in the reticulorumen, often the reticulum. They can continuously measure temperature and, in some designs, acceleration; pH measurement is possible in specialised boluses but is less common commercially.",
+      "reason": "A szöveg keveri a reticulum/rumen helymeghatározást és általánosítja a pH-mérést. A bolusok gyakran a reticulorumenben helyezkednek el, és a pH-mérés kereskedelmi alkalmazása korlátozottabb, mint a hőmérsékletmérésé."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Az intraruminális boluszérzékelőket az állat lenyeli, és azok a recésgyomorban (reticulumban) rögzülnek. Folyamatosan képesek mérni a bendő pH-ját, hőmérsékletét, és újabb kialakításoknál a gyorsulást is.",
+      "suggested": "Az intraruminális boluszérzékelőket az állat lenyeli, és azok jellemzően a reticulorumenben, gyakran a recésgyomorban (reticulumban) helyezkednek el. Folyamatosan mérhetik a hőmérsékletet, egyes újabb kialakításoknál a gyorsulást is; a pH mérése speciális boluszokkal lehetséges, de kereskedelmi alkalmazása korlátozottabb.",
+      "reason": "A jelenlegi megfogalmazás túl általános és anatómiailag leegyszerűsítő; a pH-mérés nem minden bolus általános funkciója."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "A laktát-dehidrogenáz (LDH) -- az immunválasz során felszabaduló enzim -- kereskedelmi forgalomban mért korai indikátora a klinikai tőgygyulladásnak.",
-      "suggested": "A laktát-dehidrogenázt (LDH) -- az immunválaszhoz kapcsolódóan felszabaduló enzimet -- kereskedelmi rendszerekben a klinikai tőgygyulladás korai jelzőjeként mérik.",
-      "reason": "A 'kereskedelmi forgalomban mért korai indikátora' magyartalan, tükörfordításos szerkezet. A javított változat természetesebb és szakmailag pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
       "severity": "medium",
-      "original": "A több érzékelő -- EC, SCC, LDH, tejszín, aktivitás, kérődzés és testhőmérséklet -- adatainak kombinálása",
-      "suggested": "A több érzékelő -- EC, SCC, LDH, tejszín, aktivitás, kérődzés és testhőmérséklet -- adatainak kombinálása",
-      "reason": "A 'milk colour' fordítása itt 'tejszín' helyett 'tejszín' félreérthető, mert magyarul elsősorban cream jelentésű. Helyesen: 'tejszín' helyett 'tejszín'??"
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "tejszín",
-      "suggested": "tejszínének színe / a tej színe",
-      "reason": "Az angol 'milk colour' nem 'tejszín' (cream), hanem a tej színe. A jelenlegi fordítás félrevezető, mert más tejipari termékre utal."
+      "original": "A dobhártya közeli (hallójárati) érzékelők a fülcsatornába helyezett szondával szolgáltatnak testhőmérsékleti adatokat",
+      "suggested": "A hallójárati érzékelők a hallójáratba helyezett szondával szolgáltatnak testhőmérsékleti adatokat",
+      "reason": "A 'tympanic' itt nem szó szerint 'dobhártya közeli' megoldásként használatos, hanem a hallójáratban elhelyezett szenzorokra utal. A 'fülcsatorna' helyett a szaknyelvben természetesebb a 'hallójárat'."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Az automatizált tőgygyulladás-kimutatást az automata fejőrendszerek (AMS) elterjedése hajtotta előre",
-      "suggested": "Az automatizált tőgygyulladás-kimutatás fejlődését az automata fejőrendszerek (AMS) elterjedése ösztönözte",
-      "reason": "A 'hajtotta előre' angolos, kevésbé természetes megfogalmazás; a javított változat gördülékenyebb szakmai magyar."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "Az első, az 1970-es években kifejlesztett érzékelő az elektromos vezetőképességen (EC) alapult",
-      "suggested": "Az első, még az 1970-es években kifejlesztett érzékelő az elektromos vezetőképességen (EC) alapult",
-      "reason": "A 'még' betoldása természetesebb időbeli hangsúlyt ad; stiláris finomítás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "online szomatikussejt-számolási (SCC) rendszerek",
-      "suggested": "online szomatikus sejtszámot mérő (SCC) rendszerek",
-      "reason": "A 'szomatikussejt-számolási' nehézkes és nem bevett magyar szakkifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az SCC a tőgyegészség aranystandardja",
-      "suggested": "Az SCC a tőgyegészség legfontosabb standard mutatója",
-      "reason": "Az 'aranystandard' közvetlen átvétel, magyar szakmai szövegben jobb természetesebb megfelelővel élni."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A manuális sántaságfelismerés mozgáspontozáson alapul",
-      "suggested": "A manuális sántaságfelismerés a locomotion scoringon, vagyis a járás pontozásos értékelésén alapul",
-      "reason": "A 'mozgáspontozás' nem igazán bevett szakkifejezés ebben a kontextusban; a járás pontozásos értékelése pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A nem hordható technológiák közé tartoznak a talajreakció-erő érzékelők",
-      "suggested": "A nem viselhető technológiák közé tartoznak a talajreakcióerő-érzékelők",
-      "reason": "Az összetétel helyesírása hibás, és a 'nem hordható' helyett a 'nem viselhető' természetesebb szakmai magyar."
+      "original": "Előretekintve a vérkémiai paramétereket és metabolitokat monitorozó beültethető bioszenzorokat jelenleg a humán orvoslásban fejlesztik",
+      "suggested": "Hosszabb távon a vérkémiai paramétereket és metabolitokat monitorozó beültethető bioszenzorok a humán orvoslásban már fejlesztés alatt állnak",
+      "reason": "Az 'Előretekintve' tükörfordítás, a 'monitorozó' pedig hunglish jellegű. Magyarul természetesebb a 'Hosszabb távon' és a 'fejlesztés alatt állnak'."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "low",
-      "original": "számítógépes látási rendszerek",
-      "suggested": "computer vision rendszerek",
-      "reason": "A megadott terminológiai szabály szerint az angol AI/IT szakkifejezések megtarthatók angolul; ez itt természetesebb is."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Korai felismerése hírhedten nehéz, mivel a szarvasmarha, mint zsákmányállat, ösztönösen rejti a betegség jeleit.",
-      "suggested": "Korai felismerése különösen nehéz, mert a szarvasmarhák zsákmányállatként ösztönösen leplezik a betegség jeleit.",
-      "reason": "A „hírhedten nehéz” tükörfordítás és stilisztikailag idegen ebben a szakmai szövegben; a „mint zsákmányállat” szerkezet is nehézkesebb a természetes magyar megfogalmazásnál."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "high",
-      "original": "Az infravörös termográfia különösen ígéretesnek bizonyult a BRDC korai kimutatásában, a lázas állatok azonosítása több nappal a klinikai tünetek megjelenése előtt.",
-      "suggested": "Az infravörös termográfia különösen ígéretesnek bizonyult a BRDC korai kimutatásában, mivel a lázas állatok több nappal a klinikai tünetek megjelenése előtt azonosíthatók vele.",
-      "reason": "Az eredeti mondat második tagmondata hiányos, szórendileg hibás és nem alkot szabályos magyar mondatot."
+      "original": "a kereskedelmi forgalomban kapható Moocall eszköz",
+      "suggested": "a kereskedelmi forgalomban elérhető Moocall eszköz",
+      "reason": "Stilisztikailag természetesebb megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A gyorsulásmérőkből származó viselkedési adatokkal -- csökkent kérődzés, megváltozott aktivitási mintázatok -- kombinálva a klinikai tünetek előtti kimutatás pontossága lényegesen javul.",
-      "suggested": "A gyorsulásmérőkből származó viselkedési adatokkal -- például csökkent kérődzéssel és megváltozott aktivitási mintázatokkal -- kombinálva a klinikai tünetek előtti felismerés pontossága jelentősen javul.",
-      "reason": "A „kimutatás” itt kevésbé természetes, mint a „felismerés”; a felsorolás esetragolása is pontosításra szorul."
+      "original": "Az állatra rögzített érzékelők tápellátása az egyik legfontosabb mérnöki kihívás.",
+      "suggested": "Az állatra rögzített érzékelők energiaellátása az egyik legfontosabb mérnöki kihívás.",
+      "reason": "Ebben a műszaki kontextusban az 'energiaellátás' természetesebb és általánosabb, mint a szűkebb értelmű 'tápellátás'."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A kommunikációs lehetőségek a rövid hatótávolságú Bluetooth-tól és Wi-Fi-től",
+      "suggested": "A kommunikációs lehetőségek a rövid hatótávolságú Bluetooth- és Wi-Fi-kapcsolatoktól",
+      "reason": "Magyarul gördülékenyebb és pontosabb szerkezet."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A borjúistállókban végzett köhögésgyakoriság akusztikus monitorozása további kiegészítő adatáramot biztosít.",
-      "suggested": "A borjúistállókban a köhögés gyakoriságának akusztikus monitorozása további kiegészítő adatforrást jelent.",
-      "reason": "Az „adatáram” itt angolos, informatikai tükörfordítás; magyar szakmai szövegben természetesebb az „adatforrás”. A „köhögésgyakoriság” helyett gördülékenyebb a „köhögés gyakorisága”."
+      "original": "amelyet ausztráliai kísérletekben nemrég egy füljelzőről is bemutattak",
+      "suggested": "amelyet ausztráliai kísérletekben nemrég egy füljelzővel is demonstráltak",
+      "reason": "A 'füljelzőről bemutattak' angolos, nehézkes szerkezet. A 'füljelzővel demonstráltak' természetesebb magyar megoldás."
     },
     {
-      "language": "hu",
-      "category": "mirror_translation",
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "direct-to-satellite links, which have recently been demonstrated from an ear tag in Australian trials",
+      "suggested": "direct-to-satellite links, which have recently been demonstrated in Australian livestock tracking trials, including ear-tag-based prototypes",
+      "reason": "The original wording is somewhat too definite and may overstate the maturity/specificity of the result. Ear-tag direct-to-satellite demonstrations exist as a developing area, but phrasing it as broader livestock tracking trials is safer unless a specific published trial is cited."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
       "severity": "high",
-      "original": "E többféle érzékelési modalitás egyetlen diagnosztikai platformba történő integrálása aktív fejlesztési terület.",
-      "suggested": "E különböző érzékelési módszerek egyetlen diagnosztikai platformba való integrálása jelenleg intenzív fejlesztés tárgya.",
-      "reason": "A „modalitás” és az „aktív fejlesztési terület” erősen angolos megfogalmazás; a javasolt változat természetesebb és szakmailag pontos magyar szöveg."
+      "original": "Infrared thermography (IRT) detects thermal radiation in the long-wave infrared (LWIR) range (approximately 8-14 µm, i.e. 8000-14 000 nm)",
+      "suggested": "Infrared thermography (IRT) typically detects thermal radiation in the long-wave infrared (LWIR) range, approximately 8-14 µm (i.e. 8000-14 000 nm).",
+      "reason": "The wavelength conversion is correct in English, but the Hungarian version below gives an incorrect range; wording here can be slightly tightened for consistency with standard technical phrasing."
     },
     {
       "language": "hu",
-      "category": "mistranslation",
+      "category": "technical_inaccuracy",
       "severity": "critical",
-      "original": "A világos „áll a felszállónak\" ivarzási viselkedést mutató tehenek aránya 80%-ról 50%-ra esett vissza",
-      "suggested": "Az egyértelmű „felugrást tűrő” ivarzási viselkedést mutató tehenek aránya 80%-ról 50%-ra csökkent",
-      "reason": "A „standing-to-be-mounted” szakkifejezés hibásan, tükörfordítással szerepel. A magyar állattenyésztési szaknyelvben a „felugrást tűrő” vagy „felugrást engedő” viselkedés a helyes."
+      "original": "Az infravörös termográfia (IRT) a hosszú infravörös tartomány (körülbelül 9000--14 000 nm) sugárzását érzékeli",
+      "suggested": "Az infravörös termográfia (IRT) a hosszú infravörös tartományba eső, körülbelül 8-14 µm-es (azaz 8000-14 000 nm-es) sugárzást érzékeli",
+      "reason": "Számhiba: az angol eredetiben 8-14 µm szerepel, ami 8000-14 000 nm-nek felel meg, nem 9000-14 000 nm-nek."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Szarvasmarhában különösen sok kórállapotot mutattak ki IRT-vel",
+      "suggested": "Szarvasmarhákban különösen sok kórállapot kimutatására alkalmazták sikerrel az IRT-t",
+      "reason": "A „szarvasmarhában ... mutattak ki” kissé tükörfordításos és nehézkes; a javított változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "porcine reproductive and respiratory syndrome",
+      "suggested": "sertések reprodukciós és légzőszervi szindrómája (PRRS)",
+      "reason": "A magyar szövegben az angol betegségnevet fölöslegesen hagyja meg teljes alakban; magyar szakmai szövegben célszerű magyarul feloldani a rövidítést."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Baromfinál az istálló mennyezetére szerelt kamerák segítségével azonosítható a tollvesztés, a talpbőrgyulladás és a hőstressz az egész állományban.",
+      "suggested": "Baromfinál az istálló mennyezetére szerelt kamerák segítségével az egész állományban azonosítható a tollvesztés, a talpbőrgyulladás és a hőstressz.",
+      "reason": "Az „az egész állományban” helye a mondat végén kissé bizonytalan fókuszt ad; a javított szórend természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A svéd Agricam cég automata letapogató rendszert fejlesztett ki tejelő tehenek számára.",
+      "suggested": "A svéd Agricam cég automatizált szkennelőrendszert fejlesztett ki tejelő tehenek számára.",
+      "reason": "A „letapogató rendszer” itt kissé nehézkes/hunglish hatású; a „szkennelőrendszer” vagy „automatizált pásztázó rendszer” természetesebb a műszaki szaknyelvben."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a 4D rendszerek pedig idősor-komponenst is tartalmaznak",
+      "suggested": "a 4D rendszerek pedig időbeli dimenziót is hozzáadnak",
+      "reason": "Az „idősor-komponens” tükörfordításízű; a forrás értelme inkább az időbeli dimenzió hozzáadása."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "lépésszámláló pedométerekkel",
+      "suggested": "pedométerekkel",
+      "reason": "A „pedométer” eleve lépésszámlálót jelent, ezért a szerkezet redundáns."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The system has been shown to reduce antibiotic use by enabling earlier and more targeted intervention.",
+      "suggested": "The system has been reported to support earlier and more targeted intervention, with studies and field reports indicating potential reductions in antibiotic use.",
+      "reason": "The causal claim is somewhat strong without citation. Commercial-system impact statements of this kind are often context-dependent and should be softened unless a specific peer-reviewed source is cited."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "A rendszer a korábbi és célzottabb beavatkozás révén bizonyítottan csökkentheti az antibiotikum-felhasználást.",
+      "suggested": "A rendszer a korábbi és célzottabb beavatkozást támogathatja, és egyes vizsgálatok illetve üzemi tapasztalatok szerint hozzájárulhat az antibiotikum-felhasználás csökkentéséhez.",
+      "reason": "A „bizonyítottan” túl erős állítás forrásmegjelölés nélkül; érdemes óvatosabban fogalmazni."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A korai rendszerek hagyományos képfeldolgozási feldolgozási láncokra támaszkodtak",
+      "suggested": "A korai rendszerek hagyományos képfeldolgozási láncokra támaszkodtak",
+      "reason": "Szóismétlés: a „képfeldolgozási” szó kétszer szerepel egymás után."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a valódi gazdaságok zavaros, változékony környezetében küszködtek",
+      "suggested": "a valós gazdasági környezet összetett és változékony viszonyai között nehezen működtek",
+      "reason": "A „zavaros környezet” tükörfordítás-szerű és magyarul nem természetes ebben a szakmai kontextusban; a „küszködtek” is túl informális."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "végponttól végpontig betaníthatók",
+      "suggested": "end-to-end módon taníthatók",
+      "reason": "A „végponttól végpontig” érthető, de ebben a gépi tanulási szakkontextusban az „end-to-end” bevett terminus; a developer utasítás alapján az angol AI-szakkifejezések maradhatnak angolul."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "testtartás-becslés",
+      "suggested": "pózbecslés",
+      "reason": "Az angol „pose estimation” bevett magyar szakmai megfelelője inkább a „pózbecslés”; a „testtartás-becslés” szűkebb jelentésű lehet."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "amelyek korábban korábban csak időigényes kézi etológiai megfigyeléssel és kódolással lehetett vizsgálni őket",
+      "suggested": "amelyek korábban csak időigényes, kézi etológiai megfigyeléssel és kódolással voltak vizsgálhatók",
+      "reason": "Dupla szóismétlés („korábban korábban”), valamint a mondat szerkezete magyartalan; a javított változat természetesebb és tömörebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Az emberi pózestimációs modelleket, mint a DeepLabCut, adaptálták állatokra is",
+      "suggested": "Az emberi pózbecsléshez kifejlesztett modelleket, például a DeepLabCutot, állatokra is adaptálták",
+      "reason": "A DeepLabCut nem egyszerűen „emberi modell”, hanem eredetileg emberi pose-estimation megközelítésekből átvett/arra épülő rendszer; a magyar mondat így pontosabb és természetesebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "a 3D depth camera above a weighbridge can estimate body condition score without touching the cow.",
+      "suggested": "a 3D depth camera above a passageway or weighing area can estimate body condition score without touching the cow.",
+      "reason": "Body condition score estimation in cattle is commonly performed with 3D cameras over alleys, raceways, or milking exits; tying it specifically to a weighbridge is unnecessarily specific and may be technically misleading."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "egy mérleghíd fölé szerelt 3D mélységkamera érintés nélkül becsülheti meg a tehén testkondíció-pontszámát",
+      "suggested": "egy áthajtófolyosó vagy mérési terület fölé szerelt 3D mélységkamera érintés nélkül becsülheti meg a tehén kondíciópontszámát",
+      "reason": "A „mérleghíd” túl specifikus és nem tipikus minden ilyen alkalmazásra; a „testkondíció-pontszám” nehézkes, a „kondíciópontszám” természetesebb szakmai forma."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "SCC is the gold-standard indicator of udder health, and high-frequency online SCC monitoring is a powerful tool for identifying mastitis episodes.",
+      "suggested": "SCC is a widely accepted reference indicator of udder health, and high-frequency online SCC monitoring is a powerful tool for identifying mastitis episodes.",
+      "reason": "Calling SCC the absolute 'gold-standard' is somewhat overstated. SCC is a standard and widely used indicator, but mastitis diagnosis depends on context, pathogen, clinical signs, and sometimes bacteriological culture; SCC alone is not a perfect gold standard."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "The International Organization for Standardization (ISO) has specified performance targets for clinical mastitis detection in AMS, commonly cited as 80% sensitivity and 99% specificity., but published studies have not yet consistently met this benchmark.",
+      "suggested": "Performance targets for clinical mastitis detection in AMS are often cited as around 80% sensitivity and 99% specificity in the literature, but the exact attribution to an ISO standard should be verified, and published studies have not yet consistently met this benchmark.",
+      "reason": "The 80% sensitivity and 99% specificity figures are widely cited in mastitis-detection literature, but attributing them directly to ISO is risky without the exact standard reference. This is a potentially dubious standards claim and should be sourced precisely."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Quarter-level EC measurement -- comparing the conductivity of milk from each of the four udder quarters -- significantly improves specificity.",
+      "suggested": "Quarter-level EC measurement -- comparing the conductivity of milk from each of the four udder quarters -- can improve detection performance, often especially specificity.",
+      "reason": "\"Significantly improves specificity\" sounds too categorical without qualification. The benefit is commonly reported, but performance varies by algorithm, threshold, and herd conditions."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a globális tejipar gazdaságilag legjelentősebb termelési betegségének tekintik",
+      "suggested": "a globális tejágazat gazdaságilag legjelentősebb termelési betegségének tekintik",
+      "reason": "A \"tejipar\" inkább feldolgozóipari kontextust sugall; itt a tejtermelő ágazat/dairy sector értelme a pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "tehát nincs személy, aki vizuálisan ellenőrizhetné a tejet",
+      "suggested": "így a tejet nem ellenőrzi folyamatosan kezelő személy vizuálisan",
+      "reason": "Az eredeti mondat tükörfordítás-ízű és nehézkes. A javított változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az SCC a tőgyegészség legfontosabb standard mutatója",
+      "suggested": "Az SCC a tőgyegészség egyik legfontosabb standard mutatója",
+      "reason": "A \"legfontosabb\" túl kategorikus, és az angol állítás is kissé túlzó. A magyarban óvatosabb, szakmailag pontosabb megfogalmazás indokolt."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "A több érzékelő -- EC, SCC, LDH, tejszínének színe / a tej színe, aktivitás, kérődzés és testhőmérséklet -- adatainak kombinálása",
+      "suggested": "A több érzékelőből származó adatok -- EC, SCC, LDH, tejszín, aktivitás, kérődzés és testhőmérséklet -- kombinálása",
+      "reason": "A \"tejszínének színe / a tej színe\" hibás, szerkesztési maradványt tartalmaz, és terminológiailag pontatlan. A \"tejszín\" cream-et jelent, itt \"tejszín\" helyett \"tejszín\" nem megfelelő; a helyes fogalom: \"tejszín\" helyett \"tejszín\"? Valójában \"tejszín\" vagy inkább \"a tej színe\". A teljes szerkezetet érdemes természetesebbre javítani."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "high",
-      "original": "Az USA Holstein-állományaiban az első termékenyítésre való vemhesülési arány évente körülbelül 0,45%-ot csökkent 1975 és 1997 között.",
-      "suggested": "Az USA Holstein-állományaiban az első termékenyítésre bekövetkező fogamzási arány 1975 és 1997 között évente mintegy 0,45 százalékponttal csökkent.",
-      "reason": "A „first-service conception rate” pontosabb megfelelője a „fogamzási arány”, nem a „vemhesülési arány”. A 0,45%/év ilyen kontextusban inkább százalékpontos változásként értelmezendő."
+      "original": "A manuális sántaságfelismerés a locomotion scoringon, vagyis a járás pontozásos értékelésén alapul",
+      "suggested": "A manuális sántaságfelismerés a járás pontozásos értékelésén (locomotion scoring) alapul",
+      "reason": "A magyar szaknyelvben jobb a magyar kifejezést előre venni, az angolt zárójelben meghagyni. Az eredeti hunglish hatású."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Ezek a tendenciák hajtották előre az érzékelő-alapú ivarzáskimutatás elterjedését",
-      "suggested": "Ezek a tendenciák ösztönözték az érzékelőalapú ivarzásészlelés elterjedését",
-      "reason": "A „hajtották előre” hunglish jellegű, az „ivarzáskimutatás” itt kevésbé természetes, mint az állattenyésztési szaknyelvben bevett „ivarzásészlelés”."
+      "original": "computer vision rendszerek",
+      "suggested": "computer vision alapú rendszerek",
+      "reason": "Magyar mondatban természetesebb és pontosabb a \"computer vision alapú rendszerek\" forma."
     },
     {
       "language": "hu",
-      "category": "terminology",
+      "category": "mirror_translation",
       "severity": "medium",
-      "original": "füljelző-érzékelők",
-      "suggested": "füljelzőbe épített érzékelők",
-      "reason": "A jelenlegi forma nehézkes és kevéssé idiomatikus; a magyar szaknyelvben a beépítettség kifejezése természetesebb."
+      "original": "gyakrabban helyezik át a testsúlyukat",
+      "suggested": "gyakrabban áthelyezik a testsúlyukat egyik végtagról a másikra",
+      "reason": "Az eredeti kissé szó szerinti és általános. A javított változat pontosabban írja le a sántasághoz kapcsolódó tehermentesítő viselkedést."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "medium",
-      "original": "A modern rendszerek jellemzően az egyes tehenek aktuális aktivitási szintjét saját kiindulási szintjükhöz hasonlítják",
+      "original": "a bármely egyedi érzékelőnél robusztusabb és korábbi kimutatás elérése érdekében",
+      "suggested": "annak érdekében, hogy a kimutatás robusztusabb és korábbi legyen, mint bármely egyedi érzékelő esetében",
+      "reason": "Az eredeti szórend nehézkes és angolos. A javított változat gördülékenyebb, természetesebb magyar mondatszerkezet."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Infrared thermography has shown particular promise for early detection of BRDC, identifying febrile animals several days before clinical signs appear.",
+      "suggested": "Infrared thermography has shown promise for early detection of BRDC, with some studies reporting detection of febrile animals before overt clinical signs appear.",
+      "reason": "A \"several days before clinical signs appear\" állítás túl erős és nem általánosan igazolt minden környezetben; az eredmények vizsgálat-, szenzorelhelyezés- és menedzsmentfüggők."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "When combined with behavioural data from accelerometers -- reduced rumination, altered activity patterns -- the accuracy of pre-clinical detection improves substantially.",
+      "suggested": "When combined with behavioural data from accelerometers and related sensors -- such as altered activity patterns and, where available, rumination measures -- the accuracy of pre-clinical detection may improve.",
+      "reason": "A kérődzés csökkenését nem maga a gyorsulásmérő méri minden rendszerben; azt gyakran külön nyakörv-, fülcímke- vagy mikrofonalapú rendszer becsli. A \"improves substantially\" is túl kategorikus forrásmegjelölés nélkül."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A gyorsulásmérőkből származó viselkedési adatokkal -- például csökkent kérődzéssel és megváltozott aktivitási mintázatokkal -- kombinálva a klinikai tünetek előtti felismerés pontossága jelentősen javul.",
+      "suggested": "A gyorsulásmérőkből és más viselkedésmegfigyelő szenzorokból származó adatokkal -- például megváltozott aktivitási mintázatokkal, illetve egyes rendszerekben csökkent kérődzéssel -- kombinálva a klinikai tünetek előtti felismerés pontossága javulhat.",
+      "reason": "A magyar szöveg ugyanazt a technikai pontatlanságot viszi tovább: a csökkent kérődzés nem feltétlenül gyorsulásmérőből származó adat. A \"javulhat\" óvatosabb és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "E különböző érzékelési módszerek egyetlen diagnosztikai platformba való integrálása jelenleg intenzív fejlesztés tárgya.",
+      "suggested": "E különböző szenzormodalitások egyetlen diagnosztikai platformba integrálása jelenleg aktív fejlesztési terület.",
+      "reason": "Az eredeti mondat érthető, de kissé nehézkes és angolos. Az \"aktív fejlesztési terület\" természetesebb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A szaporodási teljesítmény a tejgazdaság gazdasági sikerét befolyásoló egyik legfontosabb tényező",
+      "suggested": "A szaporodási teljesítmény a tejelő tehenészet gazdasági sikerét befolyásoló egyik legfontosabb tényező",
+      "reason": "A „tejgazdaság” hunglish jellegű és szakmailag kevésbé természetes; a magyar szaknyelvben a „tejelő tehenészet” vagy „tejtermelő gazdaság” a bevett."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "felugrást tűrő",
+      "suggested": "felugrást engedő",
+      "reason": "Az ivarzási viselkedés magyar szaknyelvében a „standing to be mounted” természetesebb megfelelője a „felugrást engedő” viselkedés."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A modern rendszerek jellemzően az egyes tehenek aktuális aktivitási szintjét a saját kiindulási szintjükhöz hasonlítják",
       "suggested": "A modern rendszerek jellemzően az egyes tehenek aktuális aktivitási szintjét a saját kiindulási szintjükhöz hasonlítják",
-      "reason": "Hiányzik a névelő, emiatt a mondat szórendileg és stilisztikailag kevésbé természetes."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "A bendőhőmérséklet az ivarzás során enyhén csökken a csökkent takarmányfelvétel miatt.",
-      "suggested": "A testhőmérséklet az ivarzás idején gyakran enyhén emelkedik, miközben a takarmányfelvétel és a kérődzés csökkenhet.",
-      "reason": "Az angol állítás szakmailag vitatható: ivarzás idején a testhőmérséklet inkább enyhe emelkedést mutat, nem csökkenést. A „rumen temperature drops” általános kijelentésként pontatlan."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "Rumen temperature drops slightly during oestrus because of reduced feed intake.",
-      "suggested": "Body temperature often rises slightly during oestrus, while feed intake and rumination may decline.",
-      "reason": "The statement is technically questionable. In dairy cows, oestrus is more commonly associated with a slight increase in body temperature; reduced intake and rumination are better-supported indicators than a drop in rumen temperature."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "Changes in progesterone concentration in milk, measured by in-line sensors at every milking, can confirm pregnancy far earlier than traditional rectal palpation or ultrasound examination.",
-      "suggested": "Changes in milk progesterone concentration measured automatically during milking can support early reproductive-status assessment, but they do not confirm pregnancy as early or as specifically as the sentence implies.",
-      "reason": "Milk progesterone is useful for identifying luteal activity and non-pregnancy, but it is not a definitive early pregnancy test because elevated progesterone can also occur for other reasons. The original overstates diagnostic certainty and timing."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "A tej progeszteronkoncentrációjának változásai, amelyeket in-line érzékelők minden fejésnél mérnek, sokkal korábban képesek a vemhességet megerősíteni, mint a hagyományos rektális vizsgálat vagy ultrahangos vizsgálat.",
-      "suggested": "A fejés közben automatikusan mért tej-progeszteronszint változásai segíthetnek a szaporodási állapot korai megítélésében, de önmagukban nem igazolják egyértelműen a vemhességet.",
-      "reason": "Az angol eredeti állítása túlzó; a magyar fordítás ezt továbbviszi. A progeszteronmérés önmagában nem specifikus korai vemhességigazolás."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Activity monitors can also detect the subtle behavioural changes associated with early pregnancy.",
-      "suggested": "Activity monitors may capture behavioural changes after insemination, but they are not reliable stand-alone tools for early pregnancy diagnosis.",
-      "reason": "This overstates the capability of activity monitors. They may contribute indirect information, but early pregnancy diagnosis is not a robust primary use case."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Az elléskimutatás gyakorlati valósággá vált",
-      "suggested": "Az ellés közeledtének automatikus észlelése ma már a gyakorlatban is megvalósítható",
-      "reason": "Az „elléskimutatás” kevésbé természetes magyar szaknyelvi forma, a mondat pedig idiomatikusabban fogalmazható."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "intravaginális hőmérsékletmérők",
-      "suggested": "intravaginális hőmérséklet-logger egységek",
-      "reason": "Az angolban „temperature loggers” szerepel; a „hőmérsékletmérő” nem adja vissza pontosan az adatgyűjtő/logger funkciót."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "When a cow enters the milking crate, she is identified by a tag on her leg, neck, or ear.",
-      "suggested": "When a cow enters the milking stall, she is identified by an electronic ID transponder, typically worn on a neck collar, leg band, or ear tag.",
-      "reason": "In AM terminology, 'milking stall' or 'box' is standard; 'milking crate' is unusual. Identification is by an electronic transponder rather than just a generic 'tag'."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "During milking, in-line and on-line sensors check the volume and composition of the milk, its colour and conductivity, and indicators of the cow's health, including somatic cell count and temperature.",
-      "suggested": "During milking, in-line and on-line sensors can monitor milk yield, flow, electrical conductivity, colour, and, in some systems, additional indicators related to udder health; some systems also estimate somatic cell count or measure milk temperature.",
-      "reason": "Not all AMS units routinely measure full milk composition, somatic cell count, and temperature as standard features. The original wording is too universal."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "Az automata fejés (AM) a tejtermelésbe bevonuló egyik legtranszformatívabb technológia.",
-      "suggested": "Az automata fejés (AM) a tejtermelés egyik legnagyobb hatású technológiai újítása.",
-      "reason": "A 'bevonuló' és a 'transzformatív' hunglish jellegű, természetellenes magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Amikor a tehén belép a fejőállásba, lábán, nyakán vagy fülén lévő jelzővel azonosítják.",
-      "suggested": "Amikor a tehén belép a fejőállásba, a lábán, nyakán vagy fülén elhelyezett elektronikus azonosító alapján azonosítja a rendszer.",
-      "reason": "A 'jelző' pontatlan szakkifejezés; az AM-rendszerekben elektronikus azonosító/transzponder használatos."
-    },
-    {
-      "language": "hu",
-      "category": "passive_voice",
-      "severity": "medium",
-      "original": "A fejés dátuma, időpontja, időtartama és áramlási sebessége rögzítésre kerül.",
-      "suggested": "A rendszer rögzíti a fejés dátumát, időpontját, időtartamát és tejáramlási sebességét.",
-      "reason": "A 'rögzítésre kerül' kerülendő szenvedő szerkezet; az aktív megfogalmazás természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "áramlási sebessége",
-      "suggested": "tejáramlási sebessége",
-      "reason": "A tejre vonatkozó paramétert érdemes pontosítani; önmagában az 'áramlási sebesség' túl általános."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A leggyakoribb AM-konfiguráció az egyállásúegység",
-      "suggested": "A leggyakoribb AM-konfiguráció az egyállásos egység",
-      "reason": "Helyesírási és terminológiai hiba: az összetétel különírandó ebben a formában."
+      "reason": "A mondatban az egyeztetés kissé bizonytalan: az „egyes tehenek” után a „szintjükhöz” formailag elfogadható, de stilárisan tisztább lenne: „az adott tehén saját kiindulási szintjéhez”. Például: „...az adott tehén aktuális aktivitási szintjét a saját kiindulási szintjéhez hasonlítják...”"
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A zárt tartásos takarmányozási rendszereket egyszerűen adaptálták az AM-hez",
-      "suggested": "A zárt tartású, istállózott rendszerek viszonylag könnyen illeszthetők az AM-hez",
-      "reason": "Az 'adaptálták' tükörfordítás, a 'zárt tartásos takarmányozási rendszerek' pedig nehézkes és pontatlan."
+      "original": "Vizsgálatok 80--90%-os ivarzás-kimutatási arányt jelentettek ezekkel a rendszerekkel",
+      "suggested": "Vizsgálatok szerint ezekkel a rendszerekkel 80--90%-os ivarzásészlelési arány érhető el",
+      "reason": "A „jelentettek” itt angolos szerkezet; magyarul természetesebb a „vizsgálatok szerint ... érhető el”. Az „ivarzásészlelési arány” is gördülékenyebb szakmai kifejezés."
     },
     {
       "language": "hu",
-      "category": "word_order",
+      "category": "terminology",
       "severity": "medium",
-      "original": "Sikeres megoldások közé tartozik a víz és kiegészítő takarmány stratégiai elhelyezése az AM-egység közelében",
-      "suggested": "A sikeres megoldások közé tartozik a víz és a kiegészítő takarmány stratégiai elhelyezése az AM-egység közelében",
-      "reason": "Hiányzik a névelő a felsorolás második tagja elől, így a mondat magyarosabb és gördülékenyebb lesz."
+      "original": "A fekvési idő rövidül. A kérődzési idő csökken.",
+      "suggested": "A fekvéssel töltött idő csökken, és a kérődzési idő is rövidül.",
+      "reason": "A két rövid, egymás mellé tett mondat darabos; összevonva természetesebb. A „fekvési idő” érthető, de a „fekvéssel töltött idő” köznyelvibb és szakmailag is pontos."
     },
     {
       "language": "hu",
-      "category": "mirror_translation",
+      "category": "terminology",
       "severity": "high",
-      "original": "Az AM gazdasági indokoltsága a csökkent munkaerőköltségekre, a gazdálkodó családok javuló életminőségére (mentesülés a napi kétszeri fejési kötöttségtől), a gyakoribb fejésből eredő potenciálisan magasabb tejhozamra és a folyamatos érzékelői adatok által biztosított gazdálkodási intelligenciára épül.",
-      "suggested": "Az AM gazdasági előnyei elsősorban a kisebb munkaerőigényből, a gazdálkodó családok jobb életminőségéből, a gyakoribb fejésből adódó esetleges tejhozam-növekedésből, valamint a folyamatos szenzoradatok nyújtotta többletinformációból adódnak.",
-      "reason": "Az 'gazdasági indokoltsága ... épül' és a 'gazdálkodási intelligencia' tükörfordítás-szagú, nehézkes megoldás."
+      "original": "A felugró viselkedés gyorsulásmérőkkel vagy nyomásérzékelőkkel kimutatható.",
+      "suggested": "A felugrási viselkedés gyorsulásmérőkkel vagy nyomásérzékelőkkel is kimutatható.",
+      "reason": "A „mounting behaviour” megfelelője itt inkább „felugrási viselkedés”; a „felugró viselkedés” magyartalanabb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Some systems integrate progesterone measurement from in-line milk analysis, providing a direct hormonal confirmation of reproductive status.",
+      "suggested": "Some systems integrate in-line milk progesterone measurement, providing a direct hormonal indicator of luteal activity and reproductive status, but not a definitive confirmation on its own.",
+      "reason": "A progesteronmérés hasznos indikátor, de a „direct hormonal confirmation” túl erős állítás; önmagában nem minden esetben ad egyértelmű megerősítést."
     },
     {
       "language": "hu",
       "category": "mistranslation",
-      "severity": "medium",
-      "original": "szuboptimális kezelés esetén",
-      "suggested": "nem megfelelő telepirányítás esetén",
-      "reason": "A 'kezelés' itt félrevezető; a szöveg menedzsmentre/üzemeltetésre utal, nem kezelésre."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A precíziós takarmányozás célja, hogy a tápanyagellátást az egyedi állat szükségleteihez a lehető legszorosabban illeszkedve valósítsa meg.",
-      "suggested": "A precíziós takarmányozás célja, hogy a tápanyagellátást a lehető legpontosabban az egyes állatok szükségleteihez igazítsa.",
-      "reason": "Az „egyedi állat” és az „illeszkedve valósítsa meg” nehézkes, hunglish jellegű megfogalmazás. Az „egyes állatok” és az „igazítsa” természetesebb szakmai magyar."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a takarmányértékesülést",
-      "suggested": "a takarmányhasznosítást",
-      "reason": "A fejezet terminológiájával és a magyar szaknyelvvel összhangban itt a „takarmányhasznosítás” a következetesebb kifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
       "severity": "high",
-      "original": "ugyanazt az optimalizált csoporttakarmányt adja",
-      "suggested": "ugyanazt az optimalizált csoportszintű adagot adja",
-      "reason": "A „csoporttakarmány” nem szerencsés szakkifejezés ebben a kontextusban; a takarmányozásban inkább „csoportszintű adag” vagy „csoportadag” használatos."
+      "original": "Egyes rendszerek a tejben történő in-line progeszteron-mérést is integrálják, ami közvetlen hormonális megerősítést nyújt a szaporodási állapotról.",
+      "suggested": "Egyes rendszerek in-line tej-progeszteronmérést is integrálnak, amely közvetlen hormonális információt ad a luteális aktivitásról és a szaporodási állapotról, de önmagában nem tekinthető egyértelmű megerősítésnek.",
+      "reason": "Az angol eredetiben is túl erős az állítás; a magyar fordítás ezt továbbviszi. Szakmailag pontosabb az „információt ad”, nem pedig „megerősítést nyújt”."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Az aktivitásmonitorok szintén képesek kimutatni a korai vemhességgel járó finom viselkedésbeli változásokat.",
+      "suggested": "Az aktivitásmonitorok a termékenyítés utáni viselkedésbeli változásokat is rögzíthetik, de önmagukban nem tekinthetők megbízható eszköznek a korai vemhesség diagnosztizálására.",
+      "reason": "Ez a magyar szöveg erősebb állítást tesz, mint az angol, amely kifejezetten óvatos: az aktivitásmonitorok nem megbízható önálló eszközök korai vemhességdiagnózisra."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "az egyedi állatidentifikáció",
-      "suggested": "az egyedi állatazonosítás",
-      "reason": "Az „identifikáció” idegenszerű; a bevett magyar szakkifejezés az „azonosítás”."
+      "severity": "medium",
+      "original": "A borjú kiűzésekor a hüvelyi érzékelő kilökődik",
+      "suggested": "A magzat megszületésekor a hüvelyi érzékelő kilökődik",
+      "reason": "A „borjú kiűzése” szó szerinti, kissé nyers tükörfordítás; az ellés leírására természetesebb a „magzat megszületésekor” vagy „az ellés során”."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "megnyitja a valóban egyénre szabott adagok lehetőségét",
-      "suggested": "lehetővé teszi a valóban egyedre szabott adagok kialakítását",
-      "reason": "Az eredeti szerkezet angolos és nehézkes; a javasolt változat természetesebb magyar."
+      "original": "GPS-alapú rendszerek kiterjedt legelőrendszerekben azonosíthatják a tehenek ellés előtti elkülönülési viselkedését és csökkent mozgását.",
+      "suggested": "Kiterjedt legelőterületeken alkalmazott GPS-alapú rendszerek azonosíthatják az ellés előtt jellemző elkülönülési viselkedést és a mozgás csökkenését.",
+      "reason": "A „kiterjedt legelőrendszerekben” angolos és nehézkes; magyarul természetesebb a „kiterjedt legelőterületeken alkalmazott” szerkezet."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Since becoming commercially available in the Netherlands in 1992, adoption has reached an estimated 50,000 units worldwide.",
+      "suggested": "Since becoming commercially available in the early 1990s, adoption has reached tens of thousands of units worldwide.",
+      "reason": "The exact '1992 in the Netherlands' commercialization date is plausible but often simplified; early commercial AMS deployments are usually dated to the early 1990s, and the global installed-base figure is time-sensitive and can become outdated quickly. Safer wording avoids a potentially stale exact number/date combination."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Software determines whether she is due for milking based on her current daily milk yield and the time since her last milking.",
+      "suggested": "Software determines whether she is eligible for milking based primarily on the time since her last milking, together with farm settings and, in some systems, production and traffic-management rules.",
+      "reason": "Eligibility in AMS is not generally determined simply by current daily milk yield plus elapsed time; minimum milking interval, permission settings, lactation stage, concentrate allocation, and traffic logic are commonly used."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "During milking, in-line and on-line sensors can monitor milk yield, flow, electrical conductivity, colour, and, in some systems, additional indicators related to udder health; some systems also estimate somatic cell count or measure milk temperature.",
+      "suggested": "During milking, in-line and on-line sensors can monitor milk yield, flow, electrical conductivity, and colour, and, in some systems, additional indicators related to udder health; some systems also estimate somatic cell count or measure milk temperature.",
+      "reason": "The English is mostly correct, but sensor availability varies by manufacturer and model; not all systems directly monitor all listed variables. The sentence is acceptable, but claims should remain explicitly system-dependent."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The most common AM configuration is the single-box unit, which accommodates approximately 70 cows milking twice daily.",
+      "suggested": "The most common AM configuration is the single-box unit, which typically serves about 50 to 70 cows, depending on milk yield, traffic design, and target milking frequency.",
+      "reason": "A fixed figure of 70 cows is too absolute. Capacity varies substantially with herd management, milking frequency, robot performance, and production level."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Larger-scale automatic milking rotaries (AMRs) can handle 90 to 170 cows per hour, bringing the technology within reach of larger herds.",
+      "suggested": "Larger-scale automatic milking rotaries (AMRs) can handle very high throughputs, with exact capacity depending on platform design, degree of automation, and herd flow.",
+      "reason": "The stated throughput range may be achievable in some systems, but it is manufacturer- and configuration-dependent; presenting it as a general fact is risky without sourcing."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Az egyedi takarmányfelvétel mérése kereskedelmi gazdaságban régóta kihívást jelent.",
-      "suggested": "Az egyedi takarmányfelvétel mérése üzemi körülmények között régóta kihívást jelent.",
-      "reason": "A „kereskedelmi gazdaság” tükörfordítás; állattenyésztési szaknyelvben az „üzemi körülmények között” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "az egyedi takarmányfelvétel-regisztráló rendszerek",
-      "suggested": "az egyedi takarmányfelvételt rögzítő rendszerek",
-      "reason": "A „regisztráló” itt idegenszerű; a „rögzítő” a bevett magyar műszaki megfogalmazás."
+      "original": "Amikor a tehén belép a fejőállásba, a lábán, nyakán vagy fülén elhelyezett elektronikus azonosító alapján azonosítja a rendszer.",
+      "suggested": "Amikor a tehén belép a fejőállásba, a rendszer a nyakörvön, lábpánton vagy füljelzőn elhelyezett elektronikus azonosító alapján azonosítja.",
+      "reason": "A magyar mondat szórendje nehézkes, és a 'lábán, nyakán vagy fülén' kevésbé szakszerű, mint a konkrét hordozók megnevezése."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "high",
-      "original": "a harapások mennyiségéből és gyakoriságából becsülik a takarmányfelvételt",
-      "suggested": "a falatok térfogata és a harapások gyakorisága alapján becsülik a takarmányfelvételt",
-      "reason": "Az angol „volume and frequency of bites” nem a harapások mennyiségét, hanem a falatok térfogatát és a harapások gyakoriságát jelenti."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "a takarmányalap 3D leképezése a látogatás előtt és után",
-      "suggested": "az etetővályú 3D leképezése az állat etetőhelyi látogatása előtt és után",
-      "reason": "A „feed bunk” jelentése etetővályú/jászol, nem „takarmányalap”. A „látogatás” önmagában pontatlan, mert az állat etetőhelyi látogatására utal."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "becsléseket adnak a takarmányozási időről és intenzitásról",
-      "suggested": "becslést adnak a takarmányfelvétellel töltött időről és annak intenzitásáról",
-      "reason": "A „takarmányozási idő” félreérthető, mert inkább a gazda etetési műveletére utalhat; itt az állat táplálkozási viselkedéséről van szó."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "kritikus fontosságú gazdálkodási eszköz",
-      "suggested": "fontos állományirányítási eszköz",
-      "reason": "A „gazdálkodási eszköz” túl általános és kissé tükörfordításos; az „állományirányítási eszköz” pontosabb szakmai kifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "napi pontszámot adhat minden tehénnek",
-      "suggested": "naponta kondíciópontszámot adhat minden tehénről",
-      "reason": "A „pontszámot ad valakinek” kevésbé természetes ebben a szakmai kontextusban; a „kondíciópontszámot ad ... tehénről” pontosabb."
+      "original": "Fejés közben in-line és on-line érzékelők ellenőrzik a tej mennyiségét és összetételét, színét és vezetőképességét, valamint a tehén egészségi állapotának mutatóit, beleértve a szomatikus sejtszámot és a hőmérsékletet.",
+      "suggested": "Fejés közben in-line és on-line érzékelők mérhetik a tejhozamot, az áramlási sebességet, az elektromos vezetőképességet és a színt, valamint egyes rendszerekben a tőgyegészséggel kapcsolatos további mutatókat; néhány rendszer a szomatikus sejtszámot is becsli, vagy a tej hőmérsékletét méri.",
+      "reason": "Az eredeti magyar szöveg pontatlanul fordítja az angolt: bekerült az 'összetétel', miközben kimaradt a flow rate, továbbá a szomatikus sejtszám és hőmérséklet nem minden rendszerben közvetlenül mért paraméter."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "Hasonlóképpen az automata átjáró-mérlegelő rendszerek minden fejéskor rögzítik a testtömeget",
-      "suggested": "Hasonlóképpen, az automata átjárómérlegelő rendszerek minden fejéskor rögzítik a testtömeget",
-      "reason": "Az „átjárómérlegelő” egybeírandó összetétel, és a bevezető határozószó után vessző indokolt."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "növekvő az érdeklődés a PLF-adatok felhasználása iránt",
-      "suggested": "egyre nagyobb az érdeklődés a PLF-adatok felhasználása iránt",
-      "reason": "A jelenlegi megfogalmazás idegenszerű; a javasolt forma természetesebb magyar."
+      "original": "A tej minőségi paraméterek alapján automatikusan különálló tartályokba irányítható.",
+      "suggested": "A tej minőségi paraméterek alapján automatikusan külön tartályokba irányítható.",
+      "reason": "A 'különálló tartályok' itt kissé tükörfordítás-ízű; a 'külön tartályok' természetesebb magyar szaknyelvi megoldás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "genetikai javító programok",
-      "suggested": "genetikai nemesítési programok",
-      "reason": "A magyar állattenyésztési szaknyelvben a „genetikai nemesítési programok” vagy „tenyésztési programok” használatosabb."
+      "original": "A leggyakoribb AM-konfiguráció az egyállásos egység, amely körülbelül 70 tehenet szolgál ki napi kétszeri fejéssel.",
+      "suggested": "A leggyakoribb AM-konfiguráció az egyboxos egység, amely jellemzően mintegy 50–70 tehenet tud kiszolgálni, az állomány termelésétől, a tehénforgalomtól és a kívánt fejési gyakoriságtól függően.",
+      "reason": "Az 'egyállásos egység' érthető, de az 'egyboxos' közelebb áll a szakmai használathoz; a 70 tehén túl kategorikus, a kapacitás rendszer- és menedzsmentfüggő."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A nagyobb kapacitású automata fejőkörhintákon (AMR) óránként 90--170 tehén fejhető, ami a technológiát a nagyobb állományok számára is elérhetővé teszi.",
+      "suggested": "A nagyobb kapacitású automata fejőkörhinták (AMR) igen nagy átbocsátóképességet érhetnek el, így a technológia a nagyobb állományok számára is elérhetővé válik.",
+      "reason": "A konkrét 90–170 tehén/óra tartomány forrásfüggő és rendszerfüggő; óvatosabb, általánosabb megfogalmazás biztonságosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A zárt tartású, istállózott rendszerek viszonylag könnyen illeszthetők az AM-hez, de a legelőalapú rendszerek gondos tehénforgalom-irányítást igényelnek annak biztosítására, hogy a tehenek önként térjenek vissza a legelőről a robothoz megfelelő időközönként.",
+      "suggested": "Az istállózott rendszerek viszonylag könnyen összehangolhatók az AM-mel, a legelőalapú rendszerekben azonban gondosan kell irányítani a tehénforgalmat, hogy az állatok megfelelő időközönként önként visszatérjenek a legelőről a robothoz.",
+      "reason": "Az 'illeszthetők az AM-hez' és az 'annak biztosítására' kissé angolos szerkezet; a javított változat természetesebb magyar mondatfűzés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "valamint a nem megfelelő telepirányítás esetén a szomatikus sejtszám emelkedésének vagy a termékenység romlásának kockázata.",
+      "suggested": "valamint annak kockázata, hogy nem megfelelő állományirányítás mellett emelkedik a szomatikus sejtszám vagy romlik a szaporodásbiológiai teljesítmény.",
+      "reason": "A 'telepirányítás' itt kissé félrevezető; az angol 'management' inkább állomány- vagy üzemirányítási gyakorlatra utal. A 'fertility' szakmailag gyakran pontosabban adható vissza a szaporodásbiológiai teljesítménnyel."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "For dairy cows, THI values above approximately 72 indicate heat stress, which reduces feed intake, depresses milk yield, impairs fertility, increases respiratory and cardiovascular disease, and even elevates enteric methane emissions by disrupting rumen function.",
-      "suggested": "For dairy cows, THI values above approximately 68-72 are commonly used to indicate the onset of heat stress, which reduces feed intake, depresses milk yield, and impairs fertility; associations with disease risk may increase under prolonged heat load.",
-      "reason": "A 72-es küszöb túl kategorikus; a szakirodalomban a hőstressz kezdete tejelő teheneknél gyakran 68-72 közé esik, a tartási és termelési szinttől függően. A légzőszervi és kardiovaszkuláris betegségek közvetlen növekedésének ilyen általános állítása túl erős."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "and even elevates enteric methane emissions by disrupting rumen function.",
-      "suggested": "and alters rumen function and fermentation, although the direction and magnitude of any change in enteric methane emissions are not consistent across studies.",
-      "reason": "A hőstressz és az enterális metánkibocsátás kapcsolata nem írható le egyértelműen általános növekedésként; az eredmények ellentmondásosak."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A hőmérsékletet és a páratartalmat általában a hőmérséklet-páratartalom indexbe (THI) kombinálják, amely a hőkomfort jól validált mutatója.",
-      "suggested": "A hőmérsékletet és a páratartalmat általában a hőmérséklet-páratartalom indexszel (THI) együtt értékelik, amely a hőkomfort jól bevált mutatója.",
-      "reason": "A \"kombinálják ... indexbe\" tükörfordításos, magyartalan megfogalmazás."
+      "original": "automatic feeding systems (AFS) distribute feed at frequent intervals throughout the day, which has been shown to increase feed intake and improve feed conversion ratios compared to once- or twice-daily feeding.",
+      "suggested": "automatic feeding systems (AFS) distribute feed at frequent intervals throughout the day, which has been associated in many studies with higher feed intake, improved ration freshness, and in some cases better production efficiency than once- or twice-daily feeding.",
+      "reason": "The claim is somewhat too strong and general. More frequent feed delivery often increases intake and stabilises feeding behaviour, but consistent improvement in feed conversion ratio is not universal across systems, diets, and species."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "szív-érrendszeri betegségek",
-      "suggested": "szív- és érrendszeri betegségek",
-      "reason": "A helyes magyar szaknyelvi írásmód: \"szív- és érrendszeri\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "szórópermetezőket",
-      "suggested": "permetezőket",
-      "reason": "A \"sprinklers\" itt nem \"szórópermetező\", hanem általánosan permetező vagy vízpermetező rendszer."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "kényszeres szellőztetés",
-      "suggested": "kényszerszellőztetés",
-      "reason": "A \"forced ventilation\" helyes magyar műszaki megfelelője a \"kényszerszellőztetés\"; a jelenlegi alak jelentéstorzító."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "evaporatív hővesztés",
-      "suggested": "párolgásos hőleadás",
-      "reason": "Magyar szaknyelvben természetesebb és közérthetőbb a \"párolgásos hőleadás\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "bioaeroszolek",
-      "suggested": "bioaeroszolok",
-      "reason": "A magyar többes szám helyes alakja: \"bioaeroszolok\"."
+      "original": "javítja a takarmányhasznosítást",
+      "suggested": "javítja a takarmányértékesülést",
+      "reason": "Állattenyésztési szaknyelvben a feed conversion/feed efficiency fordítására gyakran természetesebb a „takarmányértékesülés”, míg a „takarmányhasznosítás” tágabb és kissé kevésbé precíz ebben a kontextusban."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Az ammónia önmagában felelős a dolgozók és az állatok légzőszervi betegségeiért",
-      "suggested": "Az ammónia önmagában is hozzájárul a dolgozók és az állatok légzőszervi megbetegedéseihez",
-      "reason": "A \"felelős ... betegségeiért\" túl szó szerinti és túl erős állítás; magyarul természetesebb és szakmailag óvatosabb a \"hozzájárul\"."
+      "original": "a falatok térfogata és a harapások gyakorisága alapján becsülik a takarmányfelvételt",
+      "suggested": "a falatok mérete és a harapások gyakorisága alapján becsülik a takarmányfelvételt",
+      "reason": "A „volume of bites” tükörfordításaként a „falatok térfogata” magyartalanul hangzik; a „falatok mérete” természetesebb szakmai magyar megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "medium",
-      "original": "a szabályozási küszöbértékek alatti szinten tarthatják a koncentrációt",
-      "suggested": "a koncentrációt a határértékek alatt tarthatják",
-      "reason": "A \"regulatory thresholds\" magyarul természetesebben \"határértékek\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "madarat",
-      "suggested": "egyedet",
-      "reason": "Állattartási szaknyelvben a \"birds\" ilyen kontextusban természetesebben \"egyed\"."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a környezeti monitorozás további rétegét biztosítja",
-      "suggested": "a környezeti monitorozás további információs szintjét adja",
-      "reason": "A \"további réteg\" angol tükörfordítás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "vokalizációinak",
-      "suggested": "hangadásának",
-      "reason": "A \"vokalizáció\" érthető, de ebben a magyar szakmai-ismeretterjesztő szövegben a \"hangadás\" természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
       "severity": "high",
-      "original": "a brojlercsirkék coccidiosisának korai figyelmeztetésére",
-      "suggested": "a brojlercsirkék kokcidiózisának korai jelzésére",
-      "reason": "A \"korai figyelmeztetésére\" tükörfordításos; a betegség magyar neve általában \"kokcidiózis\"."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "A PLF-alapú istállózás végső víziója",
-      "suggested": "A PLF-alapú állattartó épületek végső víziója",
-      "reason": "A \"housing\" itt nem \"istállózás\", hanem állattartó épületekben megvalósuló környezetszabályozás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "telepítési sűrűség",
-      "suggested": "állománysűrűség",
-      "reason": "A \"stocking density\" bevett magyar megfelelője az \"állománysűrűség\" vagy \"telepítési sűrűség\" helyett gyakrabban \"állatsűrűség\"; itt az előbbi természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az állatok több ezer hektáron kóborolnak, távol a rögzített infrastruktúrától, és hetekig nem látja őket ember.",
-      "suggested": "Az állatok több ezer hektáros területeken mozognak, távol az állandó infrastruktúrától, és előfordulhat, hogy hetekig ember sem látja őket.",
-      "reason": "A „kóborolnak” pejoratív és pontatlan, a „rögzített infrastruktúra” tükörfordítás; magyarul természetesebb az „állandó infrastruktúra”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A GNSS-alapú nyomkövető nyakörvek és füljelzők biztosítják a térbeli adatokat",
-      "suggested": "A GNSS-alapú nyomkövető nyakörvek és füljelzők szolgáltatják a helyadatokat",
-      "reason": "A „térbeli adatok” itt túl szó szerinti; állatkövetési kontextusban a „helyadatok” természetesebb és pontosabb."
+      "original": "az állkapocsmozgásokat számláló akusztikus érzékelők",
+      "suggested": "a rágási vagy kérődzési hangokat, illetve az állkapocsmozgásokat érzékelő akusztikus szenzorok",
+      "reason": "Az eredeti megfogalmazás túl szűk és technikailag pontatlan lehet, mert az ilyen rendszerek gyakran nem pusztán „számlálják” az állkapocsmozgásokat, hanem hangminták alapján etetési/rágási aktivitást osztályoznak."
     },
     {
       "language": "hu",
       "category": "word_order",
+      "severity": "low",
+      "original": "feltárva olyan trendeket, amelyek a havi kézi mérlegelésekből láthatatlanok lennének",
+      "suggested": "így olyan trendek is láthatóvá válnak, amelyek havi kézi mérlegeléssel rejtve maradnának",
+      "reason": "Az eredeti szerkezet angolos és nehézkes; a javasolt változat gördülékenyebb magyar mondat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
       "severity": "medium",
-      "original": "Vizsgálatok feltárták, hogy a nagy legelőkön a szarvasmarhák nem egyenletesen legelnek: vonzó és taszító tényezőkre reagálnak, mint a domborzat, itatók, árnyék és a legelőminőség eltérései, ami foltszerű legelési mintázatot eredményez.",
-      "suggested": "Vizsgálatok kimutatták, hogy a nagy legelőkön a szarvasmarhák nem egyenletesen legelnek: olyan vonzó és taszító tényezőkre reagálnak, mint a domborzat, az itatóhelyek, az árnyék és a takarmányminőség különbségei, ezért a legelés mintázata foltszerűvé válik.",
-      "reason": "A „feltárták” és a felsorolás szórendje nehézkes; az „itatók” helyett az „itatóhelyek” természetesebb, a mondat magyarosabb szerkezetet igényel."
+      "original": "genetikai nemesítési programok",
+      "suggested": "tenyésztési programok",
+      "reason": "Állattenyésztési kontextusban a „breeding programmes” természetesebb megfelelője a „tenyésztési programok”; a „nemesítési programok” inkább növénynemesítésben megszokott."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Temperature and humidity are commonly combined into the temperature-humidity index (THI), a well-validated indicator of thermal comfort. For dairy cows, THI values above approximately 68-72 are commonly used to indicate the onset of heat stress",
+      "suggested": "Temperature and humidity are commonly combined into the temperature-humidity index (THI), a widely used indicator of heat-load risk. For dairy cows, THI thresholds for the onset of heat stress vary by study, breed, production level, and management, but values in the high 60s to low 70s are commonly cited.",
+      "reason": "A THI hasznos és elterjedt mutató, de a 'well-validated indicator of thermal comfort' túl erős és általánosító megfogalmazás; a küszöbértékek sem egységesek, ezért jobb óvatosabban fogalmazni."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "high",
-      "original": "Ez túllegeltetéshez vezet a víz közelében és az elhanyagolt távoli legelők kihasználatlanságához.",
-      "suggested": "Ez a vízforrások közelében túllegeltetéshez, a távolabbi legelőrészeken pedig alulhasznosításhoz vezet.",
-      "reason": "Az „underutilisation of distant pastures” nem „elhanyagolt”, hanem „alulhasznosított”; a „water” itt inkább vízforrásokra/itatókra utal."
+      "original": "Tejelő teheneknél a 72 feletti THI-értékek hőstresszt jeleznek, ami csökkenti a takarmányfelvételt, mérsékli a tejhozamot, rontja a termékenységet, növeli a légzőszervi és szív- és érrendszeri betegségek kockázatát, és a bendőműködés megzavarásával még az enterális metánkibocsátást is fokozza.",
+      "suggested": "Tejelő teheneknél a megközelítőleg 68-72 feletti THI-értékeket gyakran a hőstressz kezdetének jelzésére használják; ez csökkenti a takarmányfelvételt, mérsékli a tejhozamot és rontja a termékenységet, tartós hőterhelés esetén pedig nőhet egyes betegségek kockázata is.",
+      "reason": "A magyar szöveg több, az angol eredetiben nem szereplő és részben vitatható állítást tett hozzá (légzőszervi és szív-érrendszeri betegségek, bendőműködés, enterális metánkibocsátás). Ez tartalmi túlfordítás és részben kétséges szakmai bővítés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "permetezőket",
+      "suggested": "sprinklereket vagy vízpermetező rendszereket",
+      "reason": "Az angol 'sprinklers' állattartó épületek hűtésében inkább sprinkler/vízpermetező rendszer, a 'permetező' önmagában pontatlan és mezőgazdasági növényvédelmi asszociációt kelthet."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A virtuális kerítés az a technológia, amely ígérete szerint átalakítja a legelőkezelést azáltal, hogy a fizikai kerítéseket GPS-képes nyakörvvel helyettesíti",
-      "suggested": "A virtuális kerítés olyan technológia, amely a fizikai kerítések GPS-képes nyakörvekkel való kiváltásával alapjaiban alakíthatja át a legelőkezelést",
-      "reason": "Az „az a technológia, amely ígérete szerint” angolos és nehézkes; a többes számú „nyakörvekkel” is pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A határvonalak okostelefonos alkalmazáson keresztül azonnal áthelyezhetők",
-      "suggested": "A határvonalak okostelefonos alkalmazással azonnal módosíthatók",
-      "reason": "A virtuális kerítésnél nem feltétlenül „áthelyezésről”, hanem rugalmas módosításról van szó; a megfogalmazás természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "beleértve az intenzív cellaszerű legeltetést",
-      "suggested": "beleértve az intenzív szakaszos legeltetést",
-      "reason": "A „cell grazing” magyarul nem szerencsésen „cellaszerű legeltetés”; a „szakaszos legeltetés” vagy szakmai környezettől függően „sejtes/cellás legeltetés” használható, itt a „szakaszos” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A virtuális kerítés más PLF-technológiákkal -- műholdképekből származó valós idejű legelőmonitorozással, időjárás-előrejelzéssel és az állatra rögzített érzékelőkből származó egészségügyi adatokkal -- történő integrálása",
-      "suggested": "A virtuális kerítés más PLF-technológiákkal -- például műholdképeken alapuló, közel valós idejű legelőmegfigyeléssel, időjárás-előrejelzéssel és az állatra szerelt érzékelők egészségügyi adataival -- való integrálása",
-      "reason": "A „valós idejű” műholdas monitoring túl erős állítás lehet, a gyakorlatban inkább „közel valós idejű”; emellett a szerkezet magyarosabb így."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "replacing physical fences with GPS-enabled collar devices",
-      "suggested": "replacing physical fences with GNSS-enabled collar devices",
-      "reason": "Earlier the text correctly uses GNSS-based tracking; technically, these systems generally rely on GNSS rather than GPS alone."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "real-time pasture monitoring from satellite imagery",
-      "suggested": "near-real-time pasture monitoring from satellite imagery",
-      "reason": "Satellite-based pasture monitoring is typically near-real-time due to revisit intervals, cloud cover, and processing delays; „real-time” is usually too strong."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "LiDAR, whether airborne or terrestrial, provides three-dimensional maps of forest structure from which individual tree species, heights, diameters, and crown volumes can be extracted.",
-      "suggested": "LiDAR, whether airborne or terrestrial, provides three-dimensional maps of forest structure from which tree heights, crown dimensions, and stand structural metrics can be extracted; individual tree species and stem diameters usually require additional spectral data, field measurements, or model-based estimation.",
-      "reason": "A LiDAR önmagában általában nem határozza meg megbízhatóan a fafajt, és a törzsátmérő sem nyerhető ki közvetlenül minden esetben; ehhez többnyire kiegészítő adatok vagy becslő modellek szükségesek."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Ground-based acoustic and vibration sensors are being tested for early detection of bark-beetle infestation.",
-      "suggested": "Ground-based acoustic and vibration sensors are being tested for early detection of some wood-boring insect activity, but operational early detection of bark-beetle infestation still relies more commonly on trapping, field scouting, and remote sensing of canopy stress.",
-      "reason": "A bark beetle korai kimutatása akusztikus/rezgéses szenzorokkal kutatási terület, de nem általánosan bevett gyakorlat; az állítás túl erős, ezért pontosítás szükséges."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "In some advanced operations, robotic harvesters equipped with near-infrared sensors make berry-by-berry assessments of sugar content in the field.",
-      "suggested": "In some advanced operations, near-infrared sensors are used in the field to estimate grape maturity or quality attributes at cluster, load, or on-the-go canopy scale, but true berry-by-berry sugar assessment by robotic harvesters is not yet standard commercial practice.",
-      "reason": "A bogyónkénti cukortartalom-mérés robotizált szüretelőkkel jelenleg nem tekinthető általános, kiforrott üzemi gyakorlatnak; az eredeti megfogalmazás túlzottan kategorikus."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "víz alatti kamerákat alkalmaz számítógépes látási algoritmusokkal",
-      "suggested": "víz alatti kamerákat és computer vision algoritmusokat alkalmaz",
-      "reason": "A „számítógépes látási algoritmusok” tükörfordításosan hangzik; a szaknyelvben természetesebb a „computer vision algoritmusok” használata."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A lazactenyésztésben a videóadatokon betanított gépi tanulási modellek képesek a tengeri tetű korai jeleinek felismerésére",
-      "suggested": "A lazactenyésztésben a videóadatokon betanított gépi tanulási modellek képesek a lazactetű-fertőzés korai jeleinek felismerésére",
-      "reason": "A „sea lice” magyar szakmai megfelelője itt inkább „lazactetű”, a „tengeri tetű” pontatlan és kevésbé bevett."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A talajba helyezett akusztikus és rezgésérzékelőket a szúbogár-fertőzés korai kimutatására tesztelik.",
-      "suggested": "Akusztikus és rezgésérzékelőket is vizsgálnak a kéregbogár-fertőzés korai kimutatására.",
-      "reason": "A „szúbogár” kevésbé pontos ebben az összefüggésben; a bark beetle megfelelője általában „kéregbogár”. A „talajba helyezett” sincs benne az angol eredetiben, ezért félrevezető betoldás."
+      "original": "a környezeti monitorozást az alkalmi helyszíni ellenőrzésektől a folyamatos, valós idejű mérésig fejleszti, amelyet automatikus szabályozórendszerekhez kapcsol",
+      "suggested": "a környezeti megfigyelést az alkalmi helyszíni ellenőrzésekről folyamatos, valós idejű, automatikus szabályozórendszerekhez kapcsolt mérésre terjeszti ki",
+      "reason": "Az eredeti magyar mondat tükörfordításos és nehézkes; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "low",
-      "original": "A multispektrális kamerával felszerelt drónok a telepítés utáni csemeteeredést monitorozzák",
-      "suggested": "A multispektrális kamerával felszerelt drónok a telepítés utáni csemeték megtelepedését monitorozzák",
-      "reason": "A „csemeteeredés” itt szokatlan, nehézkes szóhasználat; a „megtelepedés” vagy „eredés sikeressége” természetesebb."
+      "original": "kényszerszellőztetés",
+      "suggested": "gépi szellőztetés",
+      "reason": "A 'forced ventilation' magyar szaknyelvben természetesebben 'gépi szellőztetés'; a 'kényszerszellőztetés' érthető, de kevésbé idiomatikus."
     },
     {
       "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A proximális lombozatérzékelők",
-      "suggested": "A közeli lombkorona-érzékelők",
-      "reason": "A „proximális” és a „lombozatérzékelők” együtt nehézkes, hunglish jellegű; magyarul természetesebb a „közeli lombkorona-érzékelők”."
+      "category": "terminology",
+      "severity": "low",
+      "original": "tehénzuhanyozás",
+      "suggested": "tehenek zuhanyoztatása",
+      "reason": "A 'tehénzuhanyozás' kissé nyers, kevésbé természetes összetétel; a javasolt forma gördülékenyebb."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "medium",
-      "original": "A szelektív szüret -- a szőlőültetvény különböző zónáinak különböző időpontokban vagy különálló tartályokba történő szüretelése távérzékelt érettségi mutatók alapján -- lehetővé teszi a borászok számára, hogy az eltérő karakterű parcellákat külön vinifikálják és optimálisan házasítsák.",
-      "suggested": "A szelektív szüret -- amikor a szőlőültetvény különböző zónáit távérzékelt érettségi mutatók alapján eltérő időpontokban vagy külön tartályokba szüretelik -- lehetővé teszi, hogy a borászok az eltérő karakterű parcellákat külön dolgozzák fel, majd optimálisan házasítsák.",
-      "reason": "Az eredeti szerkezet túlterhelt és nehézkes; az átfogalmazás természetesebb magyar szórendet és gördülékenyebb megfogalmazást ad."
+      "original": "valós időben alkalmazkodva az időjárás, a állománysűrűség és az állatok élettani állapotának változásaihoz",
+      "suggested": "valós időben alkalmazkodva az időjárás, az állománysűrűség és az állatok élettani állapotának változásaihoz",
+      "reason": "Nyelvtani hiba: 'a állománysűrűség' helyett 'az állománysűrűség'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "kereskedelmi üzemben működnek",
+      "suggested": "kereskedelmi forgalomban elérhetők és üzemi körülmények között már működnek",
+      "reason": "A 'commercial operation' tükörfordítása itt suta; magyarul természetesebb különválasztani a piaci elérhetőséget és a gyakorlati alkalmazást."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The concept has been in development for two decades, but the convergence of low-cost GPS, long-battery-life collars, and reliable long-range communication has brought it to the threshold of commercial viability.",
+      "suggested": "The concept has been in development for several decades, but the convergence of lower-cost GNSS, longer-battery-life collars, and more reliable long-range communication has brought it closer to broad commercial deployment.",
+      "reason": "Virtual fencing research predates the last two decades; experimental systems were already being studied in the 2000s and conceptual work goes back further. 'Two decades' is somewhat too narrow, and 'commercial viability' may be too strong because adoption remains limited and jurisdiction-dependent."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "with most cattle responding to the audio tone alone after a few encounters.",
+      "suggested": "with many cattle learning to respond to the audio tone alone after training, although the rate and consistency of learning vary across studies and individuals.",
+      "reason": "The claim 'most cattle' is too broad without qualification. Learning success is well supported, but response rates depend on study design, training period, animal differences, and welfare protocol."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "In a case study in Australia, the eShepherd system was used to protect an environmentally sensitive area from cattle access, demonstrating that virtual fencing is not only a production tool but also an environmental management tool.",
+      "suggested": "In Australian case studies, the eShepherd system has been used to reduce or prevent cattle access to environmentally sensitive areas, showing that virtual fencing can serve not only as a production tool but also as an environmental management tool.",
+      "reason": "The singular 'a case study' is vague and the wording 'demonstrating' is stronger than warranted. Evidence exists, but outcomes are context-specific and better framed more cautiously."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A virtuális kerítés olyan technológia, amely a fizikai kerítések GPS-képes nyakörvekkel való kiváltásával alapjaiban alakíthatja át a legelőkezelést, ami láthatatlan határok betartására tanítja az állatokat.",
+      "suggested": "A virtuális kerítés olyan technológia, amely a fizikai kerítéseket GNSS-alapú nyakörvekkel váltja ki, és láthatatlan határok betartására tanítja az állatokat, ezzel alapjaiban alakíthatja át a legelőkezelést.",
+      "reason": "A magyar mondat nehézkes és részben tükörfordításos. Emellett az angol szövegben GNSS szerepel, ezért a GPS-képes pontosabb helyett a GNSS-alapú terminus következetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A határvonalak okostelefonos alkalmazással azonnal módosíthatók, lehetővé téve a rugalmas váltakozó legeltetési stratégiákat -- beleértve az intenzív szakaszos legeltetést -- a fizikai kerítésvonalak kiépítésének és karbantartásának tőke- és munkaerőköltsége nélkül.",
+      "suggested": "A határok okostelefonos alkalmazással azonnal áthelyezhetők, ami rugalmas rotációs legeltetési stratégiákat -- akár intenzív cellás legeltetést is -- tesz lehetővé anélkül, hogy fizikai kerítéseket kellene építeni és fenntartani.",
+      "reason": "A 'határvonalak módosíthatók' és a 'váltakozó legeltetési stratégiák' hunglish jellegű. A 'rotációs legeltetés' és 'cellás legeltetés' természetesebb szakmai magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "A rendszer a virtuális kerítéseket úgy mozgatná, hogy elegendő biomassza esetén friss legelőt allokáljon, nedves időszakokban korlátozza az érzékeny területekhez való hozzáférést, és riasztsa a kezelőt, ha egy állat viselkedése betegségre vagy szorongásra utal -- mindezt fizikai emberi jelenlét nélkül.",
+      "suggested": "A rendszer úgy helyezné át a virtuális kerítéseket, hogy elegendő biomassza esetén friss legelőterületet jelöljön ki, nedves időszakokban korlátozza az érzékeny területekhez való hozzáférést, és riasztást küldjön a gazdálkodónak, ha egy állat viselkedése betegségre vagy stresszre utal -- mindezt személyes jelenlét nélkül.",
+      "reason": "Az 'allokáljon' és a 'fizikai emberi jelenlét' tükörfordításos, a 'kezelő' itt nem szerencsés. A 'stressz' szakmailag természetesebb, mint a 'szorongás' állatviselkedési kontextusban."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "külön vinifikálják",
-      "suggested": "külön dolgozzák fel",
-      "reason": "A „vinifikálják” szakmailag érthető, de magyar szakkönyvi stílusban sokszor természetesebb a „külön dolgozzák fel” vagy „külön erjesztik”; az eredeti kissé idegenszerű."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "Ahol biológiai variabilitás létezik, ahol a bemenetek mérhetők és kezelhetők",
-      "suggested": "Ahol biológiai változékonyság van, ahol a ráfordítások mérhetők és szabályozhatók",
-      "reason": "Az „inputs” mezőgazdasági kontextusban inkább „ráfordítások”, nem „bemenetek”. A „variabilitás létezik” is tükörfordításosan hangzik."
+      "original": "computer vision algoritmusokat",
+      "suggested": "computer vision algoritmusokat vagy gépi látási algoritmusokat",
+      "reason": "A magyar szövegben az angol terminus meghagyható, de így félangolos; érdemes következetesen vagy angolul hagyni, vagy bevett magyar megfelelővel adni vissza."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "high",
-      "original": "konvergáló eszközökosisztémát alkotva",
-      "suggested": "egy összetartó, közös eszköz-ökoszisztémát alkotva",
-      "reason": "Az „eszközökosisztéma” helyesírási és stilisztikai hiba; magyarul kötőjeles formában vagy körülírással természetes."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "Fontana, I., Tullo, E., Carpentier, L., Berckmans, D., Butterworth, A., Vranken, E., Norton, T., Berckmans, D. and Guarino, M. 2017. Sound analysis to model weight of broiler chickens. *Poultry Science* 96(11), 3938--3943.",
-      "suggested": "Fontana, I., Tullo, E., Carpentier, L., Butterworth, A., Vranken, E., Norton, T., Berckmans, D. and Guarino, M. 2017. Sound analysis to model weight of broiler chickens. *Poultry Science* 96(11), 3938--3943.",
-      "reason": "Az angol tételben a szerzők között Berckmans, D. kétszer szerepel, ami bibliográfiai hiba."
+      "severity": "medium",
+      "original": "A LiDAR, akár légi, akár földi alkalmazásban, háromdimenziós térképeket szolgáltat az erdőszerkezetről, amelyekből az egyes fák faja, magassága, átmérője és koronatérfogata kinyerhető.",
+      "suggested": "A LiDAR, akár légi, akár földi alkalmazásban, háromdimenziós térképeket szolgáltat az erdő szerkezetéről, amelyekből a famagasság, a korona méretei és az állományszerkezeti mutatók kinyerhetők; az egyes fafajok és a törzsátmérő meghatározásához rendszerint további spektrális adatokra, terepi mérésekre vagy modellalapú becslésre van szükség.",
+      "reason": "Az angol eredeti kifejezetten óvatos: LiDAR-ból általában nem nyerhető ki közvetlenül és megbízhatóan az egyes fák faja és törzsátmérője további adatok nélkül. A magyar fordítás itt technikailag túlzó, ezért pontatlan."
     },
     {
       "language": "hu",
       "category": "technical_inaccuracy",
       "severity": "high",
-      "original": "Fontana, I., Tullo, E., Carpentier, L., Berckmans, D., Butterworth, A., Vranken, E., Norton, T., Berckmans, D. and Guarino, M. 2017. Sound analysis to model weight of broiler chickens. *Poultry Science* 96(11), 3938--3943.",
-      "suggested": "Fontana, I., Tullo, E., Carpentier, L., Butterworth, A., Vranken, E., Norton, T., Berckmans, D. and Guarino, M. 2017. Sound analysis to model weight of broiler chickens. *Poultry Science* 96(11), 3938--3943.",
-      "reason": "A magyar referenciasorban is duplán szerepel Berckmans, D.; ez bibliográfiai pontatlanság."
+      "original": "Akusztikus és rezgésérzékelőket is vizsgálnak a kéregbogár-fertőzés korai kimutatására.",
+      "suggested": "Akusztikus és rezgésérzékelőket is vizsgálnak egyes farontó rovarok korai kimutatására, de a kéregbogár-fertőzés operatív korai észlelése ma még inkább csapdázásra, terepi felderítésre és a lombkorona stresszének távérzékelésére támaszkodik.",
+      "reason": "Az angol szöveg ezt a fontos korlátozást tartalmazza, a magyar viszont leegyszerűsítve azt sugallja, hogy a kéregbogár korai kimutatása e szenzorokkal bevett gyakorlat, ami félrevezető."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "critical",
+      "original": "Egyes fejlett üzemekben közeli infravörös érzékelőkkel felszerelt szüretelő robotok a szőlőföldön bogyónkénti cukortartalom-felmérést végeznek.",
+      "suggested": "Egyes fejlett üzemekben közeli infravörös érzékelőket használnak a szőlőföldön a szőlő érettségének vagy egyes minőségi jellemzőinek becslésére fürt-, rakomány- vagy menet közbeni lombkorona-léptékben, de a valódi, bogyónkénti cukortartalom-mérés robotizált szüretelőkkel még nem számít bevett kereskedelmi gyakorlatnak.",
+      "reason": "Ez a magyar mondat az angol eredeti értelmének az ellenkezőjét állítja. Az angol kifejezetten azt mondja, hogy a bogyónkénti cukorértékelés robotizált szüretelőkkel még nem standard kereskedelmi gyakorlat."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "egy átfogóbb tanulságot illusztrál",
+      "suggested": "egy tágabb összefüggésre mutat rá",
+      "reason": "Az „illusztrál” itt tükörfordítás-ízű; magyar szaknyelvi prózában természetesebb a „rámutat”, „szemléltet”, „jelez”."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
-      "severity": "critical",
-      "original": "Trotter, M., CQUniversity, Bailey, D., New Mexico State University, Manning, J., Evans, C., Costa, D., Fogarty, E. and Chang, A. 2022. Developments in on-animal sensors for monitoring livestock. In: Berckmans, D. (Ed.), *Advances in Precision Livestock Farming*. Burleigh Dodds Science Publishing, Cambridge, pp. 3--30.",
-      "suggested": "Trotter, M., Bailey, D., Manning, J., Evans, C., Costa, D., Fogarty, E. and Chang, A. 2022. Developments in on-animal sensors for monitoring livestock. In: Berckmans, D. (Ed.), *Advances in Precision Livestock Farming*. Burleigh Dodds Science Publishing, Cambridge, pp. 3--30.",
-      "reason": "Az intézménynevek (CQUniversity, New Mexico State University) hibásan kerültek a szerzők közé; ez súlyos bibliográfiai hiba."
+      "severity": "medium",
+      "original": "Dobson, H., Smith, R., Royal, M., Knight, C. and Sheldon, I. 2008. The high-producing dairy cow and its reproductive performance. *Reproduction in Domestic Animals* 42, 17--23.",
+      "suggested": "Dobson, H., Smith, R.F., Royal, M.D., Knight, C.H. and Sheldon, I.M. 2007. The high-producing dairy cow and its reproductive performance. *Reproduction in Domestic Animals* 42(s2), 17--23.",
+      "reason": "A bibliographic inaccuracy is likely present: this well-known paper is commonly cited as a 2007 article in volume 42, supplement 2, pages 17–23, and the authors' initials are usually given in fuller form."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Ferrari, S., Costa, A. and Guarino, M. 2013. Heat stress assessment by swine related vocalizations. *Livestock Science* 151(1), 29--34.",
+      "suggested": "Ferrari, S., Costa, A. and Guarino, M. 2013. Heat stress assessment by swine-related vocalizations. *Livestock Science* 152(1), 29--34.",
+      "reason": "The title likely requires the compound adjective 'swine-related', and the journal issue/volume appears suspicious; this article is associated with *Livestock Science* volume 152 rather than 151."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Cook, N.J. and Schaefer, A.L. 2013. Infrared thermography and the study of animal health and welfare. In: *Thermal Imaging Techniques to Survey and Monitor Animals in the Wild*. Academic Press, pp. 277--294.",
+      "suggested": "Verify the book title, editors, and chapter metadata for this entry; if correct, keep as is, but this citation is bibliographically unusual and may be mismatched to another thermography volume.",
+      "reason": "This chapter attribution looks suspicious because the book title focuses on animals in the wild, while the cited authors are strongly associated with livestock thermography. This may be correct, but it is doubtful enough to warrant checking."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Schaefer, A.L. and Cook, N.J. 2013. Heat generation and the role of infrared thermography in pathological conditions. In: *Thermography: Current Status and Advances in Livestock Animals and in Veterinary Medicine*. Fondazione Iniziative Zooprofilattiche e Zootecniche, Brescia, pp. 69--78.",
+      "suggested": "Verify the exact title, editors, and publication type of this source; if retained, consider standardizing the citation to the actual edited volume or proceedings format.",
+      "reason": "This source may be a conference proceedings or institutional publication rather than a standard edited book, and the bibliographic form given here may be incomplete or nonstandard."
     },
     {
       "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "critical",
-      "original": "Trotter, M., CQUniversity, Bailey, D., New Mexico State University, Manning, J., Evans, C., Costa, D., Fogarty, E. and Chang, A. 2022. Developments in on-animal sensors for monitoring livestock. In: Berckmans, D. (Ed.), *Advances in Precision Livestock Farming*. Burleigh Dodds Science Publishing, Cambridge, pp. 3--30.",
-      "suggested": "Trotter, M., Bailey, D., Manning, J., Evans, C., Costa, D., Fogarty, E. and Chang, A. 2022. Developments in on-animal sensors for monitoring livestock. In: Berckmans, D. (Ed.), *Advances in Precision Livestock Farming*. Burleigh Dodds Science Publishing, Cambridge, pp. 3--30.",
-      "reason": "A magyar referenciasorban is intézménynevek szerepelnek szerzőként, ami hibás bibliográfiai formátum."
+      "category": "terminology",
+      "severity": "low",
+      "original": "## References",
+      "suggested": "## Irodalom",
+      "reason": "A magyar szakaszcímben az angol 'References' helyett természetesebb és szakszerűbb a magyar 'Irodalom' vagy 'Hivatkozások'."
     }
   ]
 }

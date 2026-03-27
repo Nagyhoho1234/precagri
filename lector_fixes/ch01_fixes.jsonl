@@ -1,214 +1,1054 @@
 {
   "chapter": "ch01",
-  "total_issues": 26,
+  "total_issues": 131,
   "fixes": [
     {
       "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Ma ez az ív meredeken kanyarodik.",
-      "suggested": "Mára ez a fejlődési ív éles fordulóponthoz érkezett.",
-      "reason": "Az angol \"that arc is bending sharply\" képi fordulatának tükörfordítása magyarul kissé esetlen. A javasolt változat természetesebb és stilárisan erősebb."
-    },
-    {
-      "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Az inputokat a helyi adottságokhoz igazítva a gazdálkodók kevesebből többet tudnak termelni, megóvhatják a környezetet, és tartós rendszereket építhetnek ki.",
-      "suggested": "A ráfordításokat a helyi adottságokhoz igazítva a gazdálkodók kevesebb erőforrás felhasználásával is többet termelhetnek, megóvhatják a környezetet, és hosszú távon fenntartható rendszereket alakíthatnak ki.",
-      "reason": "Az \"inputok\" itt indokolatlan anglicizmus; a szakmailag és stilárisan természetesebb magyar megfelelő a \"ráfordítások\". A \"tartós rendszerek\" is gyengébb, mint a mezőgazdasági szövegkörnyezetben pontosabb \"hosszú távon fenntartható rendszerek\"."
+      "original": "A mezőgazdaság válaszút előtt áll.",
+      "suggested": "A mezőgazdaság fordulóponthoz érkezett.",
+      "reason": "A „válaszút előtt áll” érthető, de enyhén közhelyes és kevésbé természetes ebben a szakmai-ismeretterjesztő regiszterben; a „fordulóponthoz érkezett” gördülékenyebb és jobban illeszkedik a következő mondat „fejlődési ív” metaforájához."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
-      "severity": "low",
-      "original": "Ez a bevezető fejezet megteremti az alapokat.",
-      "suggested": "Ez a bevezető fejezet megalapozza a továbbiakat.",
-      "reason": "A \"sets the stage\" jelentését a \"megteremti az alapokat\" érthetően, de kissé idegenszerűen adja vissza. A javasolt változat természetesebb magyar könyvnyelvi megfogalmazás."
+      "severity": "medium",
+      "original": "A gazdálkodás története sok tekintetben maga az emberiség története -- a próbálkozás, az innováció és az alkalmazkodás hosszú íve.",
+      "suggested": "A gazdálkodás története sok tekintetben az emberiség története is: a kísérletezés, az innováció és az alkalmazkodás hosszú folyamata.",
+      "reason": "A „hosszú ív” itt kissé tükörfordítás-ízű az angol „long arc” nyomán. A „próbálkozás” helyett a „kísérletezés” választékosabb és pontosabb ebben a kontextusban."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "Kifejti, miért aktuálisabb a precíziós mezőgazdaság, mint valaha, nyomon követi történeti gyökereit, meghatározza alapelveit, és felvázolja a könyv egészét vezérlő keretet.",
-      "suggested": "Bemutatja, miért időszerűbb a precíziós mezőgazdaság, mint valaha, áttekinti történeti gyökereit, meghatározza alapelveit, és felvázolja a könyv további részét meghatározó keretet.",
-      "reason": "Az \"aktuálisabb\" itt nem a legszerencsésebb szóválasztás, az \"időszerűbb\" pontosabb. A \"könyv egészét vezérlő keret\" kissé nehézkes; a javasolt sorrend és szerkezet gördülékenyebb."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "high",
-      "original": "The Food and Agriculture Organization (FAO) estimates that global food production will need to increase by at least 60 percent relative to 2012 levels to meet demand in 2050.",
-      "suggested": "The Food and Agriculture Organization (FAO) estimates that global agricultural production and consumption in 2050 will need to be about 60 percent higher than in 2005/07 to meet demand.",
-      "reason": "The widely cited FAO estimate is benchmarked to 2005/07 levels, not 2012. Using 2012 as the base year misstates the original FAO projection."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Global average caloric intake per capita has risen from roughly 2,250 kilocalories per day in 1961 to about 2,750 in 2007, and is projected to approach 3,070 by 2050.",
-      "suggested": "Global average dietary energy supply per capita has risen from about 2,230 kilocalories per day in 1961/63 to about 2,770 in 2005/07, and was projected by FAO to reach roughly 3,070 by 2050.",
-      "reason": "FAO food-balance-sheet figures measure dietary energy supply (apparent food availability), not actual intake. The standard FAO reference values are also tied to 1961/63 and 2005/07, so the current wording is both terminologically and numerically imprecise."
+      "original": "A világ népessége tízmilliárd felé közelít",
+      "suggested": "A világ népessége a tízmilliárd fő felé közelít",
+      "reason": "A „tízmilliárd fő” természetesebb magyar megfogalmazás demográfiai kontextusban."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A csapadékos növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.",
-      "suggested": "A csapadékra alapozott növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.",
-      "reason": "A „rainfed agriculture” magyarul nem „csapadékos növénytermesztés”, hanem inkább „csapadékra alapozott” vagy „öntözés nélküli” növénytermesztés."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A mezőgazdasági öntözés a globális édesvíz-kitermelés mintegy 70 százalékáért felelős.",
-      "suggested": "A mezőgazdaság a globális édesvízkivételek mintegy 70 százalékáért felelős, ennek döntő része az öntözéshez kapcsolódik.",
-      "reason": "Az angol „freshwater withdrawals” pontos magyar megfelelője az „édesvízkivételek”, nem a „kitermelés”. Emellett a 70 százalékos arány általában a mezőgazdaság egészére vonatkozik, nem kizárólag az öntözésre."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "low",
-      "original": "A táblákra széleskörűen kijuttatott növényvédő szerek a vízfolyásokba és a tápláléklánc tagjaiba kerültek, károsítva a nem célszervezeteket, és hozzájárulva a gyom- és rovarpopulációk rezisztenciájának kialakulásához.",
-      "suggested": "A táblákon széles körben kijuttatott növényvédő szerek a vízfolyásokba és a táplálékláncba jutottak, károsítva a nem célzott szervezeteket, és hozzájárulva a gyom- és rovarpopulációk rezisztenciájának kialakulásához.",
-      "reason": "A „tápláléklánc tagjaiba” tükörfordítás-szerű és természetellenes. A „nem célzott szervezetek” gördülékenyebb és szakmailag bevett megoldás a „non-target species” visszaadására."
-    },
-    {
-      "language": "en",
-      "category": "factual_error",
-      "severity": "critical",
-      "original": "Robert A. Fisher began his pioneering work on experimental design in 1919.",
-      "suggested": "Ronald A. Fisher began his pioneering work on experimental design in 1919.",
-      "reason": "R. A. Fisher teljes neve Ronald Aylmer Fisher, nem Robert. Ez egy egyértelmű névhiba."
-    },
-    {
-      "language": "hu",
-      "category": "factual_error",
-      "severity": "critical",
-      "original": "Az áttörés az angliai Rothamsted Kísérleti Állomásról érkezett, ahol Ronald A. Fisher 1919-ben kezdte meg úttörő munkáját a kísérleti tervezés terén.",
-      "suggested": "Az áttörés az angliai Rothamsted Experimental Stationről érkezett, ahol Ronald A. Fisher 1919-ben kezdte meg úttörő munkáját a kísérlettervezés terén.",
-      "reason": "Az angol névben az eredetiben hibásan „Robert A. Fisher” szerepelt; a helyes név Ronald A. Fisher. A „kísérlettervezés” a bevettebb magyar szakmai forma."
+      "original": "a szántóterületek zsugorodnak",
+      "suggested": "a művelhető területek szűkülnek",
+      "reason": "Az angol „arable land” inkább „művelhető terület” vagy „szántóterület”, de többes számban a „szántóterületek zsugorodnak” kevésbé természetes. A „szűkülnek” is idiomatikusabb."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "ezeket a táblákat később a gépesített eszközök befogadása érdekében jóval nagyobb parcellákká egyesítették",
-      "suggested": "ezeket a táblákat később a gépesített műveléshez igazodva jóval nagyobb parcellákká vonták össze",
-      "reason": "A „gépesített eszközök befogadása” tükörfordítás-szerű, magyartalan megoldás. A javított változat természetesebb és szakmailag pontosabb."
+      "original": "a huszadik századi ipari mezőgazdaság környezeti költségei -- a leromlott talajok, a szennyezett vízfolyások, az összeomlóban lévő biodiverzitás -- immár figyelmen kívül hagyhatatlanok.",
+      "suggested": "a huszadik századi iparszerű mezőgazdaság környezeti terhei -- a leromlott talajok, a szennyezett vizek és a csökkenő biodiverzitás -- immár nem hagyhatók figyelmen kívül.",
+      "reason": "A „környezeti költségek” és az „összeomlóban lévő biodiverzitás” erősen angolos. Az „iparszerű mezőgazdaság”, „környezeti terhek” és „csökkenő biodiverzitás” természetesebb magyar szaknyelvi megoldások."
     },
     {
       "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "egyetlen átlagmintát vettek az egész tábláról",
-      "suggested": "egyetlen összetett talajmintát vettek az egész tábláról",
-      "reason": "A „composite soil sample” magyar szaknyelvi megfelelője inkább „összetett talajminta” vagy „kompozit talajminta”, nem „átlagminta”."
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A precíziós mezőgazdaság meggyőző választ kínál.",
+      "suggested": "A precíziós mezőgazdaság erre megalapozott választ ad.",
+      "reason": "A „compelling answer” szó szerinti fordítása („meggyőző válasz”) kissé reklámszerű. A „megalapozott választ ad” tárgyilagosabb és szakmaibb."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "medium",
-      "original": "és csak ott alkalmazzanak meszet, ahol a talaj savasság azt indokolja",
-      "suggested": "és csak ott juttassanak ki meszet, ahol azt a talaj savanyúsága indokolja",
-      "reason": "Nyelvtani hiba van („savasság” helyett birtokos alak kell), és agronómiai szövegben a „meszet kijuttatni” természetesebb, mint az „alkalmazni”."
+      "original": "figyeld meg gondosan, elemezd szigorúan, cselekedj célzottan",
+      "suggested": "megfigyelés pontosan, elemzés szakszerűen, beavatkozás célzottan",
+      "reason": "Az eredeti felszólító mód („figyeld meg...”) stílusában elüt a környező leíró szövegtől. A javított változat jobban illeszkedik a szakmai definícióhoz, és a „cselekedj” helyett a mezőgazdasági kontextusban pontosabb a „beavatkozás”."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "biztosítva a változó dózisú kezeléshez szükséges térbeli részletességet",
-      "suggested": "biztosítva a változó dózisú kijuttatáshoz szükséges térbeli részletességet",
-      "reason": "A megadott terminológiai elvárás szerint a bevett kifejezés „változó dózisú kijuttatás”; a „kezelés” itt túl általános és kevésbé szakszerű."
+      "original": "A ráfordításokat a helyi adottságokhoz igazítva",
+      "suggested": "A ráfordításokat a helyi adottságokhoz igazítva, illetve a helyspecifikus igényekhez illesztve",
+      "reason": "A mondat tartalmilag jó, de a precíziós mezőgazdaság kulcselve a helyspecifikusság; ennek explicit megnevezése szakmailag erősebbé teszi a megfogalmazást."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ez a bevezető fejezet megalapozza a továbbiakat.",
+      "suggested": "Ez a bevezető fejezet kijelöli a könyv alapvető kereteit.",
+      "reason": "A „sets the stage” fordításaként a „megalapozza a továbbiakat” elfogadható, de kissé sablonos. A javasolt változat természetesebb és pontosabb könyvszerkezeti leírásként."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Bemutatja, miért időszerűbb a precíziós mezőgazdaság, mint valaha",
+      "suggested": "Bemutatja, miért időszerű a precíziós mezőgazdaság ma jobban, mint valaha",
+      "reason": "Az eredeti mondat érthető, de enyhén angolos szerkezetű. A javasolt változat magyarosabb ritmusú, bár stilárisan akár egyszerűbben is írható: „miért időszerűbb ma, mint valaha”."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "critical",
+      "original": "Az ENSZ Élelmezésügyi és Mezőgazdasági Szervezete (FAO) becslése szerint a globális élelmiszer-termelésnek 2050-re a 2012-es szinthez képest legalább 60 százalékkal kell növekednie ahhoz, hogy a kereslet kielégíthető legyen.",
+      "suggested": "Az ENSZ Élelmezésügyi és Mezőgazdasági Szervezete (FAO) becslése szerint a globális mezőgazdasági termelésnek és fogyasztásnak 2050-re nagyjából 60 százalékkal kell meghaladnia a 2005/2007-es szintet ahhoz, hogy a kereslet kielégíthető legyen.",
+      "reason": "Az angol eredeti 2005/07 bázisévet és agricultural production and consumption megfogalmazást használ; a magyar szöveg ezt tévesen 2012-es szintre és élelmiszer-termelésre változtatta."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "A globális átlagos egy főre jutó napi kalóriabevitel 1961-ben körülbelül 2250 kilokalória volt, 2007-re mintegy 2750-re emelkedett, 2050-re pedig várhatóan 3070 körüli értéket ér el.",
+      "suggested": "A globális átlagos egy főre jutó napi étrendi energiaellátás 1961/63-ban körülbelül 2230 kilokalória volt, 2005/07-re mintegy 2770-re emelkedett, és a FAO előrejelzése szerint 2050-re nagyjából 3070-re nőhet.",
+      "reason": "Az angol szöveg dietary energy supply per capita mutatót említ, nem kalóriabevitelt; emellett az időszakok és számok is pontatlanul kerültek át a magyar változatba."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A csapadékra alapozott növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.",
+      "suggested": "A csapadékra alapozott növénytermesztésre alkalmas területek kiterjedése meglepően korlátozott.",
+      "reason": "A földterületek kiterjedése szerkezet nehézkes; a korlátozott természetesebb és közelebb áll az angol limited jelentéséhez."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A FAO becslései szerint a Föld szárazföldi felszínének több mint 75 százaléka alkalmatlan az öntözés nélküli szántóföldi növénytermesztésre, és mindössze mintegy 3,5 százaléka mentes a jelentős fizikai korlátoktól.",
+      "suggested": "A FAO becslései szerint a Föld szárazföldi felszínének több mint 75 százaléka alkalmatlan a csapadékra alapozott növénytermesztésre, és mindössze mintegy 3,5 százaléka mentes a jelentősebb fizikai korlátoktól.",
+      "reason": "A rainfed cropping nem azonos az öntözés nélküli szántóföldi növénytermesztéssel; a csapadékra alapozott növénytermesztés pontosabb szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "2009-ben a teljes szárazföldi terület mintegy 38 százaléka minősült mezőgazdasági jellegűnek -- beleértve a szántóföldeket, az ültetvényeket és a legelőket --, ám ennek kevesebb mint egyharmada volt ténylegesen szántóföldi művelés alatt, ami a Föld szárazföldi felszínének mindössze körülbelül 11 százalékát jelenti.",
+      "suggested": "2009-ben a teljes szárazföldi terület mintegy 38 százaléka minősült mezőgazdasági területnek -- beleértve a szántókat, az állandó kultúrákat és a legelőket --, ám ennek kevesebb mint egyharmadát használták szántóföldi növénytermesztésre, ami a Föld szárazföldi felszínének mindössze körülbelül 11 százalékát jelenti.",
+      "reason": "Az agricultural land bevett megfelelője mezőgazdasági terület; a permanent crops pontosabban állandó kultúrák, nem általánosan ültetvények."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "A nagy élelmiszer-termelő régiók víztartó rétegeit -- az Ogallala-víztartót az amerikai Nagy Síkságon, az Indo-Gangeszi-medencét Dél-Ázsiában, az Észak-kínai Alföldet -- jóval gyorsabban merítik ki, mint amilyen ütemben azok feltöltődni képesek.",
+      "suggested": "A nagy élelmiszer-termelő régiók felszín alatti vízkészletei -- például az Ogallala-víztartó az amerikai Nagy-síkságon, az Indo-Gangetic basin Dél-Ázsiában és az Észak-kínai-alföld térsége -- jóval gyorsabban merülnek ki, mint amilyen ütemben újratöltődnek.",
+      "reason": "A felsorolás elemei nem azonos kategóriájúak: az Ogallala víztartó, míg az Indo-Gangetic basin és a North China Plain földrajzi régiók. A magyar változat ezért technikailag pontatlanul mindet víztartó rétegként kezeli."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Ezek nem elvont számok: mögöttük konkrét emberek állnak, akiket táplálni, ruházni kell, és akiknek gazdaságot kell működtetniük.",
+      "suggested": "Ezek nem elvont számok: embereket jelentenek, akiket táplálni és ruházni kell, valamint gazdaságokat, amelyeket működtetni kell.",
+      "reason": "A jelenlegi mondat kissé nehézkes és részben eltávolodik az angol eredeti párhuzamos szerkezetétől."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The Green Revolution saved hundreds of millions from famine.",
+      "suggested": "The Green Revolution is widely credited with substantially increasing food production and reducing the risk of famine for hundreds of millions of people, though estimates vary and its social and environmental impacts remain debated.",
+      "reason": "The claim is broadly plausible but stated too categorically without attribution. 'Saved hundreds of millions' is a common summary, yet the exact number is not firmly established and the historical assessment is debated."
+    },
+    {
+      "language": "en",
+      "category": "false_attribution",
+      "severity": "high",
+      "original": "As David Tilman observed, \"A 'more of the same approach' to the doubling of agricultural production will have significant environmental costs, costs that could be lowered by processes that increase the efficiency of fertilizer use, such as precision agriculture.\"",
+      "suggested": "As David Tilman and colleagues argued, a \"more of the same\" approach to doubling agricultural production would impose major environmental costs, and improving input-use efficiency could reduce those costs.",
+      "reason": "This wording appears to be a paraphrase or adapted synthesis rather than a verifiable direct quotation from David Tilman. It should not be presented as an exact quote unless a precise source is confirmed."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A „mindenből többet, ugyanúgy\" megközelítés környezeti ára",
+      "suggested": "A „még több ugyanabból\" szemlélet környezeti ára",
+      "reason": "A cím jelenlegi formája kissé tükörfordítás-ízű. A 'még több ugyanabból' természetesebb magyar megfogalmazás ugyanarra a gondolatra."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az egységes, nagy adagú nitrogén- és foszforműtrágyázás",
+      "suggested": "Az egységes, nagy dózisú nitrogén- és foszfortrágya-kijuttatás",
+      "reason": "A precíziós mezőgazdasági szaknyelvben a 'dózis' és a 'kijuttatás' természetesebb és pontosabb, mint a 'nagy adagú ... műtrágyázás'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "szódásodás",
+      "suggested": "szodifikáció",
+      "reason": "A 'sodicity' szakszerűbb magyar megfelelője talajtani kontextusban a 'szodifikáció'. A 'szódásodás' közérthető, de kevésbé precíz szakmai terminus."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A mezőgazdaságnak úgy kell többet termelnie, hogy ezzel egyidejűleg csökkenti ökológiai lábnyomát",
+      "suggested": "A mezőgazdaságnak úgy kell többet termelnie, hogy közben csökkenti az ökológiai lábnyomát",
+      "reason": "A 'közben' természetesebb, gördülékenyebb magyar megoldás, és az 'az' névelő is idiomatikusabb ebben a szerkezetben."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "When scientists at the newly established U.S. land-grant colleges first convened to discuss agricultural research priorities, the very first experimental subject proposed was the problem of yield variability caused by soil heterogeneity within experimental plots.",
+      "suggested": "Early researchers at U.S. land-grant colleges recognized that soil heterogeneity within experimental plots could strongly affect yield measurements and confound field-trial results.",
+      "reason": "The specific claim that this was the 'very first experimental subject proposed' at the first such meeting is unusually precise and needs a verifiable primary source; as written, it is likely too strong."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "land-grant egyetemek",
+      "suggested": "földadományi alapítású amerikai egyetemek",
+      "reason": "A 'land-grant' meghagyása itt indokolatlan angol betoldás; magyar szövegben magyarázó fordítás természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A kutatók legjobb erőfeszítéseik ellenére, amelyekkel a legegyenletesebb talajon kívánták elhelyezni kísérleteiket, a táblán belüli változékonyság továbbra is torzította az eredményeket.",
+      "suggested": "Bár a kutatók igyekeztek kísérleteiket a lehető legegyöntetűbb területekre telepíteni, a táblán belüli változékonyság továbbra is torzította az eredményeket.",
+      "reason": "Az eredeti mondat tükörfordításos és nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Rothamsted Experimental Stationről",
+      "suggested": "a rothamstedi kísérleti állomásról",
+      "reason": "Magyar szövegben természetesebb a magyarított intézménynév; az angol név toldalékolása nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "ismétlés",
+      "suggested": "ismétléses elrendezés",
+      "reason": "A 'replication' statisztikai-kísérlettervezési értelemben pontosabban adható vissza; az egyszerű 'ismétlés' kissé pongyola."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Linsley és Bauer az Illinois-i Egyetemen azt javasolta a gazdálkodóknak",
+      "suggested": "Linsley és Bauer az Illinois-i Egyetemen azt javasolták a gazdálkodóknak",
+      "reason": "Alany-állítmány egyeztetési hiba: két személyhez többes számú állítmány kell."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "0,4 hektáros rácsháló szerint mintázzák tábláikat",
+      "suggested": "0,4 hektáros rácshálóban végezzenek talajmintavételt a tábláikon",
+      "reason": "A 'rácsháló szerint mintázzák' kevésbé szakszerű; a talajmintavétel explicit megnevezése pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A mechanikus műtrágyaszórók elterjedésével azonban az 1930-as éveken át",
+      "suggested": "Az 1930-as években azonban a mechanikus szórógépek elterjedésével",
+      "reason": "Az angol eredeti 'mechanical fertilizer spreaders' itt nem feltétlenül csak műtrágyaszórót jelent; a mész kijuttatásának kontextusában a tágabb 'szórógépek' pontosabb lehet."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az egyenletes kijuttatás lett a legkisebb ellenállás útja",
+      "suggested": "Az egységes kijuttatás vált a legegyszerűbb megoldássá",
+      "reason": "A 'legkisebb ellenállás útja' angol idióma tükörfordítása."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "trágyázási javaslatot",
+      "suggested": "tápanyag-kijuttatási javaslatot",
+      "reason": "A soil sample alapján adott recommendation itt nem feltétlenül csak trágyázásra vonatkozik; a precíziós mezőgazdasági szaknyelvben a tágabb megfogalmazás pontosabb."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "Mulla and Hammond published the first application of geostatistics in precision agriculture in 1988, using kriging to map phosphorus and potassium in soil and to determine the sampling intensity needed to capture the major spatial patterns.",
+      "suggested": "Mulla and Hammond published an early and influential application of geostatistics to site-specific soil nutrient mapping in 1988, using kriging to map soil phosphorus and potassium and to evaluate sampling intensity needed to capture major spatial patterns.",
+      "reason": "The 'first application' claim is difficult to verify and is likely too strong; earlier agricultural uses of geostatistics may exist outside what is now called precision agriculture."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "Mulla és Hammond 1988-ban közölték a geostatisztika első precíziós mezőgazdasági alkalmazását, krigelést használva a talajfoszfor és -kálium feltérképezéséhez, valamint a főbb térbeli mintázatok rögzítéséhez szükséges mintavételi sűrűség meghatározásához.",
+      "suggested": "Mulla és Hammond 1988-ban a geostatisztika egy korai és nagy hatású alkalmazását közölték a helyspecifikus talajtápanyag-térképezésben: krigeléssel térképezték a talaj foszfor- és káliumtartalmát, valamint értékelték a főbb térbeli mintázatok megragadásához szükséges mintavételi sűrűséget.",
+      "reason": "Az 'első alkalmazás' állítás valószínűleg túl erős és nehezen igazolható."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Geostatistics provided methods -- variography and kriging -- for quantifying spatial correlation and predicting values at unsampled locations.",
+      "suggested": "Geostatistics provided methods -- especially variogram analysis and kriging -- for characterizing spatial dependence and predicting values at unsampled locations.",
+      "reason": "'Variography' is less standard here than 'variogram analysis', and geostatistics typically refers to spatial dependence rather than correlation in the narrow statistical sense."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A geostatisztika módszereket kínált -- variográfiát és krigelést -- a térbeli korreláció számszerűsítésére és az értékek becslésére a mintavételi pontok között.",
+      "suggested": "A geostatisztika módszereket kínált -- különösen variogram-elemzést és krigelést -- a térbeli függés jellemzésére és az értékek becslésére nem mintázott helyeken.",
+      "reason": "A 'variográfia' és a 'térbeli korreláció' itt kevésbé szerencsés; a szaknyelvben a 'variogram-elemzés' és a 'térbeli függés' pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a „nugget variancia\" kifejezés közvetlenül az aranybányász hagyományból ered",
+      "suggested": "a „nugget effect” / „nugget variancia” elnevezés közvetlenül az aranybányászati hagyományból ered",
+      "reason": "A magyar 'aranybányász hagyomány' természetellenes; az angol terminus részleges megtartása is indokolt, mert a szakirodalomban így ismert."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
       "severity": "high",
-      "original": "The full constellation of 24 satellites was completed in 1994, and a 1993 agreement between the Departments of Defense and Transportation opened the system to civilian use.",
-      "suggested": "The 24-satellite GPS constellation was essentially completed in 1994, while full operational capability was declared in 1995. Civilian access had effectively been opened earlier, after the 1983 policy decision following the Korean Air Lines Flight 007 disaster; the 1993 DoD-DoT arrangement formalized provision of the Standard Positioning Service.",
-      "reason": "A polgári használat nem 1993-ban kezdődött, hanem politikailag már 1983-ban megnyílt; 1993 inkább formalizálás. A teljes működőképességet általában 1995-re teszik, nem egyszerűen 1994-re."
+      "original": "In 1982, Massey Ferguson introduced a yield meter that allowed grain yields to be recorded continuously for the first time.",
+      "suggested": "In the early 1980s, Massey Ferguson introduced one of the first commercial yield meters, allowing grain yields to be recorded continuously on combines.",
+      "reason": "The exact 'first time' claim is risky; early prototypes and competing developments complicate priority claims."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "1982-ben a Massey Ferguson bemutatta azt a hozammérőt, amellyel a gabonahozamok először váltak folyamatosan rögzíthetővé.",
+      "suggested": "Az 1980-as évek elején a Massey Ferguson az első kereskedelmi hozammérők egyikét mutatta be, amely lehetővé tette a gabonahozamok folyamatos rögzítését a kombájnokon.",
+      "reason": "Az 'először' állítás valószínűleg túl kategorikus."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "A 1984 field trial in the United Kingdom demonstrated that wheat yields could vary by as much as 10 tonnes per hectare within a single field",
+      "suggested": "A 1984 field trial in the United Kingdom reported that wheat yields could vary by up to about 10 tonnes per hectare within a single field",
+      "reason": "This is a striking figure and should be softened unless a precise source is cited; 'reported' and 'about' are safer."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Egy 1984-es angliai szabadföldi kísérlet kimutatta, hogy a búzahozamok egyetlen táblán belül akár 10 tonna/hektár eltérést is mutathatnak",
+      "suggested": "Egy 1984-es egyesült királyságbeli szabadföldi kísérlet szerint a búzahozamok egyetlen táblán belül akár mintegy 10 t/ha eltérést is mutathattak",
+      "reason": "A szám feltűnően nagy; forrás nélkül érdemes óvatosabban fogalmazni, és a mértékegységet szakmailag szokásosabban írni."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "In the late 1980s, the first commercially successful variable-rate fertilizer applicator was developed by the AgChem Equipment Company of Jackson, Minnesota.",
+      "suggested": "In the late 1980s, Ag-Chem Equipment Company of Jackson, Minnesota developed one of the first commercially successful variable-rate fertilizer applicators.",
+      "reason": "The 'first commercially successful' claim is hard to verify and may be contested."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "Az 1980-as évek végén a minnesotai Jackson városban működő AgChem Equipment Company fejlesztette ki az első kereskedelmileg sikeres változó dózisú műtrágyaszórót.",
+      "suggested": "Az 1980-as évek végén a minnesotai Jackson városban működő Ag-Chem Equipment Company az első kereskedelmileg sikeres változó dózisú műtrágyaszórók egyikét fejlesztette ki.",
+      "reason": "Az 'első' állítás itt is vitatható; a cégnév írásmódja is jellemzően Ag-Chem."
+    },
+    {
+      "language": "en",
+      "category": "wrong_date",
+      "severity": "medium",
+      "original": "The 24-satellite GPS constellation was essentially completed in 1994, while full operational capability was declared in 1995.",
+      "suggested": "The nominal 24-satellite GPS constellation was completed in 1994, and full operational capability was declared in 1995.",
+      "reason": "'Essentially completed' is vague; the standard historical formulation is that the nominal 24-satellite constellation was completed in 1994 and FOC declared in 1995."
+    },
+    {
+      "language": "hu",
+      "category": "wrong_date",
+      "severity": "high",
+      "original": "A teljes, 24 műholdas konstelláció 1994-ben készült el, és egy 1993-as megállapodás a Védelmi és a Közlekedési Minisztérium között megnyitotta a rendszert a polgári felhasználók előtt.",
+      "suggested": "A névleges, 24 műholdas GPS-konstelláció 1994-ben állt össze, a teljes műveleti képességet pedig 1995-ben hirdették ki. A polgári felhasználás politikai megnyitása már 1983-ban megkezdődött a Korean Air Lines 007-es járatának lelövése után; az 1993-as DoD–DoT megállapodás ezt intézményesítette a Standard Positioning Service keretében.",
+      "reason": "A magyar szöveg kihagyja a 1995-ös FOC dátumot, és félrevezetően azt sugallja, hogy a polgári hozzáférés csak 1993-ban nyílt meg."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a szelektív hozzáférés 2000-es megszüntetése után",
+      "suggested": "a Selective Availability 2000-es kikapcsolása után",
+      "reason": "A GPS-történetben a bevett angol terminus használata pontosabb; a 'szelektív hozzáférés' nem igazán meghonosodott szakkifejezés."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The term \"precision agriculture\" itself appears to have been used for the first time in 1990 as the title of a workshop at Montana State University",
+      "suggested": "The term \"precision agriculture\" was in use by 1990, including in the title of a workshop at Montana State University; earlier terminology often emphasized \"site-specific crop management\" or \"site-specific agriculture.\"",
+      "reason": "Claims about the first use of a term are notoriously difficult to prove and often overturned by earlier obscure usages."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "ez a technológia- és gondolategyüttes önálló szakterületté érett",
+      "suggested": "ez a technológiákból és szemléleti elemekből álló megközelítés önálló szakterületté érett",
+      "reason": "A 'technológia- és gondolategyüttes' tükörfordításízű és nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "helyspecifikus növénytermesztésnek\" vagy „helyspecifikus mezőgazdaságnak\" nevezték a területet",
+      "suggested": "„site-specific crop management”-nek vagy „site-specific agriculture”-nek nevezték a területet",
+      "reason": "Ezek történeti terminusok; ebben a kontextusban célszerű lehet az eredeti angol alakot is megtartani, mert így azonosíthatók pontosan a korabeli elnevezések."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "AI-driven irrigation systems have demonstrated 20--25 percent improvements in water use efficiency.",
+      "suggested": "AI-driven irrigation systems have, in some studies and applications, demonstrated improvements in water use efficiency, though the magnitude varies widely by crop, climate, and system design.",
+      "reason": "A 20--25 percent figure is plausible in specific studies, but presented without qualification it is too broad and may overgeneralize across crops, regions, and irrigation setups."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A mesterségesintelligencia-vezérelt öntözőrendszerek 20--25 százalékos javulást mutattak az öntözővíz-felhasználás hatékonyságában.",
+      "suggested": "A mesterséges intelligencia által vezérelt öntözőrendszerek egyes vizsgálatokban 20--25 százalékkal javították a vízfelhasználás hatékonyságát, bár ennek mértéke kultúránként, éghajlati viszonyonként és rendszerkialakításonként jelentősen eltérhet.",
+      "reason": "A magyar mondat túl kategorikus, és a 'javulást mutattak' kevésbé természetes, mint a cselekvőbb 'javították'. Emellett az angol állítás is pontosítást igényel."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Satellite-based crop-yield forecasting algorithms have, in some studies and regions, predicted national wheat production two to three months before harvest with errors in roughly the 5--15 percent range.",
+      "suggested": "Satellite-based crop-yield forecasting algorithms have, in some studies and regions, predicted national or regional wheat production two to three months before harvest with errors in roughly the 5--15 percent range.",
+      "reason": "The claim is more defensible if broadened to national or regional scale. Accuracy depends strongly on geography, season, model design, and whether the target is yield or total production."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A műholdas termésbecslő algoritmusok két-három hónappal a betakarítás előtt, mindössze 5--15 százalékos hibával képesek előre jelezni az országos búzatermelést.",
+      "suggested": "A műholdas termésbecslő algoritmusok egyes vizsgálatokban és térségekben két-három hónappal a betakarítás előtt 5--15 százalék körüli hibával jelezték előre a búza regionális vagy országos termelését.",
+      "reason": "Az eredeti magyar mondat elhagyja az angol óvatosító elemeit ('in some studies and regions'), ezért túl általános. A 'mindössze' is indokolatlanul erősíti az állítást."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A mélytanulás által hajtott okostelefon-alkalmazások egy fénykép alapján képesek növénybetegségek diagnosztizálására.",
+      "suggested": "A deep learningre épülő okostelefonos alkalmazások egy fénykép alapján képesek a növénybetegségek felismerésére, illetve bizonyos esetekben diagnosztizálására.",
+      "reason": "A 'deep learning' a megadott terminológiai szabály szerint maradjon angolul. Emellett a 'diagnosztizálás' túl erős lehet, mert sok alkalmazás inkább felismerést vagy osztályozást végez, nem teljes körű diagnózist."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "a cloud computing és az IoT drámaian kiterjesztették a gazdálkodók rendelkezésére álló adatok mennyiségét és felbontását",
+      "suggested": "a cloud és az IoT drámaian növelte a gazdálkodók számára elérhető adatok mennyiségét és térbeli-időbeli felbontását",
+      "reason": "A terminológiai előírás szerint a 'cloud' maradjon angolul. A 'kiterjesztették ... felbontását' kissé nehézkes; a 'növelte' természetesebb. A felbontásnál a térbeli-időbeli pontosabb lehet ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "drónokról és változó dózisú kezelésekről szól",
+      "suggested": "drónokról és változó dózisú kijuttatásról szól",
+      "reason": "A precíziós mezőgazdaságban a bevett szakkifejezés a „változó dózisú kijuttatás”; a „kezelések” itt pontatlan és kissé tükörfordításos."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A precíziós mezőgazdaság magja egy egyszerű megfigyelésből fakad",
+      "suggested": "A precíziós mezőgazdaság egy egyszerű felismerésből indul ki",
+      "reason": "A „magja ... fakad” szerkezet angolos és nehézkes; a javasolt változat természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a károsítónyomás",
+      "suggested": "a kártevő-, kórokozó- és gyomnyomás",
+      "reason": "A „károsítónyomás” érthető, de kevésbé bevett és túl általános; szakmailag pontosabb a fő kategóriák megnevezése, vagy legalább a „biotikus nyomás” használata."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A térbeli változékonyság a jellemzők -- talajszerkezet, tápanyagszintek, nedvességtartalom, kártevőpopulációk, domborzat -- távolság és mélység szerinti különbségeit jelenti.",
+      "suggested": "A térbeli változékonyság a jellemzők -- például a talaj mechanikai összetétele, a tápanyagszintek, a nedvességtartalom, a kártevő-populációk és a domborzat -- térbeli különbségeit jelenti, a táblán belül vízszintesen és a talajszelvényben függőlegesen egyaránt.",
+      "reason": "A „távolság és mélység szerinti” megfogalmazás nehézkes; a javasolt változat pontosabban és természetesebben írja le a horizontális és vertikális heterogenitást."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A tápanyag-gazdálkodás kontextusában gyakran „4R\"-keretrendszerként emlegetett elv",
+      "suggested": "A tápanyag-gazdálkodásban ezt gyakran a „4R” elvvel írják le",
+      "reason": "A „kontextusában” és a „keretrendszerként emlegetett” fordulat angolos, terjengős; a javasolt változat magyarosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A cél az, hogy minden inputot ott alkalmazzunk, ahol szükség van rá, akkor, amikor szükség van rá, a helyzetnek leginkább megfelelő formában és olyan adagban",
+      "suggested": "A cél az, hogy minden inputot ott juttassunk ki, ahol szükség van rá, akkor, amikor szükség van rá, a helyzethez leginkább illeszkedő formában és olyan dózisban",
+      "reason": "Az „alkalmazzunk” túl általános; inputok esetén a „kijuttatunk/kijuttassunk” a szakszerűbb. Az „adag” helyett a „dózis” is bevettebb ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egyetlen átlagminta képviselheti az egész táblát",
+      "suggested": "egyetlen összetett talajminta képviselheti az egész táblát",
+      "reason": "Az angol „composite soil sample” megfelelője itt nem „átlagminta”, hanem „összetett talajminta”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "sűrű adatok -- talajszenzorokból, hozammonitorokból, távérzékelésből, növényállapot-felmérésből és meteorológiai állomásokból -- váltják fel az átlagokat és feltételezéseket térben explicit információval",
+      "suggested": "a nagy térbeli felbontású adatok -- talajszenzorokból, hozamtérképekből vagy hozammonitorokból, távérzékelésből, állományfelvételezésből és meteorológiai állomásokból -- a durva átlagok és feltételezések helyett térben explicit információt adnak",
+      "reason": "A „sűrű adatok” és a „térben explicit információ” tükörfordításos; a javasolt változat természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "nem helyettesítik a gazdálkodó szerepét a döntéshozatali folyamatban -- kiegészítik azt",
+      "suggested": "nem helyettesítik a gazdálkodót a döntéshozatalban, hanem támogatják munkáját",
+      "reason": "A jelenlegi szerkezet kissé nehézkes; a javasolt változat gördülékenyebb és természetesebb magyar mondat."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A gazdaságosságnak működnie kell.",
+      "suggested": "A gazdaságosság alapfeltétel.",
+      "reason": "A cím szó szerinti fordításnak hat; a javasolt változat magyarosabb és szakmailag tömörebb."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "research in Illinois, Wisconsin, and Nebraska in the 1990s demonstrated that a minimum density of about one sample per 0.4 hectares was needed to capture meaningful nutrient patterns for variable-rate fertilization.",
+      "suggested": "research in the U.S. Corn Belt in the 1990s suggested that very dense sampling may be needed to resolve fine-scale nutrient variability, but the optimum density depends strongly on field variability, nutrient, and economics; no single minimum such as one sample per 0.4 hectares applies universally.",
+      "reason": "The stated threshold is too specific and overgeneralized. Sampling-density recommendations in precision soil sampling vary widely by nutrient, field heterogeneity, and management objective; presenting 1 sample/0.4 ha as a demonstrated minimum is not broadly defensible."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az első fázis a talajra, a növényállományra és a környezetre vonatkozó, térben referált adatok összegyűjtéséből áll.",
+      "suggested": "Az első fázis a talajra, a növényállományra és a környezetre vonatkozó, térbeli helyhez kötött adatok gyűjtése.",
+      "reason": "A „térben referált” hunglish jellegű tükörfordítás; magyar szaknyelvben természetesebb a „térbeli helyhez kötött” vagy „georeferált”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A rácsmintavételi, zónaalapú mintavételi és célzott mintavételi stratégiák közvetlen mérést biztosítanak a tápanyagszintekről, a pH-ról, a szervesanyag-tartalomról és egyéb talajtulajdonságokról.",
+      "suggested": "A rácsmintavételi, zónaalapú és célzott mintavételi stratégiák közvetlen információt adnak a tápanyagszintekről, a pH-ról, a szervesanyag-tartalomról és más talajtulajdonságokról.",
+      "reason": "A „közvetlen mérést biztosítanak” nehézkes; a felsorolásban a „mintavételi” ismétlése is felesleges."
+    },
+    {
+      "language": "hu",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "az 1990-es években Illinois-ban, Wisconsinban és Nebraskában végzett kutatások kimutatták, hogy a változó dózisú műtrágyázáshoz szükséges érdemi tápanyag-mintázatok rögzítéséhez legalább 0,4 hektáronkénti egy mintára van szükség.",
+      "suggested": "az 1990-es években az amerikai kukoricaövezetben végzett kutatások arra utaltak, hogy a finom léptékű tápanyag-heterogenitás feltárásához sűrű mintavételre lehet szükség, de az optimális mintavételi sűrűség a tábla változékonyságától, a vizsgált tápelemtől és a gazdaságosságtól függ.",
+      "reason": "A „legalább 0,4 hektáronként egy minta” túlzottan kategorikus és általánosító állítás; szakmailag biztonságosabb feltételesen és kontextussal megfogalmazni."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a növekedési erőről",
+      "suggested": "a növényállapotáról",
+      "reason": "A „vigor” fordítására a „növekedési erő” tükörfordítás-szerű és szokatlan; magyar agrárszövegben természetesebb a „növényállapot”, esetleg „vitalitás”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A közeli érzékelő szenzorok",
+      "suggested": "A proximális szenzorok",
+      "reason": "A „proximal sensors” bevett szakmai megfelelője a „proximális szenzorok”; a „közeli érzékelő szenzorok” redundáns és természetellenes."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Az elektromágneses indukciós szenzorok például néhány óra alatt képesek feltérképezni a talaj mechanikai összetételének változását egy egész táblán.",
+      "suggested": "Az elektromágneses indukciós szenzorok például néhány óra alatt képesek feltérképezni a talaj elektromos vezetőképességének térbeli mintázatát, amely gyakran összefügg a talaj textúrájával, nedvességével és sótartalmával.",
+      "reason": "Az EMI-szenzorok nem közvetlenül a „mechanikai összetételt” mérik, hanem elsősorban az elektromos vezetőképességet; abból csak következtetni lehet bizonyos talajtulajdonságokra."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A nyers adatok, bármilyen bőségesek is, nem hasznosak mindaddig, amíg cselekvésre alkalmas információvá nem alakulnak.",
+      "suggested": "A nyers adatok, bármilyen bőségesek is, addig nem hasznosak, amíg nem alakulnak cselekvésre alkalmas információvá.",
+      "reason": "Természetesebb magyar szórend."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "tengerszint feletti magasság",
+      "suggested": "domborzat vagy magasság",
+      "reason": "Az angol „elevation” itt inkább domborzati/magassági adatot jelent; a „tengerszint feletti magasság” túl szó szerinti és GIS-környezetben nem mindig ez a legjobb megnevezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "gyakorlatias kezelési egységekként szolgálnak a változó dózisú előírásokhoz",
+      "suggested": "gyakorlati kezelési egységként szolgálnak a változó dózisú kijuttatási tervekhez",
+      "reason": "A „gyakorlatias” kevésbé természetes, az „előírások” itt angolból átvett jelentés; precíziós mezőgazdaságban magyarul természetesebb a „kijuttatási terv” vagy „dózisterv”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "irányítják a térbeli adatok kezelési előírásokká történő fordítását",
+      "suggested": "segítik a térbeli adatok kezelési javaslatokká vagy kijuttatási tervekké alakítását",
+      "reason": "Az „előírás” és a „fordítás” itt tükörfordítás-szerű; a magyar szaknyelvben természetesebb a „javaslat” vagy „kijuttatási terv”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Az utolsó fázisban az elemzés táblaműveletté válik.",
+      "suggested": "Az utolsó fázisban az elemzés eredményei a táblán végrehajtott beavatkozássá alakulnak.",
+      "reason": "A „táblaműveletté válik” tükörfordítás és magyarul természetellenes. A precíziós mezőgazdasági szaknyelvben a „beavatkozás” vagy „művelet” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "állítsák be teljesítményüket",
+      "suggested": "állítsák be kijuttatási mennyiségüket",
+      "reason": "A VRT esetében nem általános „teljesítményről”, hanem kijuttatási dózisról/mennyiségről van szó."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "ahol az hozampotenciál alacsonyabb",
+      "suggested": "ahol a hozampotenciál alacsonyabb",
+      "reason": "Nyelvtani hiba: hibás névelőhasználat."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hozamelemzés",
+      "suggested": "hozamtérkép-elemzés",
+      "reason": "A precíziós mezőgazdasági szaknyelvben itt pontosabb a „hozamtérkép-elemzés”, mivel a prescription map tipikusan térbeli hozamadatokra épül."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Szenzor-alapú VRT",
+      "suggested": "szenzoralapú VRT",
+      "reason": "A magyar helyesírás szerint az ilyen összetétel kötőjel nélkül természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a növény pillanatnyi állapota alapján számolják ki a nitrogénadagot",
+      "suggested": "az állomány pillanatnyi kondíciója alapján határozzák meg a nitrogén kijuttatási dózisát",
+      "reason": "Az angol „crop's apparent vigor” inkább az állomány kondíciójára/erélyére utal, nem általánosan a „növény állapotára”; a „kijuttatási dózis” is szakszerűbb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a felvételek megmutatják, hol volt sikeres az előírás és hol maradt el a vártól",
+      "suggested": "a felvételek megmutatják, hol bizonyult eredményesnek a kijuttatási előírás, és hol nem hozta a várt eredményt",
+      "reason": "Az „előírás sikeres volt” angolos, kevésbé természetes megfogalmazás; a javított változat szakmailag és stilisztikailag gördülékenyebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "finomítja a gazdálkodó tábla-ismeretét",
+      "suggested": "finomítja a gazdálkodó tábláról alkotott ismereteit",
+      "reason": "A „tábla-ismeret” erőltetett, hunglish jellegű szerkezet."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "In many regions, strict regulations limit allowable nitrate concentrations in drinking water -- 50 milligrams per liter in the European Union, 10 milligrams per liter in the United States.",
+      "suggested": "In many regions, strict regulations limit allowable nitrate concentrations in drinking water -- 50 milligrams per liter as nitrate (NO3-) in the European Union, and 10 milligrams per liter as nitrate-nitrogen (NO3-N) in the United States.",
+      "reason": "The EU and U.S. limits use different chemical expressions. EU commonly states 50 mg/L nitrate, while the U.S. EPA MCL is 10 mg/L nitrate-nitrogen, equivalent to about 44 mg/L nitrate. As written, the sentence invites a misleading direct comparison."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
       "severity": "high",
-      "original": "after the removal of selective availability in 2000, sub-meter accuracy became routinely achievable with real-time kinematic (RTK) correction.",
-      "suggested": "after the removal of selective availability in 2000, markedly better civilian accuracy became routine; sub-meter performance was achievable with DGPS/SBAS, while RTK could provide centimeter-level accuracy.",
-      "reason": "Az RTK nem egyszerűen méter alatti, hanem jellemzően centiméteres pontosságot ad. A mondat összemossa a DGPS/SBAS és az RTK pontossági szintjét."
+      "original": "50 milligramm/liter, az Egyesült Államokban 10 milligramm/liter.",
+      "suggested": "50 mg/l nitrátként az Európai Unióban, illetve 10 mg/l nitrát-nitrogénként az Egyesült Államokban.",
+      "reason": "A két határérték nem azonos módon van megadva; az amerikai érték nitrát-nitrogénre (NO3-N) vonatkozik, ezért a jelenlegi magyar szöveg félrevezető."
     },
     {
       "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Research reviewed by Bongiovanni and Lowenberg-DeBoer showed that the majority of studies on variable-rate nitrogen application in the United States and Europe found both economic and environmental benefits compared with uniform application.",
+      "suggested": "Research reviewed by Bongiovanni and Lowenberg-DeBoer suggested that many studies on variable-rate input application reported economic and environmental benefits compared with uniform application, although results varied by crop, site, and technology.",
+      "reason": "The cited review is widely referenced, but this wording is too specific and stronger than the evidence base supports, especially for variable-rate nitrogen alone and for a broad claim of both economic and environmental benefits in the majority of studies."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "A Bongiovanni és Lowenberg-DeBoer által áttekintett kutatások azt mutatták, hogy a változó dózisú nitrogénkijuttatással foglalkozó vizsgálatok többsége az Egyesült Államokban és Európában egyaránt gazdasági és környezeti előnyöket talált az egységes kezeléshez képest.",
+      "suggested": "A Bongiovanni és Lowenberg-DeBoer által áttekintett szakirodalom szerint számos vizsgálat számolt be a változó dózisú inputkijuttatás gazdasági és környezeti előnyeiről az egységes kijuttatáshoz képest, bár az eredmények kultúránként, termőhelyenként és technológiánként eltértek.",
+      "reason": "Az angol állítás túl kategorikus és leszűkítő; a magyar fordítás ezt tovább erősíti. A szakirodalom összképe árnyaltabb."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "In the United States alone, 98 percent of corn and soybean acres receive herbicide applications.",
+      "suggested": "In the United States, herbicide use is extremely widespread in corn and soybean production, with the vast majority of acres receiving herbicide applications.",
+      "reason": "The exact 98% figure is plausible for some years/crops in USDA datasets, but as a blanket current statement for both corn and soybean acres it is time-sensitive and may be outdated without a year/source."
+    },
+    {
+      "language": "hu",
       "category": "outdated_info",
       "severity": "medium",
-      "original": "Satellite-based crop yield forecasting algorithms can predict national wheat production two to three months before harvest with errors of only 5--15 percent.",
-      "suggested": "Satellite-based crop-yield forecasting algorithms have, in some studies and regions, predicted national wheat production two to three months before harvest with errors in roughly the 5--15 percent range.",
-      "reason": "Az állítás túl általános és kategorikus. Az ilyen pontosság erősen függ régiótól, modelltől, évjárattól és adatforrástól, ezért óvatosabb megfogalmazás kell."
+      "original": "Egyedül az Egyesült Államokban a kukorica- és szójatáblák 98 százaléka kap herbicidkezelést.",
+      "suggested": "Az Egyesült Államokban a kukorica- és szójatermesztésben a területek döntő többségén alkalmaznak herbicideket.",
+      "reason": "A 98 százalékos adat év- és forrásfüggő, ezért pontos hivatkozás nélkül túl kategorikus és könnyen elavul."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Reports of variable-rate pesticide technologies reducing application volumes by 50 percent or more are not uncommon.",
+      "suggested": "Some studies and commercial reports have found that site-specific or sensor-guided pesticide application can reduce application volumes substantially, in some cases by 50 percent or more.",
+      "reason": "The original wording is too broad. Large reductions are documented especially for spot spraying, but not uniformly across all variable-rate pesticide technologies."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Több fejlesztés gyors egymásutánban konvergált:",
-      "suggested": "Több fejlesztés gyors egymásutánban ért össze:",
-      "reason": "A „konvergált” itt tükörfordítás-ízű és nehézkes; magyarul természetesebb az „ért össze”."
+      "original": "Nem ritka az a közlés, hogy a változó dózisú növényvédőszer-technológiák 50 százalékkal vagy többel csökkentik a kijuttatott mennyiséget.",
+      "suggested": "Egyes vizsgálatok és üzemi beszámolók szerint a helyspecifikus vagy szenzorvezérelt növényvédőszer-kijuttatás bizonyos esetekben 50 százalékkal vagy még nagyobb mértékben is csökkentheti a felhasznált mennyiséget.",
+      "reason": "A jelenlegi mondat tükörfordításos és túl általános. A javított változat természetesebb magyar, és pontosabban jelzi, hogy ez nem minden technológiára általánosan igaz."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "AI-driven irrigation projects have demonstrated water savings of approximately 25 percent while maintaining or increasing yields.",
+      "suggested": "Some AI-assisted irrigation projects have reported water savings on the order of 20-30 percent while maintaining yields, though results depend strongly on crop, climate, irrigation system, and baseline management.",
+      "reason": "The exact 25% figure is plausible but highly context-dependent and should not be presented as a general result without citation."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
-      "severity": "medium",
-      "original": "ez a változékonyság lenyűgöző szemléltetése volt, amelyet az egyenletes kezelés figyelmen kívül hagyott.",
-      "suggested": "ez jól szemléltette azt a változékonyságot, amelyet az egységes kezelés figyelmen kívül hagyott.",
-      "reason": "Az eredeti mondat angolos szerkezetű. A „uniform management” itt inkább „egységes kezelés”, nem „egyenletes kezelés”."
+      "severity": "high",
+      "original": "kritikus fenntarthatósági parancs",
+      "suggested": "kulcsfontosságú fenntarthatósági követelmény",
+      "reason": "A 'critical sustainability imperative' tükörfordítása magyarul természetellenes; a 'parancs' ebben a kontextusban nem jó szóválasztás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "felváltva a teljes tábla rögzített menetrend szerinti öntözésének nyers megközelítését",
+      "suggested": "a teljes tábla merev, előre rögzített ütemezés szerinti öntözése helyett",
+      "reason": "A 'nyers megközelítés' és a teljes szerkezet erősen angolos. A javasolt változat természetesebb és szakmailag is tisztább."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A SoilTeq már 1985-ben létrehozott egy szórógépet, amely menet közben képes volt az összetétel és a dózis megváltoztatására",
-      "suggested": "A SoilTeq már 1985-ben kifejlesztett egy szórógépet, amely menet közben képes volt a keverék összetételének és a kijuttatási dózisnak a változtatására",
-      "reason": "A „létrehozott” túl általános, műszaki szövegben a „kifejlesztett” pontosabb. Az „összetétel” önmagában homályos; itt a keverék összetételéről van szó."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "a szelektív hozzáférés 2000-es megszüntetése után pedig a valós idejű kinematikus (RTK) korrekcióval rutinszerűen elérhető lett a méteres alatti pontosság.",
-      "suggested": "a szelektív hozzáférés 2000-es megszüntetése után a civil GPS pontossága jelentősen javult; DGPS-szel méter alatti, RTK korrekcióval pedig centiméteres pontosság is rutinszerűen elérhetővé vált.",
-      "reason": "Műszakilag pontatlan az RTK-t „méteres alatti” pontossághoz kötni, mert annak tipikus előnye éppen a centiméteres pontosság."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "Az Első Nemzetközi Precíziós Mezőgazdasági Konferenciát 1992-ben tartották Minneapolis-ban (Minnesota)",
-      "suggested": "Az első nemzetközi precíziós mezőgazdasági konferenciát 1992-ben Minneapolisban, Minnesota államban tartották",
-      "reason": "A magyar helyesírás szerint „Minneapolisban” a természetes alak. A teljes cím nagy kezdőbetűs tükörfordítása itt indokolatlanul idegenszerű."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "Maga a „precíziós mezőgazdaság\" (precision agriculture) kifejezés úgy tűnik, először 1990-ben jelent meg egy montana-i állami egyetemi műhelykonferencia címeként;",
-      "suggested": "Úgy tűnik, hogy a „precíziós mezőgazdaság” (precision agriculture) kifejezést először 1990-ben használták egy, a Montana State University által szervezett workshop címében;",
-      "reason": "A „montana-i állami egyetemi műhelykonferencia címeként” erős hunglish és nehezen értelmezhető. A javasolt változat természetesebb és pontosabb."
+      "original": "növényi modelleket",
+      "suggested": "növénymodelleket",
+      "reason": "A szakterminus magyarul inkább egybeírva használatos ebben a kontextusban."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "medium",
-      "original": "Ezek a digitális eszközök nem felváltják az előző évtizedekben lefektetett alapelveket, hanem megsokszorozzák hatásukat.",
-      "suggested": "Ezek a digitális eszközök nem váltják fel az előző évtizedekben lefektetett alapelveket, hanem felerősítik azok hatását.",
-      "reason": "A „nem felváltják” hibás szórendű. A „megsokszorozzák hatásukat” szintén angolos; a „felerősítik azok hatását” természetesebb."
+      "original": "kímélő talajművelés alkalmazásával az erózióra hajlamos lejtőkön, hagyományos talajművelés csak ott, ahol az valóban szükséges",
+      "suggested": "kímélő talajművelést alkalmazva az erózióra hajlamos lejtőkön, és hagyományos talajművelést csak ott, ahol az valóban szükséges",
+      "reason": "A felsorolás szerkezete jelenleg megtörik; a javított változat párhuzamos és gördülékenyebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "nitrous oxide, a greenhouse gas roughly 300 times more potent than carbon dioxide per molecule",
+      "suggested": "nitrous oxide, a greenhouse gas with a global warming potential on the order of 265-298 times that of carbon dioxide over 100 years",
+      "reason": "The 'roughly 300 times' shorthand is common, but the more precise range depends on assessment method and time horizon. The revised wording is technically more accurate."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "a dinitrogén-oxid kibocsátását is mérsékli -- ez az üvegházhatású gáz molekulánként mintegy 300-szor erősebb, mint a szén-dioxid.",
+      "suggested": "a dinitrogén-oxid-kibocsátást is mérsékelheti -- ennek az üvegházhatású gáznak a 100 éves globális felmelegedési potenciálja nagyjából 265-298-szorosa a szén-dioxidénak.",
+      "reason": "A jelenlegi megfogalmazás leegyszerűsítő; a klímahatas összehasonlítása időhorizonttól és módszertantól függ. A javított változat pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A precíziós mezőgazdaság mindháromhoz hozzászól.",
+      "suggested": "A precíziós mezőgazdaság mindhárom pillérhez hozzájárul.",
+      "reason": "A „hozzászól” tükörfordítás és jelentéstanilag hibás ebben a kontextusban; itt a helyes ige a „hozzájárul”."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A műholdas képalkotás, a pilóta nélküli légi járművek (drónok), a multispektrális és hiperspektrális szenzorok, a LiDAR, a gépi tanulás, a felhőalapú számítástechnika és a dolgok internete",
-      "suggested": "A műholdfelvételek, a pilóta nélküli légi járművek (drónok), a multispektrális és hiperspektrális szenzorok, a LiDAR, a gépi tanulás, a cloud computing és az IoT",
-      "reason": "A megadott terminológiai szabály szerint a cloud/cloud computing és az IoT maradjon angolul. A „műholdfelvételek” itt természetesebb, mint a „műholdas képalkotás”."
+      "original": "Környezetileg csökkenti a szennyezést, megőrzi az erőforrásokat és védi az ökoszisztémákat.",
+      "suggested": "Környezeti szempontból csökkenti a szennyezést, kíméli a természeti erőforrásokat és védi az ökoszisztémákat.",
+      "reason": "A „Környezetileg” itt nehézkes, kevésbé természetes magyar megfogalmazás; a „környezeti szempontból” szakmailag és stilárisan jobb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Gazdaságilag javítja a gazdaságok jövedelmezőségét az input-költségek csökkentésével és a hozamok optimalizálásával -- az inputok, mint a víz, a műtrágyák és a növényvédő szerek, a termelési költségek igen jelentős hányadát teszik ki, és még mérsékelt csökkentésük is érezhetően javíthatja a jövedelmezőséget.",
+      "suggested": "Gazdasági szempontból javítja a gazdaságok jövedelmezőségét az anyagjellegű ráfordítások csökkentésével és a hozamok optimalizálásával -- az olyan ráfordítások, mint a víz, a műtrágya és a növényvédő szerek, a termelési költségek jelentős részét adják, így már mérsékelt csökkentésük is számottevően javíthatja a nyereségességet.",
+      "reason": "Az „input-költség” és „inputok” részben anglicizáló, a magyar agrárszaknyelvben a „ráfordítás” természetesebb. A mondat stilárisan is gördülékenyebb így."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Társadalmilag hozzájárulhat a vidéki közösségek fennmaradásához azáltal, hogy a gazdálkodást gazdaságilag életképesebbé teszi, és technológiaorientált munkalehetőségeket kínál, amelyek vonzhatják a fiatalabb generációkat, akik egyébként a városokba vándorolnának.",
+      "suggested": "Társadalmi szempontból hozzájárulhat a vidéki közösségek fennmaradásához azzal, hogy gazdaságilag életképesebbé teszi a gazdálkodást, és technológiai szemléletű munkalehetőségeket kínál, amelyek vonzóbbá tehetik az ágazatot a fiatalabb generációk számára, akik egyébként a városokba költöznének.",
+      "reason": "A javított szórend természetesebb, a „technológiaorientált” kissé idegenszerű, a „vándorolnának” pedig ebben a kontextusban kevésbé idiomatikus, mint a „költöznének”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "csökkentett input-költségek",
+      "suggested": "alacsonyabb inputköltségek",
+      "reason": "A „csökkentett” itt tükörfordítás-ízű; magyar szaknyelvben természetesebb az „alacsonyabb inputköltségek” vagy „csökkenő inputköltségek”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "vezetési rendszerek -- az automata kormányzás, a szekciókontroll, a fordulósáv-kezelés --",
+      "suggested": "irányítási rendszerek -- az automata kormányzás, a szakaszolásvezérlés, a fordulókezelés --",
+      "reason": "A „vezetési rendszerek” pontatlan/hunglish a guidance systems fordítására. A „szekciókontroll” elterjedt, de magyarosabban „szakaszolásvezérlés”; a „headland management” fordítására a „fordulókezelés” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a változékonyság megértése",
+      "suggested": "a térbeli és időbeli változékonyság megértése",
+      "reason": "A precíziós mezőgazdaságban a variability tipikusan térbeli és időbeli heterogenitást jelent; a jelenlegi fordítás kissé általános."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "talajtesztek a műtrágyázás irányításához",
+      "suggested": "talajvizsgálatok a műtrágya-kijuttatás megalapozásához",
+      "reason": "A „talajteszt” és az „irányítás” itt angolos; magyar agrárszaknyelvben a „talajvizsgálat” és a „kijuttatás megalapozása” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "az adatkezelési aggályok",
+      "suggested": "az adattulajdonnal és az adatvédelemmel kapcsolatos aggályok",
+      "reason": "Az angol eredetiben „data ownership and privacy” szerepel; a magyar fordítás ezt leszűkíti általános „adatkezelési” aggályokra."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "már szerény mennyiségek kijuttatása is a leghatékonyabb helyekre",
+      "suggested": "már szerény mennyiségek oda történő kijuttatása is, ahol a legnagyobb hasznuk van",
+      "reason": "A „leghatékonyabb helyekre” tükörfordítás-ízű; az angol „where they will do the most good” jelentését ez természetesebben adja vissza."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A precíziós mezőgazdaság a növényvédelmi és agronómiai szaktanácsadók, valamint a szaktanácsadási rendszerek munkáját is átalakította.",
+      "suggested": "A precíziós mezőgazdaság a növénytermesztési szaktanácsadók, az agronómusok és a szaktanácsadói hálózatok munkáját is átalakította.",
+      "reason": "Az angol „crop advisors, agronomists, and extension agents” nem azonos a „növényvédelmi és agronómiai szaktanácsadók, valamint a szaktanácsadási rendszerek” kifejezéssel. Az eredeti szereplők köre eltolódott."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egy átlagos talajvizsgálat",
+      "suggested": "egy összetett talajminta vizsgálata",
+      "reason": "Az angol „a composite soil test” jelentése nem „átlagos talajvizsgálat”, hanem több részmintából összeállított minta vizsgálata."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Az elemzési igény nagyobb, de a valóban testre szabott, bizonyítékokon alapuló ajánlások kidolgozásának lehetősége is.",
+      "suggested": "Az elemzési igény nagyobb, de nagyobb a lehetőség is valóban testre szabott, bizonyítékokon alapuló ajánlások kidolgozására.",
+      "reason": "A jelenlegi mondat hiányos, stilárisan megtörik; a javított változat teljes és természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "a gazdaság kapuján túlra is kiterjednek",
+      "suggested": "túlmutatnak a gazdaság szintjén",
+      "reason": "A „beyond the farm gate” szó szerinti fordítása érthető, de magyarul kevésbé természetes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a természeti erőforrások visszafordíthatatlan degradációja nélkül",
+      "suggested": "a természeti erőforrások visszafordíthatatlan leromlása nélkül",
+      "reason": "A „degradáció” itt idegenszerű; a „leromlás” természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a sérülékeny vízgyűjtő területeken a tápanyagterhelés csökkentéséhez",
+      "suggested": "az érzékeny vízgyűjtők tápanyagterhelésének csökkentéséhez",
+      "reason": "Tömörebb és természetesebb szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a térbeli elemzés",
+      "suggested": "a térinformatikai elemzés",
+      "reason": "A „spatial analysis” ebben a kontextusban inkább térinformatikai elemzést jelent; ez szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Ezt a könyvet széles olvasóközönség számára készült átfogó bevezetőnek szántuk a precíziós mezőgazdaságba",
+      "suggested": "Ezt a könyvet a precíziós mezőgazdaság átfogó bevezetőjének szántuk széles olvasóközönség számára",
+      "reason": "Nyelvtanilag hibás az eredeti szerkezet: a „könyvet ... készült” forma hibás. A javított változat természetes és helyes magyar mondatszerkezetet ad."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a mezőgazdaság és az adattudomány határterületén dolgozó technológiai szakembereknek",
+      "suggested": "a mezőgazdaság és az adattudomány metszetében dolgozó technológiai szakembereknek",
+      "reason": "A „határterületén dolgozó” tükörfordítás-ízű; a „metszetében dolgozó” természetesebb magyar szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a hozammérést és -térképezést tárgyalja",
+      "suggested": "a hozammérést és a hozamtérképezést tárgyalja",
+      "reason": "A „hozamtérképezés” a bevett szakkifejezés; az elválasztott „-térképezés” itt nehézkesebb és kevésbé terminológiailag egységes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a közeli növény- és talajérzékelést vizsgálja",
+      "suggested": "a proximális növény- és talajérzékelést vizsgálja",
+      "reason": "A „proximal sensing” bevett magyar szakmai megfelelője a „proximális érzékelés”; a „közeli érzékelés” pontatlan és nem terminusszerű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "a változó dózisú előírások kidolgozását tárgyalja",
+      "suggested": "a kezelési zónák lehatárolását és a változó dózisú kijuttatási tervek kidolgozását tárgyalja",
+      "reason": "Az „előírások” itt az angol „prescription” tükörfordítása. Precíziós mezőgazdasági szövegben természetesebb a „kijuttatási terv” vagy „kijuttatási térkép”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a táblaműveletek változó dózisú végrehajtásáért felelős gépészetre, elektronikára és vezérlőrendszerekre összpontosít",
+      "suggested": "a változó dózisú kijuttatást megvalósító gépekre, elektronikai és vezérlőrendszerekre összpontosít",
+      "reason": "Az eredeti mondat nehézkes és angolos szerkezetű. A javított változat természetesebb, és a „variable-rate applications” jelentését pontosabban adja vissza."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "az agrár-adatszabályozás kibontakozó kihívásait tárgyalja",
+      "suggested": "a mezőgazdasági adatkormányzás újonnan jelentkező kihívásait tárgyalja",
+      "reason": "Az angol „data governance” megfelelője inkább „adatkormányzás”, nem „adatszabályozás”. Az utóbbi szűkebb, jogszabályi hangsúlyú jelentést sugall."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "beleértve a fejlődő országokban való elterjedést",
+      "suggested": "beleértve a fejlődő országokbeli elterjedést",
+      "reason": "A „-ban való” szerkezet körülményes; a javított forma tömörebb és természetesebb magyar megoldás."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "high",
+      "original": "Jefferson, T. (1824). Letters on agricultural practice and soil management. In *The Writings of Thomas Jefferson*.",
+      "suggested": "Jefferson, T. (posthumous collection; exact original letter dates vary). Agricultural letters and farm-related correspondence. In A. A. Lipscomb & A. E. Bergh (Eds.), *The Writings of Thomas Jefferson* (publication years 1903--1904, collecting much earlier letters).",
+      "reason": "This reference is bibliographically dubious. Thomas Jefferson died in 1826, and 'The Writings of Thomas Jefferson' is a later edited collection, not an 1824 work with this apparent title/chapter. The cited chapter title 'Letters on agricultural practice and soil management' is suspicious and should be verified against the actual edition and original letter dates."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Hatfield, J. L. (2000). Precision agriculture and environmental quality: Challenges for research and education. National Soil Tilth Laboratory, USDA-ARS.",
+      "suggested": "Hatfield, J. L. (2000). Precision agriculture and environmental quality: Challenges for research and education. [Add verified publication type, venue, and publisher/location if available].",
+      "reason": "The entry appears incomplete. It lacks standard bibliographic details such as report series, conference/book title, publisher, or place of publication. As written, it is difficult to verify and may not meet reference standards."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Mulla, D. J., & Hammond, R. L. (1988). Mapping of soil test results from a large irrigated area. *Proceedings of the International Interactive Workshop on Soil Resources*. Wageningen, Netherlands.",
+      "suggested": "Mulla, D. J., & Hammond, R. L. (1988). Mapping of soil test results from a large irrigated area. In *Proceedings of the International Workshop on Soil Resources* [verify exact conference title, pages, and publisher/location].",
+      "reason": "The conference title 'International Interactive Workshop on Soil Resources' looks questionable/incomplete, and page numbers/publisher are missing. This should be checked against the original proceedings."
+    },
+    {
+      "language": "en",
+      "category": "wrong_date",
+      "severity": "medium",
+      "original": "Cato, M. P. (160 BC). *De Agri Cultura*.",
+      "suggested": "Cato, M. P. (c. 160 BC). *De Agri Cultura*.",
+      "reason": "For ancient works, exact year attribution is usually approximate. 'c. 160 BC' is safer and more accurate than a precise year unless a specific scholarly edition justifies it."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Harris, J. A. (1920). *Practical Universals of Field Experimentation*. Minneapolis, MN: Journal of Agricultural Research.",
+      "suggested": "Harris, J. A. (1920). [Verify exact title and publisher details].",
+      "reason": "This citation is suspicious. 'Practical Universals of Field Experimentation' is not a well-known Harris title, and 'Journal of Agricultural Research' is a journal, not a normal book publisher. The entry likely contains title and/or publisher errors."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "Clay, D. E., Clay, S. A., DeSutter, T. M., & Reese, C. (2017). From plows, horses, and harnesses to precision technologies in the North American Great Plains. *Oxford Research Encyclopedia of Environmental Science*. doi:10.1093/acrefore/9780199389414.013.196",
+      "suggested": "Clay, D. E., Clay, S. A., DeSutter, T. M., & Reese, C. (2017). From plows, horses, and harnesses to precision technologies in the North American Great Plains. *Oxford Research Encyclopedia of Environmental Science*. https://doi.org/10.1093/acrefore/9780199389414.013.196",
+      "reason": "Not a factual error, but the DOI should preferably be formatted as a URL for current reference style consistency and easier verification."
     }
   ]
 }

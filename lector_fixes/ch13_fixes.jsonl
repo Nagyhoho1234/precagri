@@ -1,1134 +1,1038 @@
 {
   "chapter": "ch13",
-  "total_issues": 141,
+  "total_issues": 129,
   "fixes": [
     {
       "language": "hu",
       "category": "terminology",
       "severity": "high",
-      "original": "hozammérő",
+      "original": "hozammonitor",
       "suggested": "hozammonitor",
-      "reason": "A szaknyelvben a \"yield monitor\" bevett megfelelője a \"hozammonitor\"; a \"hozammérő\" érthető, de kevésbé természetes terminus a precíziós mezőgazdaságban."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "színkódolva és az egyes pozíciókhoz georeferálva",
-      "suggested": "színkódolva, és a tábla egyes pontjaihoz rendelve",
-      "reason": "A \"georeferálva\" itt tükörfordítás-ízű és nehézkes; magyarosabb a helyhez/pontokhoz rendelés megfogalmazása."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "milyen hibaforrásokkal küzdenek az adatok",
-      "suggested": "milyen hibák fordulhatnak elő az adatokban",
-      "reason": "Az adatok nem \"küzdenek\" hibaforrásokkal; ez angolos, személytelen szerkezetből eredő tükörfordítás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "A műtrágyázási kezelési tervek megpróbálják növelni, a változó dózisú vetés optimalizálni",
-      "suggested": "A műtrágya-kijuttatási tervek a hozam növelését célozzák, a változó dózisú vetés pedig annak optimalizálását",
-      "reason": "A \"kezelési tervek\" itt nem természetes; a precíziós mezőgazdaságban a kijuttatási terv / prescription a megfelelőbb. A mondat szerkezete is hiányos magyarul."
+      "reason": "A magyar szaknyelvben az összetett alak („hozammonitor”) természetesebb és következetesebb, mint a tükörszerű „hozammonitor”."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Térben explicit hozammérés nélkül",
-      "suggested": "Térben részletezett hozammérés nélkül",
-      "reason": "Az \"explicit\" itt angolból átvett, idegenszerű használat; magyar szakmai szövegben természetesebb a \"térben részletezett\" vagy \"helyhez kötött\"."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Ez az egyetlen szám semmit sem árul el arról, a tábla mely részei prosperálnak és melyek küszködnek",
-      "suggested": "Ez az egyetlen szám semmit sem árul el arról, hogy a tábla mely részei teljesítenek jól, és melyek maradnak el",
-      "reason": "A \"prosperálnak\" és \"küszködnek\" publicisztikus, angolos hatású; a javasolt változat szakmaibb és gördülékenyebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A hozamadatok valódi ereje azonban akkor bontakozik ki, amikor több év térképeit egymásra rétegezzük.",
-      "suggested": "A hozamadatok valódi ereje azonban akkor mutatkozik meg, amikor több év hozamtérképeit együtt elemezzük.",
-      "reason": "Az \"egymásra rétegezzük\" GIS-közeli tükörfordítás, de itt általános elemzési kontextusban természetesebb az \"együtt elemezzük\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Ez határozza meg, hol írhatók meg a változó dózisú kezelési tervek bizalommal",
-      "suggested": "Ez határozza meg, hol készíthetők megbízhatóan változó dózisú kijuttatási tervek",
-      "reason": "A \"kezelési tervek\" pontatlan, a \"bizalommal\" angolos; a precíziós mezőgazdaságban a \"változó dózisú kijuttatási terv\" a megfelelő terminus."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A diagnosztikán túl a hozamtérképek közvetlen inputként szolgálnak a precíziós mezőgazdasági munkafolyamat számos későbbi lépéséhez.",
-      "suggested": "A diagnosztikán túl a hozamtérképek közvetlen bemenő adatként szolgálnak a precíziós mezőgazdasági munkafolyamat számos további lépésében.",
-      "reason": "Az \"inputként\" és a \"későbbi lépésekhez\" szerkezet együtt erősen angolos; a javasolt változat magyarosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Jövedelmezőségi elemzésekbe táplálják, amelyek az agronómiai eredményeket gazdaságiakká alakítják.",
-      "suggested": "Jövedelmezőségi elemzésekben is felhasználják őket, amelyek az agronómiai eredményeket gazdasági mutatókká fordítják le.",
-      "reason": "A \"táplálják\" itt nyers angol tükörfordítás (feed into); magyarul természetesebb a \"felhasználják\"."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "És az üzemi sávkísérletek válaszváltozójaként szolgálnak",
-      "suggested": "Emellett az üzemi sávkísérletek eredményváltozójaként is szolgálnak",
-      "reason": "A mondatkezdő \"És\" kerülendő ebben a stílusban; a \"válaszváltozó\" statisztikailag érthető, de magyar agrárszövegben az \"eredményváltozó\" természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "amelyből a precíziós mezőgazdaság nagy része táplálkozik",
-      "suggested": "amelyre a precíziós mezőgazdaság számos további eleme épül",
-      "reason": "A \"táplálkozik\" itt metaforikus angol tükörfordítás; a \"épül\" szakmailag és stilárisan jobb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A hozammérő nem egyetlen szenzor, hanem szenzorok rendszere, amelyek mindegyike más változót mér, és amelyek kimeneti jeleit a fülkében elhelyezett számítógép kombinálja a hozam folyamatos becslésévé, miközben az arató-cséplő gép halad a táblán.",
-      "suggested": "A hozammérő nem egyetlen szenzor, hanem több érzékelőből álló rendszer. Az egyes érzékelők különböző változókat mérnek, jeleiket pedig a fülkében lévő számítógép egyesíti, hogy a kombájn haladása közben folyamatos hozambecslést adjon.",
-      "reason": "Az eredeti mondat nehézkes, tükörfordítás jellegű és túlterhelt. A „kombinálja a hozam folyamatos becslésévé” nem természetes magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Mind a számlálót, mind a nevezőt valós időben mérni egy mozgó, poros, vibráló és változó feltételek között üzemelő gépen azonban komoly mérnöki kihívás.",
-      "suggested": "A számláló és a nevező valós idejű mérése egy mozgó, poros, rázkódó, változó körülmények között üzemelő gépen azonban komoly mérnöki kihívás.",
-      "reason": "A „vibráló” hunglish hatású; műszaki magyarban a „rázkódó” természetesebb. A mondatszerkezet is gördülékenyebb így."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "low",
-      "original": "### A fülkében lévő kijelző és adatnaplózó",
-      "suggested": "### A fülkei kijelző és adatgyűjtő egység",
-      "reason": "Az „adatnaplózó” és a „fülkében lévő” kevésbé természetes ebben a szakkörnyezetben. A „fülkei kijelző” és „adatgyűjtő egység” bevett, tömörebb megoldás."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "Ez az egység fogadja a rendszer minden szenzorának jeleit, használható adatokká alakítja és memóriakártyára vagy USB-meghajtóra menti.",
-      "suggested": "Ez az egység fogadja a rendszer összes érzékelőjének jelét, azokat feldolgozza, majd az adatokat memóriakártyára vagy USB-meghajtóra menti.",
-      "reason": "A „használható adatokká alakítja” tükörfordítás-szerű. A javított változat természetesebb és szakmailag pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A megjelenítésen túl a fülkei egység kezeli a kalibrációs rutinokat, lehetővé teszi a kezelő számára a tábla- és növénynevek, valamint a metaadatok -- vágóasztal szélesség, szállítmányazonosítók, fajtanevek -- bevitelét.",
-      "suggested": "A megjelenítésen túl a fülkei egység kezeli a kalibrálási műveleteket, és lehetővé teszi, hogy a kezelő megadja a tábla nevét, a növénykultúrát, valamint az olyan metaadatokat, mint a vágóasztal szélessége, a rakományazonosítók és a fajta neve.",
-      "reason": "A „kalibrációs rutinok” és a „tábla- és növénynevek” angolos, nehézkes megoldás. A „crop types” itt inkább „növénykultúra”, nem egyszerűen „növénynév”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Minden hozamadatpontot földrajzi helyhez kell kötni, ezt a differenciálisan korrigált globális navigációs műholdrendszer (GNSS) vevő biztosítja, amely általában a fülke tetejére van szerelve.",
-      "suggested": "Minden hozamadatpontot földrajzi pozícióhoz kell rendelni; ezt egy differenciálisan korrigált GNSS-vevő biztosítja, amelyet általában a fülke tetejére szerelnek.",
-      "reason": "A megadott terminológiai szabály szerint a GNSS maradjon angol rövidítésként. A „globális navigációs műholdrendszer (GNSS) vevő” körülményes, a „GNSS-vevő” a helyes szakmai forma."
+      "original": "színkódolva, és a tábla egyes pontjaihoz rendelve",
+      "suggested": "színkódolva és georeferálva a tábla egyes pontjaihoz",
+      "reason": "Az angol „georeferenced” jelentése nem pusztán „pontjaihoz rendelve”, hanem térbeli koordinátákhoz kötött/georeferált adat."
     },
     {
       "language": "hu",
       "category": "mistranslation",
-      "severity": "medium",
-      "original": "A differenciális korrekció bázisállomás vagy műholdas kiegészítő rendszer jeleit használja a pozíciós pontosság javítására, jellemzően egy-három méteres tartományban.",
-      "suggested": "A differenciális korrekció bázisállomásról vagy műholdas korrekciós szolgáltatásból származó jelekkel javítja a helymeghatározás pontosságát, jellemzően 1–3 méterre.",
-      "reason": "A „műholdas kiegészítő rendszer” szó szerinti, kevésbé természetes fordítás. A „pozíciós pontosság” helyett a „helymeghatározás pontossága” magyarosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Bár a haladási sebesség alternatívaként radarszenzorról vagy keréktengely-forgásszámlálóról is származhat, a GNSS-alapú sebesség előnye, hogy nem befolyásolja a kerékcsúszás sáros vagy laza talajban.",
-      "suggested": "Bár a haladási sebesség radarérzékelőből vagy kerékfordulat-érzékelőből is származhat, a GNSS-alapú sebesség előnye, hogy a kerékcsúszás sáros vagy laza talajon nem torzítja.",
-      "reason": "A „keréktengely-forgásszámláló” nem természetes szakkifejezés, és a mondat vége hibás logikájú: nem a sebességet „befolyásolja” a csúszás, hanem a mérést torzítja."
+      "severity": "high",
+      "original": "a változó dózisú vetés pedig annak optimalizálását, a növényvédelem megvédeni, a gazdasági elemzés pedig nyereséget termelni belőle",
+      "suggested": "a változó dózisú vetés a hozam optimalizálását célozza, a növényvédelem a hozam védelmét szolgálja, a gazdasági elemzés pedig annak jövedelmezőségét értékeli",
+      "reason": "A mondat magyarul töredezett és részben hibás szerkezetű; az angol eredeti értelmét természetesebben így adja vissza."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "medium",
-      "original": "A gép konfigurációjába be kell vinni a megfelelő eltolási értékeket, hogy a rendszer helyesen vegye figyelembe a fülke tetején lévő GNSS-antenna és a vágóasztal -- ahol a szemtermés ténylegesen belép a gépbe -- közötti fizikai távolságot.",
-      "suggested": "A gép beállításaiban meg kell adni a megfelelő eltolási értékeket, hogy a rendszer helyesen vegye figyelembe a fülke tetején lévő GNSS-antenna és a vágóasztal -- vagyis a termény belépési pontja -- közötti fizikai távolságot.",
-      "reason": "A „konfigurációjába be kell vinni” és a hosszú közbevetés nehézkes. A javított változat természetesebb és tömörebb."
+      "original": "Térben részletezett hozammérés nélkül",
+      "suggested": "Térben explicit hozammérés nélkül",
+      "reason": "A „spatially explicit” szakmai megfelelője inkább „térben explicit”, mint a kissé bizonytalan „térben részletezett”."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Ez az eltolás, a szemtermés vágóasztaltól a cséplőszerkezeten át a tömegáram-szenzorig tartó szállítási időkéséssel együtt, meghatározza, hogy minden egyes hozammérés milyen pontosan rendelődik a helyes táblapozícióhoz.",
-      "suggested": "Ez az eltolás, valamint az a késleltetés, amíg a szemtermés a vágóasztaltól a cséplőszerkezeten át eljut a tömegáram-érzékelőig, meghatározza, milyen pontossággal rendelhető az egyes hozammérési értékekhez a megfelelő táblabeli pozíció.",
-      "reason": "Az eredeti mondat erősen angolos és nehezen követhető. A „rendelődik a helyes táblapozícióhoz” nem természetes magyar szaknyelvi megoldás."
+      "original": "szélvédő mögüli terepbejárás",
+      "suggested": "a fülkéből végzett megfigyelés",
+      "reason": "A „windshield scouting” tükörfordítása magyarul idegenül hangzik; a javasolt változat természetesebb szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "félig állandó okokra",
+      "suggested": "félállandó okokra",
+      "reason": "A magyar szaknyelvben a „semi-permanent” megfelelője inkább „félállandó”, nem „félig állandó”."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "high",
-      "original": "A tömegáram-szenzor a hozammérő szíve, amely a betakarított anyag gépen történő áthaladási sebességét becsli.",
-      "suggested": "A tömegáram-szenzor a hozammérő központi eleme; a betakarított anyag tömegáramát becsli, vagyis azt, hogy egységnyi idő alatt mennyi anyag halad át a gépen.",
-      "reason": "A mass flow rate nem áthaladási sebesség, hanem tömegáram. Ez szakmai pontatlanság."
+      "original": "vízelvezetési problémák",
+      "suggested": "drénezési problémák",
+      "reason": "A szövegkörnyezetben a drainage mezőgazdasági értelemben inkább drénezéshez/alagcsövezéshez kapcsolódik; a „vízelvezetés” túl általános."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A stabil és instabil változékonyság közötti megkülönböztetés",
+      "suggested": "A stabil és instabil térbeli változékonyság közötti megkülönböztetés",
+      "reason": "A fejezet a táblán belüli mintázatokról szól, ezért a „térbeli” jelző pontosítja a szakmai jelentést."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "közvetlen bemenő adatként szolgálnak",
+      "suggested": "közvetlen inputadatként szolgálnak",
+      "reason": "A „bemenő adat” érthető, de a szakmai nyelvhasználatban az „inputadat” természetesebb."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "high",
-      "original": "Az ütközőlemezek a leggyakoribb tömegáram-szenzorok a gabonavágó kombájnokban.",
-      "suggested": "Az ütközőlemezes szenzorok a leggyakoribb tömegáram-szenzorok a szemestermény-betakarító kombájnokban.",
-      "reason": "A gabonavágó kombájn tükörfordítás-szerű és pontatlan; a szaknyelvben a kombájn vagy szemestermény-betakarító kombájn természetesebb."
+      "original": "tápanyagelvonás helyspecifikus becslésére",
+      "suggested": "a tápanyag-kivonás helyspecifikus becslésére",
+      "reason": "A crop removal kontextusában a bevett agronómiai kifejezés inkább „tápanyag-kivonás”, nem „tápanyagelvonás”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Kezelési zónák lehatárolására használják, azonosítva a táblán belüli, hasonló hozamteljesítményű részterületeket.",
+      "suggested": "Kezelési zónák lehatárolására is használják őket, a táblán belül tartósan hasonló hozamteljesítményű részterületek azonosításával.",
+      "reason": "A jelenlegi szerkezet nehézkes; a javasolt változat gördülékenyebb és jobban visszaadja az angol jelentést."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "eredményváltozójaként",
+      "suggested": "válaszváltozójaként",
+      "reason": "A kísérleti és statisztikai szaknyelvben a „response variable” bevett magyar megfelelője inkább „válaszváltozó”."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Ahogy a szemtermést az elevátorlapátok felfelé szállítják és a szállítószalag tetejéről leröpítik, az a lemeznek ütközik.",
-      "suggested": "Ahogy a szemtermést az elevátorlapátok felfelé szállítják, majd az elevátor tetején kivetik, a termény az ütközőlemeznek csapódik.",
-      "reason": "A szállítószalag tetejéről leröpítik félrefordítás; itt elevatorról van szó, nem conveyor belt-ről. A leröpítik is pongyola."
+      "original": "kiérdemelte helyét alapvető adatrétegként",
+      "suggested": "elfoglalta helyét mint alapvető adatréteg",
+      "reason": "Az „earned its place” szó szerinti fordítása magyarul modoros; a javasolt változat természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A számláló és a nevező valós idejű mérése egy mozgó, poros, rázkódó, változó körülmények között üzemelő gépen azonban komoly mérnöki kihívás.",
+      "suggested": "A képlet számlálójának és nevezőjének valós idejű mérése egy mozgó, poros, rázkódó, változó körülmények között üzemelő gépen azonban komoly mérnöki kihívás.",
+      "reason": "A „számláló és nevező” önmagában kissé matematikai zsargonként hat; a „képlet számlálója és nevezője” természetesebb és egyértelműbb szakmai magyarban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A megjelenítésen túl a fülkei egység kezeli a kalibrálási műveleteket, és lehetővé teszi, hogy a kezelő megadja a tábla nevét, a növénykultúrát, valamint az olyan metaadatokat, mint a vágóasztal szélessége, a rakományazonosítók és a fajta neve.",
+      "suggested": "A megjelenítésen túl a fülkei egység kezeli a kalibrálást, és lehetővé teszi, hogy a kezelő megadja a tábla nevét, a termesztett növényt, valamint az olyan metaadatokat, mint a vágóasztal szélessége, a ürítésazonosítók és a fajta neve.",
+      "reason": "A „kalibrálási műveletek” kissé nehézkes; a „növénykultúra” itt tükörfordításízű; a „rakományazonosítók” pontatlan, mert a yield monitoroknál inkább load/unload/ürítés azonosítók használatosak, nem rakomány mint logisztikai egység."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "Minden hozamadatpontot földrajzi pozícióhoz kell rendelni; ezt egy differenciálisan korrigált GNSS-vevő biztosítja, amelyet általában a fülke tetejére szerelnek.",
+      "suggested": "Minden hozamadatponthoz földrajzi pozíciót kell rendelni; ezt egy differenciális korrekcióval működő GNSS-vevő biztosítja, amelyet általában a fülke tetejére szerelnek.",
+      "reason": "A „differenciálisan korrigált” érthető, de kissé tükörfordításos; a „differenciális korrekcióval működő” természetesebb magyar megfogalmazás."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "A mért erő az becsült sebességgel kombinálva tömegáramot ad.",
-      "suggested": "A mért erő és a becsült sebesség alapján meghatározható a tömegáram.",
-      "reason": "Nyelvtanilag hibás az becsült; a mondat magyarosabban is megfogalmazható."
+      "original": "Ez az eltolás, valamint az a késleltetés, amíg a szemtermés a vágóasztaltól a cséplőszerkezeten át eljut a tömegáram-érzékelőig, meghatározza, milyen pontossággal rendelhető az egyes hozammérési értékekhez a megfelelő táblabeli pozíció.",
+      "suggested": "Ez az eltolás, valamint a szemtermés vágóasztaltól a cséplőszerkezeten át a tömegáram-érzékelőig tartó útjának késleltetése meghatározza, milyen pontossággal rendelhető az egyes hozammérési értékekhez a megfelelő pozíció a táblán belül.",
+      "reason": "Az eredeti mondat nehézkes és kissé angolos szerkezetű; az átfogalmazás gördülékenyebb és természetesebb magyar szórendet ad."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Because the geometry of the elevator is known and the elevator speed is measured by a magnetic sensor on one of the drive shafts, the velocity of the grain as it strikes the plate can be estimated. The measured force, combined with the estimated velocity, yields a mass flow rate.",
+      "suggested": "Because the geometry of the elevator is known and elevator speed is measured, the grain velocity at the impact plate can be estimated or empirically calibrated. In practice, yield monitors infer mass flow from the impact signal together with elevator speed and machine-specific calibration, rather than from a purely direct force-and-velocity calculation.",
+      "reason": "A kombájnos hozammérők tömegáram-becslése jellemzően erősen empirikus kalibráción alapul; a szöveg túlzottan mechanisztikus, mintha a tömegáram közvetlenül számolható lenne az erőből és a sebességből."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Optical sensors are the standard technology for cotton yield monitoring because cotton has so little mass per unit volume that an impact plate does not generate a reliable signal.",
+      "suggested": "Optical and microwave-based sensors have both been used in cotton yield monitoring, because cotton’s low bulk density makes conventional impact-based sensing less suitable.",
+      "reason": "A \"standard technology\" túl kategorikus állítás; a gyapothozamnál több érzékelési elv is elterjedt, gyártótól és generációtól függően."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Microwave sensors work on a similar principle but use low-energy microwave radiation instead of visible light. Microwave sensors transmit beams of energy that illuminate the stream of flowing material; the amount of energy reflected back increases with the density of material in the duct.",
+      "suggested": "Microwave sensors use microwave energy to sense the amount or density of material in the duct, typically through attenuation or related dielectric effects rather than simply visible-light-like reflection.",
+      "reason": "A mikrohullámú anyagérzékelés leírása leegyszerűsítő és részben félrevezető; ezek a rendszerek gyakran áthatoláson/csillapításon vagy dielektromos kölcsönhatáson alapulnak, nem pusztán visszaverődésen."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "Because temperature also affects dielectric properties, a thermocouple is integrated into the moisture sensor to compensate for temperature variations during harvest.",
+      "suggested": "Because temperature also affects dielectric properties, a temperature sensor is integrated into the moisture sensor to compensate for temperature variations during harvest.",
+      "reason": "A \"thermocouple\" túl specifikus és nem általánosan igaz; különféle hőmérséklet-érzékelőket alkalmaznak, nem feltétlenül termoelemet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "gabonavágó kombájnokban",
+      "suggested": "gabonakombájnokban",
+      "reason": "A \"gabonavágó kombájn\" nehézkes, nem természetes magyar szakkifejezés; a bevett forma a \"gabonakombájn\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A tisztamagelevátor teteje közelében van felszerelve.",
+      "suggested": "A tisztaszem-elevátor felső részén helyezkedik el.",
+      "reason": "A \"tisztamagelevátor\" nem szerencsés alak; a magyar szaknyelvben a \"tisztaszem-elevátor\" természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a termény az ütközőlemeznek csapódik",
+      "suggested": "a szemtermés az ütközőlemezre csapódik",
+      "reason": "Az angol szerkezet tükörfordítása; magyarul természetesebb az \"ütközőlemezre csapódik\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "terhelésmérő cella",
+      "suggested": "mérőcella",
+      "reason": "A \"load cell\" magyarul szakmailag természetesebben \"mérőcella\"; a \"terhelésmérő cella\" nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "mert ezek elég sűrűek ahhoz, hogy mérhető ütközést generáljanak",
+      "suggested": "mert ezek térfogattömegük alapján elegendő ütközési jelet adnak",
+      "reason": "A \"generál\" itt hunglish hatású; műszakibb és természetesebb a \"jelet adnak\"."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
       "original": "A fotoelektromos (optikai) szenzorok a fénynyalábon áthaladó anyag térfogatát becsülik.",
-      "suggested": "A fotoelektromos (optikai) szenzorok a fénynyalábot megszakító anyag térfogatát becsülik.",
-      "reason": "Nem az anyag halad át a fénynyalábon mint közegen, hanem megszakítja azt; ez természetesebb és pontosabb megfogalmazás."
+      "suggested": "A fotoelektromos (optikai) szenzorok a fénysugár megszakításából becslik az áthaladó anyag térfogatát.",
+      "reason": "Pontosabb és természetesebb magyar megfogalmazás; nem maga az anyag \"a fénynyalábon áthaladó\"."
     },
     {
       "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A nyaláb takarásban és szabadon töltött ideje közötti arány arányos az áthaladó anyag térfogatával.",
-      "suggested": "A nyaláb kitakart és szabad állapotban töltött idejének aránya arányos az áthaladó anyag térfogatával.",
-      "reason": "A takarásban töltött ideje hunglish jellegű; a kitakart állapot természetesebb műszaki magyar."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "Az optikai szenzorok a gyapothozam-monitorozás standard technológiája",
-      "suggested": "Az optikai szenzorok a gyapothozam mérésének elterjedt technológiái",
-      "reason": "A monitorozás és standard technológia anglicizáló, kevésbé természetes magyar szaknyelv."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "a visszavert energia mennyisége a csatornában lévő anyag sűrűségével nő",
-      "suggested": "a visszavert energia mennyisége a csatornában áramló anyag sűrűségének növekedésével nő",
-      "reason": "Pontosabb és természetesebb mondatszerkezet."
+      "category": "word_order",
+      "severity": "low",
+      "original": "A nyaláb kitakart és szabad állapotban töltött idejének aránya arányos az áthaladó anyag térfogatával.",
+      "suggested": "A nyaláb kitakart, illetve szabad állapotban töltött idejének aránya arányos az áthaladó anyag térfogatával.",
+      "reason": "A \"illetve\" javítja a tagolást és a természetességet."
     },
     {
       "language": "hu",
       "category": "terminology",
+      "severity": "medium",
+      "original": "A szenzorok energianyalábokat bocsátanak ki, amelyek megvilágítják az áramló anyag sugárát",
+      "suggested": "A szenzorok mikrohullámú energiát bocsátanak a csatornában áramló anyagra",
+      "reason": "Az \"anyag sugara\" hibás tükörfordítás, a \"megvilágítják\" is optikai jellegű szóhasználat; mikrohullámnál ez pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
       "severity": "medium",
       "original": "A gamma-sugár csillapításos szenzorok",
       "suggested": "A gamma-sugárzás csillapításán alapuló szenzorok",
-      "reason": "A csillapításos szenzorok nehézkes, kevésbé természetes terminus."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "Az adagolócsiga aljára szerelve egy lapátkerék szabályozott sebességgel forog.",
-      "suggested": "A kirakodócsiga alsó részén elhelyezett lapátkerék szabályozott sebességgel forog.",
-      "reason": "A loading auger itt inkább kirakodócsiga, nem adagolócsiga; az eredeti fordítás műszakilag félrevezető lehet."
+      "reason": "Magyarul természetesebb és világosabb szerkezet."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "Mivel a lapátok közötti térfogat ismert, az összes gabonatérfogat egyszerűen a lapátonkénti térfogat és a fordulatok számának szorzata.",
-      "suggested": "Mivel a lapátok közötti térfogat ismert, az összes szállított terménytérfogat a kamránkénti térfogat és a fordulatok számának szorzataként adódik.",
-      "reason": "A gabonatérfogat szóhasználat darabos; a kamránkénti térfogat pontosabban írja le a mérési elvet."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "mivel a gabonát szabványos nedvességszinten kereskedik és jelentik",
-      "suggested": "mivel a gabonával szabványos nedvességtartalomra átszámítva kereskednek, és a hozamot is ezen a nedvességszinten adják meg",
-      "reason": "A jelentik itt félrefordítás; a reported jelentése inkább megadják/kimutatják. A kereskedik is hibás személytelen szerkezetben."
+      "original": "a tömeg stabil függvénye",
+      "suggested": "elsősorban a tömegtől függ",
+      "reason": "A \"stabil függvénye\" tükörfordításízű és magyartalan ebben a kontextusban."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A hozammérőnek a terepen mért nedves gabona tömegét a piaci nedvesség egyenértékű tömegére kell átszámítania.",
-      "suggested": "A hozammérőnek a terepen mért nedves gabona tömegét a piaci nedvességtartalomnak megfelelő tömegre kell átszámítania.",
-      "reason": "A piaci nedvesség egyenértékű tömegére tükörfordítás; magyarul a megfelelő tömegre természetes."
+      "original": "a térfogatos mérés egy további megközelítését kínálják",
+      "suggested": "a térfogatmérés egy másik megoldását jelentik",
+      "reason": "A \"megközelítését kínálják\" angolos, körülményes szerkezet."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "eltolva az alkalmazott feszültség és az áram közötti fáziskapcsolatot",
-      "suggested": "megváltoztatva az alkalmazott feszültség és az áram közötti fáziskülönbséget",
-      "reason": "A fáziskapcsolat itt nem megfelelő műszaki kifejezés; a fáziskülönbség a helyesebb."
+      "original": "az összes szállított terménytérfogat",
+      "suggested": "az összes áthaladó terménytérfogat",
+      "reason": "A szenzor nem feltétlenül \"szállít\", hanem az átáramló mennyiséget méri; ez pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a gabonával szabványos nedvességtartalomra átszámítva kereskednek",
+      "suggested": "a gabonával szabványos nedvességtartalomra átszámított tömeg alapján kereskednek",
+      "reason": "Az eredeti mondat kissé pontatlan és angolos; valójában a tömeget számítják át standard nedvességre."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "piaci nedvességtartalom",
+      "suggested": "szabványos nedvességtartalom",
+      "reason": "A magyar agrárszaknyelvben a \"szabványos nedvességtartalom\" pontosabb, mint a \"piaci\"."
     },
     {
       "language": "hu",
       "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "egy hőelem van beépítve a nedvességszenzorba",
-      "suggested": "egy hőmérséklet-érzékelő van beépítve a nedvességszenzorba",
-      "reason": "A thermocouple szó szerinti fordítása hőelem, de a gyakorlatban nem minden ilyen szenzor kifejezetten hőelemet használ; az általánosabb hőmérséklet-érzékelő biztonságosabb és pontosabb."
+      "severity": "low",
+      "original": "egy hőmérséklet-érzékelő van beépítve a nedvességszenzorba",
+      "suggested": "a nedvességszenzorba hőmérséklet-érzékelőt építenek be",
+      "reason": "Stilisztikailag feszesebb, és elkerüli a felesleges létigés szerkezetet."
     },
     {
       "language": "hu",
-      "category": "mistranslation",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a magtartályban lévő feltöltőcsigán",
+      "suggested": "a magtartályban lévő feltöltőcsigánál",
+      "reason": "A szenzor jellemzően nem magán a csigán, hanem annak környezetében/mellett helyezkedik el; ez pontosabb megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
       "severity": "high",
-      "original": "ahol a gabonaáram egy részét mintázza, vagy a gabonatartály belsejében, a szökőkútcsigán",
-      "suggested": "ahol a gabonaáram egy részéből mintát vesz, vagy a magtartályban lévő feltöltőcsigán",
-      "reason": "A mintázza hibás fordítás a samples helyett. A fountain auger bevett magyar megfelelője inkább feltöltőcsiga, a szökőkútcsiga tükörfordítás."
+      "original": "potenciométer vagy elektronikus kapcsoló az ferdefelhordón",
+      "suggested": "potenciométer vagy elektronikus kapcsoló a ferdefelhordón",
+      "reason": "Nyelvtani hiba: az „az ferdefelhordón” helytelen, helyesen „a ferdefelhordón”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a vágóasztal „lent\" (betakarítási) vagy „fent\" (fordulási) helyzetben van-e",
+      "suggested": "a vágóasztal „lent” (betakarítási) vagy „fent” (forduló) helyzetben van-e",
+      "reason": "A „fordulási helyzet” tükörfordítás jellegű; mezőgazdasági szaknyelvben természetesebb a „forduló helyzet” vagy egyszerűen a táblavégi forduló említése."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a vágóasztal szélességet",
+      "suggested": "a vágóasztal szélességét",
+      "reason": "Raghiányos szerkezet; tárgyeset szükséges a felsorolásban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A piaci szabvány szerinti nedvességtartalomra történő korrekció és a betakarított területre vetítés után ez az adatpont körülbelül 45,7 bushel/acre hozamnak felel meg.",
+      "suggested": "A piaci szabvány szerinti nedvességtartalomra korrigálva, majd a betakarított területre vetítve ez az adatpont körülbelül 45,7 bushel/acre hozamot ad.",
+      "reason": "A jelenlegi mondat nehézkes és részben tükörfordítás. A javított változat természetesebb magyar szaknyelvi megfogalmazás."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "low",
-      "original": "A kalibráció több gabonamminta begyűjtését jelenti",
-      "suggested": "A kalibráció több gabonaminta begyűjtését jelenti",
-      "reason": "Elütés: gabonamminta helyett gabonaminta."
+      "original": "Az összes szenzor működése mellett a hozammérő rendszeres időközönként -- jellemzően másodpercenként -- számít hozamértéket.",
+      "suggested": "Amikor az összes szenzor működik, a hozammérő rendszeres időközönként -- jellemzően másodpercenként -- számít hozamértéket.",
+      "reason": "Az „Az összes szenzor működése mellett” szerkezet kissé idegenszerű; a javított változat természetesebb magyar mondatindítás."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "An **elevator speed sensor**, usually a magnetic pickup on a separator shaft, measures the speed of the clean grain elevator chain, which factors into mass flow calculations.",
-      "suggested": "An **elevator speed sensor**, often a magnetic pickup monitoring a clean-grain elevator shaft or chain speed, is used on some systems as a supporting input for mass flow estimation and diagnostics.",
-      "reason": "Not all yield monitors directly use clean grain elevator speed in mass flow calculations, and the sensor is not universally mounted on a separator shaft. The original wording is too specific and implies a universal design."
+      "severity": "low",
+      "original": "Each data point records, at minimum, the geographic coordinates, the mass flow rate, the grain moisture content, the ground speed, the header width, and the distance traveled during the logging interval.",
+      "suggested": "Each data point typically records, at minimum, the geographic coordinates, the mass flow rate, the grain moisture content, the ground speed, and header status or swath/header width information; distance traveled is usually derived from speed and time rather than stored as a separate primary sensor value in every system.",
+      "reason": "A felsorolás általában helyes, de technikailag kissé túl kategorikus: a distance traveled sok rendszerben számított érték, nem feltétlenül külön rögzített alapváltozó minden adatpontban."
     },
     {
       "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "On cotton harvesters, a **fan speed sensor** measures air velocity through the conveyance duct to improve the accuracy of material flow estimates.",
-      "suggested": "On cotton harvesters, a **fan speed sensor** monitors fan rotational speed, which is used as an indirect indicator to help estimate material flow through the conveyance system.",
-      "reason": "A fan speed sensor measures fan RPM, not air velocity directly. Air velocity may be inferred, but the original statement is technically inaccurate."
+      "category": "dubious_claim",
+      "severity": "low",
+      "original": "On cotton harvesters, a fan speed sensor monitors fan rotational speed, which is used as an indirect indicator to help estimate material flow through the conveyance system.",
+      "suggested": "On some cotton harvesters, a fan speed sensor monitors fan rotational speed, which may be used as an indirect supporting indicator in estimating material flow through the conveyance system.",
+      "reason": "Az állítás valószínűleg helyes, de túl általános. A gyapotszedő gépek érzékelőelrendezése gyártó- és rendszerfüggő, ezért a „some” és „may be used” óvatosabb, pontosabb megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "high",
-      "original": "adagolóházon",
-      "suggested": "ferdefelhordón",
-      "reason": "A combine header position sensor is typically associated with the feeder house; in Hungarian agricultural terminology, „ferdefelhordó” is the standard term, while „adagolóház” is not appropriate here."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Ez kritikus fontosságú az adatgyűjtés elindításához és leállításához a táblamenetszélek és a fordulók határán, és megakadályozza a nulla hozamú pontok rögzítését a fordulók során.",
-      "suggested": "Ez alapvető az adatgyűjtés indításához és leállításához a menetek végén, és megakadályozza, hogy a rendszer a táblavégi fordulókban nulla hozamú pontokat rögzítsen.",
-      "reason": "A „táblamenetszélek és a fordulók határán” tükörfordítás-szerű és nehézkes. A javított változat természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Az **elevátor-sebességérzékelő**, általában mágneses érzékelő a szeparátor-tengelyen, méri a tisztamagelevátor lánc sebességét, ami a tömegáram-számítások tényezője.",
-      "suggested": "Az **elevátorsebesség-érzékelő**, gyakran mágneses jeladó, a tisztamag-elevátor tengelyének vagy láncának sebességét figyeli, és egyes rendszerekben kiegészítő adatot ad a tömegáram becsléséhez.",
-      "reason": "A „tisztamagelevátor” hibás összetétel, helyesen „tisztamag-elevátor”. A „szeparátor-tengelyen” túl specifikus és az angol eredetiben is vitatható. A mondat szakmailag pontosabb és természetesebb lett."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Gyapotszedő gépeken a **ventilátorsebesség-érzékelő** a szállítócsatorna légáramlási sebességét méri az anyagáramlás-becslés pontosságának javítása érdekében.",
-      "suggested": "Gyapotszedő gépeken a **ventilátorsebesség-érzékelő** a ventilátor fordulatszámát méri, amely közvetett módon segíti a szállítórendszer anyagáramának becslését.",
-      "reason": "A ventilátorsebesség-érzékelő nem a légáramlási sebességet, hanem a ventilátor fordulatszámát méri."
-    },
-    {
-      "language": "hu",
-      "category": "passive_voice",
-      "severity": "medium",
-      "original": "Ezekből az értékekből területegységre jutó hozamot számítanak.",
-      "suggested": "A rendszer ezekből az értékekből számítja ki a területegységre jutó hozamot.",
-      "reason": "Az általános alanyos, személytelen szerkezet helyett a cselekvő megfogalmazás természetesebb és pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "Egy jellemző szójababaratási adatrekord például 13,60 font/másodperc tömegáramot mutathat 9,3%-os nedvességnél, miközben a kombájn 77 hüvelyket halad egy egymásodperces ciklus alatt, 420 hüvelyk vágóasztal-szélességgel.",
-      "suggested": "Egy tipikus szójabetakarítási adatrekord például 13,60 font/másodperc tömegáramot mutathat 9,3%-os szemnedvesség mellett, miközben a kombájn egy másodperc alatt 77 hüvelyket halad, 420 hüvelykes vágóasztal-szélességgel.",
-      "reason": "A „szójababaratási” elírás. A „nedvességnél” pontatlan, a gabonára/szemterményre vonatkozóan a „szemnedvesség” természetesebb. A mondat szórendje is javításra szorult."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A piaci nedvességre korrigálás és a learatott területtel való osztás után ez az egyetlen adatpont körülbelül 45,7 bushel/acre hozamot ad.",
-      "suggested": "A piaci szabvány szerinti nedvességtartalomra történő korrekció és a betakarított területre vetítés után ez az adatpont körülbelül 45,7 bushel/acre hozamnak felel meg.",
-      "reason": "Az eredeti mondat angolos és nehézkes. A „hozamot ad” kevésbé természetes, mint a „hozamnak felel meg”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Egy tábla betakarítása során több ezer ilyen pont halmozódik fel, és ezek alkotják a nyersanyagot, amelyből a hozamtérkép felépül.",
-      "suggested": "Egy tábla betakarítása során több ezer ilyen adatpont gyűlik össze; ezek szolgálnak a hozamtérkép alapjául.",
-      "reason": "A „halmozódik fel” és „nyersanyagot, amelyből ... felépül” tükörfordítás-szerű. A javított változat tömörebb és természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A modern hozammérők mérnöki kifinomultsága ellenére az általuk előállított adatok soha nem tökéletesek.",
-      "suggested": "A modern hozammérők műszaki fejlettsége ellenére az általuk szolgáltatott adatok soha nem tökéletesek.",
-      "reason": "A „mérnöki kifinomultság” és az „előállított adatok” angolos, nehézkes megfogalmazás; magyar szaknyelvben természetesebb a „műszaki fejlettség” és a „szolgáltatott adatok”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A hozammérő hibák annyira elterjedtek és annyira következményesek, hogy forrásaik és nagyságrendjük megértése a hozamadatok bármely érdemi felhasználásának előfeltétele.",
-      "suggested": "A hozammérési hibák annyira gyakoriak és annyira jelentősek, hogy forrásaik és nagyságuk ismerete alapfeltétele a hozamadatok érdemi felhasználásának.",
-      "reason": "A „hozammérő hibák” félreérthető, mintha a műszer hibáiról lenne szó; itt inkább „hozammérési hibák” a pontos. A „következményesek” tükörfordítás, magyarul „jelentősek” természetesebb."
+      "original": "magtartályonkénti szinten",
+      "suggested": "magtartály-töltet szintjén",
+      "reason": "A grain-tank-load basis szakszerűbb magyar megfelelője a „magtartály-töltet szintjén”; a jelenlegi forma nehézkes és kevésbé természetes."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "gabonatartály-töltet szintjén",
-      "suggested": "magtartályonkénti szinten",
-      "reason": "A „grain-tank-load basis” magyar szaknyelvben természetesebben „magtartályonként” vagy „magtartály-töltetenként” adható vissza; a „gabonatartály-töltet szintjén” nehézkes."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "értékük az összesítésben és a térbeli mintázatfelismerésben rejlik",
-      "suggested": "értékük az aggregált értékelésben és a térbeli mintázatok felismerésében van",
-      "reason": "A „térbeli mintázatfelismerés” túl szó szerinti; magyarul természetesebb a „térbeli mintázatok felismerése”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "egy könnyű és egy nehéz töltet",
-      "suggested": "egy kis és egy nagy terhelésű mérés",
-      "reason": "A „light load / heavy load” itt nem fizikai töltet súlyára, hanem alacsony és magas anyagáramú kalibrációs pontra utal. A „könnyű/nehez töltet” pontatlan és nem szakszerű."
+      "original": "Az ütközőlemezes tömegáram-szenzorok nemlineáris válaszfüggvénnyel rendelkeznek",
+      "suggested": "Az ütközőlemezes tömegáram-szenzorok válasza nemlineáris",
+      "reason": "A „válaszfüggvénnyel rendelkeznek” tükörfordítás-szerű és nehézkes; a rövidebb forma természetesebb szakmai magyar."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "közbülső áramlási sebességeknél",
-      "suggested": "közepes anyagáramoknál",
-      "reason": "A tömegáram-szenzoroknál a „flow rate” magyarul inkább „anyagáram” vagy „tömegáram”, nem „áramlási sebesség”."
+      "original": "egy kis és egy nagy terhelésű mérés",
+      "suggested": "egy kis terhelésű és egy nagy terhelésű kalibrációs mérés",
+      "reason": "Pontosabb és természetesebb megfogalmazás; az eredeti kissé hiányos."
     },
     {
       "language": "hu",
       "category": "word_order",
-      "severity": "medium",
-      "original": "minden növénytípusra el kell végezni",
-      "suggested": "minden betakarított növénykultúrára külön el kell végezni",
-      "reason": "A hozammérő-kalibrációt tipikusan növényfajonként/kultúránként külön végzik; a jelenlegi megfogalmazás általános és kissé bizonytalan."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
       "severity": "high",
-      "original": "ha gépalkatrészek cserélődnek",
-      "suggested": "ha a gép fontos alkatrészeit kicserélik",
-      "reason": "A „cserélődnek” nem természetes ebben a műszaki kontextusban; a csere aktív beavatkozás."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Az adagolócsiga-szárnyak cseréje vagy a tisztamagelevátor sebességbeállításának módosítása",
-      "suggested": "A csigalevél cseréje vagy a tisztamag-elevátor fordulatszámának módosítása",
-      "reason": "Az „auger flighting” helyesebb megfelelője „csigalevél”, nem „adagolócsiga-szárnyak”. A „speed setting” itt inkább fordulatszám-beállítás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "szezonban legalább egyszer ellenőrizni kell kalibrált asztali mérővel",
-      "suggested": "szezononként legalább egyszer ellenőrizni kell egy kalibrált, asztali nedvességmérővel",
-      "reason": "A jelenlegi változat hiányos és angolos; a műszer típusa is pontosítandó."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "A gabonaáramlás a kombájnon keresztül diffúz folyamat",
+      "original": "A szemtermés áthaladása a kombájnon nem azonnali folyamat, hanem jelentős időkéséssel jár, jelentős időkéséssel",
       "suggested": "A szemtermés áthaladása a kombájnon nem azonnali folyamat, hanem jelentős időkéséssel jár",
-      "reason": "A „diffúz folyamat” ebben a formában félrevezető műszaki szóhasználat; a lényeg a rendszer késleltetése és kiegyenlítő hatása."
+      "reason": "Szó szerinti ismétlés maradt a szövegben."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "felérjen a tisztamagelevátor tömegáram-szenzorjához",
+      "suggested": "eljusson a tisztamag-elevátor tömegáram-szenzorához",
+      "reason": "A „tisztamagelevátor” hibás összetétel; a bevett forma „tisztamag-elevátor”. Az „eljusson” természetesebb, mint a „felérjen”."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "kevesebb talajt fed le",
-      "suggested": "kisebb területet takar be",
-      "reason": "A „ground is being covered” szó szerinti fordítása; magyarul területet takar be vagy kisebb területet arat le."
+      "original": "de a területszámítás csökken, mert kisebb területet takar be",
+      "suggested": "de az egységnyi idő alatt betakarított terület csökken",
+      "reason": "Az „area calculation shrinks” szó szerinti fordítása magyarul nem természetes; itt a ténylegesen számított területteljesítmény csökkenéséről van szó."
     },
     {
       "language": "hu",
-      "category": "passive_voice",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A hozamegyenlet a tömeget területtel osztja, és a terület a vágóasztal szélesség és a megtett távolság szorzata.",
+      "suggested": "A hozam számítása a tömeg és a terület hányadosán alapul, a terület pedig a vágóasztal szélességének és a megtett távolságnak a szorzata.",
+      "reason": "Nyelvileg természetesebb, és javítja a hiányzó ragot is („szélességének”)."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "hibás sortszámot",
+      "suggested": "hibás sorszámot",
+      "reason": "A „number of rows” itt a betakarított sorok számára utal; magyarul „sorszám” félrevezető lenne általánosan, de a jelenlegi „sortszám” sem szabványos. Precízebb lenne: „hibás sorszámot vagy hibás betakarítási szélességet ad meg”, illetve kukoricánál „hibás sorszámot”. Az eredeti forma terminológiailag bizonytalan."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "ráaratásos menet",
+      "suggested": "tisztázó menet",
+      "reason": "A cleanup pass magyar megfelelőjeként a „tisztázó menet” természetesebb és szakmailag érthetőbb; a „ráaratásos menet” esetlen."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a termés már eltűnt",
+      "suggested": "a terményt onnan már betakarították",
+      "reason": "Az eredeti túl informális és pontatlan; szakmai szövegben célszerűbb a pontosabb megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "a legtöbb tábla szintű mintázathoz képest",
+      "suggested": "a legtöbb táblaszintű mintázathoz képest",
+      "reason": "Az angol szerkezet szó szerinti átvétele helyett a magyar összetett melléknév a természetes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A gabona vágóasztalon történő levágása",
+      "suggested": "A termény vágóasztalnál történő levágása",
+      "reason": "A „grain” itt nem feltétlenül csak gabonát jelent, hanem általánosabban a betakarított terményt; a magyar változat így túl szűkítő lehet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "„szemáram-késleltetés\" paraméter",
+      "suggested": "„anyagáram-késleltetés” paraméter",
+      "reason": "A yield monitoroknál a bevettebb általános kifejezés az „anyagáram-késleltetés”; a „szemáram” szűkebb és kevésbé szokásos."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A lejtőn történő betakarítás a gabonát az elevátorlapátok egyik oldalára tolja, befolyásolva mind az ütközőlemezes, mind az optikai szenzorok pontosságát.",
+      "suggested": "Lejtőn végzett betakarításkor a gabona az elevátorlapátok egyik oldalára húzódhat, ami rontja az ütközőlemezes és az optikai szenzorok pontosságát is.",
+      "reason": "Természetesebb magyar szórend és megfogalmazás; a „történő” szerkezet nehézkes, a „tolja” helyett a „húzódhat” pontosabban írja le a jelenséget."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A gabona hektolitertömegének (térfogattömegének) táblán belüli változása azt jelenti, hogy egy adott gabonatérfogat nem mindig tartalmazza ugyanazt a tömeget, ami hibát okoz a térfogatalapú szenzorok méréseiben.",
+      "suggested": "A gabona hektolitertömegének (térfogattömegének) táblán belüli változása miatt azonos térfogatú gabona nem mindig azonos tömegű, ami hibát okoz a térfogatalapú szenzorok mérésében.",
+      "reason": "Tömörebb és szakmailag természetesebb megfogalmazás; az „egy adott gabonatérfogat” és a „méréseiben” itt körülményes."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A megdőlt vagy összegabalyodott növényállomány egyenetlenül adagolódhat a kombájnba, a szemáramlás ingadozását okozva, amelyek meghaladják a szenzor követőképességét.",
+      "suggested": "A megdőlt vagy összegabalyodott állomány egyenetlenül juthat be a kombájnba, ami a szemáramlás hirtelen ingadozását okozhatja, és ez meghaladhatja a szenzor követőképességét.",
+      "reason": "Az „adagolódhat a kombájnba” tükörfordításízű, a többes számú „amelyek” nyelvtanilag hibás előzményre utal, és a mondat magyarul gördülékenyebben fogalmazható."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
       "severity": "low",
-      "original": "alulbecsült hozamot eredményezve",
-      "suggested": "ezért a rendszer alulbecsüli a hozamot",
-      "reason": "A befejező igenévi szerkezet angolos és nehézkes; az aktív, egyszerű mondat természetesebb."
+      "original": "A rendkívül nedves vagy száraz gabona befolyásolja a nedvességszenzor pontosságát, és megváltoztathatja a gabona mechanikai viselkedését az ütközőlemezen is.",
+      "suggested": "A rendkívül nedves vagy száraz szemtermény befolyásolja a nedvességszenzor pontosságát, és az ütközőlemezen a termény mechanikai viselkedését is megváltoztathatja.",
+      "reason": "A „szemtermény” ebben a műszaki kontextusban pontosabb lehet, és a mondat szórendje természetesebb."
     },
     {
-      "language": "hu",
-      "category": "terminology",
+      "language": "en",
+      "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "behatol az álló állományba vagy elhagyja azt",
-      "suggested": "belép az álló növényállományba, illetve elhagyja azt",
-      "reason": "A „behatol” ebben a mezőgazdasági kontextusban nem szerencsés; a „növényállomány” pontosabb szakkifejezés."
+      "original": "Published cleaning algorithms typically remove between ten and twenty percent of the raw data points",
+      "suggested": "Published cleaning algorithms often remove a substantial share of raw data points, commonly around 10-20%, depending on crop, sensor setup, field conditions, and the cleaning rules used.",
+      "reason": "A 10-20% removal rate is plausible but too universal as stated; reported rates vary considerably across studies, crops, monitors, and filtering protocols."
     },
     {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "high",
-      "original": "### Vágóasztal szélesség és átfedési hibák",
-      "suggested": "### A vágóasztal szélességéből és az átfedésekből eredő hibák",
-      "reason": "A cím jelenlegi formája magyartalan; birtokos szerkezetben természetesebb."
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "For yield, the upper limit should be set at the known climatic-genetic yield potential of the crop at that location",
+      "suggested": "For yield, the upper limit should be set using agronomically plausible values for the crop and field, informed by local experience, historical records, and, where available, crop models.",
+      "reason": "\"Known climatic-genetic yield potential\" is not a standard operational threshold for routine yield-map cleaning and is too rigidly phrased for practical filtering."
     },
     {
-      "language": "hu",
-      "category": "terminology",
+      "language": "en",
+      "category": "technical_inaccuracy",
       "severity": "high",
-      "original": "Ha a kezelő rossz sorszámot vagy munkaszélességet ad meg",
-      "suggested": "Ha a kezelő hibás sortszámot vagy munkaszélességet ad meg",
-      "reason": "A „number of rows” itt a betakarított sorok számára utal; a „sorszám” jelentése más."
+      "original": "If the measured yield falls outside an acceptable local prediction interval, the point is discarded. This step is particularly effective at removing small patches or narrow strips of extreme values caused by planter skips, localized lodging, herbicide damage, or sudden shifts in combine speed.",
+      "suggested": "If the measured yield falls outside an acceptable local prediction interval, the point may be flagged for removal or further review. Care is needed, because true agronomic features such as planter skips, localized lodging, or herbicide injury can also produce legitimate local extremes.",
+      "reason": "The original wording risks treating real within-field variability as error. Local outlier filters can remove genuine agronomic signals if applied too aggressively."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "Finomabban, amikor a kombájn nem a teljes vágóasztal-szélességben arat",
-      "suggested": "Kevésbé nyilvánvaló eset, amikor a kombájn nem a vágóasztal teljes szélességében arat",
-      "reason": "A „more subtly” szó szerinti fordítása („finomabban”) hibás ebben az összefüggésben."
+      "original": "a térképezés, elemzés vagy gazdálkodási döntések számára való felhasználás előtt",
+      "suggested": "a térképezés, az elemzés vagy a gazdálkodási döntésekben való felhasználás előtt",
+      "reason": "A \"számára való felhasználás\" tükörfordításos és nehézkes; a javított változat természetesebb magyar szaknyelvi megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "takarékmenet",
-      "suggested": "ráaratásos menet",
-      "reason": "A „cleanup pass” itt nem általános „takarékmenet”, hanem olyan menet, amikor a gép a teljes munkaszélességnél kisebb sávot arat le; a jelenlegi fordítás nem elég egyértelmű."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "amely a szomszédos menetek átfedettnek vagy hézagosnak tűnhetnek",
-      "suggested": "ami miatt a szomszédos menetek átfedőnek vagy éppen hézagosnak tűnhetnek",
-      "reason": "Nyelvtani hiba: az „amely” után a mondat szerkezete hibás. Az okhatározói kapcsolatot is pontosabban kell visszaadni."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "gabonaáramlási késleltetés",
-      "suggested": "szemáram-késleltetés",
-      "reason": "A yield monitorok beállításánál a bevett rövidebb műszaki kifejezés a „szemáram-késleltetés”; a jelenlegi forma nehézkes."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A gabona hektolitertömegének (sűrűségének) táblán belüli változása",
-      "suggested": "A gabona hektolitertömegének (térfogattömegének) táblán belüli változása",
-      "reason": "A hektolitertömeg nem azonos a fizikai értelemben vett sűrűséggel; magyar szaknyelvben pontosabb a „térfogattömeg”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "ami hibát visz a térfogatalapú szenzorok méréseibe",
-      "suggested": "ami hibát okoz a térfogatalapú szenzorok méréseiben",
-      "reason": "A „hibát visz ... méréseibe” angolos, kevésbé természetes magyar megfogalmazás."
+      "original": "GPS-csúszásból",
+      "suggested": "GPS-eltérésből",
+      "reason": "A \"GPS-csúszás\" nem szerencsés szakkifejezés ebben a kontextusban; magyarul természetesebb az \"eltérés\", angol terminus esetén pedig akár \"GPS drift\" is maradhatna."
     },
     {
       "language": "hu",
       "category": "word_order",
       "severity": "medium",
-      "original": "áramlási hullámokat és apályt okozva",
-      "suggested": "a szemáramlás ingadozását okozva",
-      "reason": "Az „áramlási hullámok és apály” tükörfordítás-szerű és szakszerűtlen; a jelenséget magyarul természetesebben „szemáramlás ingadozása”-ként írjuk le."
+      "original": "Minden menet első néhány másodperce (jellemzően hat-tizenkét másodperc, a kombájn modelljétől és a növénykultúrától függően) és az utolsó néhány másodpercét is el kell távolítani.",
+      "suggested": "Minden menet első néhány másodpercét (jellemzően hat-tizenkét másodpercet, a kombájn modelljétől és a növénykultúrától függően), valamint az utolsó néhány másodpercét is el kell távolítani.",
+      "reason": "Az eredeti mondat nyelvtanilag hibás: az első tag alanyesetben áll, miközben tárgyeset szükséges."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "A megdőlt vagy összecsomósodott növényállomány",
-      "suggested": "A megdőlt vagy összegabalyodott növényállomány",
-      "reason": "Az „összecsomósodott” itt pontatlan; betakarítási környezetben a lodged/tangled crop megfelelőbb magyar megfelelője az „összegabalyodott”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "A vágóasztal-fent pontok eltávolítása.",
-      "suggested": "A felemelt vágóasztallal rögzített pontok eltávolítása.",
-      "reason": "A „vágóasztal-fent pontok” tükörfordítás és nem természetes magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "passive_voice",
-      "severity": "medium",
-      "original": "Minden adat, amelyet a vágóasztal felemelt helyzetében rögzítettek, elvetésre kerül.",
-      "suggested": "Minden, felemelt vágóasztal mellett rögzített adatot el kell vetni.",
-      "reason": "A „kerül + -ásra/-ésre” típusú szenvedő szerkezet kerülendő; az aktívabb megfogalmazás természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A menetkezdeti és menetvégi tranziens szakaszok eltávolítása.",
-      "suggested": "A menetek eleji és végi átmeneti szakaszok eltávolítása.",
-      "reason": "A „tranziens szakasz” érthető, de magyar szakkönyvben az „átmeneti szakasz” természetesebb és kevésbé hunglish."
-    },
-    {
-      "language": "hu",
-      "category": "passive_voice",
-      "severity": "medium",
-      "original": "az utolsó néhány másodperce eltávolításra kerül",
-      "suggested": "az utolsó néhány másodpercét is el kell távolítani",
-      "reason": "Kerülendő a szenvedő szerkezet; az aktív forma gördülékenyebb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a kultúrától függően",
-      "suggested": "a növénykultúrától függően",
-      "reason": "A „kultúra” önmagában kissé pontatlan; agronómiai szövegben a „növénykultúra” egyértelműbb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Az egyhelyen lévő és átfedő pontok eltávolítása.",
-      "suggested": "Az azonos helyen lévő és az átfedésből származó pontok eltávolítása.",
-      "reason": "Az „egyhelyen lévő” nem természetes magyar kifejezés ebben a kontextusban."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "GPS-csúszás",
-      "suggested": "GPS-eltolódás",
-      "reason": "A „GPS-csúszás” tükörfordítás jellegű; a „GPS-eltolódás” vagy „helymeghatározási eltolódás” természetesebb magyarul."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "gabonaáram",
-      "suggested": "szemáram",
-      "reason": "A hozammérő rendszerekben a „grain flow” bevett magyar megfelelője inkább „szemáram”, nem „gabonaáram”."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A hozam felső határát az adott helyen a kultúra ismert klimatikus-genetikai hozampotenciáljára kell beállítani",
-      "suggested": "A hozam felső határát az adott helyen ismert, klimatikus és genetikai tényezők által meghatározott hozampotenciálhoz kell igazítani",
-      "reason": "Az eredeti szerkezet nehézkes és részben tükörfordítás; a javított változat természetesebb magyar szórendű."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "történelmi adatokból",
-      "suggested": "korábbi adatokból",
-      "reason": "A „historical records” itt nem történettudományi értelemben vett „történelmi”, hanem korábbi üzemi vagy kísérleti adatokat jelent."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "lokális térbeli kiugró értékek",
-      "suggested": "helyi térbeli kiugró értékek",
-      "reason": "A „lokális” érthető, de a „helyi” természetesebb magyar szaknyelvi forma."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "lokális szomszédsági teszt",
-      "suggested": "helyi szomszédsági vizsgálat",
-      "reason": "A „teszt” és „lokális” együtt anglicizáló; a „helyi szomszédsági vizsgálat” magyarosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "vetőgépkihagyás",
-      "suggested": "vetési kihagyás",
-      "reason": "A „planter skips” nem a vetőgép mint eszköz kihagyását, hanem a vetésben keletkező kihagyásokat jelenti."
-    },
-    {
-      "language": "hu",
-      "category": "passive_voice",
-      "severity": "medium",
-      "original": "A tartományon kívül maradt pontok eltávolításra kerülnek.",
-      "suggested": "A tartományon kívül eső pontokat el kell távolítani.",
-      "reason": "A szenvedő szerkezet helyett aktívabb, természetesebb megfogalmazás javasolt."
+      "original": "a gabonaáramlás gépen belüli felfutásának és lefutásának felelnek meg",
+      "suggested": "a szemáram gépen belüli felfutási és lefutási szakaszának felelnek meg",
+      "reason": "A hozammérő rendszerek leírásában a \"szemáram\" pontosabb szakkifejezés, mint a \"gabonaáramlás\"."
     },
     {
       "language": "hu",
       "category": "technical_inaccuracy",
       "severity": "high",
-      "original": "az irányváltásokat és szögsebességváltozásokat használva annak felismerésére",
-      "suggested": "az irány és a szögsebesség változásait használva annak felismerésére",
-      "reason": "Az angol „changes in heading and angular speed” nem feltétlenül irányváltásokat jelent, hanem az irány és a szögsebesség változásait általában."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "Ha egy menet mért hozama meghaladja ezeket a küszöbértékeket, az adatpont törlésre kerül.",
-      "suggested": "Ha egy adatpont mért hozama meghaladja ezeket a küszöbértékeket, az adott pontot törölni kell.",
-      "reason": "Az angol eredetiben a törlés az adatpontra vonatkozik, nem a teljes menetre; az eredeti magyar mondat logikailag pontatlan."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "raw yield monitor data must be cleaned before they are suitable for mapping, analysis, or management decisions.",
-      "suggested": "raw yield monitor data must be cleaned before they are suitable for mapping, analysis, or use in management decisions.",
-      "reason": "Stilisztikailag pontosabb: az adatok nem „management decisions”-re alkalmasak, hanem azok támogatására használhatók."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "If the measured yield falls outside the 99% confidence interval of the locally predicted value, the point is discarded.",
-      "suggested": "If the measured yield falls outside an acceptable local prediction interval, the point is discarded.",
-      "reason": "A 99% confidence interval itt statisztikailag pontatlan lehet, mert egyedi megfigyelés kiszűrésére inkább prediction interval használatos, nem confidence interval."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "This standardization removes the effect of annual weather variations and crop rotations, allowing spatial patterns to be compared directly.",
-      "suggested": "This standardization reduces the effect of annual weather variations and crop rotations, allowing spatial patterns to be compared more directly.",
-      "reason": "Expressing yield as a percentage of the field mean does not fully remove year and crop effects; it mainly normalizes overall level differences and only partly accounts for weather and rotation effects."
-    },
-    {
-      "language": "en",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Finally, the cleaned, standardized point data are interpolated to a regular grid using methods such as ordinary kriging or inverse distance weighting.",
-      "suggested": "Finally, the cleaned, standardized point data are interpolated to a regular grid using methods such as kriging or inverse distance weighting.",
-      "reason": "Yield map interpolation is not necessarily limited to ordinary kriging; depending on trend structure and auxiliary variables, other kriging variants may be more appropriate. Naming ordinary kriging as the default can be overly specific."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "olyan módszerekkel, mint az egyszerű krigelés vagy a fordított távolság-súlyozás",
-      "suggested": "olyan módszerekkel, mint a krigelés vagy az inverz távolságsúlyozás",
-      "reason": "Az \"ordinary kriging\" nem \"egyszerű krigelés\", hanem inkább \"ordinárius krigelés\"; mivel az angol szövegben ez itt általánosítható, a \"krigelés\" pontosabb. Az IDW bevett magyar megfelelője az \"inverz távolságsúlyozás\"."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Egy elterjedt megközelítés minden pontot a tábla adott kultúra- és évátlagának százalékában fejez ki, relatív hozamértéket hozva létre, amely jelzi, hogyan teljesít az adott hely a táblaátlaghoz képest.",
-      "suggested": "Elterjedt megoldás, hogy minden pont hozamát az adott kultúra adott évi táblaszintű átlagának százalékában adják meg; így olyan relatív hozamérték adódik, amely megmutatja, az adott hely hogyan teljesít a tábla átlagához viszonyítva.",
-      "reason": "Az eredeti mondat angolos szerkezetű és nehézkes. A javított változat természetesebb magyar szórendű és szakmailag is gördülékenyebb."
-    },
-    {
-      "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "medium",
-      "original": "Ez a standardizálás eltávolítja az éves időjárási ingadozások és a vetésforgó hatását, lehetővé téve a térbeli mintázatok közvetlen összehasonlítását.",
-      "suggested": "Ez a standardizálás mérsékli az éves időjárási ingadozások és a vetésforgó hatását, így a térbeli mintázatok közvetlenebbül összehasonlíthatók.",
-      "reason": "A standardizálás nem teljesen távolítja el ezeket a hatásokat, csak csökkenti azok befolyását."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "a hozammérő adatok térben sűrűek",
-      "suggested": "a hozamtérképező rendszer adatai térben sűrűn állnak rendelkezésre",
-      "reason": "A \"hozammérő adatok\" kissé pontatlan és szűkítő; a szaknyelvben természetesebb a hozamtérképező rendszerre vagy yield monitor adataira utalni."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Másodlagos információ -- például a termésérés közelében készült műholdas vegetációs index -- felhasználása jelentősen javíthatja az interpolált hozamtérképeket, egyes vizsgálatokban közel húsz százalékkal csökkentve a gyök-középnégyzetes hibát.",
-      "suggested": "A másodlagos információk — például a terméséréshez közeli időpontban számított műholdas vegetációs indexek — jelentősen javíthatják az interpolált hozamtérképeket; egyes vizsgálatokban a gyökös középnégyzetes hiba közel 20%-kal csökkent.",
-      "reason": "Az eredeti mondat tükörfordításos és nehézkes. A \"gyök-középnégyzetes hiba\" helyett a \"gyökös középnégyzetes hiba\" a bevettebb magyar szakmai forma."
+      "original": "Ha a mért hozam a lokálisan jósolt érték 99%-os konfidenciaintervallumán kívül esik, a pontot elvetik.",
+      "suggested": "Ha a mért hozam a helyi szomszédság alapján becsült elfogadható tartományon kívül esik, a pontot rendszerint megjelölik további ellenőrzésre vagy eltávolítják.",
+      "reason": "Az angol szöveg csak \"acceptable local prediction interval\"-t említ, nem 99%-os konfidenciaintervallumot. A magyar változat indokolatlanul konkrét és ezért pontatlan."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "low",
-      "original": "A hozammérő adatok és a távérzékelési felvételek ilyen fúziója hatékonyan „élesíti\" a hozamtérképet: kitölti azokat a területeket, ahonnan a tisztítás során adatokat távolítottak el, és korrigálja a georeferálási hibák okozta térbeli eltolódásokat.",
-      "suggested": "A hozamtérképező rendszer adatainak és a távérzékelt felvételeknek az együttes felhasználása gyakorlatilag „élesebbé” teszi a hozamtérképet: pótolja a tisztítás során kieső adatokat, és korrigálja a georeferálási hibákból eredő térbeli eltolódásokat.",
-      "reason": "A \"fúziója\" és az \"adatokat távolítottak el\" angolos, a javított változat természetesebb magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A hozamtérképek több éves felhalmozódása az, amely elkezdi elválasztani a jelet a zajtól.",
-      "suggested": "A több év alatt összegyűjtött hozamtérképek együttese már segít elkülöníteni a valódi mintázatokat a zajtól.",
-      "reason": "A „több éves felhalmozódása” és a „jelet a zajtól” tükörfordítás-szerű; magyarul természetesebb az „összegyűjtött ... együttese” és a „valódi mintázatok” használata."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "a tábla minden pontját két dimenzió szerint osztályozza: az átlagos hozamszintje",
-      "suggested": "a tábla minden pontját két dimenzió szerint osztályozza: átlagos hozamszintje",
-      "reason": "Az „az” névelő itt szórendileg és szerkezetileg hibás, megtöri a felsorolást."
+      "original": "menet-menet összehasonlításon",
+      "suggested": "menetek közötti összehasonlításon",
+      "reason": "A \"menet-menet összehasonlítás\" angolos, darabos szerkezet; a javított forma természetesebb magyarul."
     },
     {
       "language": "hu",
       "category": "terminology",
-      "severity": "medium",
-      "original": "kedvező talajnak, megfelelő vízellátottságnak és jó vízelvezetésnek felelnek meg",
-      "suggested": "jellemzően kedvező talajadottságokkal, megfelelő vízellátottsággal és jó vízelvezetéssel függnek össze",
-      "reason": "A „felelnek meg” ebben a kontextusban pontatlan; a zónák nem „felelnek meg” ezeknek, hanem ezekkel hozhatók összefüggésbe."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "inputok csökkentése",
-      "suggested": "a ráfordítások csökkentése",
-      "reason": "Az „input” kerülendő anglicizmus ebben a szövegkörnyezetben; magyar szaknyelvben természetesebb a „ráfordítás”."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "az input-kezelési terveknek konzervatívaknak kell lenniük",
-      "suggested": "a kijuttatási vagy termesztési döntéseket célszerű óvatosan meghozni",
-      "reason": "Az „input-kezelési tervek” hunglish jellegű és nem bevett magyar szakkifejezés."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Statisztikai módszerek a zónalehatároláshoz",
-      "suggested": "Statisztikai módszerek a zónák lehatárolására",
-      "reason": "A „zónalehatárolás” főnévi tömörítés nehézkes; a magyar szakmai stílusban természetesebb a „zónák lehatárolása”."
-    },
-    {
-      "language": "hu",
-      "category": "passive_voice",
-      "severity": "medium",
-      "original": "minden rácscelláján ki kell számítani az átlagos relatív hozamot és annak variációs együtthatóját (CV), majd osztályozási algoritmust kell alkalmazni",
-      "suggested": "minden rácscellában ki kell számítani az átlagos relatív hozamot és annak variációs együtthatóját (CV), majd egy osztályozási algoritmussal be kell sorolni a cellákat",
-      "reason": "Az eredeti szerkezet nehézkes és részben tükörfordításos; a javított változat természetesebb magyar mondat."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "high",
-      "original": "minden rácscelláján",
-      "suggested": "minden rácscellában",
-      "reason": "A „grid cell” itt helyhatározói értelemben szerepel; a „rácscelláján” hibás, a „rácscellában” a helyes forma."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "Minden rácscelát többváltozós megfigyelésként kezelnek",
-      "suggested": "Minden rácscellát többváltozós megfigyelésként kezelnek",
-      "reason": "Elírás: „rácscelát” helyett „rácscellát”."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "külsőleg különbözőek",
-      "suggested": "egymástól jól elkülönülnek",
-      "reason": "A klaszterezés szaknyelvében a „belsőleg homogének és egymástól jól elkülönülnek” természetesebb magyar megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "ami jobban reprezentálja a hozamváltozás folytonos természetét",
-      "suggested": "ami jobban tükrözi a hozamváltozékonyság folytonos jellegét",
-      "reason": "A „reprezentálja ... természetét” angolos; magyarul a „tükrözi ... jellegét” természetesebb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "az öt év normalizált hozamadatainak fuzzy k-közép osztályozása",
-      "suggested": "az ötéves, normalizált hozamadatok fuzzy k-közép alapú osztályozása",
-      "reason": "Az eredeti szerkezet nehézkes; a javított változat gördülékenyebb és pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "műtermékek",
-      "suggested": "artefaktumok",
-      "reason": "A térképi/osztályozási kontextusban az „artifact” bevett magyar megfelelője inkább az „artefaktum”, a „műtermék” itt szokatlan."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "simítja az osztályozást a gyakorlati gazdálkodáshoz szükséges térben összefüggő zónákká",
-      "suggested": "az osztályozási eredményt a gyakorlati gazdálkodás számára használható, térben összefüggő zónákká simítja",
-      "reason": "Az eredeti mondatrész angolos szerkezetű; a javított változat magyarosabb."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
       "severity": "low",
-      "original": "több év nagyobb bizalmat nyújt",
-      "suggested": "több év nagyobb bizonyosságot ad",
-      "reason": "A „bizalmat nyújt” az angol „confidence” tükörfordítása; magyar szakmai szövegben a „bizonyosságot ad” vagy „növeli a megbízhatóságot” természetesebb."
+      "original": "ellenálló a hiányzó adatokkal szemben",
+      "suggested": "robusztus a hiányzó adatokkal szemben",
+      "reason": "A \"robusztus\" bevett szaknyelvi kifejezés algoritmusok viselkedésének leírására."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "hol magas és hol alacsony a termelés",
-      "suggested": "hol magas és hol alacsony a hozam",
-      "reason": "A yield maps a hozam térbeli alakulását mutatják, nem általában a „termelést”. A „hozam” a szakszerű megfelelő."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A hozamtérképek jövedelmezőségi térképekké alakítása a gazdasági dimenzió -- inputköltségek, terményárak és bármely térben változó kiadás -- beépítését igényli.",
-      "suggested": "A hozamtérképek jövedelmezőségi térképpé alakításához a gazdasági tényezőket is figyelembe kell venni -- az inputköltségeket, a terményárakat és minden térben változó ráfordítást.",
-      "reason": "Az „igényli” + főnévi szerkezet és a „bármely térben változó kiadás” tükörfordítás-ízű. A javított változat természetesebb magyar szaknyelv."
+      "original": "Végül a tisztított, standardizált pontadatokat szabályos rácsra interpolálják, olyan módszerekkel, mint a krigelés vagy az inverz távolságsúlyozás.",
+      "suggested": "Végül a tisztított, standardizált pontadatokat szabályos rácsra interpolálják, például kriginggel vagy inverz távolságsúlyozással.",
+      "reason": "A „krigelés” kevésbé bevett magyar szakmai alak; a megadott terminológiai szabály szerint a kriging maradjon angolul. Az „inverz távolságsúlyozással” természetesebb szerkezet."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "*Profit = (Hozam x Terményár) - (Fix költségek + Változó költségek)*",
-      "suggested": "*Profit = (Hozam × terményár) - (fix költségek + változó költségek)*",
-      "reason": "Magyar szövegben természetesebb a kisbetűs írásmód, és a szorzásjelként a „×” tipográfiailag pontosabb."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "low",
-      "original": "A térben érdekes komponens a hozam (amely változik) és a változó költségek (amelyek változhatnak vagy nem) kölcsönhatása.",
-      "suggested": "A térbeli különbségeket elsősorban a hozam és a változó költségek kölcsönhatása adja.",
-      "reason": "Az eredeti mondat nehézkes és angolos. A javított változat gördülékenyebb és szakmailag ugyanazt fejezi ki."
-    },
-    {
-      "language": "hu",
-      "category": "mistranslation",
-      "severity": "medium",
-      "original": "olyan területeket, ahol a megnövelt inputok elég hozamnövekedést eredményeztek a nettó nyereséghez",
-      "suggested": "olyan területeket, ahol a többletráfordítás elegendő hozamnövekedést hozott a nettó nyereség eléréséhez",
-      "reason": "A „megnövelt inputok” hunglish jellegű, az „elég ... a nettó nyereséghez” pedig magyartalan. A „többletráfordítás” szakszerűbb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "A jövedelmezőségi térkép leginkább cselekvésre ösztönző felismerése",
-      "suggested": "A jövedelmezőségi térkép legfontosabb gyakorlati haszna",
-      "reason": "Az „actionable insight” szó szerinti fordítása magyartalan. A javított változat természetesebb magyar szaknyelvi megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "Ezek a krónikusan veszteséges zónák jelöltek a csökkentett inputú gazdálkodásra, alternatív növények termesztésére, természetvédelmi programokba való bekapcsolásra, vagy nem szántóföldi hasznosításra -- például beporzó-élőhelyre vagy szűrősávra -- való átállításra.",
-      "suggested": "Ezeken a tartósan veszteséges kezelési zónákon érdemes megfontolni a csökkentett ráfordítású művelést, alternatív kultúrák termesztését, természetvédelmi programokba való belépést, illetve a terület más hasznosítását -- például beporzóélőhelyként vagy szűrősávként.",
-      "reason": "A „jelöltek valamire” és a halmozott „való” szerkezet angolos. A „kezelési zóna” a megadott terminológiához is jobban illeszkedik."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "### Tápanyagelvonás-térképezés mint gazdasági eszköz",
-      "suggested": "### A tápanyagelvonási térképezés mint gazdasági eszköz",
-      "reason": "A magyar szaknyelvben a „tápanyagelvonási térképezés” természetesebb forma, mint a kötőjeles főnévhalmozás."
+      "original": "A krigelés statisztikai előnye, hogy minden rácscellához becslési bizonytalanságot is ad, de a gyakorlatban a krigelés és az egyszerűbb interpolációs módszerek közötti különbség kicsi, amikor a hozamtérképező rendszer adatai térben sűrűn állnak rendelkezésre.",
+      "suggested": "A kriging statisztikai előnye, hogy minden rácscellára a becslési bizonytalanságot is megadja, de a gyakorlatban a kriging és az egyszerűbb interpolációs módszerek közötti különbség kicsi, ha a hozamtérkép-adatok térben sűrűn állnak rendelkezésre.",
+      "reason": "A „kriging” terminus maradjon angolul. A „hozamtérképező rendszer adatai” körülményes; a „hozamtérkép-adatok” természetesebb és szakmailag pontos."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "high",
-      "original": "A hozamtérképek közvetlenül táplálják a tápanyagelvonás számításokat is.",
-      "suggested": "A hozamtérképek közvetlenül felhasználhatók a tápanyagelvonási számításokhoz is.",
-      "reason": "A „táplálják” az angol „feed into” tükörfordítása, a „tápanyagelvonás számítások” pedig nyelvtanilag hibás."
+      "original": "A másodlagos információk — például a terméséréshez közeli időpontban számított műholdas vegetációs indexek — jelentősen javíthatják az interpolált hozamtérképeket; egyes vizsgálatokban a gyökös középnégyzetes hiba közel 20%-kal csökkent.",
+      "suggested": "A másodlagos információk — például a terméséréshez közeli időpontban nyert műholdas vegetációs indexek — jelentősen javíthatják az interpolált hozamtérképeket; egyes vizsgálatokban a négyzetes középhiba (RMSE) közel 20%-kal csökkent.",
+      "reason": "Az angol „acquired” itt inkább „nyert/beszerezett”, nem „számított”. A „gyökös középnégyzetes hiba” tükörfordítás; magyar szaknyelvben a „négyzetes középhiba (RMSE)” természetesebb."
     },
     {
       "language": "hu",
-      "category": "terminology",
+      "category": "mirror_translation",
       "severity": "medium",
-      "original": "térben explicit tápanyagelvonási térképeket",
-      "suggested": "térben részletezett tápanyagelvonási térképeket",
-      "reason": "Az „explicit” itt anglicizmus. A „térben részletezett” vagy „helyspecifikus” természetesebb magyar megfelelő."
+      "original": "A hozamtérképező rendszer adatainak és a távérzékelt felvételeknek az együttes felhasználása gyakorlatilag „élesebbé” teszi a hozamtérképet: pótolja a tisztítás során kieső adatokat, és korrigálja a georeferálási hibákból eredő térbeli eltolódásokat.",
+      "suggested": "A hozamtérkép-adatok és a távérzékelt felvételek együttes felhasználása gyakorlatilag „élesebbé” teszi a hozamtérképet: kitölti a tisztítás során keletkezett adathiányokat, és korrigálja a georeferálási hibákból eredő térbeli eltolódásokat.",
+      "reason": "A „pótolja a ... kieső adatokat” kissé tükörfordításos; itt inkább az adathiányok kitöltéséről van szó. A „hozamtérképező rendszer adatainak” helyett a rövidebb, természetesebb „hozamtérkép-adatok” javasolt."
     },
     {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "high",
-      "original": "változó dózisú műtrágyázási kezelési tervek",
-      "suggested": "változó dózisú műtrágya-kijuttatási tervek",
-      "reason": "A „kezelési tervek” itt pontatlan; a szöveg fertilizer prescriptions-re utal. A precíziós mezőgazdaságban a „kijuttatási terv” vagy „kijuttatási előírás” a bevett terminus."
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The use of secondary information -- such as a satellite-derived vegetation index acquired near crop maturity -- can significantly improve interpolated yield maps, reducing root mean square error by nearly twenty percent in some studies.",
+      "suggested": "The use of secondary information -- such as a satellite-derived vegetation index acquired near crop maturity -- can improve interpolated yield maps; some studies have reported root mean square error reductions on the order of 20%.",
+      "reason": "A „nearly twenty percent” számszerű állítás forrásfüggő és könnyen túlzottan általánosító. Óvatosabb megfogalmazás indokolt, ha nincs közvetlen hivatkozás megadva."
     },
     {
       "language": "en",
       "category": "technical_inaccuracy",
       "severity": "medium",
-      "original": "Research at multiple sites has demonstrated that NDVI measured near physiological maturity can explain a substantial fraction of the spatial variation in final yield.",
-      "suggested": "Research at multiple sites has demonstrated that NDVI measured near peak canopy development or during mid-season can explain a substantial fraction of the spatial variation in final yield.",
-      "reason": "NDVI is typically most informative before senescence, around peak canopy development; near physiological maturity NDVI often loses sensitivity because of canopy senescence and saturation effects."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "high",
-      "original": "a precíziós mezőgazdaság végső célja a szezon alatt, az eredmény eldőlte előtt történő cselekvés",
-      "suggested": "a precíziós mezőgazdaság végső célja, hogy még a szezon során, az eredmény kialakulása előtt lehessen beavatkozni",
-      "reason": "Az eredeti megfogalmazás tükörfordításos és nehézkes; a javított változat természetesebb magyar szaknyelvi stílus."
+      "original": "This fusion of yield monitor data with remotely sensed imagery effectively \"sharpens\" the yield map, filling in areas where data were removed during cleaning and correcting spatial shifts caused by georeferencing errors.",
+      "suggested": "This fusion of yield monitor data with remotely sensed imagery can effectively \"sharpen\" the yield map by helping estimate values in areas where data were removed during cleaning and, in some workflows, mitigating spatial mismatches caused by georeferencing errors.",
+      "reason": "Az állítás túl kategorikus. Az adatfúzió önmagában nem feltétlenül „corrects” georeferencing errors; inkább mérsékelheti az illesztési eltérések hatását vagy támogathatja a korrekciót, workflow-függően."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "A tenyészidőszakban, vagy akár vetés előtt történő hozamelőrejelzés lehetővé tenné a gazdálkodók számára a valós idejű gazdálkodási korrekciókat.",
-      "suggested": "A tenyészidőszakban, sőt akár vetés előtt készített hozamelőrejelzés lehetővé tenné, hogy a gazdálkodók valós időben módosítsák a termesztési beavatkozásokat.",
-      "reason": "A 'gazdálkodási korrekciók' hunglish jellegű; a 'termesztési beavatkozások módosítása' természetesebb és szakmailag pontosabb."
+      "original": "A hozamtérkép ereje nem az elszigetelt olvasásban rejlik, hanem más adatrétegekkel együtt történő értelmezésben.",
+      "suggested": "A hozamtérkép értéke nem abban rejlik, ha önmagában nézzük, hanem abban, ha más adatrétegekkel együtt értelmezzük.",
+      "reason": "Az „elszigetelt olvasás” tükörfordítás és magyarul idegenül hat; a javasolt változat természetesebb szakmai megfogalmazás."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "normalizált differenciál vegetációs index (NDVI)",
-      "suggested": "normalizált differenciált vegetációs index (NDVI)",
-      "reason": "A bevett magyar szakkifejezés a 'normalizált differenciált vegetációs index'."
+      "original": "A leggyakoribb értelmezési megközelítés a hozamtérkép domborzati modellre vetítése.",
+      "suggested": "A leggyakoribb értelmezési megközelítés, hogy a hozamtérképet egy domborzatmodellel vetik össze.",
+      "reason": "Az „átfedése más adatokkal” címhez és a szakmai szóhasználathoz jobban illik a „vetik össze” vagy „egymásra helyezik”, mint a „domborzati modellre vetítése”."
     },
     {
       "language": "hu",
-      "category": "technical_inaccuracy",
-      "severity": "high",
-      "original": "Több helyszínen végzett kutatások kimutatták, hogy a fiziológiai érettség közelében mért NDVI a végleges hozam térbeli változékonyságának jelentős hányadát magyarázza.",
-      "suggested": "Több helyszínen végzett kutatások kimutatták, hogy a maximális lombfejlődés idején vagy a szezon közepén mért NDVI a végleges hozam térbeli változékonyságának jelentős hányadát magyarázhatja.",
-      "reason": "A fiziológiai érettséghez közeli NDVI technikailag kevésbé megbízható indikátor; a kapcsolat jellemzően a csúcslombfelület környékén erősebb."
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A tájpozíció erős hatást gyakorol a hozamra a vízmozgásra, a talajmélységre és az erózió történetére kifejtett hatásain keresztül.",
+      "suggested": "A domborzati helyzet erősen befolyásolja a hozamot, mert hat a vízmozgásra, a talajmélységre és az eróziós folyamatokra.",
+      "reason": "A „tájpozíció” és különösen az „erózió története” angolos, nehézkes megfogalmazás; a „domborzati helyzet” bevett és természetesebb."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
       "severity": "medium",
-      "original": "keskeny hullámhossz-sávokat megbontó hiperspektrális adatokat",
-      "suggested": "szűk hullámhossz-sávokban mérő hiperspektrális adatokat",
-      "reason": "A 'megbontó' szó itt tükörfordításos és szakszerűtlen; a javított változat természetesebb."
+      "original": "A dombtetőkön és hátakon a talaj vékonyabb",
+      "suggested": "A dombtetőkön és a lejtővállakon a talajréteg általában vékonyabb",
+      "reason": "A „hátak” itt pontatlan tükörfordítás a „shoulder positions” kifejezésre; a „lejtőváll” vagy „vállhelyzet” szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A lejtők alja és a völgytalp vizet és üledéket halmoz fel",
+      "suggested": "A lejtőláb és a mélyebb fekvésű völgytalpi részek vizet és üledéket halmoznak fel",
+      "reason": "A „footslope and toeslope” fordítása pontatlan; a „lejtőláb” közelebb áll a geomorfológiai jelentéshez."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a tápanyag-inputok pedig a magas hozamú völgytalpi pozíciókra összpontosíthatók",
+      "suggested": "a tápanyag-kijuttatás pedig a nagy termőképességű mélyebb fekvésű részekre összpontosítható",
+      "reason": "Az „inputok” fölöslegesen angolos, a „pozíciók” szintén merev; a magyar agrárszaknyelvben a „tápanyag-kijuttatás” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "szikes vagy szódás talajviszonyokra utalhat",
+      "suggested": "szikes, illetve nátrium-felhalmozódással érintett talajviszonyokra utalhat",
+      "reason": "A „sodic” fordítása nem „szódás”; ez szakmailag pontatlan. Magyarul a „szikes” gyűjtőfogalom, illetve pontosabban nátrium-felhalmozódásra lehet utalni."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a mechanikai összetétel, a szervesanyag-tartalom vagy a vízkapacitás különbségeit tükrözheti",
+      "suggested": "a talajtextúra, a szervesanyag-tartalom vagy a víztartó képesség különbségeit tükrözheti",
+      "reason": "A „mechanikai összetétel” és különösen a „vízkapacitás” itt kevésbé természetes; a „talajtextúra” és „víztartó képesség” bevettebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A kártevő-felderítési térképek",
+      "suggested": "A kártevő-felmérési térképek",
+      "reason": "A „felderítési” itt hunglish jellegű; a mezőgazdasági gyakorlatban a „felmérési” vagy „megfigyelési” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A kezelési egység határaival egybeesőéles határvonalak",
+      "suggested": "A kezelési egységek határaival egybeeső éles határvonalak",
+      "reason": "Hiányzik a szóköz, és a többes szám („kezelési egységek”) természetesebb a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Öntözött táblákon a kör vagy ívformájú mintázatok a forgócső lefedettségi hiányaira vagy nyomásszabálytalanságokra utalhatnak.",
+      "suggested": "Öntözött táblákon a kör- vagy ív alakú mintázatok a center pivot öntözés lefedettségi hiányaira vagy nyomásingadozásaira utalhatnak.",
+      "reason": "A „pivot” itt nem „forgócső”; ez szakmailag pontatlan. A center pivot kifejezés megtartása vagy pontos körülírása indokolt."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A domborzatot követő széles, diffúz gradiensek talaj-táj kölcsönhatásokat sugallnak.",
+      "suggested": "A domborzatot követő széles, elmosódó átmenetek talaj és domborzat közötti kölcsönhatásra utalnak.",
+      "reason": "A „diffúz gradiensek” angolos és nehézkes; magyarul az „elmosódó átmenetek” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "mint belvíz, nehézgépek okozta tömörödés vagy gyomirtósérülés",
+      "suggested": "például belvíz, nehéz gépek okozta talajtömörödés vagy gyomirtószer-károsodás",
+      "reason": "A „gyomirtósérülés” kevésbé természetes szakkifejezés; a „gyomirtószer-károsodás” bevettebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A hozamdepresszió bekövetkezésének időzítése szintén informatív lehet",
+      "suggested": "Az is informatív lehet, hogy a hozamcsökkenést okozó stressz mikor jelentkezett",
+      "reason": "A „hozamdepresszió” tükörfordítás és magyarul idegenül hangzik; a javasolt változat világosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a korai szezonbeli stresszt (gyenge kelés, fagykár)",
+      "suggested": "a korai időszakban fellépő stresszt (gyenge kelés, hidegkárosodás)",
+      "reason": "Az angol eredetiben „cold damage” szerepel, ami nem feltétlenül azonos a fagykárral; a „hidegkárosodás” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hol építették be nemrégiben az alagcsövet",
+      "suggested": "hol létesítettek nemrég dréncsövet vagy drénvezetéket",
+      "reason": "A „tile line” magyar mezőgazdasági megfelelője inkább dréncső/drénvezeték; az „alagcső” régies és itt kevésbé egyértelmű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "trágyázás időzítése",
+      "suggested": "tápanyag-kijuttatás időzítése",
+      "reason": "Az angol „fertilizer timing” nem feltétlenül csak trágyázást jelent; a „tápanyag-kijuttatás” pontosabb és tágabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "és jellemzően jellemzően kedvező talajadottságokkal, megfelelő vízellátottsággal és jó vízelvezetéssel függnek össze.",
+      "suggested": "és jellemzően kedvező talajadottságokkal, megfelelő vízellátottsággal és jó vízelvezetéssel függnek össze.",
+      "reason": "Szóismétlés: a „jellemzően” kétszer szerepel egymás után."
     },
     {
       "language": "hu",
       "category": "mistranslation",
       "severity": "high",
-      "original": "Egy a szezon közepén zöldnek és egészségesnek tűnő állomány még szenvedhet késői szezonbeli aszálytól vagy betegségtől",
+      "original": "Ezek a zónák évtől függetlenül következetesen az átlag felett termelnek.",
+      "suggested": "Ezek a zónák évről évre következetesen az átlag feletti hozamot adnak.",
+      "reason": "A „termelnek” itt pontatlan és kissé tükörfordításos; a hozamra vonatkozó szaknyelvben természetesebb az „átlag feletti hozamot adnak”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ez négy átfogó kategóriát eredményez:",
+      "suggested": "Ez négy fő kategóriát eredményez:",
+      "reason": "Az „átfogó kategória” angolos szerkezet; magyarul természetesebb a „fő kategória”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "a gazdálkodási lehetőségek közé tartozhat az a ráfordítások csökkentése az alacsonyabb terméspotenciálhoz igazítva",
+      "suggested": "a gazdálkodási lehetőségek közé tartozhat a ráfordítások csökkentése az alacsonyabb terméspotenciálhoz igazítva",
+      "reason": "Nyelvtani hiba: felesleges az „az a” szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A változékonyságot gyakran az időjárás kölcsönhatásai vezérlik",
+      "suggested": "A változékonyságot gyakran az időjárási tényezők kölcsönhatásai alakítják",
+      "reason": "A „vezérlik” itt angolos és mechanikus; a magyar szaknyelvben természetesebb az „alakítják”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ezek a zónák érdemelnek a legnagyobb diagnosztikai figyelmet",
+      "suggested": "Ezek a zónák igénylik a legalaposabb diagnosztikai vizsgálatot",
+      "reason": "Az „érdemelnek figyelmet” tükörfordításos; a javasolt változat természetesebb magyar szakmai megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Több megközelítést értékeltek.",
+      "suggested": "Több megközelítést is vizsgáltak.",
+      "reason": "Az „értékeltek” itt angolos („have been evaluated”); magyarul a „vizsgáltak” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Az empirikus küszöbértékű módszerek a táblát felhasználó által meghatározott töréspontok alapján osztják zónákra az átlaghozam és a CV szerint.",
+      "suggested": "Az empirikus küszöbértékes módszerek a táblát az átlaghozam és a CV alapján, a felhasználó által meghatározott küszöbértékek szerint osztják zónákra.",
+      "reason": "Az eredeti mondat szórendje nehézkes, a „töréspontok” helyett itt a „küszöbértékek” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a k-közép, a fuzzy k-közép vagy a Ward-féle hierarchikus klaszterezés",
+      "suggested": "a k-means, a fuzzy k-means vagy a Ward-féle hierarchikus klaszterezés",
+      "reason": "Az algoritmusnevek bevett formában gyakran angolul használatosak; a „k-közép” kevésbé szokványos szakmai szövegben."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Minden rácscellát többváltozós megfigyelésként kezelnek",
+      "suggested": "Minden rácscellát többváltozós adatpontként kezelnek",
+      "reason": "A „megfigyelés” statisztikailag nem hibás, de itt a „adatpont” természetesebb és közérthetőbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "A Nebraskai Egyetemen végzett kutatások kimutatták",
+      "suggested": "A University of Nebraska kutatásai kimutatták",
+      "reason": "Az intézménynév magyarítása nem feltétlenül hibás, de a hivatalos angol név használata pontosabb lehet szakmai szövegben."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "The most widely adopted framework for multi-year yield analysis classifies each location in a field according to two dimensions",
+      "suggested": "A widely used framework for multi-year yield analysis classifies each location in a field according to two dimensions",
+      "reason": "A „most widely adopted” erős, forrást igénylő elsőbbségi/gyakorisági állítás; óvatosabb megfogalmazás indokoltabb."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
+      "severity": "medium",
+      "original": "Research at the University of Nebraska has shown that fuzzy k-means classification of five-year normalized yield data produces zones that are both spatially coherent and agronomically interpretable, explaining a large fraction of total yield variability.",
+      "suggested": "Research, including studies at the University of Nebraska, has shown that fuzzy k-means classification of multi-year normalized yield data can produce spatially coherent and agronomically interpretable zones that explain a substantial fraction of yield variability.",
+      "reason": "Az eredeti állítás túl kategorikus és intézményspecifikus, miközben konkrét hivatkozás nincs megadva; az „ötéves” és a „large fraction of total yield variability” is forrásfüggő."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "computing the mean relative yield and its coefficient of variation (CV) at each grid cell",
+      "suggested": "computing the mean relative yield at each grid cell and a measure of temporal variability, often the coefficient of variation (CV), where appropriate",
+      "reason": "A CV használata relatív/normalizált hozamadatokon nem minden esetben optimális vagy stabil, különösen alacsony átlagoknál; érdemes óvatosabban fogalmazni."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A hozamtérképek jövedelmezőségi térképpé alakításához a gazdasági tényezőket is figyelembe kell venni -- az inputköltségeket, a terményárakat és minden térben változó ráfordítást.",
+      "suggested": "A hozamtérképek jövedelmezőségi térképpé alakításához a gazdasági tényezőket is figyelembe kell venni -- a ráfordítási költségeket, a terményárakat és minden térben változó költséget.",
+      "reason": "Az „inputköltség” hunglish jellegű tükörfordítás; magyar szaknyelvben természetesebb a „ráfordítási költség” vagy egyszerűen „költség”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A tábla minden pontjára a profit (vagy veszteség) egyenlő az árbevétel mínusz a költségek:",
+      "suggested": "A tábla minden pontján a profit (vagy veszteség) az árbevétel és a költségek különbsége:",
+      "reason": "A „minden pontjára” ebben a szerkezetben nem természetes, és a „mínusz” helyett magyar szakmai szövegben gördülékenyebb a „különbsége”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A térbeli különbségeket elsősorban a hozam és a változó költségek kölcsönhatása adja.",
+      "suggested": "A térbeli eltéréseket elsősorban a hozam és a változó költségek együttes alakulása határozza meg.",
+      "reason": "A „kölcsönhatása adja” angolos, kevésbé természetes magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "medium",
+      "original": "De ha változó dózisú kijuttatást alkalmaznak, akkor mind a hozam, mind a költség térben változik, és a jövedelmezőségi térkép meglepő eredményeket tárhat fel",
+      "suggested": "De ha a gazdálkodó változó dózisú kijuttatást alkalmaz, akkor a hozam és a költség is térben változik, és a jövedelmezőségi térkép meglepő eredményeket tárhat fel",
+      "reason": "Az általános alanyú „alkalmaznak” itt személytelenebb és kevésbé következetes az előző mondat „a gazdálkodó” alanyához képest."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A többéves jövedelmezőségi térképezés -- a többéves hozamelemzés analógiájára -- feltárhatja a tábla azon részeit, amelyek időjárástól és gazdálkodástól függetlenül soha nem fedezik termelési költségeiket.",
+      "suggested": "A több év adataira épülő jövedelmezőségi térképezés -- a többéves hozamelemzéshez hasonlóan -- feltárhatja a tábla azon részeit, amelyek az időjárástól és a termesztéstechnológiától függetlenül soha nem fedezik a termelési költségeiket.",
+      "reason": "Az „analógiájára” kissé nehézkes, a „gazdálkodástól függetlenül” pedig túl tág; itt szakmailag pontosabb a „termesztéstechnológiától”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A tábláról eltávolított minden kilogramm szemtermés ismert mennyiségű nitrogént, foszfort, káliumot és egyéb tápanyagot visz magával.",
+      "suggested": "A tábláról betakarított minden kilogramm termény ismert mennyiségű nitrogént, foszfort, káliumot és egyéb tápanyagot von ki a területről.",
+      "reason": "A „szemtermés” csak szántóföldi szemesterményekre igaz, miközben az angol „grain” itt ugyan erre utalhat, de a fejezet általánosabb megfogalmazása miatt a magyar változatban a „termény” biztonságosabb. A „visz magával” kevésbé szakszerű, mint a „von ki a területről”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Ha a hozamot minden pontban megszorozzuk a betakarított növényre vonatkozó publikált tápanyag-koncentrációs értékekkel, térben részletezett tápanyagelvonási térképeket kapunk.",
+      "suggested": "Ha az egyes pontokhoz tartozó hozamértékeket megszorozzuk a betakarított terményre vonatkozó, szakirodalomban közölt tápanyag-koncentrációs értékekkel, térben részletezett tápanyagelvonási térképek állíthatók elő.",
+      "reason": "A „minden pontban megszorozzuk” és a „publikált” kevésbé természetes magyar szaknyelvi megoldás; a javított változat pontosabb és gördülékenyebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Every kilogram of grain removed from the field carries away a known quantity of nitrogen, phosphorus, potassium, and other nutrients.",
+      "suggested": "Every kilogram of grain removed from the field carries away an estimated quantity of nitrogen, phosphorus, potassium, and other nutrients, based on crop-specific removal coefficients or measured nutrient concentrations.",
+      "reason": "The nutrient amount is not universally a single 'known' value; it varies by crop, variety, yield level, moisture, and whether standard removal coefficients or measured concentrations are used."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "These maps can then be used as the basis for variable-rate fertilizer prescriptions that replace what the crop removed",
+      "suggested": "These maps can then be used as one basis for variable-rate fertilizer prescriptions that account for crop removal, alongside soil test results, yield goals, and site-specific nutrient dynamics.",
+      "reason": "Replacement based only on removal maps can be agronomically incomplete; fertilizer recommendations should not rely solely on removal without soil test and site context."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "## 13.8 Hozamelőrejelzés távérzékeléssel és modellekkel",
+      "suggested": "## 13.8 Terméselőrejelzés távérzékeléssel és modellekkel",
+      "reason": "Magyar szaknyelvben a \"yield prediction\" természetesebb megfelelője itt a \"terméselőrejelzés\"; a \"hozamelőrejelzés\" érthető, de kevésbé bevett és kissé tükörfordítás jellegű."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A tenyészidőszakban, sőt akár vetés előtt készített hozamelőrejelzés lehetővé tenné, hogy a gazdálkodók valós időben módosítsák a termesztési beavatkozásokat.",
+      "suggested": "A tenyészidőszakban, sőt akár vetés előtt készített terméselőrejelzés lehetővé tenné, hogy a gazdálkodók időben módosítsák a termesztési beavatkozásokat.",
+      "reason": "A \"valós időben\" itt kissé erőltetett tükörfordítás; a mezőgazdasági döntéshozatalban az \"időben\" vagy \"a szezon során\" természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "Egy, a szezon közepén zöldnek és egészségesnek tűnő állományt a szezon későbbi részében még érhet aszály vagy betegség, ami csökkentheti a hozamot., amely csökkenti a hozamot.",
       "suggested": "Egy, a szezon közepén zöldnek és egészségesnek tűnő állományt a szezon későbbi részében még érhet aszály vagy betegség, ami csökkentheti a hozamot.",
-      "reason": "A 'szenvedhet ... aszálytól' magyartalan; a javított mondat természetesebb és pontosabb."
+      "reason": "Nyelvtani hiba és duplikáció van a mondat végén (\", amely csökkenti a hozamot.\")."
     },
     {
       "language": "hu",
       "category": "terminology",
       "severity": "medium",
-      "original": "stresszeltnek tűnő állomány",
-      "suggested": "stresszhatás jeleit mutató állomány",
-      "reason": "A 'stresszelt' nem szerencsés szaknyelvi forma magyarul."
+      "original": "Kifinomultabb spektrális elemzések -- beleértve a klorofill-abszorpcióhoz és a víztartalomhoz kapcsolódó szűk hullámhossz-sávokban mérő hiperspektrális adatokat -- javíthatják az előrejelzési pontosságot és korábbi szezonbeli becsléseket tesznek lehetővé.",
+      "suggested": "Kifinomultabb spektrális elemzések -- beleértve a klorofill-abszorpcióhoz és a víztartalomhoz kapcsolódó szűk hullámhossz-sávokat felbontó hiperspektrális adatokat -- javíthatják az előrejelzés pontosságát, és a szezon korábbi szakaszában is lehetővé tehetnek becsléseket.",
+      "reason": "A \"mérő hiperspektrális adatok\" nehézkes, a \"korábbi szezonbeli\" pedig hunglish jellegű; a javított változat természetesebb magyar szaknyelv."
     },
     {
       "language": "hu",
       "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A legígéretesebb megközelítések a távérzékelési adatokat növényszimulációs modellekkel összekapcsolják, a spektrális információt a modell előrejelzéseinek frissítésére vagy korlátozására használva a tenyészidőszak során.",
+      "suggested": "A legígéretesebb megközelítések a távérzékelési adatokat a növényszimulációs modellekkel egyesítik, és a spektrális információval a tenyészidőszak során frissítik vagy pontosítják a modell előrejelzéseit.",
+      "reason": "Az eredeti mondat angolos szerkezetű (\"használva\"), a \"korlátozására\" pedig itt kevésbé természetes, mint a \"pontosítják\" vagy \"szűkítik\"."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az állapottér-modellből becsült átmeneti együtthatók viszonylag stabilak voltak évek között, sőt különböző kultúrák között is",
+      "suggested": "Az állapottér-modellből becsült átmeneti együtthatók viszonylag stabilak voltak az egyes évek között, sőt különböző növénykultúrák között is",
+      "reason": "A \"kultúrák\" önmagában félreérthető; agrárszövegben a \"növénykultúrák\" pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A nehézséget az okozza, hogy rendkívül sok tényező befolyásolja a hozamot -- talaj, időjárás, genetika, gazdálkodás, kártevők és ezek kölcsönhatásai -- és abból, hogy a jelenlegi szenzorok és modellek csak korlátozottan képesek e tényezők mindegyikét egyidejűleg megragadni.",
+      "suggested": "A nehézséget az okozza, hogy rendkívül sok tényező befolyásolja a hozamot -- a talaj, az időjárás, a genetikai adottságok, a termesztéstechnológia, a kártevők és ezek kölcsönhatásai --, miközben a jelenlegi szenzorok és modellek csak korlátozottan képesek mindezt egyszerre leírni.",
+      "reason": "Az eredeti mondat szerkezete hibás (\"és abból, hogy\"), továbbá a \"megragadni\" itt angolos; a javított változat gördülékenyebb és szakmailag természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A robusztusabb hozamelőrejelző eszközök fejlesztését a nemzetközi kutatásvezetők a precíziós mezőgazdaság fejlesztésének egyik legkritikusabb igényeként azonosították.",
+      "suggested": "A megbízhatóbb terméselőrejelző eszközök fejlesztését a nemzetközi kutatás meghatározó szereplői a precíziós mezőgazdaság előrelépésének egyik legfontosabb feltételeként azonosították.",
+      "reason": "A \"kutatásvezetők\" és a \"legkritikusabb igény\" tükörfordítás-szerű; a javított változat természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "dubious_claim",
       "severity": "high",
-      "original": "beépítik annak mechanikus megértését, hogyan reagálnak a növények környezetükre",
-      "suggested": "a növények környezeti válaszainak mechanisztikus leírására épülnek",
-      "reason": "A 'mechanikus megértés' félrefordítás; itt a 'mechanistic understanding' helyes magyar megfelelője a 'mechanisztikus leírás/megközelítés'."
+      "original": "Research using autoregressive state-space models has shown that combining multi-year NDVI data with historical yield maps can predict spatial yield patterns with an accuracy of approximately one tonne per hectare.",
+      "suggested": "Research using autoregressive state-space models has shown that combining multi-year NDVI data with historical yield maps can, in some studies, predict spatial yield patterns with errors on the order of about one tonne per hectare.",
+      "reason": "The claim is too general and precise without qualification. Accuracy depends strongly on crop, site, year, scale, and metric (RMSE, MAE, bias, etc.). Without a cited study and metric, \"approximately one tonne per hectare\" reads as overly broad."
     },
     {
-      "language": "hu",
-      "category": "mirror_translation",
+      "language": "en",
+      "category": "dubious_claim",
       "severity": "medium",
-      "original": "amennyire jól képviselik az adott táblán és évben leginkább számító folyamatokat",
-      "suggested": "amennyire jól írják le az adott táblán és évjáratban meghatározó folyamatokat",
-      "reason": "A 'leginkább számító folyamatok' tükörfordítás; a javított változat idiomatikusabb."
-    },
-    {
-      "language": "hu",
-      "category": "terminology",
-      "severity": "medium",
-      "original": "fúzionálják",
-      "suggested": "összekapcsolják",
-      "reason": "A 'fúzionálják' idegenszerű; magyar szaknyelvben természetesebb az 'összekapcsolják' vagy 'integrálják'."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "operatívan hasznosak lehetnek",
-      "suggested": "a gyakorlatban is hasznosak lehetnek",
-      "reason": "Az 'operatívan hasznos' angolos szerkezet; a javított forma természetesebb magyarul."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "A nehézség a hozamot befolyásoló tényezők puszta számából ered",
-      "suggested": "A nehézséget az okozza, hogy rendkívül sok tényező befolyásolja a hozamot",
-      "reason": "A 'puszta számából ered' tükörfordításos, nehézkes megfogalmazás."
-    },
-    {
-      "language": "hu",
-      "category": "word_order",
-      "severity": "medium",
-      "original": "A siker valószínűleg tudományterületek közötti együttműködést igényel talajtudósok, növényfiziológusok, távérzékelési szakértők, adattudósok és mérnökök között.",
-      "suggested": "A sikerhez valószínűleg a talajtudósok, növényfiziológusok, távérzékelési szakértők, adattudósok és mérnökök tudományterületeken átívelő együttműködésére lesz szükség.",
-      "reason": "A javított szórend gördülékenyebb és természetesebb magyar mondatszerkezetet ad."
-    },
-    {
-      "language": "hu",
-      "category": "mirror_translation",
-      "severity": "medium",
-      "original": "tartja talán a legnagyobb ígéretet",
-      "suggested": "kínálja talán a legnagyobb lehetőséget",
-      "reason": "A 'holds the greatest promise' szó szerinti fordítása magyartalan; a javított változat idiomatikus."
+      "original": "Transition coefficients estimated from the state-space model were relatively stable across years and even across different crops, suggesting that such approaches could be operationally useful for yield prediction and nitrogen management.",
+      "suggested": "In some studies, transition coefficients estimated from the state-space model were relatively stable across years and, in limited cases, across different crops, suggesting potential operational value for yield prediction and nitrogen management.",
+      "reason": "\"Across different crops\" is a strong generalization and may not hold broadly. Stability of model coefficients is often context-specific and should be qualified."
     },
     {
       "language": "en",
       "category": "factual_error",
-      "severity": "medium",
+      "severity": "high",
+      "original": "Kaspar, T.C., T.S. Colvin, D.B. Jaynes, D.L. Karlen, D.E. James, and D.W. Meek. 2003. Relationship between six years of corn yields and terrain attributes. Precision Agriculture 4:87--101.",
+      "suggested": "Kaspar, T.C., T.S. Colvin, D.B. Jaynes, D.L. Karlen, D.E. James, and D.W. Meek. 2003. Relationship between six years of corn yields and terrain attributes. Precision Agriculture 4:87--101.",
+      "reason": "Cross-language inconsistency reveals an error in the Hungarian list: the author should be D.B. Jaynes, not B. Jaynes. The English entry appears correct and should be used as the reference form."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "high",
       "original": "Kaspar, T.C., T.S. Colvin, B. Jaynes, D.L. Karlen, D.E. James, and D.W. Meek. 2003. Relationship between six years of corn yields and terrain attributes. Precision Agriculture 4:87--101.",
       "suggested": "Kaspar, T.C., T.S. Colvin, D.B. Jaynes, D.L. Karlen, D.E. James, and D.W. Meek. 2003. Relationship between six years of corn yields and terrain attributes. Precision Agriculture 4:87--101.",
-      "reason": "A szerző neve hibásan szerepel: a helyes név D.B. Jaynes, nem B. Jaynes."
+      "reason": "Author initials are incorrect. The cited author is D.B. Jaynes, not B. Jaynes."
     }
   ]
 }
