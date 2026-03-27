@@ -1,194 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 5 (5.7.1 Műholdplatformok): Korlátjuk a térbeli felbontás: 10–_______ méter/pixel mellett az egyes növények és kis táblajellemzők nem különülnek el, és a növényt és talajt egyaránt tartalmazó kevert pixelek megnehezíthetik az elemzést.",
+    "question": "Miért jelent minőségi ugrást az RGB-ről a több sávos képalkotásra való áttérés?",
     "options": [
-      "A) 30 m",
-      "B) 60 m",
-      "C) 90 m",
-      "D) 15 m"
-    ],
-    "correct": "A",
-    "explanation": "Korlátjuk a térbeli felbontás: 10–30 méter/pixel mellett az egyes növények és kis táblajellemzők nem különülnek el, és a növényt és talajt egyaránt tartalmazó kevert pixelek megnehezíthetik az elemzést."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 5 (5.2 Multispektrális vs. hiperspektrális: mi a különbség?): A Sentinel-2-höz hasonló műholdplatformok tizenhárom sávot kínálnak a láthatótól a rövidhullámú infravörösig, 10–_______ méteres térbeli felbontással.",
-    "options": [
-      "A) 15 m",
-      "B) 60 m",
-      "C) 45 m",
-      "D) 180 m"
+      "A) Mert csak a térbeli felbontást növeli",
+      "B) Mert lehetővé teszi különböző stresszhatások spektrális elkülönítését",
+      "C) Mert minden esetben olcsóbbá teszi az adatgyűjtést",
+      "D) Mert megszünteti a kalibráció szükségességét"
     ],
     "correct": "B",
-    "explanation": "A Sentinel-2-höz hasonló műholdplatformok tizenhárom sávot kínálnak a láthatótól a rövidhullámú infravörösig, 10–60 méteres térbeli felbontással."
+    "explanation": "A szöveg szerint a nagyobb spektrális felbontás nemcsak több adatot jelent, hanem olyan jelenségek elkülönítését is lehetővé teszi, mint például a nitrogénhiány és az aszály okozta stressz.",
+    "chapter_num": 5
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 5 (5.7.2 Pilóta nélküli légi járművek): A repülés előtti kalibráció ismert albedójú reflektancia-referenciapanelekkel (jellemzően _______ %, 40% és 60% reflektancia) elengedhetetlen a nyers digitális értékek kalibrált reflektanciaértékekké való átváltásához.",
+    "question": "Melyik tartomány hordoz különösen gazdag információt a növényegészség és a lombsűrűség szempontjából?",
     "options": [
-      "A) 60 %",
-      "B) 40 %",
-      "C) 10 %",
-      "D) 20 %"
+      "A) Ultraibolya",
+      "B) Zöld tartomány",
+      "C) Közeli infravörös (NIR)",
+      "D) Csak a kék tartomány"
+    ],
+    "correct": "C",
+    "explanation": "A levél mezofill sejtszerkezete a NIR tartományban magas reflektanciát okoz, ami fontos információt ad a növényállapotról.",
+    "chapter_num": 5
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le legjobban a multispektrális szenzort?",
+    "options": [
+      "A) Több száz keskeny, folytonos sávban mér",
+      "B) Kevés számú, viszonylag széles sávban rögzíti a reflektanciát",
+      "C) Kizárólag RGB sávokkal dolgozik",
+      "D) Csak laboratóriumban használható"
+    ],
+    "correct": "B",
+    "explanation": "A multispektrális szenzor kevés, de célzottan kiválasztott, viszonylag széles sávot használ.",
+    "chapter_num": 5
+  },
+  {
+    "type": "mcq",
+    "question": "Mi a hiperspektrális szenzor egyik fő előnye a multispektrálishoz képest?",
+    "options": [
+      "A) Mindig kisebb adatmennyiséget termel",
+      "B) Egyszerűbb adatfeldolgozást igényel",
+      "C) Finom spektrális jellemzők kimutatására alkalmas",
+      "D) Nem szükséges hozzá hullámhossz-választás"
+    ],
+    "correct": "C",
+    "explanation": "A hiperspektrális rendszerek sok keskeny sávja lehetővé teszi finom elnyelési és reflektancia-jegyek felismerését.",
+    "chapter_num": 5
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik hullámhossz környékén ver vissza erősebben a klorofill, ezért látjuk a növényzetet zöldnek?",
+    "options": [
+      "A) 450 nm",
+      "B) 550 nm",
+      "C) 680 nm",
+      "D) 970 nm"
+    ],
+    "correct": "B",
+    "explanation": "A klorofill a vörös és kék tartományban erősen elnyel, míg 550 nm körül jobban visszaver.",
+    "chapter_num": 5
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik példa szerepel a szövegben multispektrális drónplatformként?",
+    "options": [
+      "A) ASD FieldSpec",
+      "B) ZY1-02D AHSI",
+      "C) DJI Phantom 4 Multispectral",
+      "D) Sentinel-1"
+    ],
+    "correct": "C",
+    "explanation": "A fejezet konkrét példaként említi a DJI Phantom 4 Multispectral rendszert.",
+    "chapter_num": 5
+  },
+  {
+    "type": "mcq",
+    "question": "Miért kedveltek a multispektrális rendszerek az üzemi precíziós mezőgazdaságban?",
+    "options": [
+      "A) Mert mindig pontosabbak a hiperspektrálisnál",
+      "B) Mert olcsóbbak és kezelhetőbb adatmennyiséget adnak",
+      "C) Mert csak ezekkel számítható NDVI",
+      "D) Mert nem érzékenyek a növényi víztartalomra"
+    ],
+    "correct": "B",
+    "explanation": "A multispektrális rendszerek általában olcsóbbak, kisebb adatmennyiséget termelnek és könnyebben kezelhetők.",
+    "chapter_num": 5
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik feladat igényelhet különösen hiperspektrális adatokat a szöveg szerint?",
+    "options": [
+      "A) Egyszerű RGB fotódokumentáció",
+      "B) Egyes levélpigmentek koncentrációjának becslése",
+      "C) Csak a tábla határainak kijelölése",
+      "D) Vetési időpont naptári rögzítése"
+    ],
+    "correct": "B",
+    "explanation": "A hiperspektrális rendszerek finom spektrális részletei alkalmasak pigmentkoncentrációk becslésére is.",
+    "chapter_num": 5
+  },
+  {
+    "type": "mcq",
+    "question": "Mit jelent az, hogy a hiperspektrális szenzor minden pixelhez közel folytonos spektrumot ad?",
+    "options": [
+      "A) Minden pixel csak egyetlen hullámhosszon mérhető",
+      "B) A pixelhez sok egymáshoz csatlakozó keskeny sáv tartozik",
+      "C) A kép kizárólag fekete-fehér",
+      "D) A térbeli felbontás végtelen"
+    ],
+    "correct": "B",
+    "explanation": "A hiperspektrális mérés lényege, hogy sok keskeny, egymáshoz közeli sávból áll össze a pixel spektruma.",
+    "chapter_num": 5
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik tényező NEM szerepel a talaj spektrális jelét alakító tényezők között a szövegben?",
+    "options": [
+      "A) Ásványos összetétel",
+      "B) Szervesanyag-tartalom",
+      "C) Felszíni érdesség",
+      "D) Vetőgép márkája"
     ],
     "correct": "D",
-    "explanation": "A repülés előtti kalibráció ismert albedójú reflektancia-referenciapanelekkel (jellemzően 20%, 40% és 60% reflektancia) elengedhetetlen a nyers digitális értékek kalibrált reflektanciaértékekké való átváltásához."
+    "explanation": "A talaj spektrális jelét fizikai és kémiai tulajdonságok befolyásolják, nem a használt gép márkája.",
+    "chapter_num": 5
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 5 (5.6.1 Összes nitrogén a talajban): Egy mezőgazdasági régiót lefedő ZY1-02D hiperspektrális műholdfelvételek felhasználásával a kutatók _______ talajmintát és azok 400–2500 nm tartományú spektrális reflektanciáját elemezték.",
+    "question": "Melyik állítás igaz a red edge tartományra?",
     "options": [
-      "A) 595 t",
-      "B) 298 t",
-      "C) 149 t",
-      "D) 1190 t"
+      "A) A növények spektrumában 700 nm körül meredek emelkedés jellemzi",
+      "B) Csak a talajokra jellemző jelenség",
+      "C) A vízelnyelési minimumok tartománya",
+      "D) Az emberi szem számára a legérzékenyebb tartomány"
     ],
     "correct": "A",
-    "explanation": "Egy mezőgazdasági régiót lefedő ZY1-02D hiperspektrális műholdfelvételek felhasználásával a kutatók 595 talajmintát és azok 400–2500 nm tartományú spektrális reflektanciáját elemezték."
+    "explanation": "Az egészséges zöld levél spektrumában 700 nm körül meredek emelkedés figyelhető meg, ezt nevezik red edge-nek.",
+    "chapter_num": 5
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 5 (5.7.1 Műholdplatformok): Az olyan multispektrális műholdak, mint a Sentinel-2 (Európai Űrügynökség) és a Landsat-8/9 (NASA/USGS), globális lefedettséget nyújtanak napos–hetes visszatérési idővel és 10–_______ méteres térbeli felbontással.",
+    "question": "Mi a spektrális könyvtárak és hiperspektrális kutatások egyik gyakorlati haszna?",
     "options": [
-      "A) 8 m",
-      "B) 22 m",
-      "C) 30 m",
-      "D) 15 m"
+      "A) Segítik a multispektrális rendszerek sávjainak tervezését",
+      "B) Kiváltják a terepi mintavételt minden esetben",
+      "C) Megszüntetik a műholdas megfigyelés szükségességét",
+      "D) Csak oktatási célra használhatók"
     ],
-    "correct": "C",
-    "explanation": "Az olyan multispektrális műholdak, mint a Sentinel-2 (Európai Űrügynökség) és a Landsat-8/9 (NASA/USGS), globális lefedettséget nyújtanak napos–hetes visszatérési idővel és 10–30 méteres térbeli felbontással."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 5 (5.7.2 Pilóta nélküli légi járművek): A mezőgazdasági monitoring tipikus UAV-repülési protokollja 20–_______ méteres repülési magasságot, 80–85 százalékos hosszirányú átfedést és 70–80 százalékos oldalirányú átfedést jelent.",
-    "options": [
-      "A) 12 m",
-      "B) 100 m",
-      "C) 50 m",
-      "D) 75 m"
-    ],
-    "correct": "C",
-    "explanation": "A mezőgazdasági monitoring tipikus UAV-repülési protokollja 20–50 méteres repülési magasságot, 80–85 százalékos hosszirányú átfedést és 70–80 százalékos oldalirányú átfedést jelent."
+    "correct": "A",
+    "explanation": "A szöveg szerint a hiperspektrális adatokkal azonosított informatív hullámhosszak irányítják a multispektrális rendszerek és indexek tervezését.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "Nem egész rendű deriváltak kiszámításával (például 0,5; 1,0; 1,5 vagy 2,0) a kutatók finomhangolhatják a zajcsökkentés és a jellemzőkiemelés közötti egyensúlyt.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section '5.4.3 Az index-szerkesztés optimalizálása'."
+    "question": "Az RGB-kamerák három széles csatornában rögzítik a világot: vörös, zöld és kék.",
+    "correct_answer": true,
+    "explanation": "Ez a hagyományos RGB képalkotás alapja.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "*Remote Sensing of Environment*, 25, 295--309.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section 'References'."
+    "question": "A klorofill 550 nm körül erősen elnyel, ezért a növényzet vörösnek látszik.",
+    "correct_answer": false,
+    "explanation": "A klorofill 550 nm körül inkább visszaver, ezért a növényzet zöldnek látszik.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "Remote estimation of crop and grass chlorophyll and nitrogen content using red-edge bands on Sentinel-2 and -3.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section 'References'."
+    "question": "A közeli infravörös tartományt az emberi szem jól érzékeli.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint az emberi szem a NIR-t szinte nem érzékeli.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "A LASSO algoritmus például a 400-nál több hiperspektrális sávot mindössze 17-19 jellegzetes sávra csökkentette a talajnitrogén-becsléshez, minimális prediktív pontosságveszteséggel.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section '5.8.3 Az adatmennyiség kihívása'."
+    "question": "A vízelnyelési sávok 970 nm, 1200 nm, 1450 nm és 1950 nm körül jelenhetnek meg.",
+    "correct_answer": true,
+    "explanation": "Ezeket a hullámhosszakat a fejezet konkrétan felsorolja.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "*Agronomy*, 14, 184.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section 'References'."
+    "question": "A hiperspektrális szenzorok általában kevesebb adatot termelnek, mint a multispektrálisak.",
+    "correct_answer": false,
+    "explanation": "A hiperspektrális rendszerek nagyságrendekkel nagyobb adatmennyiséget generálnak.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "Hiperspektrális alkalmazásokhoz a ZY1-02D műhold (2019-ben indítva) hordozza a fejlett hiperspektrális képalkotót, amely 400-tól 2500 nm-ig terjedő spektrális lefedettséget biztosít, lehetővé téve talajtulajdonságok becslését és növényjellemzést az űrből.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section '5.7.1 Műholdplatformok'."
+    "question": "Az NDVI kiszámításához elegendő egy vörös és egy közeli infravörös sáv.",
+    "correct_answer": true,
+    "explanation": "Ezért is alkalmas erre a célra sok multispektrális rendszer.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "*Remote Sensing of Environment*, 118, 127--139.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section 'References'."
+    "question": "A multispektrális és hiperspektrális megközelítés a gyakorlatban kizárja egymást.",
+    "correct_answer": false,
+    "explanation": "A szöveg hangsúlyozza, hogy a két megközelítés gyakran kiegészíti egymást.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "Egy egészséges zöld levél jellemzően alacsony reflektanciát mutat a látható tartományban (kis csúccsal 550 nm közelében), meredek emelkedést a „vörös élnél\" 700 nm körül, magas reflektanciát a közeli infravörös plató tartományban, és vízelnyelési mélyedéseket a rövidhullámú infravörösben.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section '5.3.1 Mi a spektrális jel?'."
+    "question": "A Sentinel-2 kizárólag három sávot kínál, mint egy RGB kamera.",
+    "correct_answer": false,
+    "explanation": "A Sentinel-2 tizenhárom sávot kínál a láthatótól a SWIR-ig.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "A klorofill erősen elnyel 680 nm és 450 nm közelében, de visszaver 550 nm körül – ezért tűnik az egészséges növényzet zöldnek.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section '5.1 Az RGB-n túl: a sok sáv ereje'."
+    "question": "A hiperspektrális képalkotás különösen hasznos lehet közeli rokonságú növényfajok elkülönítésében.",
+    "correct_answer": true,
+    "explanation": "A finom spektrális különbségek felismerése a hiperspektrális rendszerek egyik erőssége.",
+    "chapter_num": 5
   },
   {
     "type": "true_false",
-    "question": "A legmagasabb összpontosságot a PLS modell érte el a kalászolás utáni 14.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 5, section '5.5.1 Klorofilltartalom'."
+    "question": "Az egészséges zöld levél spektrumában a red edge tartományban meredek csökkenés figyelhető meg 700 nm körül.",
+    "correct_answer": false,
+    "explanation": "Nem csökkenés, hanem meredek emelkedés jellemző 700 nm körül.",
+    "chapter_num": 5
+  },
+  {
+    "type": "true_false",
+    "question": "A talaj spektrális jelét befolyásolhatja a nedvességtartalom és a textúra is.",
+    "correct_answer": true,
+    "explanation": "Mindkét tényezőt felsorolja a szöveg.",
+    "chapter_num": 5
+  },
+  {
+    "type": "true_false",
+    "question": "A vas-oxidokhoz kapcsolódó talajelnyelési jellemzők 480 nm és 900 nm közelében is megjelenhetnek.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezeket a hullámhosszakat említi a vas-oxidokhoz kapcsolódóan.",
+    "chapter_num": 5
+  },
+  {
+    "type": "true_false",
+    "question": "A szerves anyag a talaj spektrumában általában növeli az össz-reflektanciát.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a szerves anyag széles sávú elnyelése csökkenti az össz-reflektanciát.",
+    "chapter_num": 5
+  },
+  {
+    "type": "true_false",
+    "question": "A ZY1-02D műhold fejlett hiperspektrális képalkotója hozzávetőleg 400–2500 nm között biztosít lefedettséget.",
+    "correct_answer": true,
+    "explanation": "Ez a műholdas példa a hiperspektrális lefedettségre.",
+    "chapter_num": 5
+  },
+  {
+    "type": "true_false",
+    "question": "A talaj reflektanciája a bemutatott vizsgálatok szerint általában nő az összes nitrogéntartalom növekedésével.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a talaj reflektanciája általában csökken a nitrogéntartalom növekedésével.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 5.5: ___ of PROSAIL model inversion for simultaneous retrieval of LAI and chlorophyll content from multispectral reflectance data, showing the forward model, cost function minimisation, and retrieved parameter maps -->",
-    "correct": "Schematic",
-    "explanation": "<!-- FIGURE 5.5: Schematic of PROSAIL model inversion for simultaneous retrieval of LAI and chlorophyll content from multispectral reflectance data, showing the forward model, cost function minimisation, and retrieved parameter maps -->"
+    "question": "A hagyományos kamerák három széles csatornában rögzítik a világot: vörös, zöld és _____.",
+    "correct_answer": "kék",
+    "explanation": "Az RGB rövidítés a vörös, zöld és kék csatornákat jelöli.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "*Advances in ___*, 22, 689--692.",
-    "correct": "Space Research",
-    "explanation": "*Advances in Space Research*, 22, 689--692."
+    "question": "A klorofill 680 nm és 450 nm közelében erősen _____ a beérkező sugárzást.",
+    "correct_answer": "elnyeli",
+    "explanation": "A klorofill fő elnyelési tartományai a vörös és a kék környékén vannak.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "___ esetében ez jól megalapozott, bár továbbra sem tökéletes eljárás, amely sugárzásátviteli kódokra támaszkodik – ilyenek a 6SV, a MODTRAN és az UNL-VRTM modell légköri komponensei.",
-    "correct": "Műholdadatok",
-    "explanation": "Műholdadatok esetében ez jól megalapozott, bár továbbra sem tökéletes eljárás, amely sugárzásátviteli kódokra támaszkodik – ilyenek a 6SV, a MODTRAN és az UNL-VRTM modell légköri komponensei."
+    "question": "A levél mezofill sejtszerkezete nagyon magas reflektanciát eredményez a közeli infravörös, azaz _____ tartományban.",
+    "correct_answer": "NIR",
+    "explanation": "A NIR a near-infrared, magyarul közeli infravörös rövidítése.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 5.2: ___ illustration of a multispectral data cube (few broad bands) and a hyperspectral data cube (many narrow contiguous bands) for the same agricultural scene -->",
-    "correct": "Side-by-side",
-    "explanation": "<!-- FIGURE 5.2: Side-by-side illustration of a multispectral data cube (few broad bands) and a hyperspectral data cube (many narrow contiguous bands) for the same agricultural scene -->"
+    "question": "A vízelnyelési sávok egyik jellegzetes hullámhossza _____ nm körül található.",
+    "correct_answer": "1450",
+    "explanation": "A szöveg több vízelnyelési sávot is említ, köztük az 1450 nm körülit.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "napon, 0,878-as tesztkészlet-R²-tel és 2,405 SPAD egység ___",
-    "correct": "RMSE-vel.",
-    "explanation": "napon, 0,878-as tesztkészlet-R²-tel és 2,405 SPAD egység RMSE-vel."
+    "question": "Egy multispektrális kamera általában _____–tizenkét gondosan kiválasztott sávot rögzít.",
+    "correct_answer": "öt",
+    "explanation": "A fejezet szerint a multispektrális rendszerek tipikusan öt–tizenkét sávot használnak.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Environment*, 48, 119--126.",
-    "correct": "Remote Sensing",
-    "explanation": "*Remote Sensing of Environment*, 48, 119--126."
+    "question": "A DJI Phantom 4 Multispectral egyik sávja a 730 nm középpontú _____ sáv.",
+    "correct_answer": "red edge",
+    "explanation": "A platform egyik fontos sávja a red edge tartományban helyezkedik el.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "___ of the total soil nitrogen based on a differential evolution algorithm from ZY1-02D hyperspectral satellite imagery.",
-    "correct": "Estimation",
-    "explanation": "Estimation of the total soil nitrogen based on a differential evolution algorithm from ZY1-02D hyperspectral satellite imagery."
+    "question": "A Sentinel-2 műhold _____ sávot kínál a láthatótól a rövidhullámú infravörösig.",
+    "correct_answer": "tizenhárom",
+    "explanation": "A szöveg szerint a Sentinel-2 13 sávval rendelkezik.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "Az ASD ___ sorozat hordozható spektroradiométerei a 350–2500 nm tartományt fedik le, és széles körben használják terepi referenciaadatok gyűjtésére, spektrális könyvtárak összeállítására és kis parcellás kutatásokra.",
-    "correct": "FieldSpec",
-    "explanation": "Az ASD FieldSpec sorozat hordozható spektroradiométerei a 350–2500 nm tartományt fedik le, és széles körben használják terepi referenciaadatok gyűjtésére, spektrális könyvtárak összeállítására és kis parcellás kutatásokra."
+    "question": "A normalizált differenciál vegetációs index rövidítése _____.",
+    "correct_answer": "NDVI",
+    "explanation": "Az NDVI az egyik legismertebb vegetációs index.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "napon, az ___ a 28.",
-    "correct": "AdaBoost",
-    "explanation": "napon, az AdaBoost a 28."
+    "question": "A hiperspektrális adatok elemzésének egyik nehézsége az adatok magas _____.",
+    "correct_answer": "dimenzionalitása",
+    "explanation": "A sok sáv miatt a hiperspektrális adatok nagy dimenziójúak.",
+    "chapter_num": 5
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Environment*, 64, 234--253.",
-    "correct": "Remote Sensing",
-    "explanation": "*Remote Sensing of Environment*, 64, 234--253."
+    "question": "Minden anyag jellegzetes reflektanciamintázatát spektrális _____ vagy spektrális aláírásnak nevezzük.",
+    "correct_answer": "jellegzetességnek",
+    "explanation": "A fejezet a spektrális jellegzetesség és a spektrális aláírás kifejezéseket szinonimaként használja.",
+    "chapter_num": 5
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az egészséges zöld levél spektrumában 700 nm körül meredek emelkedés figyelhető meg, ezt _____ tartománynak nevezik.",
+    "correct_answer": "red edge",
+    "explanation": "A red edge a látható vörös és a NIR közötti átmeneti zóna.",
+    "chapter_num": 5
+  },
+  {
+    "type": "fill_blank",
+    "question": "A talaj spektrális jelét többek között az ásványos összetétel, a szervesanyag-tartalom, a nedvesség és a _____ is befolyásolja.",
+    "correct_answer": "textúra",
+    "explanation": "A textúra a talaj spektrális viselkedésének egyik fontos meghatározója.",
+    "chapter_num": 5
+  },
+  {
+    "type": "fill_blank",
+    "question": "A talaj reflektanciája a bemutatott vizsgálatok szerint általában _____ az összes nitrogéntartalom növekedésével.",
+    "correct_answer": "csökken",
+    "explanation": "A szöveg ezt a kapcsolatot emeli ki a hiperspektrális vizsgálatok kapcsán.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért nem elegendő sok esetben az RGB-képalkotás a növényállapot részletes diagnosztikájához.",
+    "explanation": "Kulcspontok: az RGB csak három széles sávot használ; sok spektrális információ elveszik; a klorofill-, víz- és sejtszerkezeti hatások különböző hullámhosszakon jelennek meg; több sávval elkülöníthetők különböző stresszhatások.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a multispektrális és hiperspektrális képalkotást adatgazdagság, költség és gyakorlati használhatóság szempontjából.",
+    "explanation": "Kulcspontok: multispektrális = kevesebb, szélesebb sáv, kisebb adatmennyiség, olcsóbb, könnyebben kezelhető; hiperspektrális = sok keskeny folytonos sáv, nagyobb diagnosztikai erő, drágább és összetettebb.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, hogyan kapcsolódik a levél biokémiája és szerkezete a spektrális reflektanciához.",
+    "explanation": "Kulcspontok: klorofill elnyelése a kék és vörös tartományban; zöld visszaverés; mezofill sejtszerkezet miatti magas NIR reflektancia; víztartalom miatti elnyelési mélyedések.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, milyen kompromisszumokat kell mérlegelni egy mezőgazdasági monitoringrendszer tervezésekor a multispektrális és hiperspektrális szenzorok között.",
+    "explanation": "Kulcspontok: célfeladat, ismert vagy ismeretlen releváns hullámhosszak, költség, adatméret, feldolgozási kapacitás, diagnosztikai igény, operatív használhatóság.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, hogyan segíthetik a hiperspektrális kutatások a későbbi multispektrális rendszerek fejlesztését.",
+    "explanation": "Kulcspontok: hiperspektrális adatokkal azonosíthatók a leginformatívabb hullámhosszak; ezek alapján választhatók ki célzott multispektrális sávok; vegetációs indexek optimalizálása.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Írja le egy egészséges zöld levél tipikus spektrális aláírását a látható tartománytól a rövidhullámú infravörösig.",
+    "explanation": "Kulcspontok: alacsony reflektancia a láthatóban; kis csúcs 550 nm körül; meredek red edge 700 nm körül; magas NIR plató; vízelnyelési mélyedések a SWIR-ben.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, milyen talajtulajdonságok befolyásolják a talaj spektrális jelét, és ezek miért fontosak a mezőgazdaságban.",
+    "explanation": "Kulcspontok: ásványos összetétel, szervesanyag-tartalom, nedvesség, textúra, felszíni érdesség; kapcsolat a termékenységgel, vízgazdálkodással és tápanyag-állapottal.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Értelmezze, miért lehet a NIR tartomány különösen hasznos a növényállapot felmérésében.",
+    "explanation": "Kulcspontok: a mezofill sejtszerkezet erős hatása; magas reflektancia egészséges állományban; kapcsolat lombsűrűséggel és növényegészséggel; az emberi szem számára rejtett információ.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, hogyan használható a spektrális aláírás fogalma növények és talajok elkülönítésére.",
+    "explanation": "Kulcspontok: minden anyagnak jellegzetes reflektanciamintázata van; növényeknél pigmentek, víz és sejtszerkezet; talajoknál ásványok, szerves anyag és nedvesség; osztályozási és diagnosztikai alkalmazások.",
+    "chapter_num": 5
+  },
+  {
+    "type": "essay",
+    "question": "Adjon példát arra, hogy egy gazdálkodási probléma esetén mikor lenne célszerű multispektrális, és mikor hiperspektrális adatot választani.",
+    "explanation": "Kulcspontok: ismert, egyszerű indikátorokhoz multispektrális is elég lehet, pl. NDVI; finom stressz- vagy összetételbeli különbségekhez hiperspektrális előnyös; költség és operatív célok mérlegelése.",
+    "chapter_num": 5
   }
 ]

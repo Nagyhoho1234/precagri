@@ -1,230 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 4 (4.2.4 Nagy felbontású kereskedelmi műholdak): A Maxar Technologies a WorldView konstellációt üzemelteti; a WorldView-3 31 centiméteres pankromatikus és _______ méteres multispektrális felbontást kínál 29 spektrális sávban, beleértve a SWIR csatornákat.",
+    "question": "Mi adja a legtöbb mezőgazdasági vegetációs index fizikai alapját?",
     "options": [
-      "A) 62 m",
-      "B) 124 m",
-      "C) 31 m",
-      "D) 248 m"
+      "A) A kék és zöld tartományban mért azonos reflektancia",
+      "B) Az erős elnyelés a vörösben és az erős visszaverődés a NIR-ben",
+      "C) A termális és rádióhullámú tartományok közötti kapcsolat",
+      "D) A gamma-sugárzás és a SWIR együttes mérése"
     ],
     "correct": "B",
-    "explanation": "A Maxar Technologies a WorldView konstellációt üzemelteti; a WorldView-3 31 centiméteres pankromatikus és 1,24 méteres multispektrális felbontást kínál 29 spektrális sávban, beleértve a SWIR csatornákat."
+    "explanation": "Az egészséges növényzet a vörös tartományban erősen elnyel, míg a közeli infravörösben erősen visszaver, és ez a kontraszt a vegetációs indexek alapja.",
+    "chapter_num": 4
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 4 (4.2.1 A Landsat öröksége): A 2013-ban felbocsátott Landsat 8 az Operational Land Imager (OLI) szenzort hordozza, tizenegy spektrális sávval, _______ méteres térbeli felbontással a multispektrális sávokban és 15 méterrel a pankromatikus sávban.",
+    "question": "Melyik spektrális tartomány hordoz különösen sok információt a növényi sejtszerkezetről?",
     "options": [
-      "A) 30 m",
-      "B) 8 m",
-      "C) 15 m",
-      "D) 90 m"
-    ],
-    "correct": "A",
-    "explanation": "A 2013-ban felbocsátott Landsat 8 az Operational Land Imager (OLI) szenzort hordozza, tizenegy spektrális sávval, 30 méteres térbeli felbontással a multispektrális sávokban és 15 méterrel a pankromatikus sávban."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 4 (4.2.4 Nagy felbontású kereskedelmi műholdak): Az Airbus Defence and Space a Pléiades és a SPOT műholdakat üzemelteti, amelyek méter alatti és _______ méteres felbontást nyújtanak.",
-    "options": [
-      "A) 12 m",
-      "B) 3 m",
-      "C) 2 m",
-      "D) 6 m"
-    ],
-    "correct": "D",
-    "explanation": "Az Airbus Defence and Space a Pléiades és a SPOT műholdakat üzemelteti, amelyek méter alatti és 6 méteres felbontást nyújtanak."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 4 (4.5.2 Termális érzékelési platformok): Műholdas termális adatok a Landsat 8/9-ről (_______ méteres termális felbontással, amely 30 méterre van újramintavételezve), az ASTER-ről (90 méteres termális felbontás) és különböző MODIS-termékekből állnak rendelkezésre.",
-    "options": [
-      "A) 75 m",
-      "B) 300 m",
-      "C) 100 m",
-      "D) 25 m"
+      "A) Látható kék",
+      "B) Termális infravörös",
+      "C) Közeli infravörös (NIR)",
+      "D) Gamma-tartomány"
     ],
     "correct": "C",
-    "explanation": "Műholdas termális adatok a Landsat 8/9-ről (100 méteres termális felbontással, amely 30 méterre van újramintavételezve), az ASTER-ről (90 méteres termális felbontás) és különböző MODIS-termékekből állnak rendelkezésre."
+    "explanation": "A szöveg szerint a NIR tartomány gazdag információt hordoz a növényi sejtszerkezetről.",
+    "chapter_num": 4
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 4 (4.2.2 A Sentinel-forradalom): A 2015-ben és 2017-ben felbocsátott két azonos Sentinel-_______ műhold 13 sávban készít multispektrális felvételeket 10, 20 és 60 méteres térbeli felbontással, az Egyenlítőnél 5 napos, magasabb szélességeken még gyakoribb visszatérési idővel.",
+    "question": "Miért zöld egy egészséges növényzet az emberi szem számára?",
     "options": [
-      "A) 2 m",
-      "B) 2 m",
-      "C) 4 m",
-      "D) 0 m"
-    ],
-    "correct": "A",
-    "explanation": "A 2015-ben és 2017-ben felbocsátott két azonos Sentinel-2 műhold 13 sávban készít multispektrális felvételeket 10, 20 és 60 méteres térbeli felbontással, az Egyenlítőnél 5 napos, magasabb szélességeken még gyakoribb visszatérési idővel."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 4 (4.3.3 Szenzortípusok): A drónos hőfelvételek jóval finomabb térbeli felbontást biztosítanak, mint a műholdas termális adatok (amelyek jellemzően 60-_______ méteres felbontásúak).",
-    "options": [
-      "A) 200 m",
-      "B) 50 m",
-      "C) 25 m",
-      "D) 100 m"
+      "A) Mert a zöld fényt nagyrészt elnyeli",
+      "B) Mert a zöld fény nagy részét kibocsátja",
+      "C) Mert a kék és vörös fényt veri vissza a legerősebben",
+      "D) Mert a zöld fényből valamennyit visszaver, miközben a kéket és vöröset nagyrészt elnyeli"
     ],
     "correct": "D",
-    "explanation": "A drónos hőfelvételek jóval finomabb térbeli felbontást biztosítanak, mint a műholdas termális adatok (amelyek jellemzően 60-100 méteres felbontásúak)."
+    "explanation": "A levélpigmentek főként a kék és vörös fényt nyelik el, a visszaverődő kisebb zöld komponens adja a növény zöld színét.",
+    "chapter_num": 4
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 4 (4.3.1 Miért változtatták meg a drónok a játékszabályokat): Először is, a térbeli felbontás rendkívül magas: egy _______ méter magasságban repülő drónra szerelt multispektrális kamera 5-10 centiméteres pixelméretű felvételeket készíthet, ami két-három nagyságrenddel finomabb a műholdas adatoknál.",
+    "question": "Mit nevezünk „vörös élnek” (red edge)?",
     "options": [
-      "A) 240 m",
-      "B) 60 m",
-      "C) 90 m",
-      "D) 120 m"
-    ],
-    "correct": "D",
-    "explanation": "Először is, a térbeli felbontás rendkívül magas: egy 120 méter magasságban repülő drónra szerelt multispektrális kamera 5-10 centiméteres pixelméretű felvételeket készíthet, ami két-három nagyságrenddel finomabb a műholdas adatoknál."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 4 (4.2.1 A Landsat öröksége): A tábla léptékű precíziós gazdálkodás szempontjából a Landsat _______ méteres felbontása azt jelenti, hogy egy pixel nagyjából 900 négyzetmétert, vagyis mintegy egytized hektárt fed le.",
-    "options": [
-      "A) 22 m",
-      "B) 15 m",
-      "C) 30 m",
-      "D) 45 m"
-    ],
-    "correct": "C",
-    "explanation": "A tábla léptékű precíziós gazdálkodás szempontjából a Landsat 30 méteres felbontása azt jelenti, hogy egy pixel nagyjából 900 négyzetmétert, vagyis mintegy egytized hektárt fed le."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 4 (4.2.4 Nagy felbontású kereskedelmi műholdak): <!-- FIGURE 4.3: Comparison of spatial resolution across major satellite platforms -- Landsat (_______ m), Sentinel-2 (10 m), Planet (3 m), and WorldView-3 (0.31 m) -- showing the same agricultural landscape at each resolution -->",
-    "options": [
-      "A) 15 m",
-      "B) 30 m",
-      "C) 22 m",
-      "D) 8 m"
+      "A) A vörös és a termális tartomány közötti átmenetet",
+      "B) A 700 nm körüli meredek reflektancia-növekedést a vörös és a NIR határán",
+      "C) A SWIR-ben megjelenő vízelnyelési minimumot",
+      "D) A látható tartomány felső határát 600 nm-nél"
     ],
     "correct": "B",
-    "explanation": "<!-- FIGURE 4.3: Comparison of spatial resolution across major satellite platforms -- Landsat (30 m), Sentinel-2 (10 m), Planet (3 m), and WorldView-3 (0.31 m) -- showing the same agricultural landscape at each resolution -->"
+    "explanation": "A vörös él a 700 nm körüli hirtelen reflektancia-emelkedés a vörös és a NIR tartomány határán.",
+    "chapter_num": 4
+  },
+  {
+    "type": "mcq",
+    "question": "Mi okozza elsősorban az egészséges levél magas NIR-reflektanciáját?",
+    "options": [
+      "A) A klorofill közvetlen NIR-kibocsátása",
+      "B) A levél felszínének viaszrétege",
+      "C) A szivacsos mezofillum levegő–sejt határfelületein történő szórás",
+      "D) A levél magas hőmérséklete"
+    ],
+    "correct": "C",
+    "explanation": "A NIR-ben a magas visszaverődés fő oka a levél belső szerkezete, különösen a szivacsos mezofillum által okozott szórás.",
+    "chapter_num": 4
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik tartomány különösen hasznos a növény vízállapotának becslésére?",
+    "options": [
+      "A) SWIR",
+      "B) Látható zöld",
+      "C) Röntgentartomány",
+      "D) Rádiótartomány"
+    ],
+    "correct": "A",
+    "explanation": "A SWIR tartományban a víz erősen elnyeli a sugárzást, ezért a reflektancia változása jól jelzi a levél víztartalmát.",
+    "chapter_num": 4
+  },
+  {
+    "type": "mcq",
+    "question": "Mit érzékelnek a termális infravörös szenzorok elsősorban?",
+    "options": [
+      "A) A felszín által visszavert kék fényt",
+      "B) A felszínek által kibocsátott hőt",
+      "C) A klorofill fluoreszcenciáját kizárólag",
+      "D) A talaj elektromos vezetőképességét"
+    ],
+    "correct": "B",
+    "explanation": "A termális tartományban a szenzorok nem a visszavert napfényt, hanem a felszínek által kibocsátott hősugárzást mérik.",
+    "chapter_num": 4
+  },
+  {
+    "type": "mcq",
+    "question": "Miért lehet melegebb egy vízstresszes növényállomány a jól öntözötthöz képest?",
+    "options": [
+      "A) Mert több zöld fényt ver vissza",
+      "B) Mert a zárt sztómák miatt csökken a párologtatásos hűtés",
+      "C) Mert több NIR-fotont nyel el",
+      "D) Mert a talaj mindig felmelegíti"
+    ],
+    "correct": "B",
+    "explanation": "A stresszelt, zárt sztómájú növény kevésbé tud párologtatni, ezért gyengébb az önhűtése és nő a lombhőmérséklet.",
+    "chapter_num": 4
+  },
+  {
+    "type": "mcq",
+    "question": "Mi a spektrális aláírás lényege?",
+    "options": [
+      "A) Minden anyag azonos módon veri vissza a fényt",
+      "B) Csak a növényeknek van diagnosztikai reflektancia-mintázatuk",
+      "C) Az anyagoknak jellegzetes, reprodukálható reflektancia- és abszorpciós mintázatuk van",
+      "D) A spektrális aláírás kizárólag a látható tartományra vonatkozik"
+    ],
+    "correct": "C",
+    "explanation": "A spektrális aláírás az anyagokra jellemző, hullámhosszfüggő reflektancia- és abszorpciós mintázat.",
+    "chapter_num": 4
+  },
+  {
+    "type": "mcq",
+    "question": "Miért korlátozott a hagyományos, csak látható tartományban készült légifelvételek mezőgazdasági információtartalma?",
+    "options": [
+      "A) Mert túl nagy a térbeli felbontásuk",
+      "B) Mert az emberi szem és a hagyományos kamerák csak a spektrum szűk szeletére érzékenyek",
+      "C) Mert nem készíthetők nappal",
+      "D) Mert nem alkalmasak nagy területek lefedésére"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg hangsúlyozza, hogy az igazi érték a nem látható tartományok méréséből származik, amit a hagyományos felvételek nem nyújtanak.",
+    "chapter_num": 4
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le helyesen a foton és a célfelszín kölcsönhatását?",
+    "options": [
+      "A) A foton csak elnyelődhet vagy visszaverődhet",
+      "B) A foton csak áthaladhat vagy kibocsátódhat",
+      "C) A foton elnyelődhet, visszaverődhet vagy áthaladhat az anyagon",
+      "D) A foton mindig hővé alakul"
+    ],
+    "correct": "C",
+    "explanation": "A szöveg három alapvető kimenetet említ: abszorpció, reflexió és transzmisszió.",
+    "chapter_num": 4
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik tartomány hozzávetőleges hullámhossz-intervalluma helyes a fejezet alapján?",
+    "options": [
+      "A) NIR: 400–700 nm",
+      "B) SWIR: 1300–2500 nm",
+      "C) Termális infravörös: 700–1300 nm",
+      "D) Látható fény: 8000–14000 nm"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg szerint a SWIR nagyjából 1300 és 2500 nm közé esik.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "A látható és a közeli infravörös hullámhosszak határán, 700 nm körül drámai változás következik be: a visszaverődés meredeken megemelkedik -- ezt a váltást „vörös élnek\" (red edge) nevezik.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section '4.1.2 Hogyan alakítják a növények a fényt'."
+    "question": "A távérzékelés a precíziós mezőgazdaság egyik alappillére.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt kifejezetten így fogalmazza meg.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "Az optikai és radaradatok fúziója (például a Sentinel-2 és Sentinel-1 kombinálása) segíthet kitölteni a felhőtakaró okozta időbeli hézagokat.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section '4.6.1 A nyers adatoktól a reflektanciáig'."
+    "question": "Az első légifelvételt 1858-ban készítették kötött léggömbből Párizs fölött.",
+    "correct_answer": true,
+    "explanation": "A szöveg Gaspard-Félix Tournachon 1858-as felvételét említi.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "*Precision Agriculture*, 15, 361--376.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section 'References'."
+    "question": "Az elektromágneses spektrum csak természetes eredetű sugárzásokat tartalmaz.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint természetes és mesterséges eredetű sugárzások is vannak.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "A csupasz talaj jellemzően 0,1 és 0,2 közötti NDVI-értékeket ad; a ritka növényzet 0,2 és 0,5 közé esik; a sűrű, egészséges növényállomány pedig általában 0,6 és 0,9 közötti értékeket produkál.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section '4.4.2 Normalizált differenciál vegetációs index (NDVI)'."
+    "question": "A látható tartomány körülbelül 400 és 700 nm közé esik.",
+    "correct_answer": true,
+    "explanation": "Ez a fejezetben megadott tartomány.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "*Remote Sensing*, 12(22), 3783.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section 'References'."
+    "question": "A közeli infravörös tartomány az emberi szem számára is jól látható.",
+    "correct_answer": false,
+    "explanation": "A NIR a szöveg szerint számunkra láthatatlan.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "*Geophysical Research Letters*, 32, L08403.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section 'References'."
+    "question": "Az egészséges növényállomány a látható sugárzás több mint felét visszaveri.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a beeső látható sugárzásnak kevesebb mint 10%-át veri vissza.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "Az olyan algoritmusok, mint a Sen2Cor (Sentinel-2-höz) vagy a Landsat Surface Reflectance termék, eltávolítják ezeket a légköri hatásokat, és időben és térben összehasonlítható felszíni reflektanciaértékeket állítanak elő.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section '4.6.1 A nyers adatoktól a reflektanciáig'."
+    "question": "A vörös él a 700 nm körüli reflektancia-változáshoz kapcsolódik.",
+    "correct_answer": true,
+    "explanation": "A red edge a vörös és a NIR határán jelentkező meredek emelkedés.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "*Journal of Sensors*, 2017, 1353691.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section 'References'."
+    "question": "A NIR-ben mért magas reflektancia elsősorban a levélpigmentek közvetlen hatásából ered.",
+    "correct_answer": false,
+    "explanation": "A fő ok a levél belső szerkezete és a mezofillum okozta szórás, nem a pigmentek.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "*Photogrammetric Engineering and Remote Sensing*, 69, 647--664.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section 'References'."
+    "question": "A SWIR tartományban a levél víztartalma erősen befolyásolja a jelet.",
+    "correct_answer": true,
+    "explanation": "A víz bizonyos SWIR hullámhosszokon erősen elnyeli a sugárzást.",
+    "chapter_num": 4
   },
   {
     "type": "true_false",
-    "question": "Képlete egyszerű:\n\nNDVI = (NIR - RED) / (NIR + RED)\n\nAz értékek -1,0 és +1,0 között mozognak.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 4, section '4.4.2 Normalizált differenciál vegetációs index (NDVI)'."
+    "question": "Ha csökken a levél víztartalma, a SWIR-reflektancia általában csökken.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint vízvesztés esetén a SWIR-ben nő a visszaverődés.",
+    "chapter_num": 4
+  },
+  {
+    "type": "true_false",
+    "question": "A termális infravörös szenzorok a felszín által kibocsátott hőt érzékelik.",
+    "correct_answer": true,
+    "explanation": "Ez különbözteti meg őket a visszavert napfényt mérő szenzoroktól.",
+    "chapter_num": 4
+  },
+  {
+    "type": "true_false",
+    "question": "A jól öntözött növényállomány általában melegebb, mint a vízstresszes állomány.",
+    "correct_answer": false,
+    "explanation": "A jól öntözött állomány párologtatással hűti magát, ezért jellemzően hűvösebb.",
+    "chapter_num": 4
+  },
+  {
+    "type": "true_false",
+    "question": "A spektrális aláírások segítségével különböző felszínek és állapotok megkülönböztethetők.",
+    "correct_answer": true,
+    "explanation": "A távérzékelés ezt a diagnosztikai mintázatot használja ki.",
+    "chapter_num": 4
+  },
+  {
+    "type": "true_false",
+    "question": "A hagyományos kamerák a mezőgazdaságilag legértékesebb információk teljes körét rögzítik.",
+    "correct_answer": false,
+    "explanation": "A legértékesebb információk jelentős része a nem látható tartományokban található.",
+    "chapter_num": 4
+  },
+  {
+    "type": "true_false",
+    "question": "A termális szenzorok akár 1–2 °C-os hőmérsékletkülönbségeket is érzékelhetnek.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt konkrétan megemlíti a vízstressz korai felismerésével kapcsolatban.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Environment*, 81, 416--426.",
-    "correct": "Remote Sensing",
-    "explanation": "*Remote Sensing of Environment*, 81, 416--426."
+    "question": "Az elektromágneses energia alapegysége a _____.",
+    "correct_answer": "foton",
+    "explanation": "A szöveg szerint az elektromágneses energia alapegysége a foton.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "___ ciklusa 16 nap.",
-    "correct": "Visszatérési",
-    "explanation": "Visszatérési ciklusa 16 nap."
+    "question": "A látható tartomány hozzávetőleg _____ és _____ nm között terjed.",
+    "correct_answer": "400 és 700",
+    "explanation": "A fejezet a látható fényt 400–700 nm közé helyezi.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Environment*, 48, 119--126.",
-    "correct": "Remote Sensing",
-    "explanation": "*Remote Sensing of Environment*, 48, 119--126."
+    "question": "A közeli infravörös rövidítése: _____.",
+    "correct_answer": "NIR",
+    "explanation": "A near infrared magyarul közeli infravörös, rövidítése NIR.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "___ sugarcane 'orange rust' disease using EO-1 Hyperion hyperspectral imagery.",
-    "correct": "Detecting",
-    "explanation": "Detecting sugarcane 'orange rust' disease using EO-1 Hyperion hyperspectral imagery."
+    "question": "A rövid hullámhosszú infravörös tartomány rövidítése: _____.",
+    "correct_answer": "SWIR",
+    "explanation": "A short-wave infrared rövidítése SWIR.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Remote Sensing*, 25(2), 489--498.",
-    "correct": "International Journal",
-    "explanation": "*International Journal of Remote Sensing*, 25(2), 489--498."
+    "question": "A termális infravörös tartomány megközelítőleg _____ és _____ nm között helyezkedik el.",
+    "correct_answer": "8000 és 14000",
+    "explanation": "A szöveg ezt a tartományt adja meg a termális infravörösre.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 114(4), 358--371.",
-    "correct": "Biosystems Engineering",
-    "explanation": "*Biosystems Engineering*, 114(4), 358--371."
+    "question": "A beeső sugárzás elnyelődését idegen szóval _____ nevezzük.",
+    "correct_answer": "abszorpció",
+    "explanation": "A felszín és a sugárzás kölcsönhatásának egyik alapfolyamata az abszorpció.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "A ___ három vörös éli sávja és a drónra szerelhető multispektrális kamerák, mint a MicaSense RedEdge sorozat vörös éli csatornája az NDRE-t a precíziós nitrogéngazdálkodás standard eszközévé tette.",
-    "correct": "Sentinel-2",
-    "explanation": "A Sentinel-2 három vörös éli sávja és a drónra szerelhető multispektrális kamerák, mint a MicaSense RedEdge sorozat vörös éli csatornája az NDRE-t a precíziós nitrogéngazdálkodás standard eszközévé tette."
+    "question": "A visszaverődő sugárzás fizikai neve _____.",
+    "correct_answer": "reflexió",
+    "explanation": "A szöveg a visszaverődést reflexióként nevezi meg.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 100, 117--131.",
-    "correct": "Agronomy Journal",
-    "explanation": "*Agronomy Journal*, 100, 117--131."
+    "question": "Az anyagon való áthaladás neve _____.",
+    "correct_answer": "transzmisszió",
+    "explanation": "A harmadik alapvető kölcsönhatás a transzmisszió.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "Az időbeli felbontás -- napi visszatérés a ___ 16 vagy a Sentinel-2 5 napjával szemben -- jelentős előny a mezőgazdaságban, ahol az állomány állapota gyorsan változhat időjárási események, kártevőkitörések vagy öntözési meghibásodások következtében.",
-    "correct": "Landsat",
-    "explanation": "Az időbeli felbontás -- napi visszatérés a Landsat 16 vagy a Sentinel-2 5 napjával szemben -- jelentős előny a mezőgazdaságban, ahol az állomány állapota gyorsan változhat időjárási események, kártevőkitörések vagy öntözési meghibásodások következtében."
+    "question": "A 700 nm körüli meredek reflektancia-emelkedést _____ élnek nevezik.",
+    "correct_answer": "vörös",
+    "explanation": "A red edge magyarul vörös él.",
+    "chapter_num": 4
   },
   {
     "type": "fill_blank",
-    "question": "___ repüléssel több száz hektárt képesek lefedni, akkumulátorral 45 perctől egy óránál is tovább képesek a levegőben maradni, és a multikoptereknél nagyobb sebességgel repülnek.",
-    "correct": "Egyetlen",
-    "explanation": "Egyetlen repüléssel több száz hektárt képesek lefedni, akkumulátorral 45 perctől egy óránál is tovább képesek a levegőben maradni, és a multikoptereknél nagyobb sebességgel repülnek."
+    "question": "A NIR-ben tapasztalható magas visszaverődés egyik fő oka a levél belső szerkezetében található _____ mezofillum.",
+    "correct_answer": "szivacsos",
+    "explanation": "A szivacsos mezofillum levegő–sejt határfelületei hatékonyan szórják a NIR-fotonokat.",
+    "chapter_num": 4
+  },
+  {
+    "type": "fill_blank",
+    "question": "A levél víztartalma különösen _____ és _____ nm körül nyeli el erősen a sugárzást.",
+    "correct_answer": "1450 és 1940",
+    "explanation": "A fejezet ezeket a hullámhosszakat emeli ki vízelnyelési sávként.",
+    "chapter_num": 4
+  },
+  {
+    "type": "fill_blank",
+    "question": "A jól öntözött növényállomány a _____ révén hűti önmagát.",
+    "correct_answer": "párolgás",
+    "explanation": "A párolgásos hűtés csökkenti a lomb hőmérsékletét.",
+    "chapter_num": 4
+  },
+  {
+    "type": "fill_blank",
+    "question": "Minden anyag jellegzetes reflektancia- és abszorpciós mintázatát _____ aláírásnak nevezzük.",
+    "correct_answer": "spektrális",
+    "explanation": "Ez a távérzékelés egyik központi fogalma.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért tekinthető a távérzékelés a precíziós mezőgazdaság egyik alappillérének!",
+    "explanation": "Kulcspontok: nagy területek gyors áttekintése; nem látható hullámhosszak használata; korai stresszfelismerés; döntéstámogatás műtrágyázásban, öntözésben, növényvédelemben; térbeli változékonyság kezelése.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan lép kölcsönhatásba az elektromágneses sugárzás egy levéllel, és miért fontos ez a távérzékelés szempontjából!",
+    "explanation": "Kulcspontok: abszorpció, reflexió, transzmisszió; hullámhosszfüggő viselkedés; pigmentek és sejtszerkezet szerepe; spektrális jel kialakulása; diagnosztikai jelentőség.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a látható, NIR, SWIR és termális infravörös tartomány mezőgazdasági információtartalmát!",
+    "explanation": "Kulcspontok: látható = pigmentek, szín; NIR = sejtszerkezet, biomassza; SWIR = víztartalom; termális = hőmérséklet, párologtatás, vízstressz; eltérő alkalmazások.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért zöld a növény, és hogyan kapcsolódik ez a fotoszintézishez!",
+    "explanation": "Kulcspontok: klorofill-a és klorofill-b; kék és vörös elnyelés; zöld visszaverés; a fotoszintézis energiaigénye; a látható reflektancia korlátai.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki a vörös él (red edge) jelentőségét a növényállapot értékelésében!",
+    "explanation": "Kulcspontok: 700 nm körüli átmenet; vörös elnyelés és NIR-visszaverés kontrasztja; érzékenység növényállapotra és lombfejlődésre; vegetációs indexek alapja.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan használható a SWIR tartomány a növények vízállapotának becslésére!",
+    "explanation": "Kulcspontok: vízelnyelési sávok; reflektancia változása víztartalom-csökkenéskor; szárazságstressz, betegség, öregedés hatása; gyakorlati monitorozás.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, hogyan segíthet a termális távérzékelés a vízstressz korai felismerésében!",
+    "explanation": "Kulcspontok: párologtatásos hűtés; sztómazáródás; lombhőmérséklet-emelkedés; 1–2 °C különbségek kimutatása; vizuális tünetek előtti észlelés.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Értelmezze a spektrális aláírás fogalmát, és írja le, hogyan használható különböző felszínek megkülönböztetésére!",
+    "explanation": "Kulcspontok: reprodukálható reflektancia- és abszorpciós mintázat; növényzet, talaj, víz, száraz növényi maradványok elkülönítése; diagnosztikai érték; gyakorlati következtetések.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Miért nyújtanak többletinformációt a multispektrális és hiperspektrális szenzorok a hagyományos kamerákhoz képest?",
+    "explanation": "Kulcspontok: nem látható sávok mérése; NIR, SWIR, termális információ; több sáv, részletesebb spektrális mintázat; mezőgazdasági döntéstámogatás.",
+    "chapter_num": 4
+  },
+  {
+    "type": "essay",
+    "question": "Egy gazdálkodó azt tapasztalja, hogy a tábla egyes részei vizuálisan még egészségesnek tűnnek, de a termés később elmarad. Magyarázza el, hogyan segíthetne ezen a távérzékelés!",
+    "explanation": "Kulcspontok: korai, szemmel nem látható stressz kimutatása; NIR/SWIR/termális jelek; térbeli mintázatok feltárása; célzott beavatkozás; megelőző döntések.",
+    "chapter_num": 4
   }
 ]
