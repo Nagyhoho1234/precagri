@@ -1,206 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 12 (12.1 A növényegészség térbeli változékonyságának okai): A vetőmaglegyak például _______ °C-os bázishőmérsékletnél válnak aktívvá, és kora tavaszi veszélyt jelentenek hűvös talajokban, míg a kukoricabogár-lárvák melegebb feltételeket igényelnek és később jelennek meg.",
+    "question": "Mi a precíziós növényvédelem alapvető különbsége a hagyományos, egységes kezeléssel szemben?",
     "options": [
-      "A) 4 °",
-      "B) 12 °",
-      "C) 2 °",
-      "D) 8 °"
+      "A) Minden táblán ugyanazt a szert használja kisebb dózisban",
+      "B) Csak biológiai készítményeket alkalmaz",
+      "C) A tábla részeit a tényleges szükségletük szerint kezeli",
+      "D) Kizárólag drónokra épül"
+    ],
+    "correct": "C",
+    "explanation": "A fejezet szerint a precíziós növényvédelem lényege, hogy nem az egész táblát kezeli azonos módon, hanem helyspecifikusan, a tényleges fertőzési vagy kártevőnyomás alapján.",
+    "chapter_num": 12
+  },
+  {
+    "type": "mcq",
+    "question": "Miért tekinthető problémásnak az egységes vegyszeres kezelés hosszú távon?",
+    "options": [
+      "A) Mert mindig csökkenti a terméshozamot",
+      "B) Mert növeli a környezeti terhelést és elősegítheti a rezisztencia kialakulását",
+      "C) Mert csak gyomok ellen hatásos",
+      "D) Mert kizárólag kis táblákon alkalmazható"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg kiemeli a talaj- és vízszennyezést, a hasznos szervezetek pusztulását és a rezisztencia gyors kialakulását.",
+    "chapter_num": 12
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik tényező hoz létre mikroélőhelyek mozaikját egyetlen táblán belül?",
+    "options": [
+      "A) Csak a vetőmag fajtája",
+      "B) A talajtulajdonságok különbségei",
+      "C) Kizárólag a gépek munkaszélessége",
+      "D) Csak az éves csapadékösszeg"
+    ],
+    "correct": "B",
+    "explanation": "A talajtextúra, a szervesanyag-tartalom, a vízelvezetés és a pH különbségei térben eltérő feltételeket teremtenek.",
+    "chapter_num": 12
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik terület kedvez leginkább a gyökérrothadást okozó kórokozóknak a leírás szerint?",
+    "options": [
+      "A) Gyorsan kiszáradó homokos kiemelkedés",
+      "B) Szeles dombtető",
+      "C) Agyagban gazdag mélyedés, amely sokáig vizet tart",
+      "D) Frissen meszezett tábla széle"
+    ],
+    "correct": "C",
+    "explanation": "A tartósan nedves, vízvisszatartó mélyedések kedveznek a gyökérrothadást okozó kórokozóknak.",
+    "chapter_num": 12
+  },
+  {
+    "type": "mcq",
+    "question": "Miért lehet a gyorsan kiszáradó homokos kiemelkedésen nagyobb a rovarkártétel kockázata?",
+    "options": [
+      "A) Mert a növény stresszeltebb és fogékonyabbá válhat",
+      "B) Mert ott mindig magasabb a páratartalom",
+      "C) Mert a gombák ott gyorsabban terjednek",
+      "D) Mert ott több a szerves törmelék"
     ],
     "correct": "A",
-    "explanation": "A vetőmaglegyak például 4 °C-os bázishőmérsékletnél válnak aktívvá, és kora tavaszi veszélyt jelentenek hűvös talajokban, míg a kukoricabogár-lárvák melegebb feltételeket igényelnek és később jelennek meg."
+    "explanation": "A szöveg szerint a szárazabb, stresszes környezet gyengítheti a növényt, ami növelheti a rovarkártételre való fogékonyságot.",
+    "chapter_num": 12
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 12 (References): *Plant Pathology* (_______ th ed.).",
+    "question": "Melyik állítás írja le helyesen a szója fehérpenészes szár- és hüvelyrothadásának kedvező feltételeit?",
     "options": [
-      "A) 10 t",
-      "B) 15 t",
-      "C) 5 t",
-      "D) 8 t"
+      "A) Ritka állomány, magas hőmérséklet, alacsony páratartalom",
+      "B) Sűrű állomány, nagy páratartalom, hűvös hőmérséklet",
+      "C) Száraz dombtető, erős szél, alacsony terméspotenciál",
+      "D) Csak homoktalajon fordul elő"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet ezt tankönyvi példaként említi: sűrű állományban, párás és hűvös környezetben virágzik.",
+    "chapter_num": 12
+  },
+  {
+    "type": "mcq",
+    "question": "Miért lehet pénzkidobás az egész táblára kiterjedő egységes fungicidkezelés?",
+    "options": [
+      "A) Mert a fungicidek mindenhol azonosan hatástalanok",
+      "B) Mert a száraz dombtetőkön a betegség kockázata alacsony lehet, míg máshol aluldozírozás történhet",
+      "C) Mert a fungicidek csak rovarok ellen hatnak",
+      "D) Mert csak éjszaka szabad kijuttatni őket"
+    ],
+    "correct": "B",
+    "explanation": "A száraz részeken felesleges lehet a kezelés, miközben a nagy kockázatú párás zónákban az egységes dózis nem biztos, hogy elegendő.",
+    "chapter_num": 12
+  },
+  {
+    "type": "mcq",
+    "question": "Mit tesz lehetővé egy automatikus rovarcsapda a precíziós növényvédelemben?",
+    "options": [
+      "A) Azonnal elpusztít minden rovart a táblán",
+      "B) A rovarok genetikai módosítását",
+      "C) A befogott rovarok számának mérését és az adatok döntéstámogatásba küldését",
+      "D) A talaj pH-jának folyamatos szabályozását"
     ],
     "correct": "C",
-    "explanation": "*Plant Pathology* (5th ed.)."
+    "explanation": "A szöveg szerint az automatikus csapda megszámolja a befogott rovarokat, és az adatokat döntéstámogató rendszerbe tölti fel.",
+    "chapter_num": 12
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 12 (Platformok és szenzorok): Az Európai Űrügynökség által üzemeltetett Sentinel-_______ műholdak ingyenes multispektrális felvételeket biztosítanak 10 méteres felbontásban, öt napos visszatérési idővel, így alkalmasak a tábla szintű monitorozásra nagy régiókban.",
+    "question": "Melyik példa mutatja legjobban a gazdálkodási előzmények hatását a növényegészségre?",
     "options": [
-      "A) 2 m",
-      "B) 3 m",
-      "C) 2 m",
-      "D) 4 m"
+      "A) A szél mindig a tábla közepe felé fúj",
+      "B) A talajfelszínen hagyott kukoricaszár Fusarium-inokulum forrása lehet a következő búzában",
+      "C) A drónok csak nappal repülhetnek",
+      "D) A domborzat megszünteti a gyomfoltokat"
+    ],
+    "correct": "B",
+    "explanation": "Az elővetemény és a visszamaradó növényi maradványok befolyásolják a kórokozók jelenlétét és a következő kultúra fertőzési kockázatát.",
+    "chapter_num": 12
+  },
+  {
+    "type": "mcq",
+    "question": "Mi jellemző sok gyomfaj térbeli mintázatára?",
+    "options": [
+      "A) Évről évre teljesen véletlenszerűen jelennek meg",
+      "B) Magjaik gyakran az anyanövény közelében hullanak le, ezért tartós foltok alakulnak ki",
+      "C) Csak a tábla közepén fordulnak elő",
+      "D) Kizárólag a rovarok terjesztik őket"
+    ],
+    "correct": "B",
+    "explanation": "A gyommagok helyi felhalmozódása önmagukat erősítő, évekig fennmaradó foltokat eredményezhet.",
+    "chapter_num": 12
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik szervezetcsoport térbeli eloszlása változhat hétről hétre a leginkább a szöveg alapján?",
+    "options": [
+      "A) Talajlakó kórokozók",
+      "B) Stabil gyommagbankok",
+      "C) Mozgékony rovarok",
+      "D) Talajtextúra-zónák"
     ],
     "correct": "C",
-    "explanation": "Az Európai Űrügynökség által üzemeltetett Sentinel-2 műholdak ingyenes multispektrális felvételeket biztosítanak 10 méteres felbontásban, öt napos visszatérési idővel, így alkalmasak a tábla szintű monitorozásra nagy régiókban."
+    "explanation": "A rovarok repülhetnek vagy a szél behordhatja őket, ezért eloszlásuk gyorsabban változhat, mint a stabilabb gyom- vagy talajeredetű mintázatok.",
+    "chapter_num": 12
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 12 (Hőösszeges modellek és az időzítés előrejelzése): A vetőmaglegyak például _______ °C-os bázishőmérséklettel rendelkeznek és hűvös talajokban korán jelennek meg, míg a drótférgek 10 °C alatt inaktívak, és a felderítés a szezon későbbi szakaszában szükséges.",
+    "question": "Mi a helyspecifikus növényvédelem gyakorlati indoka?",
     "options": [
-      "A) 3 °",
-      "B) 4 °",
-      "C) 1 °",
-      "D) 8 °"
+      "A) A tábla minden pontján azonos a kártevőnyomás",
+      "B) A térbeli változékonyság miatt az egységes stratégia egyszerre lehet túl- és alulkezelő",
+      "C) A precíziós eszközök csak gyomirtásra használhatók",
+      "D) A mikroklíma nem befolyásolja a betegségeket"
     ],
     "correct": "B",
-    "explanation": "A vetőmaglegyak például 4 °C-os bázishőmérséklettel rendelkeznek és hűvös talajokban korán jelennek meg, míg a drótférgek 10 °C alatt inaktívak, és a felderítés a szezon későbbi szakaszában szükséges."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 12 (12.5 Távérzékelés a növénystressz értékeléséhez): A szántóföldek távolból történő megfigyelésével -- legyen az a Föld felett több száz kilométerre keringő műhold, személyzetes repülőgép vagy 30--_______ méter magasságban repülő drón -- a szenzorok percek alatt képesek rögzíteni a növényállomány állapotát teljes tájegységeken keresztül.",
-    "options": [
-      "A) 60 m",
-      "B) 120 m",
-      "C) 180 m",
-      "D) 90 m"
-    ],
-    "correct": "B",
-    "explanation": "A szántóföldek távolból történő megfigyelésével -- legyen az a Föld felett több száz kilométerre keringő műhold, személyzetes repülőgép vagy 30--120 méter magasságban repülő drón -- a szenzorok percek alatt képesek rögzíteni a növényállomány állapotát teljes tájegységeken keresztül."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 12 (12. fejezet: Növényegészség-monitoring és növényvédelem): A világ évente mintegy _______ millió tonna növényvédő szert használ fel, a kártevők által okozott termésveszteségek aránya mégsem csökkent számottevően az elmúlt évtizedekben.",
-    "options": [
-      "A) 54 m",
-      "B) 27 m",
-      "C) 81 m",
-      "D) 7 m"
-    ],
-    "correct": "B",
-    "explanation": "A világ évente mintegy 2,7 millió tonna növényvédő szert használ fel, a kártevők által okozott termésveszteségek aránya mégsem csökkent számottevően az elmúlt évtizedekben."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 12 (Platformok és szenzorok): A felhőborítottság azonban kritikus időpontokban megakadályozhatja az adatgyűjtést, és a _______ méteres pixelek túl durvák lehetnek a kis kártevőgócok felismeréséhez.",
-    "options": [
-      "A) 15 m",
-      "B) 10 m",
-      "C) 20 m",
-      "D) 30 m"
-    ],
-    "correct": "B",
-    "explanation": "A felhőborítottság azonban kritikus időpontokban megakadályozhatja az adatgyűjtést, és a 10 méteres pixelek túl durvák lehetnek a kis kártevőgócok felismeréséhez."
+    "explanation": "A fejezet hangsúlyozza, hogy az egységes kezelés alacsony nyomású zónákban pazarló, magas nyomású zónákban pedig elégtelen lehet.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "*Ecological Informatics*, 83, 102815.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section 'References'."
+    "question": "A fejezet szerint a kártevők, betegségek és gyomok okozta globális termésveszteség évente a potenciális termelés 20–40 százaléka lehet.",
+    "correct_answer": true,
+    "explanation": "A szöveg ezt a becsült tartományt adja meg.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "*Phytopathology*, 91, S81.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section 'References'."
+    "question": "A világ peszticidfelhasználása csökken, és ezzel párhuzamosan a termésveszteség aránya is jelentősen visszaesett.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint évente mintegy 2,7 millió tonna peszticidet használnak fel, miközben a termésveszteség aránya nem csökkent számottevően.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "Térinformatikai rendszerek segítségével egymásra vetítették az éves térképeket, és kiderült, hogy a vizsgált terület 36 százaléka következetesen mentes volt a napraforgótól, 62,5 százaléka a kenderszeláktól, és mindössze 1 százaléka a selyemmályvától.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section '12.1 A növényegészség térbeli változékonyságának okai'."
+    "question": "A precíziós növényvédelem egyik célja, hogy csak ott avatkozzon be, ahol erre ténylegesen szükség van.",
+    "correct_answer": true,
+    "explanation": "Ez a helyspecifikus kezelés alapelve.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 12.1: Schematic illustration of spatial variability in crop health drivers within a single field, showing how soil type, topography, microclimate, and management history create a mosaic of pest and disease risk zones -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section '12.1 A növényegészség térbeli változékonyságának okai'."
+    "question": "A gyomok, betegségek és rovarok nyomása a táblán belül általában teljesen egyenletes.",
+    "correct_answer": false,
+    "explanation": "A fejezet egyik központi állítása éppen az, hogy a nyomás térben változó.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "*Intelligent Service Robotics*, 16(1), 109--137.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section 'References'."
+    "question": "A talajtextúra, a szervesanyag-tartalom, a vízelvezetés és a pH különbségei befolyásolják a növényegészségi kockázatot.",
+    "correct_answer": true,
+    "explanation": "Ezek a tényezők mikroélőhelyeket alakítanak ki, amelyek eltérő kockázatot jelentenek.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "*Plant Pathology*, 50, 10--27.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section 'References'."
+    "question": "A gyorsan kiszáradó homokos kiemelkedések különösen kedveznek a tartós levélnedvességet igénylő gombáknak.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint ezek a körülmények éppen kedvezőtlenek az ilyen gombák számára.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "*International Journal of Environmental Research and Public Health*, 18(3), 1112.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section 'References'."
+    "question": "A domborzat nem befolyásolja a kártevők és betegségek térbeli eloszlását.",
+    "correct_answer": false,
+    "explanation": "A domborzat felerősíti a talaj- és vízháztartási különbségeket, ezért fontos tényező.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "Egy kis multispektrális kamerát hordozó kvadrokopter 30 perc alatt képes felmérni egy 50 hektáros táblát, 2--5 centiméteres talajfelbontású felvételeket előállítva.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section 'Platformok és szenzorok'."
+    "question": "A lejtők alján és a mélyedésekben felhalmozódó víz és tápanyag egyszerre kedvezhet az erőteljes növénynövekedésnek és a kórokozóknak.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt hangsúlyozza a mélyebb fekvésű területek kapcsán.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "Az ilyen kamerák három méteres közönként a szórókeretre szerelve, másodpercenként készített felvételekkel egyetlen menetben a tábla területének mintegy 10 százalékát mintavételezik, messze meghaladva a kézi rácsmintavétel lefedettségét.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section 'Gyomfelismerési technológiák'."
+    "question": "A szója fehérpenészes szár- és hüvelyrothadása leginkább száraz, forró, szeles dombtetőkön fejlődik jól.",
+    "correct_answer": false,
+    "explanation": "A betegség inkább sűrű, párás, hűvös és nagy terméspotenciálú környezetben kedvező.",
+    "chapter_num": 12
   },
   {
     "type": "true_false",
-    "question": "A légi távérzékelést vadóc-populációk azonosítására használták búzában, bár a korai vizsgálatok megállapították, hogy a 19 növény/m² alatti sűrűségek a szenzor felbontásának korlátai miatt nem voltak kimutathatók.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 12, section 'Gyomfelismerési technológiák'."
+    "question": "A mikroklíma különbségei akár néhány tíz méteren belül is jelentősek lehetnek egy táblán belül.",
+    "correct_answer": true,
+    "explanation": "A szöveg szerint a hőmérséklet és a páratartalom kis távolságon belül is eltérhet.",
+    "chapter_num": 12
+  },
+  {
+    "type": "true_false",
+    "question": "A vetési csíralégy fejlődése 4 °C-os bázishőmérséklethez kötött a leírás szerint.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt konkrét példaként említi.",
+    "chapter_num": 12
+  },
+  {
+    "type": "true_false",
+    "question": "A kukoricabogár-lárvák hűvösebb feltételeket igényelnek, ezért korábban jelennek meg, mint a vetési csíralégy.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a kukoricabogár-lárvák melegebb feltételeket igényelnek, és később jelennek meg.",
+    "chapter_num": 12
+  },
+  {
+    "type": "true_false",
+    "question": "A fordulósávokban felhalmozódhatnak gyommagvak a gépekre tapadt talaj révén.",
+    "correct_answer": true,
+    "explanation": "Ez a gazdálkodási előzmények egyik konkrét hatása.",
+    "chapter_num": 12
+  },
+  {
+    "type": "true_false",
+    "question": "A talajlakó kórokozók mindig gyorsan mozognak, ezért nem alkotnak stabil foltokat.",
+    "correct_answer": false,
+    "explanation": "A szója-cisztafonálféreg példája azt mutatja, hogy stabil, talajhoz kötött foltok is kialakulhatnak.",
+    "chapter_num": 12
+  },
+  {
+    "type": "true_false",
+    "question": "Az egységes növényvédelmi stratégia egyszerre vezethet túlkezeléshez és alulkezeléshez ugyanazon a táblán belül.",
+    "correct_answer": true,
+    "explanation": "Az alacsony nyomású részeken pazarló, a magas nyomású részeken pedig elégtelen lehet.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 43, 1--8.",
-    "correct": "Weed Research",
-    "explanation": "*Weed Research*, 43, 1--8."
+    "question": "A precíziós növényvédelem a tábla egyes részeit a tényleges _____ megfelelően kezeli.",
+    "correct_answer": "szükségletüknek",
+    "explanation": "A helyspecifikus kezelés lényege, hogy a beavatkozás a tényleges szükséglethez igazodik.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 12.2: ___ of uniform versus site-specific herbicide application in a winter wheat field, showing weed distribution map, application map with treated and untreated zones, and resulting herbicide savings -->",
-    "correct": "Comparison",
-    "explanation": "<!-- FIGURE 12.2: Comparison of uniform versus site-specific herbicide application in a winter wheat field, showing weed distribution map, application map with treated and untreated zones, and resulting herbicide savings -->"
+    "question": "A becslések szerint a kártevők, betegségek és gyomok a potenciális termelés _____ százalékát is elveszíthetik évente.",
+    "correct_answer": "20–40",
+    "explanation": "A fejezet ezt a veszteségi tartományt adja meg.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 2024(1), 2126734.",
-    "correct": "The Scientific World Journal",
-    "explanation": "*The Scientific World Journal*, 2024(1), 2126734."
+    "question": "A világ évente mintegy _____ millió tonna peszticidet használ fel.",
+    "correct_answer": "2,7",
+    "explanation": "Ez a szövegben szereplő becsült éves globális felhasználás.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 12.8: ___ change impacts on crop health, showing projected range expansion of key pest species, changes in generation times under warming scenarios, and the role of precision monitoring networks in early detection and rapid response -->",
-    "correct": "Climate",
-    "explanation": "<!-- FIGURE 12.8: Climate change impacts on crop health, showing projected range expansion of key pest species, changes in generation times under warming scenarios, and the role of precision monitoring networks in early detection and rapid response -->"
+    "question": "A talajtextúra, a szervesanyag-tartalom, a vízelvezetés és a _____ különbségei mikroélőhelyeket hoznak létre.",
+    "correct_answer": "pH",
+    "explanation": "A pH a felsorolt kulcsfontosságú talajtulajdonságok egyike.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 47, 674--681.",
-    "correct": "Weed Science",
-    "explanation": "*Weed Science*, 47, 674--681."
+    "question": "Az agyagban gazdag, tartósan nedves mélyedések kedvezhetnek a _____ okozó kórokozóknak.",
+    "correct_answer": "gyökérrothadást",
+    "explanation": "A szöveg ezt a betegségtípust említi példaként.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "*Communications in Agricultural and ___*, 69, 359--363.",
-    "correct": "Applied Biological Sciences",
-    "explanation": "*Communications in Agricultural and Applied Biological Sciences*, 69, 359--363."
+    "question": "A gyorsan kiszáradó homokos kiemelkedés stresszelheti a növényt, és fogékonyabbá teheti a _____ kártételre.",
+    "correct_answer": "rovar",
+    "explanation": "A növényi stressz növelheti a rovarkártétel kockázatát.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 47, 381--395.",
-    "correct": "Weed Research",
-    "explanation": "*Weed Research*, 47, 381--395."
+    "question": "A Bonni Egyetem kutatásai szerint a nagy széltippan állományai szorosan összefüggtek a magas _____ területekkel.",
+    "correct_answer": "agyagtartalmú",
+    "explanation": "A nagy széltippan előfordulása a magas agyagtartalmú zónákhoz kötődött.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 31, 367--373.",
-    "correct": "Weed Research",
-    "explanation": "*Weed Research*, 31, 367--373."
+    "question": "A szója fehérpenészes szár- és hüvelyrothadásának kórokozója a _____.",
+    "correct_answer": "Sclerotinia sclerotiorum",
+    "explanation": "A fejezet ezt a latin nevet adja meg.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 12.7: ___ of biological control with precision agriculture, showing drone-based release of parasitoid wasps guided by pest monitoring data, alongside a landscape view of ecological infrastructure (hedgerows, flower strips) supporting natural enemy populations -->",
-    "correct": "Integration",
-    "explanation": "<!-- FIGURE 12.7: Integration of biological control with precision agriculture, showing drone-based release of parasitoid wasps guided by pest monitoring data, alongside a landscape view of ecological infrastructure (hedgerows, flower strips) supporting natural enemy populations -->"
+    "question": "A vetési csíralégy fejlődése _____ °C-os bázishőmérséklethez kötött.",
+    "correct_answer": "4",
+    "explanation": "Ez a konkrét hőmérsékleti küszöb szerepel a szövegben.",
+    "chapter_num": 12
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 12.4: ___ of a precision integrated pest management system, showing IoT-connected pheromone traps, drone surveillance, ground-truth scouting, growing degree day models, and economic threshold decision rules feeding into a site-specific treatment map -->",
-    "correct": "Components",
-    "explanation": "<!-- FIGURE 12.4: Components of a precision integrated pest management system, showing IoT-connected pheromone traps, drone surveillance, ground-truth scouting, growing degree day models, and economic threshold decision rules feeding into a site-specific treatment map -->"
+    "question": "A legtöbb szervezet hőmérsékletfüggő növekedési üteme _____ modellekkel becsülhető.",
+    "correct_answer": "hőösszeg",
+    "explanation": "A fejezet a hőösszegmodelleket említi az időzítés támogatására.",
+    "chapter_num": 12
+  },
+  {
+    "type": "fill_blank",
+    "question": "A talajfelszínen hagyott kukoricaszár _____-inokulum forrása lehet a következő búzában.",
+    "correct_answer": "Fusarium",
+    "explanation": "A szármaradványok növelhetik a kalászfuzariózis kockázatát.",
+    "chapter_num": 12
+  },
+  {
+    "type": "fill_blank",
+    "question": "Nebraskai vizsgálatok szerint a mintaterület _____ százaléka következetesen mentes volt az egynyári napraforgótól.",
+    "correct_answer": "36",
+    "explanation": "Ez az egyik konkrét arány, amely a gyomfoltok stabilitását mutatja.",
+    "chapter_num": 12
+  },
+  {
+    "type": "fill_blank",
+    "question": "A szója-cisztafonálféreghez hasonló talajlakó kórokozók gyakran stabil _____ fordulnak elő.",
+    "correct_answer": "foltokban",
+    "explanation": "A szöveg szerint ezek a szervezetek térben tartós, talajhoz kötött mintázatot mutatnak.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért tekinthető az egységes növényvédelmi stratégia eredendően hatékonysági és környezeti szempontból is problémásnak.",
+    "explanation": "Kulcspontok: térbeli változékonyság figyelmen kívül hagyása; alacsony nyomású zónák túlkezelése; magas nyomású zónák alulkezelése; pénzpazarlás; környezetszennyezés; hasznos szervezetek károsítása; rezisztencia kialakulása.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan alakítják a talajtulajdonságok a növényegészség térbeli változékonyságát egy táblán belül.",
+    "explanation": "Kulcspontok: textúra, szervesanyag, vízelvezetés, pH; mikroélőhelyek; nedves mélyedések és gyökérbetegségek; száraz homokos részek és stressz; gyomfajok talajhoz kötöttsége.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze a domborzat szerepét a betegségek és kártevők kockázatának kialakulásában.",
+    "explanation": "Kulcspontok: dombtetők kiszáradása; lejtőaljak víz- és tápanyag-felhalmozása; párásabb mikroklíma; nagyobb kórokozónyomás; eltérő kezelési szükséglet.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, hogyan használható a mikroklíma ismerete a megfigyelés és a védekezés időzítésének javítására.",
+    "explanation": "Kulcspontok: hőmérséklet- és páratartalom-különbségek; hőösszegmodellek; korábban melegedő zónák; fajspecifikus fejlődési küszöbök; célzott monitorozás.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a gyomok, a rovarok és a talajlakó kórokozók térbeli viselkedését a fejezet alapján.",
+    "explanation": "Kulcspontok: gyomfoltok stabilitása és maghullás; rovarok mozgékonysága és gyors változása; talajlakó kórokozók stabil, talajhoz kötött foltjai; eltérő monitorozási stratégia.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, milyen módon befolyásolják a gazdálkodási előzmények a jelenlegi növényvédelmi kockázatokat.",
+    "explanation": "Kulcspontok: trágyázás és szervesanyag; gyommagbank; fordulósávok; elővetemény; vetésváltás; növényi maradványok mint inokulumforrások.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Értelmezze, miért fontos a korai észlelés a precíziós növényvédelemben, és milyen technológiák támogatják ezt.",
+    "explanation": "Kulcspontok: korai spektrális jelek; drónok; automatikus csapdák; döntéstámogató rendszerek; kisebb területre korlátozott beavatkozás; költség- és környezetkímélés.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be egy példán keresztül, hogyan vezethet ugyanazon táblán belül eltérő fungicidstratégia jobb eredményhez, mint az egységes kezelés.",
+    "explanation": "Kulcspontok: például szója fehérpenész; párás mélyedések magas kockázata; száraz dombtetők alacsony kockázata; differenciált dózis vagy zónakezelés; gazdasági és agronómiai előnyök.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, hogyan kapcsolódik össze a térinformatika és a többéves adatelemzés a gyomkezelési döntésekkel.",
+    "explanation": "Kulcspontok: éves térképek egymásra vetítése; stabil gyomfoltok azonosítása; tartósan gyommentes zónák felismerése; célzott herbicidhasználat; hosszú távú menedzsment.",
+    "chapter_num": 12
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, hogyan alakítja át a precíziós mezőgazdaság a növényvédelmet adatvezérelt tudományággá.",
+    "explanation": "Kulcspontok: szenzorok, drónok, automatikus csapdák, döntéstámogatás, térbeli adatok, időzítés, helyspecifikus beavatkozás, hatékonyság és fenntarthatóság növelése.",
+    "chapter_num": 12
   }
 ]

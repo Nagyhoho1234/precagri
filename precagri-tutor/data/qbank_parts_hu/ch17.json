@@ -1,242 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 17 (17.7.3 Agrárfinanszírozás és bankrendszer): A Világbank becslése szerint a globális élelmiszertermelés 2050-ig szükséges _______ %-os növeléséhez évi 80 milliárd dollár többletfinanszírozásra lesz szükség a mezőgazdaságban, és a precíziós mezőgazdasági technológia várhatóan ennek jelentős részét teszi ki.",
+    "question": "Mi a precíziós mezőgazdaság melletti alapvető gazdasági érv a fejezet szerint?",
     "options": [
-      "A) 70 %",
-      "B) 105 %",
-      "C) 52 %",
-      "D) 140 %"
-    ],
-    "correct": "A",
-    "explanation": "A Világbank becslése szerint a globális élelmiszertermelés 2050-ig szükséges 70%-os növeléséhez évi 80 milliárd dollár többletfinanszírozásra lesz szükség a mezőgazdaságban, és a precíziós mezőgazdasági technológia várhatóan ennek jelentős részét teszi ki."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 17 (17.9.2 A bevezetés jelenlegi állása): A magyar mezőgazdasági vállalkozások átlagosan bevételük mintegy _______ %-át fordították digitalizációra és kapcsolódó fejlesztésekre.",
-    "options": [
-      "A) 8 %",
-      "B) 17 %",
-      "C) 26 %",
-      "D) 51 %"
+      "A) A technológia önmagában modernné teszi a gazdaságot",
+      "B) Ha a tábla nem egyöntetű, az egységes kezelés szükségszerűen pazarló",
+      "C) A precíziós rendszerek minden esetben támogatás nélkül is azonnal megtérülnek",
+      "D) A környezeti előnyök automatikusan magasabb terményárat eredményeznek"
     ],
     "correct": "B",
-    "explanation": "A magyar mezőgazdasági vállalkozások átlagosan bevételük mintegy 17%-át fordították digitalizációra és kapcsolódó fejlesztésekre."
+    "explanation": "A fejezet központi tétele, hogy a táblán belüli heterogenitás mellett az egységes inputkijuttatás túl- és alulkezelést okoz, ami pazarláshoz és hozamveszteséghez vezet.",
+    "chapter_num": 17
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 17 (17.5 Üzemméret, földbérlet és gazdasági életképesség): Az uniós gazdaságoknak mindössze körülbelül _______ %-a haladja meg a 100 hektáros küszöböt, amelynél a precíziós technológiák terjedése általánosan megfigyelhető.",
+    "question": "Melyik példa illusztrálja legjobban a helyspecifikus inputkijuttatás logikáját?",
     "options": [
-      "A) 25 %",
-      "B) 50 %",
-      "C) 6 %",
-      "D) 38 %"
+      "A) A teljes táblán azonos vetőmagnorma alkalmazása egyszerűségből",
+      "B) A teljes táblán azonos öntözési adag kijuttatása minden körülmények között",
+      "C) A vetőmagnorma igazítása a különböző talajzónák termőképességéhez",
+      "D) A gépek cseréje nagyobb teljesítményűekre minden adatgyűjtés nélkül"
+    ],
+    "correct": "C",
+    "explanation": "A változó dózisú vetés lényege, hogy a tőszámot a helyi termőképességhez igazítják, így csökkenthető a pazarlás és növelhető a hozam.",
+    "chapter_num": 17
+  },
+  {
+    "type": "mcq",
+    "question": "Az automatizált kormányzási rendszerek gazdasági előnye elsősorban miben jelenik meg?",
+    "options": [
+      "A) Közvetlenül növelik a talaj tápanyagtartalmát",
+      "B) Csökkentik az átfedést és javítják a munkaszélesség kihasználását",
+      "C) Megszüntetik az összes időjárási kockázatot",
+      "D) Feleslegessé teszik a gépkezelőket"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg szerint az automatizált kormányzás fő előnye az üzemeltetési hatékonyság javulása: kisebb átfedés, jobb munkaszélesség-kihasználás és kisebb kezelői fáradtság.",
+    "chapter_num": 17
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik tartozik a precíziós mezőgazdaság üzleti érveinek harmadik dimenziójához?",
+    "options": [
+      "A) Kockázatkezelés",
+      "B) Csak a gépértékesítés növelése",
+      "C) A kézi munka teljes megszüntetése",
+      "D) A földbérlet automatikus csökkentése"
     ],
     "correct": "A",
-    "explanation": "Az uniós gazdaságoknak mindössze körülbelül 25%-a haladja meg a 100 hektáros küszöböt, amelynél a precíziós technológiák terjedése általánosan megfigyelhető."
+    "explanation": "A fejezet három fő üzleti dimenziót emel ki: inputmegtakarítás és hozamnövekedés, üzemeltetési hatékonyság, valamint kockázatkezelés.",
+    "chapter_num": 17
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 17 (17.9.5 Pénzügyi támogatás és piaci kilátások): A VP2-4.1.8-21 program megközelítőleg _______ milliárd forintot (nagyjából egymilliárd eurót) biztosított a precíziós mezőgazdaság fejlesztésére, projektenként legfeljebb egymillió eurós támogatással.",
+    "question": "Miért lehet értékes a helyspecifikus dokumentáció a gazdálkodó számára?",
     "options": [
-      "A) 800 m",
-      "B) 100 m",
-      "C) 400 m",
-      "D) 300 m"
+      "A) Mert automatikusan növeli a termény felvásárlási árát",
+      "B) Mert kiváltja a talajmintavételt",
+      "C) Mert jogi védelmet nyújthat a helytelen kijuttatással kapcsolatos kifogásokkal szemben",
+      "D) Mert minden esetben csökkenti a biztosítási díjat"
     ],
     "correct": "C",
-    "explanation": "A VP2-4.1.8-21 program megközelítőleg 400 milliárd forintot (nagyjából egymilliárd eurót) biztosított a precíziós mezőgazdaság fejlesztésére, projektenként legfeljebb egymillió eurós támogatással."
+    "explanation": "A szöveg hangsúlyozza, hogy a dokumentáció jogi védelemként is szolgálhat növényvédőszer-kijuttatási viták vagy eljárások esetén.",
+    "chapter_num": 17
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 17 (References): In: Proceedings of the _______ th International Conference on Sustainable Agriculture and Environment.",
+    "question": "Mi a költség-haszon elemzés egyik leggyakoribb hibája a precíziós technológiák értékelésénél?",
     "options": [
-      "A) 9 t",
-      "B) 4 t",
-      "C) 6 t",
-      "D) 18 t"
+      "A) Túl sok figyelmet fordítanak a humán tőkére",
+      "B) Csak a közvetlen, nyilvánvaló hatásokat veszik figyelembe",
+      "C) A hozamnövekedést mindig túlbecsülik, az inputmegtakarítást soha",
+      "D) Kizárólag környezeti mutatókat használnak"
     ],
-    "correct": "C",
-    "explanation": "In: Proceedings of the 6th International Conference on Sustainable Agriculture and Environment."
+    "correct": "B",
+    "explanation": "A fejezet szerint gyakori hiba, hogy csak a közvetlen hatásokat, például a műtrágyamegtakarítást vagy a hozamnövekedést számolják, a közvetett tételeket nem.",
+    "chapter_num": 17
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 17 (17.7.1 Az Európai Unió és a Közös Agrárpolitika): A támogatási intenzitás fiatal gazdálkodók vagy generációváltás esetén _______ %-ra, ökológiai termelők vagy kollektív beruházások esetén további 10%-kal volt növelhető.",
+    "question": "Az alábbiak közül melyik NEM ismétlődő költségként jelenik meg a szövegben?",
     "options": [
-      "A) 16 %",
-      "B) 32 %",
-      "C) 195 %",
-      "D) 65 %"
+      "A) Szoftverlicenc díja",
+      "B) Műholdas korrekciós jel éves előfizetése",
+      "C) Felhőalapú adatplatform díja",
+      "D) A hardver kezdeti vételára"
     ],
     "correct": "D",
-    "explanation": "A támogatási intenzitás fiatal gazdálkodók vagy generációváltás esetén 65%-ra, ökológiai termelők vagy kollektív beruházások esetén további 10%-kal volt növelhető."
+    "explanation": "A hardver vételára kezdeti beruházási költség, míg a többi felsorolt tétel ismétlődő költségként jelentkezik.",
+    "chapter_num": 17
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 17 (17.7.1 Az Európai Unió és a Közös Agrárpolitika): A KSH 2020-as mezőgazdasági összeírása szerint a gazdálkodók _______ %-ának nincs semmilyen formális mezőgazdasági végzettsége, és mindössze 9,1%-uk rendelkezik egyetemi diplomával.",
+    "question": "Miért kell a humán tőke költségét kifejezetten figyelembe venni?",
     "options": [
-      "A) 460 %",
-      "B) 153 %",
-      "C) 613 %",
-      "D) 1226 %"
-    ],
-    "correct": "C",
-    "explanation": "A KSH 2020-as mezőgazdasági összeírása szerint a gazdálkodók 61,3%-ának nincs semmilyen formális mezőgazdasági végzettsége, és mindössze 9,1%-uk rendelkezik egyetemi diplomával."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 17 (17.3.2 Adatintenzív technológiák): A University of Kentucky vizsgálata szerint a változó dózisú műtrágyázás _______ %-kal csökkentheti a műtrágyafelhasználást, miközben 9%-kal növelheti a hozamot, ami hektáronként 20-35 dollár nettó bevételtöbbletet eredményez.",
-    "options": [
-      "A) 3 %",
-      "B) 36 %",
-      "C) 12 %",
-      "D) 18 %"
-    ],
-    "correct": "C",
-    "explanation": "A University of Kentucky vizsgálata szerint a változó dózisú műtrágyázás 12%-kal csökkentheti a műtrágyafelhasználást, miközben 9%-kal növelheti a hozamot, ami hektáronként 20-35 dollár nettó bevételtöbbletet eredményez."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 17 (17.9.5 Pénzügyi támogatás és piaci kilátások): A globális precíziós mezőgazdasági piac 2021-es _______ milliárd dollárról 2030-ra 26,8 milliárd dollárra vetített növekedése, a kulcstechnológiák növekvő érettsége és csökkenő költsége arra utal, hogy a gazdaságosság tovább fog javulni.",
-    "options": [
-      "A) 612 m",
-      "B) 816 m",
-      "C) 1632 m",
-      "D) 1224 m"
+      "A) Mert a technológia használata nem igényel tanulást, ezért ezt bizonyítani kell",
+      "B) Mert az adatok értelmezése és döntéssé alakítása időt és szakértelmet igényel",
+      "C) Mert a humán tőke kizárólag a nagyüzemekben releváns",
+      "D) Mert ez csak jogszabályi megfelelés miatt fontos"
     ],
     "correct": "B",
-    "explanation": "A globális precíziós mezőgazdasági piac 2021-es 8,16 milliárd dollárról 2030-ra 26,8 milliárd dollárra vetített növekedése, a kulcstechnológiák növekvő érettsége és csökkenő költsége arra utal, hogy a gazdaságosság tovább fog javulni."
+    "explanation": "A fejezet kiemeli, hogy a technológia megtanulása, az adatok feldolgozása és döntéssé alakítása jelentős idő- és tudásigénnyel jár.",
+    "chapter_num": 17
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 17 (17.3.1 Automatizált technológiák): Griffin és munkatársai kimutatták, hogy a GNSS-kormányzás lehetővé tette, hogy egy 42 láb széles kultivátor menetenként ténylegesen 41,5 lábat dolgozzon meg 37,8 láb helyett, ami mintegy _______ %-os növekedést jelent.",
+    "question": "Melyik példa tartozik a közvetlen hasznok közé?",
     "options": [
-      "A) 10 %",
-      "B) 20 %",
-      "C) 5 %",
-      "D) 8 %"
+      "A) Kevesebb műtrágya és növényvédő szer felhasználása",
+      "B) A gazdálkodó társadalmi presztízsének növekedése",
+      "C) Az összes piaci árkockázat megszűnése",
+      "D) A földárak automatikus emelkedése"
     ],
     "correct": "A",
-    "explanation": "Griffin és munkatársai kimutatták, hogy a GNSS-kormányzás lehetővé tette, hogy egy 42 láb széles kultivátor menetenként ténylegesen 41,5 lábat dolgozzon meg 37,8 láb helyett, ami mintegy 10%-os növekedést jelent."
+    "explanation": "A közvetlen hasznok között a szöveg kifejezetten említi az inputmegtakarítást, például a műtrágya, vetőmag, üzemanyag és növényvédő szer csökkenését.",
+    "chapter_num": 17
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le legjobban a precíziós mezőgazdaság gazdaságosságáról adott összképet?",
+    "options": [
+      "A) Minden gazdaságban egyformán és azonnal megtérül",
+      "B) Soha nem térül meg támogatás nélkül",
+      "C) Gazdaságossága több tényezőtől függ, de általánosságban javult az elmúlt három évtizedben",
+      "D) Csak a legnagyobb gazdaságokban lehet nyereséges"
+    ],
+    "correct": "C",
+    "explanation": "A fejezet árnyalt választ ad: a megtérülés függ a technológiától, üzemmérettől, növénytől, változékonyságtól és szaktudástól, de az általános tendencia javuló.",
+    "chapter_num": 17
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik előny kapcsolódik közvetlenül az időmegtakarításhoz a szöveg szerint?",
+    "options": [
+      "A) A gazdálkodó több időt fordíthat értékesítésre és pénzügyi tervezésre",
+      "B) A termény minősége minden esetben javul",
+      "C) A tábla heterogenitása megszűnik",
+      "D) A hozammonitor kalibrálás nélkül is pontos lesz"
+    ],
+    "correct": "A",
+    "explanation": "Az időmegtakarítás lehetővé teszi, hogy a gazdálkodó más produktív tevékenységekre, például értékesítésre és pénzügyi tervezésre fordítsa idejét.",
+    "chapter_num": 17
+  },
+  {
+    "type": "mcq",
+    "question": "Miért lehet egy kihasználatlan hozammonitor gazdaságilag kedvezőtlen beruházás?",
+    "options": [
+      "A) Mert a hozammonitorok jogilag tiltottak",
+      "B) Mert adatfeldolgozás nélkül költséget jelent, de hasznot nem termel",
+      "C) Mert csak öntözött gazdaságokban használható",
+      "D) Mert kizárólag drónnal együtt működik"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg szerint ha a gazdálkodónak nincs ideje vagy szakértelme az adatok feldolgozásához, a technológia költséget okoz haszon nélkül.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "*Precision Agriculture*, 24(1), 384--406.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section 'References'."
+    "question": "A fejezet szerint a precíziós mezőgazdaság hosszú távú fennmaradása attól is függ, hogy pénzügyileg kifizetődő-e.",
+    "correct_answer": true,
+    "explanation": "A szöveg nyitó gondolata szerint bármilyen fejlett is egy technológia, hosszú távon csak akkor marad fenn, ha gazdaságilag is megéri.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "European Commission (2023) The New Common Agricultural Policy: 2023--2027.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section 'References'."
+    "question": "A precíziós mezőgazdaság gazdaságosságára a fejezet egy egyszerű, minden helyzetre érvényes igen választ ad.",
+    "correct_answer": false,
+    "explanation": "A fejezet hangsúlyozza, hogy a válasz árnyalt, és több tényezőtől függ.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "Egy 14 órás munkanapon ez 35 akkerrel több megművelt területet eredményezett.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section '17.3.1 Automatizált technológiák'."
+    "question": "Az egységes kezelés akkor is hatékony lehet, ha a tábla jelentős belső változékonyságot mutat.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint heterogén táblán az egységes kezelés szükségszerűen pazarló, mert túl- és alulkezelést eredményez.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "Egy etióp kutatás -- merőben eltérő környezetben -- azt állapította meg, hogy a precíziós talajelemzés és a műtrágyázási ajánlások 46%-kal növelhetik a hozamot és 51%-kal a nettó bevételt, 4,9-es haszon-költség aránnyal.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section '17.3.2 Adatintenzív technológiák'."
+    "question": "A változó dózisú vetés célja, hogy a vetőmagnormát a különböző talajzónák termőképességéhez igazítsa.",
+    "correct_answer": true,
+    "explanation": "Ez a technológia egyik tipikus példája a helyspecifikus inputkijuttatásnak.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "https://doi.org/10.54597/mate.0092.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section 'References'."
+    "question": "A helyspecifikus gyomirtás lényege, hogy a teljes táblát egyöntetűen permetezik a biztonság kedvéért.",
+    "correct_answer": false,
+    "explanation": "Éppen ellenkezőleg: a helyspecifikus gyomirtás célzottan csak azokat a foltokat kezeli, ahol gyomok vannak.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "Körülbelül 3000 mezőgazdasági gép csatlakozik RTK (Real Time Kinematic) korrekciós hálózatokhoz, amelyek mintegy 1,2 millió hektárt fednek le -- Magyarország 4,5 millió hektárnyi mezőgazdasági területének több mint negyedét.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section '17.9.2 A bevezetés jelenlegi állása'."
+    "question": "Az automatizált kormányzási rendszerek egyik előnye, hogy csökkentik a menetek közötti átfedést.",
+    "correct_answer": true,
+    "explanation": "A szöveg ezt az üzemeltetési hatékonyság egyik fontos forrásaként említi.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "(2019) Economic assessment of precision agriculture: A short review.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section 'References'."
+    "question": "A precíziós mezőgazdaság kizárólag inputmegtakarítást kínál, kockázatkezelési előnye nincs.",
+    "correct_answer": false,
+    "explanation": "A fejezet külön kiemeli a kockázatkezelési dimenziót is, például a hozamstabilizálást és a dokumentációs előnyöket.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "-- a precíziós mezőgazdaság fejlődésének minden szakaszát végigkísérte, amióta az 1990-es évek elején megjelentek az első hozammonitorok a kombájnokon.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section '17. fejezet: A precíziós mezőgazdaság ökonómiája'."
+    "question": "A precíziós rendszerek által generált adatok javíthatják a betakarítás előtti hozambecsléseket.",
+    "correct_answer": true,
+    "explanation": "A szöveg szerint a pontosabb adatok támogatják az értékesítési döntéseket és a hozambecslést.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "A globális precíziós mezőgazdasági piac értéke 2021-ben megközelítőleg 8,16 milliárd dollár volt, és az előrejelzések szerint 2030-ra meghaladja a 26,8 milliárd dollárt, évi mintegy 14%-os összetett növekedési ráta mellett.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section '17.8 Precíziós mezőgazdaság a fejlődő országokban és a kis gazdaságokban'."
+    "question": "A precíziós mezőgazdaság értékelésénél elegendő csak a közvetlen műtrágyamegtakarítást figyelembe venni.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint ez gyakori hiba; a közvetett költségeket és hasznokat is számba kell venni.",
+    "chapter_num": 17
   },
   {
     "type": "true_false",
-    "question": "A 2022-es súlyos aszály rávilágított a magyar öntözési infrastruktúra gyengeségeire, amelyet évtizedek óta elhanyagoltak.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 17, section '17.9.1 Kontextus: miért szükséges a modernizáció'."
+    "question": "A GNSS-vevők, drónok és talajszondák a kezdeti beruházási költségek körébe tartozhatnak.",
+    "correct_answer": true,
+    "explanation": "Ezeket a szöveg a hardver jellegű kezdeti beruházások példáiként sorolja fel.",
+    "chapter_num": 17
+  },
+  {
+    "type": "true_false",
+    "question": "A szoftverlicencek és a felhőalapú adatplatformok díjai tipikusan egyszeri, nem ismétlődő költségek.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint ezek jellemzően ismétlődő, gyakran éves költségek.",
+    "chapter_num": 17
+  },
+  {
+    "type": "true_false",
+    "question": "A humán tőke költségei közé tartozik a technológia használatának elsajátítása és az adatok értelmezése.",
+    "correct_answer": true,
+    "explanation": "A szöveg ezt kifejezetten hangsúlyozza mint gyakran alábecsült költségtényezőt.",
+    "chapter_num": 17
+  },
+  {
+    "type": "true_false",
+    "question": "Egy hozammonitor akkor is biztosan nyereséget termel, ha a gazdálkodó nem használja fel az adatait.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint a kihasználatlan technológia költséget jelent haszon nélkül.",
+    "chapter_num": 17
+  },
+  {
+    "type": "true_false",
+    "question": "Az üzemeltetési előnyök közé tartozhat a rossz látási viszonyok közötti munkavégzés lehetősége.",
+    "correct_answer": true,
+    "explanation": "A szöveg ezt az üzemeltetési előnyök egyik példájaként említi.",
+    "chapter_num": 17
+  },
+  {
+    "type": "true_false",
+    "question": "Az időmegtakarításnak nincs gazdasági jelentősége, mert nem kapcsolódik közvetlenül a termeléshez.",
+    "correct_answer": false,
+    "explanation": "A felszabaduló idő más produktív tevékenységekre fordítható, így gazdasági értéke van.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "___ (2021) List of potential agricultural practices that eco-schemes could support.",
-    "correct": "European Commission",
-    "explanation": "European Commission (2021) List of potential agricultural practices that eco-schemes could support."
+    "question": "A fejezet szerint ha egy tábla nem egyöntetű, akkor az _____ kezelés szükségszerűen pazarló.",
+    "correct_answer": "egységes",
+    "explanation": "A precíziós gazdálkodás alapvető gazdasági érve erre a megállapításra épül.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Agricultural Economics*, 100(3), 931--954.",
-    "correct": "American Journal",
-    "explanation": "*American Journal of Agricultural Economics*, 100(3), 931--954."
+    "question": "A túl sok inputot kapó területek pazarlást és potenciális _____ kárt jelentenek.",
+    "correct_answer": "környezeti",
+    "explanation": "A szöveg a túltrágyázás egyik következményeként a környezeti kárt említi.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "(2018) The effect of land access on youth employment and migration decisions: ___ from rural Ethiopia.",
-    "correct": "Evidence",
-    "explanation": "(2018) The effect of land access on youth employment and migration decisions: Evidence from rural Ethiopia."
+    "question": "A változó dózisú vetés a vetőmagnormát, illetve a _____ a különböző talajzónák termőképességéhez igazítja.",
+    "correct_answer": "tőszámot",
+    "explanation": "A fejezet szerint a vetés helyspecifikus optimalizálása a tőszám módosítását is jelenti.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "(2005) ___ profits: The economics of a precision agricultural sprayer system.",
-    "correct": "Precision",
-    "explanation": "(2005) Precision profits: The economics of a precision agricultural sprayer system."
+    "question": "A helyspecifikus gyomirtás célzottan azokat a _____ kezeli, ahol gyomok vannak.",
+    "correct_answer": "foltokat",
+    "explanation": "A technológia lényege, hogy nem az egész táblát kezeli, csak az érintett részeket.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "___ tekintsünk egy 30 000 dollár kezdeti költségű és öt éves várható élettartamú precíziós technológiát.",
-    "correct": "Szemléltetésképpen:",
-    "explanation": "Szemléltetésképpen: tekintsünk egy 30 000 dollár kezdeti költségű és öt éves várható élettartamú precíziós technológiát."
+    "question": "Az automatizált kormányzási rendszerek csökkentik az _____ a menetek között.",
+    "correct_answer": "átfedést",
+    "explanation": "Ez az egyik legfontosabb üzemeltetési előnyük.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "(eds.) (2013) *___ for Sustainability and Environmental Protection*.",
-    "correct": "Precision Agriculture",
-    "explanation": "(eds.) (2013) *Precision Agriculture for Sustainability and Environmental Protection*."
+    "question": "A precíziós mezőgazdaság üzleti érveinek harmadik dimenziója a _____.",
+    "correct_answer": "kockázatkezelés",
+    "explanation": "A fejezet az input- és hatékonysági előnyök mellett a kockázatkezelést is kiemeli.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 111, 1--18.",
-    "correct": "Agronomy Journal",
-    "explanation": "*Agronomy Journal*, 111, 1--18."
+    "question": "A helyspecifikus dokumentáció _____ védelmet nyújthat a helytelen kijuttatással kapcsolatos kifogásokkal szemben.",
+    "correct_answer": "jogi",
+    "explanation": "A dokumentáció fontos szerepet játszhat vitás vagy hatósági ügyekben.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "Az ___ 1-2 centiméteres pontosságú pozícionálást biztosít, ami a legigényesebb precíziós alkalmazásokhoz is elegendő.",
-    "correct": "RTK-rendszer",
-    "explanation": "Az RTK-rendszer 1-2 centiméteres pontosságú pozícionálást biztosít, ami a legigényesebb precíziós alkalmazásokhoz is elegendő."
+    "question": "A precíziós technológiák gazdasági értékelésének gyakori hibája, hogy csak a _____, nyilvánvaló hatásokat veszik figyelembe.",
+    "correct_answer": "közvetlen",
+    "explanation": "A fejezet szerint a közvetett költségek és hasznok figyelmen kívül hagyása torz értékeléshez vezet.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "(2016) Guidance and ___.",
-    "correct": "Section Control Profit Calculator",
-    "explanation": "(2016) Guidance and Section Control Profit Calculator."
+    "question": "A hardver vételára a _____ beruházási költség része.",
+    "correct_answer": "kezdeti",
+    "explanation": "A kezdeti beruházási költség a legszembetűnőbb költségkategória.",
+    "chapter_num": 17
   },
   {
     "type": "fill_blank",
-    "question": "___ a vizsgálatok azt mutatták, hogy a GNSS-kormányzás bevezetésével a gazdálkodó mintegy 3%-kal bővítheti a megművelt területet anélkül, hogy további gépeket vásárolna.",
-    "correct": "Ugyanezek",
-    "explanation": "Ugyanezek a vizsgálatok azt mutatták, hogy a GNSS-kormányzás bevezetésével a gazdálkodó mintegy 3%-kal bővítheti a megművelt területet anélkül, hogy további gépeket vásárolna."
+    "question": "Az éves előfizetési díjak műholdas korrekciós jelekre, szoftverlicencekre és _____ adatplatformokra ma már általánosak.",
+    "correct_answer": "felhőalapú",
+    "explanation": "A szöveg ezt az ismétlődő költségek egyik tipikus csoportjaként említi.",
+    "chapter_num": 17
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az adatgyűjtés költségei közé tartozhat a talajmintavétel, a drónfelvételek és a _____-előfizetések költsége.",
+    "correct_answer": "műholdkép",
+    "explanation": "A fejezet az adatforrásokhoz kapcsolódó költségeket is fontosnak tartja.",
+    "chapter_num": 17
+  },
+  {
+    "type": "fill_blank",
+    "question": "A technológia kezelésének elsajátítása és az adatok értelmezése a _____ tőke költségei közé tartozik.",
+    "correct_answer": "humán",
+    "explanation": "A humán tőke költségeit a fejezet külön is hangsúlyozza.",
+    "chapter_num": 17
+  },
+  {
+    "type": "fill_blank",
+    "question": "A közvetlen hasznok közé tartozhat a kevesebb műtrágya, vetőmag, üzemanyag és _____ szer felhasználása.",
+    "correct_answer": "növényvédő",
+    "explanation": "A közvetlen inputmegtakarítás a leggyakrabban említett haszonkategória.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért tekinthető pazarlónak az egységes kezelés egy heterogén táblán, és hogyan alakítja ezt át a precíziós mezőgazdaság logikája.",
+    "explanation": "Kulcspontok: táblán belüli változékonyság; túl- és alulkezelés; inputpazarlás; elmaradó hozam; helyspecifikus alkalmazkodás; gazdasági és környezeti következmények.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be a precíziós mezőgazdaság három fő üzleti érvét, és adjon példát mindegyikre a fejezet alapján.",
+    "explanation": "Kulcspontok: inputmegtakarítás és hozamnövekedés; üzemeltetési hatékonyság; kockázatkezelés; példák: VRT műtrágya/vetés, automatakormányzás, dokumentáció és hozamstabilizálás.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, hogyan javíthatják az automatizált kormányzási rendszerek a gazdaság jövedelmezőségét akkor is, ha közvetlenül nem változtatják meg az inputok mennyiségét.",
+    "explanation": "Kulcspontok: átfedéscsökkentés; munkaszélesség jobb kihasználása; kisebb kezelői fáradtság; hosszabb munkavégzés; hektárköltség csökkenése; nagyobb terület kezelése ugyanazzal a gépparkkal.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, miért kell a precíziós mezőgazdaságot nemcsak az átlagos jövedelmezőség, hanem a jövedelem ingadozásának csökkentése alapján is értékelni.",
+    "explanation": "Kulcspontok: mezőgazdasági kockázatok; időjárás, ár, kártevők, szabályozás; stabilabb hozamok; jobb dokumentáció; pontosabb becslések; pénzügyi tervezhetőség.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Ismertesse egy precíziós mezőgazdasági beruházás költség-haszon elemzésének fő elemeit a fejezet alapján.",
+    "explanation": "Kulcspontok: szisztematikus keretrendszer; közvetlen és közvetett tételek; kezdeti beruházási költségek; ismétlődő költségek; humán tőke; közvetlen és üzemeltetési hasznok.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, milyen költségkategóriákat kell figyelembe venni egy precíziós technológia bevezetésekor, és miért vezethet téves döntéshez ezek alábecslése.",
+    "explanation": "Kulcspontok: hardver vételár; előfizetések; karbantartás és javítás; adatgyűjtés; képzés és időráfordítás; kihasználatlanság kockázata; torz megtérülési számítás.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Értelmezze a humán tőke szerepét a precíziós mezőgazdaság gazdaságosságában.",
+    "explanation": "Kulcspontok: tanulási görbe; adatértelmezés; döntéstámogatás; szakértelem hiányának költsége; kihasználatlan technológia; menedzsmentminőség jelentősége.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a közvetlen hasznokat és az üzemeltetési előnyöket a precíziós mezőgazdaságban.",
+    "explanation": "Kulcspontok: közvetlen hasznok = inputmegtakarítás, hozamnövekedés, minőségjavulás; üzemeltetési előnyök = átfedéscsökkentés, gyorsabb műveletek, rossz látási viszonyok melletti munka, munka- és időmegtakarítás.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, hogyan válhat egy technológia gazdaságilag kedvezőtlenné akkor is, ha műszakilag fejlett és potenciálisan hasznos.",
+    "explanation": "Kulcspontok: magas beruházási és ismétlődő költségek; humán tőke hiánya; adatok feldolgozatlansága; kihasználatlanság; a hasznok elmaradása; rossz illeszkedés az üzemhez.",
+    "chapter_num": 17
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, miért árnyalt a válasz arra a kérdésre, hogy pénzügyileg megéri-e a precíziós mezőgazdaság.",
+    "explanation": "Kulcspontok: technológiatípus; üzemméret; termesztett növény; táblán belüli változékonyság; gazdálkodó szaktudása; általános javuló tendencia; bevezetési prioritások kérdése.",
+    "chapter_num": 17
   }
 ]

@@ -3,156 +3,156 @@
     "type": "mcq",
     "question": "Mi különbözteti meg leginkább a közeli érzékelést a távérzékeléstől a fejezet alapján?",
     "options": [
-      "A) A közeli érzékelés csak növényeket mér, a távérzékelés csak talajt",
-      "B) A közeli érzékelésnél az érzékelő általában a célponttól kb. két méteren belül van",
-      "C) A távérzékelés mindig aktív, a közeli érzékelés mindig passzív",
-      "D) A közeli érzékeléshez nincs szükség kalibrációra"
+      "A) Csak laboratóriumban használható műszereket alkalmaz",
+      "B) A mérések mindig emberi mintavétellel történnek",
+      "C) Az érzékelő a célponttól körülbelül két méteren belül helyezkedik el",
+      "D) Kizárólag műholdas adatokkal dolgozik"
     ],
-    "correct": "B",
-    "explanation": "A fejezet szerint közeli érzékelésnek azt tekintjük, amikor a műszer a célponttól körülbelül két méteren belül helyezkedik el.",
+    "correct": "C",
+    "explanation": "A fejezet szerint a közeli érzékelés lényege, hogy a műszert a célponttól körülbelül két méteren belül helyezik el, szemben a távérzékeléssel, ahol a mérési távolság jóval nagyobb.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "Mi a közeli érzékelők egyik fő előnye a hagyományos rácshálós talajmintavétellel szemben?",
+    "question": "Mi a közeli érzékelők egyik legfontosabb előnye a hagyományos rácshálós talajmintavétellel szemben?",
     "options": [
-      "A) Kevesebb adatot gyűjtenek, de pontosabban",
-      "B) Csak időbeli változásokat mutatnak meg",
-      "C) Nagy sűrűségű adatokat gyűjtenek, így finom térbeli mintázatokat is feltárnak",
-      "D) Teljesen kiváltják a laboratóriumi vizsgálatokat"
+      "A) Nem igényel semmilyen kalibrációt",
+      "B) Sokkal nagyobb térbeli adatsűrűséget biztosít",
+      "C) Közvetlenül minden agronómiai tulajdonságot mér",
+      "D) Csak időbeli változásokat képes kimutatni"
     ],
-    "correct": "C",
-    "explanation": "A szöveg hangsúlyozza, hogy a menet közbeni érzékelők hektáronként több ezer mérést is rögzíthetnek, így olyan mintázatokat is feltárnak, amelyeket a ritkább mintavétel nem.",
+    "correct": "B",
+    "explanation": "A szöveg kiemeli, hogy például egy menet közbeni ECa-érzékelő hektáronként több ezer mérést rögzíthet, így a térbeli mintázatokat sokkal részletesebben tárja fel.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
     "question": "Melyik példa illik legjobban a stop-and-go rendszerre?",
     "options": [
-      "A) Folyamatosan vontatott elektromos vezetőképesség-mérő szánkó",
-      "B) Állandó helyen telepített meteorológiai állomás",
-      "C) Előre kijelölt pontokon a talajba nyomott kúpos penetrométer",
-      "D) Műholdas multispektrális kamera"
+      "A) Folyamatosan működő traktorra szerelt reflektanciaérzékelő",
+      "B) Egy teljes szezonra telepített talajnedvesség-szonda",
+      "C) Előre kijelölt pontokon megállva használt kúpos penetrométer",
+      "D) Műholdra szerelt multispektrális kamera"
     ],
     "correct": "C",
-    "explanation": "A stop-and-go rendszerek mérési pontonként megállnak; a fejezet klasszikus példaként a kúpos penetrométert említi.",
+    "explanation": "A stop-and-go rendszerek lényege, hogy a jármű a mérési pontokon megáll. A fejezet klasszikus példaként a talajba nyomott kúpos penetrométert említi.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
     "question": "Mi jellemzi leginkább a helyhez kötött érzékelőket?",
     "options": [
-      "A) Elsősorban a térbeli mintázatokat ragadják meg nagy felbontásban",
-      "B) Egy teljes tenyészidőszakon át ugyanazon a ponton mérhetnek, így az időbeli dinamikát jól követik",
-      "C) Csak nappal működnek",
-      "D) Kizárólag talajkémiai tulajdonságokat mérnek"
+      "A) Kiválóan mutatják a térbeli mintázatokat nagy felbontásban",
+      "B) Elsősorban az időbeli dinamikát ragadják meg",
+      "C) Csak nappal használhatók",
+      "D) Mindig aktív érzékelők"
     ],
     "correct": "B",
-    "explanation": "Az állandó helyen telepített érzékelők fő előnye az időbeli változások követése óráról órára, napról napra.",
+    "explanation": "A helyhez kötött érzékelők, mint a talajnedvesség-szondák vagy meteorológiai állomások, főként azt mutatják meg, hogyan változnak a körülmények időben.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "Miért tekinthető a GreenSeeker aktív érzékelőnek?",
+    "question": "Miért előnyös egy aktív növényállomány-érzékelő, például a GreenSeeker használata?",
     "options": [
-      "A) Mert a napfényt használja energiaforrásként",
-      "B) Mert természetes gamma-sugárzást detektál",
-      "C) Mert saját, modulált vörös és közeli infravörös fényt bocsát ki",
-      "D) Mert csak laboratóriumban használható"
+      "A) Mert kizárólag természetes napfényt használ",
+      "B) Mert nincs szükség saját energiaforrásra",
+      "C) Mert működését kevésbé befolyásolják a fényviszonyok",
+      "D) Mert közvetlenül a talaj pH-ját méri"
     ],
     "correct": "C",
-    "explanation": "Az aktív érzékelők saját energiát használnak; a GreenSeeker modulált fényimpulzusokat bocsát ki és ezek visszaverődését méri.",
+    "explanation": "Az aktív érzékelők saját megvilágítást használnak, ezért felhős időben vagy akár éjjel is működhetnek, és kevésbé függnek a környezeti fényviszonyoktól.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "Miért adnak az aktív érzékelők gyakran reprodukálhatóbb eredményeket, mint a passzívak?",
+    "question": "Melyik állítás fejezi ki helyesen, mit mér valójában egy elektromos vezetőképesség-érzékelő?",
     "options": [
-      "A) Mert mindig közvetlenül a vizsgált agronómiai tulajdonságot mérik",
-      "B) Mert kevésbé függenek a környezeti feltételektől",
-      "C) Mert nincs szükség hozzájuk járműre",
-      "D) Mert csak száraz talajon működnek"
-    ],
-    "correct": "B",
-    "explanation": "A fejezet szerint az aktív érzékelők saját energiaforrással dolgoznak, ezért kevésbé befolyásolja őket a felhőzet, napmagasság vagy más környezeti tényező.",
-    "chapter_num": 6
-  },
-  {
-    "type": "mcq",
-    "question": "Melyik állítás írja le helyesen a közeli érzékelők és az agronómiai tulajdonságok kapcsolatát?",
-    "options": [
-      "A) A legtöbb közeli érzékelő közvetlenül a végső agronómiai tulajdonságot méri",
-      "B) Az érzékelők jelei gyakran közvetett mérések, amelyekből kalibrációval következtetünk a fontos tulajdonságokra",
-      "C) Az érzékelőadatok minden helyen és évben azonos jelentésűek",
-      "D) Kalibráció csak műholdas adatoknál szükséges"
-    ],
-    "correct": "B",
-    "explanation": "A fejezet kiemeli, hogy sok érzékelő közvetett jelet mér, és abból modellek, illetve helyszíni hitelesítés segítségével következtetünk a talajtulajdonságokra.",
-    "chapter_num": 6
-  },
-  {
-    "type": "mcq",
-    "question": "Miért nélkülözhetetlen a megfelelő kalibráció a proximális érzékelésben?",
-    "options": [
-      "A) Mert nélküle az érzékelő egyáltalán nem képes adatot gyűjteni",
-      "B) Mert csak így lehet az érzékelőt műholdhoz csatlakoztatni",
-      "C) Mert az érzékelőjel és a vizsgált tulajdonság kapcsolata hely- és állapotfüggő lehet",
-      "D) Mert a kalibráció növeli a jármű haladási sebességét"
+      "A) Közvetlenül az agyagtartalmat",
+      "B) Közvetlenül a nitrogénellátottságot",
+      "C) A talaj elektromos vezetőképességét, amelyet több tényező befolyásol",
+      "D) Kizárólag a talaj hőmérsékletét"
     ],
     "correct": "C",
-    "explanation": "A jel és a vizsgált tulajdonság közötti kapcsolat helytől, évszaktól és talajállapottól is függhet, ezért szükséges a hitelesítés és kalibráció.",
+    "explanation": "A fejezet hangsúlyozza, hogy az érzékelő nem közvetlenül az agyagtartalmat vagy más agronómiai tulajdonságot méri, hanem az elektromos vezetőképességet, amely több tényező eredője.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "Miért terjedtek el széles körben az ECa-mérő műszerek a precíziós mezőgazdaságban?",
+    "question": "Miért nélkülözhetetlen a kalibráció a közeli érzékelésben?",
     "options": [
-      "A) Mert közvetlenül a terméshozamot mérik",
-      "B) Mert egyetlen jelben több fontos talajtulajdonság hatását integrálják",
-      "C) Mert kizárólag a talaj pH-ját mérik nagy pontossággal",
-      "D) Mert csak laboratóriumi körülmények között használhatók"
+      "A) Mert nélküle az érzékelő nem képes adatot rögzíteni",
+      "B) Mert az érzékelőjel és a vizsgált tulajdonság kapcsolata helyfüggő lehet",
+      "C) Mert csak így válik az érzékelő aktívvá",
+      "D) Mert a GPS-jelek csak kalibráció után használhatók"
     ],
     "correct": "B",
-    "explanation": "Az ECa számos fontos talajtényező — például agyagtartalom, nedvesség, sótartalom — együttes hatását tükrözi.",
+    "explanation": "A szöveg szerint az érzékelőjel és a tényleges talajtulajdonság közötti kapcsolat helytől, évszaktól és állapottól függhet, ezért helyszíni hitelesítés szükséges.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "Mit jelezhet gyakran egy magas ECa-jú zóna a táblán?",
+    "question": "Miért tekinthető az ECa agronómiailag értékes jelnek, noha nem egyetlen talajtulajdonságot ábrázol?",
     "options": [
-      "A) Homokos textúrát és jó vízelvezetést",
-      "B) Kötöttebb, agyagos talajt vagy szikes/sós viszonyokat",
-      "C) Kizárólag magas nitrogéntartalmat",
-      "D) Biztosan alacsony szervesanyag-tartalmat"
+      "A) Mert kizárólag a sótartalmat mutatja",
+      "B) Mert több fontos talajtényező hatását integrálja egyetlen mérésbe",
+      "C) Mert csak laboratóriumban mérhető",
+      "D) Mert időben gyorsan és véletlenszerűen változik"
     ],
     "correct": "B",
-    "explanation": "A fejezet szerint a magas ECa-zónák gyakran kötöttebb, agyagos vagy sós/szikes területekhez kapcsolódnak.",
+    "explanation": "Az ECa egyetlen jelben több fontos tulajdonság, például az agyagtartalom, nedvesség és sótartalom hatását egyesíti, ezért jól feltárja a talaj térbeli szerkezetét.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "Mit jelezhet gyakran egy alacsony ECa-jú terület?",
+    "question": "Mire utalhatnak gyakran a magas ECa-jú zónák?",
     "options": [
-      "A) Homokos textúrát vagy jó vízelvezetésű fekvést",
-      "B) Minden esetben magas agyagtartalmat",
-      "C) Kizárólag tömörödött altalajt",
-      "D) Biztosan magas sótartalmat"
+      "A) Homokos talajra és jó vízelvezetésre",
+      "B) Kötöttebb, agyagosabb vagy szikesebb viszonyokra",
+      "C) Kizárólag magas nitrogénszintre",
+      "D) Csak alacsony szervesanyag-tartalomra"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet szerint a magas ECa-jú területek gyakran kötöttebb, agyagos talajokhoz vagy szikes/sós viszonyokhoz kapcsolódnak.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Mire utalhatnak gyakran az alacsony ECa-jú területek?",
+    "options": [
+      "A) Homokosabb textúrára vagy jobb vízelvezetésre",
+      "B) Minden esetben magas agyagtartalomra",
+      "C) Kizárólag magas sótartalomra",
+      "D) Csak tömörödött altalajra"
     ],
     "correct": "A",
-    "explanation": "Az alacsony ECa gyakran homokosabb talajra vagy jobb vízelvezetésre utal.",
+    "explanation": "A szöveg alapján az alacsony ECa-jú zónák gyakran homokosabb talajtextúrára vagy jó vízelvezetésű fekvésre utalnak.",
     "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "Miért lehetnek az ECa-térképek jó alapjai a kezelési zónák kijelölésének?",
+    "question": "Miért alkalmasak az ECa-térképek kezelési zónák kijelölésére?",
     "options": [
-      "A) Mert teljesen függetlenek a talaj tulajdonságaitól",
-      "B) Mert mintázataik időben gyakran stabilak",
-      "C) Mert csak egyetlen talajtulajdonságot mutatnak",
-      "D) Mert nincs szükség hozzájuk helymeghatározásra"
+      "A) Mert teljesen függetlenek minden környezeti tényezőtől",
+      "B) Mert időben stabil térbeli mintázatokat mutathatnak",
+      "C) Mert közvetlen terméshozamtérképek",
+      "D) Mert csak egyetlen szezonban használhatók"
     ],
     "correct": "B",
-    "explanation": "A szöveg szerint az ECa-mintázatok időben stabilak lehetnek, ezért jól használhatók zónalehatárolásra.",
+    "explanation": "A fejezet szerint az ECa mintázatai gyakran időben stabilak, ezért jó alapot adnak a kezelési zónák lehatárolásához.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik példa passzív érzékelő a fejezet alapján?",
+    "options": [
+      "A) GreenSeeker",
+      "B) EM38",
+      "C) Visszavert napfényt mérő növényállomány-érzékelő",
+      "D) Modulált fényt kibocsátó reflektanciaszenzor"
+    ],
+    "correct": "C",
+    "explanation": "A passzív érzékelők a környezetből származó energiát használják. Ilyen a visszavert napfényt mérő növényállomány-érzékelő.",
     "chapter_num": 6
   },
   {
@@ -164,251 +164,251 @@
   },
   {
     "type": "true_false",
-    "question": "A területen belüli érzékelők fogalma szűkebb, mint a közeli érzékelőké, mert nem tartalmazza az állandó telepítésű eszközöket.",
+    "question": "A helyben telepített érzékelők fogalma szűkebb, mint a közeli érzékelésé, mert nem tartalmaz meteorológiai állomásokat.",
     "correct_answer": false,
-    "explanation": "Épp ellenkezőleg: tágabb fogalom, és magában foglalja a tartósan telepített eszközöket is.",
+    "explanation": "A szöveg szerint ez tágabb fogalom, és magában foglalja a meteorológiai állomásokat, talajnedvesség-szondákat és szenzorhálózatokat is.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "A hagyományos talajmintavétel egyik korlátja, hogy még sűrű rácsháló mellett is kevés adatpontot ad hektáronként.",
+    "question": "A talaj pH-ja egyetlen táblán belül is jelentősen változhat.",
     "correct_answer": true,
-    "explanation": "A fejezet szerint ez drága, munkaigényes, és viszonylag kevés megfigyelést szolgáltat.",
+    "explanation": "A fejezet példaként említi, hogy a pH akár két egységgel is eltérhet egy táblán belül.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "Az egy hektáros mintavételi rácsháló egy megfigyelést ad 100 négyzetméterenként.",
+    "question": "Az egyhektáros rácshálós mintavétel 100 négyzetméterenként ad egy megfigyelést.",
     "correct_answer": false,
-    "explanation": "A szöveg szerint 10 000 négyzetméterenként ad egy megfigyelést.",
+    "explanation": "A szöveg szerint egy hektár 10 000 négyzetméter, így egy megfigyelés 10 000 négyzetméterenként jut.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "A menet közbeni rendszerek folyamatosan gyűjtenek adatot, miközben a jármű halad a táblán.",
+    "question": "A menet közbeni rendszerek folyamatosan gyűjtik az adatokat, miközben a jármű halad a táblán.",
     "correct_answer": true,
-    "explanation": "Ez a menet közbeni rendszerek meghatározó jellemzője.",
+    "explanation": "Ez a menet közbeni rendszerek alapvető jellemzője.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
     "question": "A stop-and-go rendszerek fő előnye, hogy a lehető legnagyobb térképezési sebességet biztosítják.",
     "correct_answer": false,
-    "explanation": "Ezek a rendszerek a sebességet feláldozzák a részletesebb mérés érdekében.",
+    "explanation": "Ezek a rendszerek éppen a sebességet áldozzák fel a részletesebb mérés érdekében.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "A helyhez kötött érzékelők különösen alkalmasak az időbeli változások követésére.",
-    "correct_answer": true,
-    "explanation": "Az állandó telepítésű szenzorok órás-napos dinamikát is jól megragadnak.",
-    "chapter_num": 6
-  },
-  {
-    "type": "true_false",
-    "question": "A passzív növényállomány-érzékelők méréseit befolyásolhatja a felhőzet és a napmagasság.",
-    "correct_answer": true,
-    "explanation": "Mivel a visszavert napfényt mérik, a környezeti fényviszonyok hatnak rájuk.",
-    "chapter_num": 6
-  },
-  {
-    "type": "true_false",
-    "question": "A GreenSeeker működéséhez általában szükség van reflektancia-kalibrációs panelekre.",
+    "question": "A helyhez kötött érzékelők elsősorban a térbeli mintázatok nagy felbontású feltárására szolgálnak.",
     "correct_answer": false,
-    "explanation": "A fejezet szerint saját megvilágítása miatt nincs szükség ilyen panelekre.",
+    "explanation": "A fejezet szerint fő előnyük az időbeli dinamika követése, nem a térbeli mintázatok részletes feltárása.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "Az EM38 az elektromágneses indukció elvén működő aktív műszer példája.",
+    "question": "A passzív érzékelők működését befolyásolhatja a felhőzet és a napmagasság.",
     "correct_answer": true,
-    "explanation": "A szöveg ezt konkrét példaként említi.",
+    "explanation": "A visszavert napfényt használó passzív érzékelőknél ez kifejezetten fontos tényező.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "A GreenSeeker azért tekinthető aktív érzékelőnek, mert saját fényimpulzusokat bocsát ki.",
+    "correct_answer": true,
+    "explanation": "A fejezet szerint modulált vörös és közeli infravörös impulzusokat bocsát ki.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "Az aktív érzékelők általában jobban függenek a környezeti feltételektől, mint a passzívak.",
+    "correct_answer": false,
+    "explanation": "Éppen ellenkezőleg: általában kevésbé függenek a környezeti feltételektől, ezért reprodukálhatóbb eredményeket adnak.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
     "question": "Az elektromos vezetőképesség-érzékelő közvetlenül az agyagtartalmat méri.",
     "correct_answer": false,
-    "explanation": "A műszer az elektromos vezetőképességet méri, amelyet több tényező is befolyásol.",
+    "explanation": "A szenzor az elektromos vezetőképességet méri, amelyet többek között az agyagtartalom is befolyásol.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "A közeli infravörös spektrométer közvetlenül a szervesanyag-tartalmat méri, kalibráció nélkül.",
-    "correct_answer": false,
-    "explanation": "Valójában a fényelnyelést méri, és abból kalibrációs modellekkel következtet a szervesanyag-tartalomra.",
-    "chapter_num": 6
-  },
-  {
-    "type": "true_false",
-    "question": "A megfelelő kalibráció hiányában a szenzoradatok félrevezetőek lehetnek.",
+    "question": "A közeli infravörös spektrométerek esetében a szervesanyag-tartalom becslése kalibrációs modelleken alapulhat.",
     "correct_answer": true,
-    "explanation": "A fejezet ezt kifejezetten hangsúlyozza.",
+    "explanation": "A fejezet szerint a műszer a fényelnyelést méri, és ebből kalibrációs modellek segítségével következtetnek a szervesanyag-tartalomra.",
     "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "Az ECa egyetlen talajtulajdonság tiszta, közvetlen térképe.",
-    "correct_answer": false,
-    "explanation": "Az ECa több talajtényező együttes hatását integrálja.",
-    "chapter_num": 6
-  },
-  {
-    "type": "true_false",
-    "question": "A magas ECa-jú zónák gyakran kötöttebb vagy sósabb talajviszonyokra utalnak.",
+    "question": "A megfelelő kalibráció hiányában az érzékelőadatok félrevezetők lehetnek.",
     "correct_answer": true,
-    "explanation": "Ez a fejezetben szereplő tipikus értelmezés.",
+    "explanation": "Ez a fejezet egyik központi figyelmeztetése.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "Az ECa egyetlen, kizárólag a talajnedvességet tükröző jel.",
+    "correct_answer": false,
+    "explanation": "Az ECa több talajtulajdonság együttes hatását integrálja, nem csak a nedvességet.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "A magas ECa-jú területek gyakran kötöttebb vagy szikesebb talajviszonyokra utalnak.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt tipikus értelmezésként említi.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "Közeli érzékelésnek nevezzük a mérést, ha a műszert a célponttól körülbelül _____ méteres távolságon belül helyezik el.",
+    "question": "Közeli érzékelésnek nevezzük a mérést, ha a műszert a célponttól körülbelül _____ méteren belül helyezik el.",
     "correct_answer": "két",
     "explanation": "A definíció szerint a közeli érzékelés határa nagyjából két méter.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "A tartósan telepített, helyben működő eszközöket is magában foglaló tágabb kategória neve: területen belüli vagy _____ érzékelők.",
-    "correct_answer": "helyben telepített",
-    "explanation": "A fejezet ezt a kifejezést használja a tágabb fogalomra.",
+    "question": "A műholdakra, repülőgépekre vagy drónokra szerelt érzékelők alkalmazása a _____ kategóriájába tartozik.",
+    "correct_answer": "távérzékelés",
+    "explanation": "A fejezet a közeli érzékelést ettől különíti el.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "Az egy hektáros sűrűségű mintavételi rácsháló egy megfigyelést ad _____ négyzetméterenként.",
+    "question": "Az egy hektáros mintavételi rácsháló egy megfigyelést ad _____ négyzetméterenként.",
     "correct_answer": "10 000",
-    "explanation": "A szöveg ezt a számot említi a ritka mintavétel szemléltetésére.",
+    "explanation": "Egy hektár 10 000 m², ezért ilyen sűrűségnél ennyi területre jut egy adatpont.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "A folyamatosan haladás közben adatot gyűjtő rendszerek neve: _____ közbeni rendszerek.",
+    "question": "A folyamatosan haladó járműről végzett adatgyűjtést _____ közbeni rendszernek nevezik.",
     "correct_answer": "menet",
-    "explanation": "A fejezet a „menet közbeni” megnevezést használja.",
+    "explanation": "A szöveg a 'menet közbeni' kifejezést használja.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "Az a rendszer, amelyben a jármű az egyes mérési pontokon megáll, a _____ rendszer.",
-    "correct_answer": "stop-and-go",
-    "explanation": "Ez a kategória neve a fejezetben.",
+    "question": "Az előre meghatározott pontokon megálló mérési mód neve: _____-and-go.",
+    "correct_answer": "stop",
+    "explanation": "A fejezet ezt az angol eredetű kifejezést használja.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "A teljes tenyészidőszakon át egy ponton hagyott érzékelők egyik példája a talajnedvesség-_____.",
+    "question": "A teljes tenyészidőszakra a táblán hagyott érzékelők egyik tipikus példája a talajnedvesség-_____.",
     "correct_answer": "szonda",
-    "explanation": "A talajnedvesség-szondák tipikus helyhez kötött érzékelők.",
+    "explanation": "A helyhez kötött érzékelők között a talajnedvesség-szondák szerepelnek.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
     "question": "A környezetből származó energiát használó érzékelőket _____ érzékelőknek nevezzük.",
     "correct_answer": "passzív",
-    "explanation": "A passzív érzékelők nem bocsátanak ki saját energiát a méréshez.",
+    "explanation": "Ilyenek például a visszavert napfényt mérő szenzorok.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
     "question": "A saját energiával működő érzékelőket _____ érzékelőknek nevezzük.",
     "correct_answer": "aktív",
-    "explanation": "Az aktív érzékelők saját energiaforrást használnak.",
+    "explanation": "A GreenSeeker és az elektromágneses indukciós műszerek ilyenek.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
     "question": "A GreenSeeker modulált vörös és közeli _____ impulzusokat bocsát ki.",
     "correct_answer": "infravörös",
-    "explanation": "A fejezet szerint a GreenSeeker vörös és közeli infravörös tartományban működik.",
+    "explanation": "A fejezet szerint vörös és közeli infravörös tartományban működik.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "Az EM38 egy _____ indukciós műszer példája.",
+    "question": "Az EM38 egy _____ indukciós műszer.",
     "correct_answer": "elektromágneses",
-    "explanation": "A szöveg így nevezi meg az EM38 működési elvét.",
+    "explanation": "A szöveg így nevezi ezt az eszközcsoportot.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "Az elektromos vezetőképesség-érzékelő nem az agyagtartalmat, hanem a talaj elektromos _____ méri.",
-    "correct_answer": "vezetőképességét",
-    "explanation": "Ez a kulcsfontosságú különbség a közvetett mérés megértéséhez.",
-    "chapter_num": 6
-  },
-  {
-    "type": "fill_blank",
-    "question": "A közeli infravörös spektrométer a talaj fényelnyelését méri adott _____, és ebből következtet a tulajdonságokra.",
-    "correct_answer": "hullámhosszokon",
-    "explanation": "A NIR-spektrometria a különböző hullámhosszokon mért elnyelésre épül.",
+    "question": "Az elektromos vezetőképesség-érzékelő nem az agyagtartalmat, hanem a talaj _____ vezetőképességét méri.",
+    "correct_answer": "elektromos",
+    "explanation": "Ez a közvetlenül mért fizikai jel.",
     "chapter_num": 6
   },
   {
     "type": "fill_blank",
     "question": "A látszólagos elektromos vezetőképesség rövidítése: _____.",
     "correct_answer": "ECa",
-    "explanation": "A fejezet ezt a rövidítést használja az apparent electrical conductivity jelölésére.",
+    "explanation": "A fejezet ezt a rövidítést használja.",
+    "chapter_num": 6
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az ECa-térképek gyakran jó alapot adnak a kezelési _____ kijelöléséhez.",
+    "correct_answer": "zónák",
+    "explanation": "A térben stabil mintázatok miatt ezek a térképek kezelési zónák lehatárolására használhatók.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Magyarázza el, miért fontos a közeli érzékelés a táblán belüli változékonyság kezelésében a precíziós mezőgazdaságban.",
-    "explanation": "Kulcspontok: a táblák nem egyneműek; a talaj és növényállomány erősen változó; a hagyományos mintavétel ritka és költséges; a közeli érzékelők nagy sűrűségű adatokat adnak; ezek alapján pontosabb zónák és beavatkozások tervezhetők.",
+    "question": "Magyarázza el, miért fontosak a közeli érzékelők a táblán belüli változékonyság kezelésében a hagyományos mintavételhez képest.",
+    "explanation": "Kulcspontok: a táblák nem homogének; pH, nitrogén, agyag, szervesanyag és sótartalom térben változik; a hagyományos mintavétel ritka és drága; a közeli érzékelők nagy sűrűségű adatokat adnak; finom mintázatokat tárnak fel; támogatják a precízebb döntéshozatalt.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Hasonlítsa össze a menet közbeni, a stop-and-go és a helyhez kötött érzékelő rendszereket alkalmazási cél, adatjelleg és kompromisszumok szempontjából.",
-    "explanation": "Kulcspontok: menet közbeni = nagy térbeli sűrűség, gyors térképezés; stop-and-go = lassabb, de részletesebb pontmérés; helyhez kötött = időbeli dinamika követése; mindegyik más döntést támogat.",
+    "question": "Hasonlítsa össze a menet közbeni, a stop-and-go és a helyhez kötött érzékelési módokat, és írja le, milyen problémákra melyik a legalkalmasabb.",
+    "explanation": "Kulcspontok: menet közbeni = nagy térbeli fedettség és részletes térképezés; stop-and-go = lassabb, de pontonként részletesebb mérés; helyhez kötött = időbeli dinamika követése; példák: ECa-szánkó, penetrométer, talajnedvesség-szonda/meteorológiai állomás.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Fejtse ki, miben különböznek az aktív és passzív érzékelők, és milyen gyakorlati következményei vannak ennek a terepi használat során.",
-    "explanation": "Kulcspontok: passzív = környezeti energia, érzékeny fényviszonyokra; aktív = saját energiaforrás, stabilabb mérés; példák GreenSeeker, gamma-szenzor; üzemeltetési és kalibrációs következmények.",
+    "question": "Fejtse ki az aktív és passzív érzékelők közötti különbséget, és értékelje, hogy ez miért fontos a gyakorlati használat során.",
+    "explanation": "Kulcspontok: passzív = környezeti energia, érzékeny fényviszonyokra; aktív = saját energiaforrás, stabilabb mérés; példák: napfényt mérő szenzorok, gamma-érzékelők, GreenSeeker, EM38; következmények: reprodukálhatóság, napszak- és időjárásfüggés.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Mutassa be, miért veszélyes azt feltételezni, hogy egy szenzor közvetlenül az agronómiai tulajdonságot méri.",
-    "explanation": "Kulcspontok: sok szenzor közvetett jelet mér; több tényező együttes hatása jelenik meg a jelben; helyfüggő kapcsolatok; félreértelmezés veszélye; kalibráció és terepi hitelesítés szükségessége.",
+    "question": "Magyarázza el, miért félrevezető azt feltételezni, hogy egy közeli érzékelő közvetlenül egy agronómiai tulajdonságot mér.",
+    "explanation": "Kulcspontok: a szenzorok gyakran közvetett fizikai jelet mérnek; ECa több tényező eredője; NIR a fényelnyelést méri; az agronómiai értelmezés modelleken és kalibráción alapul; hely- és időfüggő kapcsolatok.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Magyarázza el, hogyan használható az ECa-térkép a kezelési zónák kijelölésére, és milyen korlátokat kell figyelembe venni.",
-    "explanation": "Kulcspontok: ECa több talajtényezőt integrál; stabil térbeli mintázatok; magas/alacsony ECa lehetséges jelentései; zónaképzés alapja; de nem egyetlen tulajdonság közvetlen térképe, ezért helyi értelmezés kell.",
+    "question": "Mutassa be a kalibráció szerepét a proximális érzékelésben, és írja le, mi történhet kalibráció nélkül.",
+    "explanation": "Kulcspontok: kiválasztott pontokon hagyományos mintavétel; helyszíni hitelesítés; érzékelőjel és valós tulajdonság kapcsolata változó; kalibráció nélkül hibás következtetések, rossz zónalehatárolás és téves beavatkozások.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Értelmezze, miért nem helyettesíti teljesen a közeli érzékelés a hagyományos talajmintavételt.",
-    "explanation": "Kulcspontok: szenzorok gyakran közvetett mérést adnak; laboratóriumi minták kellenek kalibrációhoz és hitelesítéshez; a két módszer kiegészíti egymást; a szenzor nagy sűrűséget, a minta referenciaértéket ad.",
+    "question": "Értelmezze, hogy miért lehet az ECa-térkép agronómiailag hasznos akkor is, ha nem egyetlen talajtulajdonság térképe.",
+    "explanation": "Kulcspontok: integrált jel; agyag, nedvesség, sótartalom, CEC, porozitás, szervesanyag hatása; a talaj térbeli szerkezetének feltárása; kezelési zónák kijelölése; döntéstámogatás több művelethez.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Adjon példát arra, hogyan befolyásolhatják a környezeti feltételek a passzív érzékelők mérését, és hogyan csökkenthető ez a probléma.",
-    "explanation": "Kulcspontok: napfény, felhőzet, napmagasság, pára hatása; időzítés, kalibráció, referenciafelületek, vagy aktív érzékelő használata mint megoldás.",
+    "question": "Elemezze, hogyan kellene értelmezni egy táblán belül megjelenő magas és alacsony ECa-zónákat, és milyen további vizsgálatok lehetnek indokoltak.",
+    "explanation": "Kulcspontok: magas ECa = gyakran kötöttebb/agyarosabb vagy szikesebb területek; alacsony ECa = homokosabb vagy jobb vízelvezetésű részek; az értelmezés nem egyértelmű; szükséges lehet talajmintavétel, helyszíni bejárás, kiegészítő adatok.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Mutassa be, miért lehet agronómiailag értékes egy olyan jel, mint az ECa, még akkor is, ha nem egyetlen talajtulajdonságot mér közvetlenül.",
-    "explanation": "Kulcspontok: integrált jel; több termékenységi és vízgazdálkodási tényező összhatása; zónák és mintázatok feltárása; döntéstámogatás a heterogenitás kezelésében.",
+    "question": "Írja le, miért különösen fontos a térbeli felbontás a precíziós mezőgazdaságban, és hogyan járulnak ehhez hozzá a közeli érzékelők.",
+    "explanation": "Kulcspontok: a talaj és növényzet finom léptékben változik; ritka mintavétel elsimítja a mintázatokat; közeli érzékelők sok adatpontot adnak; részletes térképek készíthetők; differenciált kezelés alapja.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Elemezze, milyen döntési helyzetekben előnyösebb a helyhez kötött érzékelőhálózat, mint a menet közbeni térképezés.",
-    "explanation": "Kulcspontok: időbeli dinamika, öntözés, mikroklíma, talajnedvesség-változás, események követése; szemben a menet közbeni rendszerek térbeli részletességével.",
+    "question": "Mutassa be egy olyan döntési folyamat logikáját, amelyben a gazdálkodó közeli érzékelőadatokat és hagyományos mintavételt együtt használ.",
+    "explanation": "Kulcspontok: szenzoros előtérképezés; mintázatok azonosítása; reprezentatív pontok kiválasztása; labor- vagy helyszíni referenciaadatok; kalibráció; zónák kialakítása; menedzsmentdöntések.",
     "chapter_num": 6
   },
   {
     "type": "essay",
-    "question": "Fejtse ki, hogyan segítheti a közeli érzékelés a gazdálkodót abban, hogy ne kezelje a táblát egynemű területként.",
-    "explanation": "Kulcspontok: finom térbeli mintázatok feltárása; eltérő talaj- és állományzónák azonosítása; differenciált inputkijuttatás alapja; jobb erőforrás-hatékonyság és célzottabb beavatkozás.",
+    "question": "Értékelje, hogy a fejezet alapján miért nevezhetők ezek a technológiák a precíziós gazdálkodás 'érzékelői idegrendszerének'.",
+    "explanation": "Kulcspontok: többféle szenzor együttműködése; talaj- és növényállapot folyamatos vagy sűrű megfigyelése; térbeli és időbeli információk összekapcsolása; döntéstámogatás; célzott beavatkozások lehetővé tétele.",
     "chapter_num": 6
   }
 ]

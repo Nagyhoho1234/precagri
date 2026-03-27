@@ -1,242 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 18 (Sántaság): Tejelő szarvasmarháknál riasztóan magas a prevalencia: az egyes országokban _______ % és 55% közötti arányokat jelentenek.",
+    "question": "Mi fejezi ki legjobban a precíziós állattenyésztés (PLF) alapvető célját a fejezet alapján?",
     "options": [
-      "A) 56 %",
-      "B) 28 %",
-      "C) 7 %",
-      "D) 84 %"
+      "A) Az emberi állatgondozók teljes kiváltása robotokkal",
+      "B) Az állatok egyedi, folyamatos monitorozásával a menedzsmentdöntések javítása",
+      "C) Kizárólag az állományszintű termelési mutatók növelése",
+      "D) Csak a takarmányköltségek csökkentése"
     ],
     "correct": "B",
-    "explanation": "Tejelő szarvasmarháknál riasztóan magas a prevalencia: az egyes országokban 28% és 55% közötti arányokat jelentenek."
+    "explanation": "A PLF lényege az egyes állatok és környezetük automatikus, folyamatos és valós idejű monitorozása, amely jobb döntéseket támogat.",
+    "chapter_num": 18
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 18 (18.8 Precíziós takarmányozás és takarmányhasznosítás): A takarmány a legtöbb állattenyésztési vállalkozás legnagyobb költségtétele, amely jellemzően az összes termelési költség 50--_______ %-át teszi ki.",
+    "question": "Mit jelent a fejezetben említett CITD szemlélet az állatokkal kapcsolatban?",
     "options": [
-      "A) 52 %",
-      "B) 140 %",
-      "C) 210 %",
-      "D) 70 %"
-    ],
-    "correct": "D",
-    "explanation": "A takarmány a legtöbb állattenyésztési vállalkozás legnagyobb költségtétele, amely jellemzően az összes termelési költség 50--70%-át teszi ki."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 18 (18.6 Szaporodás- és termékenységmonitorozás): Az USA Holstein-állományaiban az első termékenyítésre való vemhesülési arány évente körülbelül _______ %-ot csökkent 1975 és 1997 között.",
-    "options": [
-      "A) 45 %",
-      "B) 34 %",
-      "C) 22 %",
-      "D) 90 %"
-    ],
-    "correct": "A",
-    "explanation": "Az USA Holstein-állományaiban az első termékenyítésre való vemhesülési arány évente körülbelül 0,45%-ot csökkent 1975 és 1997 között."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 18 (18.7 Automata fejőrendszerek): Hollandiában az utóbbi években újonnan telepített fejőrendszereknek közel a fele automata volt, és a holland tejtermelők több mint _______ %-a már automata fejőrendszert üzemeltet.",
-    "options": [
-      "A) 11 %",
-      "B) 6 %",
-      "C) 22 %",
-      "D) 33 %"
+      "A) Az állatok kezelése kizárólag csoportszinten hatékony",
+      "B) Minden állat egyszerű, stabil és könnyen modellezhető rendszer",
+      "C) Minden állat komplex, egyedileg eltérő, időben változó és dinamikus rendszer",
+      "D) Az állatok viselkedése csak környezeti tényezőktől függ"
     ],
     "correct": "C",
-    "explanation": "Hollandiában az utóbbi években újonnan telepített fejőrendszereknek közel a fele automata volt, és a holland tejtermelők több mint 22%-a már automata fejőrendszert üzemeltet."
+    "explanation": "A KU Leuven kutatói szerint az állatok CITD rendszerek, ezért egyedi szintű adatok szükségesek.",
+    "chapter_num": 18
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 18 (Tőgygyulladás): A Nemzetközi Szabványügyi Szervezet (ISO) _______ %-os szenzitivitást és 99%-os specificitást tűzött ki célként a klinikai tőgygyulladás kimutatásához AMS-ben, de a publikált tanulmányok még nem teljesítik következetesen ezt a mércét.",
+    "question": "A PLF háromlépéses logikájában mi követi közvetlenül az adatgyűjtést?",
     "options": [
-      "A) 240 %",
-      "B) 80 %",
-      "C) 20 %",
-      "D) 160 %"
+      "A) Az állatok automatikus selejtezése",
+      "B) Az algoritmusok a nyers jeleket biológiailag értelmes paraméterekké alakítják",
+      "C) A gazdálkodó manuálisan minden adatot újramér",
+      "D) A teljes állomány azonnali kezelése"
     ],
     "correct": "B",
-    "explanation": "A Nemzetközi Szabványügyi Szervezet (ISO) 80%-os szenzitivitást és 99%-os specificitást tűzött ki célként a klinikai tőgygyulladás kimutatásához AMS-ben, de a publikált tanulmányok még nem teljesítik következetesen ezt a mércét."
+    "explanation": "A folyamat: érzékelés, algoritmikus értelmezés, majd döntéstámogatás vagy automatikus beavatkozás.",
+    "chapter_num": 18
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 18 (Infravörös termográfia): Egy vizsgálat megállapította, hogy az IRT viselkedéselemzéssel történő kombinálása a BRDC pozitív prediktív értékét _______ %-ról (csak klinikai pontozás) 85%-ra, a teszthatékonyságot pedig 55%-ról 84%-ra emelte, négy-hat nappal a klinikai tünetek megjelenése előtt.",
+    "question": "Miért vált egyre fontosabbá a PLF az állattenyésztés szerkezeti átalakulásával?",
     "options": [
-      "A) 52 %",
-      "B) 70 %",
-      "C) 35 %",
-      "D) 210 %"
-    ],
-    "correct": "B",
-    "explanation": "Egy vizsgálat megállapította, hogy az IRT viselkedéselemzéssel történő kombinálása a BRDC pozitív prediktív értékét 70%-ról (csak klinikai pontozás) 85%-ra, a teszthatékonyságot pedig 55%-ról 84%-ra emelte, négy-hat nappal a klinikai tünetek megjelenése előtt."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 18 (18.6 Szaporodás- és termékenységmonitorozás): A világos „áll a felszállónak\" ivarzási viselkedést mutató tehenek aránya _______ %-ról 50%-ra esett vissza, és az álló ivarzás időtartama 15 óráról mindössze 5 órára csökkent.",
-    "options": [
-      "A) 60 %",
-      "B) 80 %",
-      "C) 240 %",
-      "D) 20 %"
-    ],
-    "correct": "B",
-    "explanation": "A világos „áll a felszállónak\" ivarzási viselkedést mutató tehenek aránya 80%-ról 50%-ra esett vissza, és az álló ivarzás időtartama 15 óráról mindössze 5 órára csökkent."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 18 (18.7 Automata fejőrendszerek): A leggyakoribb AM-konfiguráció az egyállásúegység, amely körülbelül _______ tehenet szolgál ki napi kétszeri fejéssel.",
-    "options": [
-      "A) 18 t",
-      "B) 70 t",
-      "C) 210 t",
-      "D) 52 t"
-    ],
-    "correct": "B",
-    "explanation": "A leggyakoribb AM-konfiguráció az egyállásúegység, amely körülbelül 70 tehenet szolgál ki napi kétszeri fejéssel."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 18 (18.6 Szaporodás- és termékenységmonitorozás): Vizsgálatok 80--_______ %-os ivarzás-kimutatási arányt jelentettek ezekkel a rendszerekkel, ami lényegesen meghaladja a kizárólag vizuális megfigyelés eredményeit.",
-    "options": [
-      "A) 68 %",
-      "B) 180 %",
-      "C) 135 %",
-      "D) 90 %"
-    ],
-    "correct": "D",
-    "explanation": "Vizsgálatok 80--90%-os ivarzás-kimutatási arányt jelentettek ezekkel a rendszerekkel, ami lényegesen meghaladja a kizárólag vizuális megfigyelés eredményeit."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 18 (18.6 Szaporodás- és termékenységmonitorozás): Az átlagos ivarzás-kimutatási arány a nagy hozamú állományokban mintegy _______ % -- ami azt jelenti, hogy minden második ivarzás elkerüli a figyelmet.",
-    "options": [
-      "A) 100 %",
-      "B) 150 %",
-      "C) 50 %",
-      "D) 38 %"
+      "A) Mert az állományok kisebbek lettek és több lett a munkaerő",
+      "B) Mert megszűntek a társadalmi elvárások az állatjóléttel kapcsolatban",
+      "C) Mert nagyobb állományok és szűkösebb, drágább munkaerő mellett nehezebb a finom jelek észlelése",
+      "D) Mert az érzékelők teljesen költségmentessé váltak"
     ],
     "correct": "C",
-    "explanation": "Az átlagos ivarzás-kimutatási arány a nagy hozamú állományokban mintegy 50% -- ami azt jelenti, hogy minden második ivarzás elkerüli a figyelmet."
+    "explanation": "A nagyobb állományok és a korlátozott munkaerő miatt a hagyományos megfigyelés kevésbé elégséges.",
+    "chapter_num": 18
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le helyesen a háromtengelyes gyorsulásmérőket?",
+    "options": [
+      "A) Csak egyetlen irányban mérnek mozgást",
+      "B) Három egymásra merőleges tengely mentén mérik a gyorsulást",
+      "C) Kizárólag hőmérsékletmérésre használhatók",
+      "D) Nem alkalmasak viselkedés-osztályozásra"
+    ],
+    "correct": "B",
+    "explanation": "A háromtengelyes gyorsulásmérők három merőleges tengely mentén mérnek gyorsulást.",
+    "chapter_num": 18
+  },
+  {
+    "type": "mcq",
+    "question": "Miért tömörítik gyakran a gyorsulásmérők nyers jeleit epochákban számított jellemzőkké?",
+    "options": [
+      "A) Mert a nyers adatok túl kevés információt tartalmaznak",
+      "B) Mert így megszüntethető minden mérési hiba",
+      "C) Mert a nagy adatmennyiséget kezelhetőbb, osztályozásra alkalmas formába alakítják",
+      "D) Mert az epochák növelik az akkumulátor méretét"
+    ],
+    "correct": "C",
+    "explanation": "A nagy mintavételi frekvencia hatalmas adatmennyiséget eredményez, ezért jellemzőket képeznek a további elemzéshez.",
+    "chapter_num": 18
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik alkalmazás kapcsolódik történetileg a lábra rögzített érzékelőkhöz a tejiparban?",
+    "options": [
+      "A) A bendő pH-jának mérése",
+      "B) Az ivarzással járó fokozott aktivitás lépésszámlálással történő kimutatása",
+      "C) Az ammóniakoncentráció mérése az istállóban",
+      "D) A tej zsírtartalmának közvetlen meghatározása"
+    ],
+    "correct": "B",
+    "explanation": "A lábra rögzített érzékelőket kezdetben egyszerű lépésszámlálóként használták az ivarzás felismerésére.",
+    "chapter_num": 18
+  },
+  {
+    "type": "mcq",
+    "question": "Mi a füljelzőbe épített gyorsulásmérők egyik fontos tervezési korlátja?",
+    "options": [
+      "A) Csak beltérben működhetnek",
+      "B) Nem továbbíthatnak adatot vezeték nélkül",
+      "C) Tömegüknek alacsonynak kell maradnia az állatjólét és a megtartás érdekében",
+      "D) Nem mérhetnek három tengely mentén"
+    ],
+    "correct": "C",
+    "explanation": "A túl nehéz füljelzők szövetkárosodást és megtartási problémákat okozhatnak, ezért a tömeg kritikus.",
+    "chapter_num": 18
+  },
+  {
+    "type": "mcq",
+    "question": "Mi a GNSS/GPS nyomkövetés egyik fő korlátja a fejezet szerint?",
+    "options": [
+      "A) Nem ad abszolút pozíciót",
+      "B) Csak zárt istállóban használható",
+      "C) Viszonylag magas az energiaigénye",
+      "D) Nem alkalmas legeltetési rendszerekben"
+    ],
+    "correct": "C",
+    "explanation": "A GNSS energiaigénye magas, ezért korlátozza a pozíciórögzítés gyakoriságát.",
+    "chapter_num": 18
+  },
+  {
+    "type": "mcq",
+    "question": "Miért fontosak a passzív RFID-jelzők a PLF rendszerekben, ha nem is szolgáltatnak folyamatos adatokat?",
+    "options": [
+      "A) Mert helyettesítik a GNSS-t minden helyzetben",
+      "B) Mert lehetővé teszik az egyedi azonosítást rögzített leolvasási pontokon",
+      "C) Mert közvetlenül mérik a bendő pH-ját",
+      "D) Mert automatikusan kezelik a beteg állatokat"
+    ],
+    "correct": "B",
+    "explanation": "A passzív RFID kulcsszerepe az egyedi azonosítás és az adatok helyes állathoz rendelése.",
+    "chapter_num": 18
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik probléma kimutatásában különösen értékes a bendőbolusok pH-monitorozása?",
+    "options": [
+      "A) Tőgygyulladás",
+      "B) Szubakut bendőacidózis (SARA)",
+      "C) Hőstressz kizárólagos diagnózisa",
+      "D) Légúti fertőzések"
+    ],
+    "correct": "B",
+    "explanation": "A bendő pH-jának monitorozása különösen a SARA felismerésében hasznos.",
+    "chapter_num": 18
+  },
+  {
+    "type": "mcq",
+    "question": "Miért maradt el a bendőbolusok kereskedelmi elterjedtsége a külső érzékelőkétől?",
+    "options": [
+      "A) Mert nem képesek hőmérsékletet mérni",
+      "B) Mert kizárólag juhokban alkalmazhatók",
+      "C) Mert a pH-érzékelők bendőbeli élettartama korlátozott",
+      "D) Mert nem kell őket lenyelni"
+    ],
+    "correct": "C",
+    "explanation": "A fejezet kiemeli, hogy a pH-érzékelők korlátozott élettartama akadályozza a széles körű elterjedést.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 18.5 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section 'Szarvasmarha légzőszervi betegségkomplex'."
+    "question": "A precíziós állattenyésztés kizárólag a növénytermesztésben használt technológiák egyszerű átvétele, új alkalmazási logika nélkül.",
+    "correct_answer": false,
+    "explanation": "A PLF a precíziós mezőgazdaság logikáját kiterjeszti az állattenyésztésre, de az egyedi állatmonitorozás sajátos kihívásaira szabva.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 18.2 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section 'Energia, kommunikáció és adatok'."
+    "question": "A fejezet szerint a PLF célja az emberi ítélőképesség teljes helyettesítése.",
+    "correct_answer": false,
+    "explanation": "A cél nem a helyettesítés, hanem az emberi döntéshozatal felerősítése.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 18.10 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section '18.10 Legelőkezelés és virtuális kerítés'."
+    "question": "A KU Leuven kutatói szerint az állatok kezeléséhez elegendő az állományszintű adat, mert az egyedi különbségek jelentéktelenek.",
+    "correct_answer": false,
+    "explanation": "Épp ellenkezőleg: az egyedi szintű adatok szükségességét hangsúlyozták.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 18.4 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section '18.4 Számítógépes látás és gépi tanulás az állatviselkedés elemzésében'."
+    "question": "A PLF iránti igényt növelte, hogy az állományok nagyobbak lettek, miközben a munkaerő szűkösebbé és drágábbá vált.",
+    "correct_answer": true,
+    "explanation": "Ez a szerkezeti átalakulás a fejezet egyik központi indoka a PLF terjedésére.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "Az ammónia önmagában felelős a dolgozók és az állatok légzőszervi betegségeiért, hozzájárul a talajsavasodáshoz és az eutrofizációhoz, és a súlyos humánegészségügyi hatású finom szálló por (PM2,5) prekurzora.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section '18.9 Az istállókörnyezet szabályozása'."
+    "question": "A társadalmi elvárások között szerepel a magasabb állatjólét és a teljes nyomon követhetőség is.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezeket kifejezetten felsorolja a PLF-et ösztönző tényezők között.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 18.3 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section 'Akusztikus monitorozás'."
+    "question": "A PLF első lépése az, hogy a döntéstámogató rendszer riasztást küld a gazdálkodónak.",
+    "correct_answer": false,
+    "explanation": "Az első lépés az érzékelők általi adatgyűjtés.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "A háromtengelyes gyorsulásmérők három egymásra merőleges tengely mentén mérik a gyorsulást, akár 500 Hz-et meghaladó frekvencián is, hatalmas adatmennyiséget generálva.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section 'Gyorsulásmérők'."
+    "question": "A háromtengelyes gyorsulásmérők akár 500 Hz-et meghaladó frekvencián is mintavételezhetnek.",
+    "correct_answer": true,
+    "explanation": "A fejezet szerint ilyen magas frekvenciák is lehetségesek, bár a gyakorlatban gyakran alacsonyabbakat használnak.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "*Computers and Electronics in Agriculture* 162, 573--581.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section 'References'."
+    "question": "A kereskedelmi rendszerek mindig a teljes nyers gyorsulásmérő-jelet tárolják és soha nem tömörítik jellemzőkké.",
+    "correct_answer": false,
+    "explanation": "Gyakori a nyers jelek epochákban számított jellemzőkké tömörítése.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "*Animal Frontiers* 7(1), 4--5.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section 'References'."
+    "question": "A nyakörvre szerelt érzékelők egyik előnye, hogy nagyobb akkumulátor vagy akár napelem is elhelyezhető rajtuk.",
+    "correct_answer": true,
+    "explanation": "A nagyobb méret és tömeg lehetővé teszi ezeket a megoldásokat.",
+    "chapter_num": 18
   },
   {
     "type": "true_false",
-    "question": "*Journal of Dairy Science* 102(6), 5419--5429.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 18, section 'References'."
+    "question": "A 200 grammot meghaladó kutatási füljelzők hosszú távon problémamentesnek bizonyultak.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint szövetkárosodás miatt rövid idő után el kellett távolítani őket.",
+    "chapter_num": 18
+  },
+  {
+    "type": "true_false",
+    "question": "A GNSS rendszerek egyik előnye, hogy abszolút földrajzi pozíciót adnak az állatról.",
+    "correct_answer": true,
+    "explanation": "Ez teszi lehetővé például a tájhasználat térképezését.",
+    "chapter_num": 18
+  },
+  {
+    "type": "true_false",
+    "question": "A GNSS magas energiaigénye miatt sok rendszer csak néhány percenként rögzít pozíciót.",
+    "correct_answer": true,
+    "explanation": "Ez kompromisszum az akkumulátor-élettartam megőrzése érdekében.",
+    "chapter_num": 18
+  },
+  {
+    "type": "true_false",
+    "question": "A passzív RFID-jelzők folyamatos viselkedési idősort szolgáltatnak az állat minden mozdulatáról.",
+    "correct_answer": false,
+    "explanation": "A passzív RFID nem folyamatos monitorozásra, hanem azonosításra szolgál rögzített leolvasási pontokon.",
+    "chapter_num": 18
+  },
+  {
+    "type": "true_false",
+    "question": "Az aktív RFID- vagy Bluetooth-alapú közelségnaplózók segíthetnek feltárni a lehetséges betegségátviteli útvonalakat.",
+    "correct_answer": true,
+    "explanation": "A kontaktusok rögzítése alapján a szociális kapcsolatok és átviteli utak is vizsgálhatók.",
+    "chapter_num": 18
+  },
+  {
+    "type": "true_false",
+    "question": "A bendőbolusok hőmérsékleti jeleit nem befolyásolja az elfogyasztott takarmány és víz hőmérséklete.",
+    "correct_answer": false,
+    "explanation": "A fejezet hangsúlyozza, hogy ezeket a hatásokat figyelembe kell venni az elemzés során.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "*Research in ___* 93(2), 928--935.",
-    "correct": "Veterinary Science",
-    "explanation": "*Research in Veterinary Science* 93(2), 928--935."
+    "question": "A precíziós állattenyésztés angol rövidítése: _____.",
+    "correct_answer": "PLF",
+    "explanation": "A precision livestock farming rövidítése PLF.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "*Journal of ___* 96(4), 1928--1952.",
-    "correct": "Dairy Science",
-    "explanation": "*Journal of Dairy Science* 96(4), 1928--1952."
+    "question": "A KU Leuven kutatói szerint minden állat egy „komplex, egyedileg eltérő, időben változó és _____” rendszer.",
+    "correct_answer": "dinamikus",
+    "explanation": "A CITD utolsó eleme a dinamikus jelleg.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "*Journal of ___* 99(3), 2086--2101.",
-    "correct": "Dairy Science",
-    "explanation": "*Journal of Dairy Science* 99(3), 2086--2101."
+    "question": "A PLF első lépése az érzékelőkkel történő _____gyűjtés.",
+    "correct_answer": "adat",
+    "explanation": "A folyamat első eleme az adatok összegyűjtése.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "*___* 96(11), 3938--3943.",
-    "correct": "Poultry Science",
-    "explanation": "*Poultry Science* 96(11), 3938--3943."
+    "question": "A PLF második lépésében az algoritmusok a nyers jeleket biológiailag értelmes _____ alakítják.",
+    "correct_answer": "paraméterré",
+    "explanation": "Például ivarzási valószínűséggé vagy küszöbérték-túllépéssé.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Animal Biosciences* 7(1), 403--425.",
-    "correct": "Annual Review",
-    "explanation": "*Annual Review of Animal Biosciences* 7(1), 403--425."
+    "question": "A háromtengelyes gyorsulásmérők három egymásra merőleges _____ mentén mérik a gyorsulást.",
+    "correct_answer": "tengely",
+    "explanation": "Ezért nevezik őket háromtengelyes érzékelőknek.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "*___* 7(1), 6--11.",
-    "correct": "Animal Frontiers",
-    "explanation": "*Animal Frontiers* 7(1), 6--11."
+    "question": "A gyorsulásmérőkből származó adatokat gyakran néhány másodperctől néhány percig terjedő „_____” alatt számított jellemzőkbe tömörítik.",
+    "correct_answer": "epochák",
+    "explanation": "Az epochák időablakok, amelyekből összegzett jellemzők számíthatók.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "Tejelő teheneknél a 72 feletti ___ hőstresszt jeleznek, ami csökkenti a takarmányfelvételt, mérsékli a tejhozamot, rontja a termékenységet, növeli a légzőszervi és szív-érrendszeri betegségek kockázatát, és a bendőműködés megzavarásával még az enterális metánkibocsátást is fokozza.",
-    "correct": "THI-értékek",
-    "explanation": "Tejelő teheneknél a 72 feletti THI-értékek hőstresszt jeleznek, ami csökkenti a takarmányfelvételt, mérsékli a tejhozamot, rontja a termékenységet, növeli a légzőszervi és szív-érrendszeri betegségek kockázatát, és a bendőműködés megzavarásával még az enterális metánkibocsátást is fokozza."
+    "question": "A tejiparban a lábra rögzített érzékelőket kezdetben egyszerű _____ként használták.",
+    "correct_answer": "lépésszámláló",
+    "explanation": "Az ivarzással járó aktivitásfokozódás felismerésére szolgáltak.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "*Journal of ___* 95(2), 735--742.",
-    "correct": "Dairy Science",
-    "explanation": "*Journal of Dairy Science* 95(2), 735--742."
+    "question": "A legtöbb kereskedelmi füljelzőbe épített érzékelő tömege kevesebb mint _____ gramm.",
+    "correct_answer": "40",
+    "explanation": "Ez fontos az állatjólét és a füljelző megtartása szempontjából.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "___ Észak-Olaszországban a nyári hőmérsékletek rendszeresen meghaladják a 35 Celsius-fokot, ami a nem megfelelően kezelt istállókban a THI-t jóval a stresszküszöb fölé tolja.",
-    "correct": "Például",
-    "explanation": "Például Észak-Olaszországban a nyári hőmérsékletek rendszeresen meghaladják a 35 Celsius-fokot, ami a nem megfelelően kezelt istállókban a THI-t jóval a stresszküszöb fölé tolja."
+    "question": "A 200 grammot meghaladó kutatási jelzőket szövetkárosodás miatt rövid idő után el kellett _____.",
+    "correct_answer": "távolítani",
+    "explanation": "A túl nagy tömeg károsította a szöveteket.",
+    "chapter_num": 18
   },
   {
     "type": "fill_blank",
-    "question": "___ 3D kamerák ma már a felszíni hőmérsékletet a felszín függvényében fejezik ki, a 4D rendszerek pedig idősor-komponenst is tartalmaznak, rögzítve például a légzőszervi betegség során fokozódó „nyugtalanság\" dinamikus viselkedési mintáit.",
-    "correct": "Multispektrális",
-    "explanation": "Multispektrális 3D kamerák ma már a felszíni hőmérsékletet a felszín függvényében fejezik ki, a 4D rendszerek pedig idősor-komponenst is tartalmaznak, rögzítve például a légzőszervi betegség során fokozódó „nyugtalanság\" dinamikus viselkedési mintáit."
+    "question": "A GNSS rendszerek közül az amerikai _____ a legismertebb.",
+    "correct_answer": "GPS",
+    "explanation": "A GPS a GNSS egyik legismertebb rendszere.",
+    "chapter_num": 18
+  },
+  {
+    "type": "fill_blank",
+    "question": "Sok GNSS-alapú rendszer az adatok továbbítására alacsony energiaigényű _____ protokollt használ.",
+    "correct_answer": "LoRaWAN",
+    "explanation": "A fejezet példaként a LoRaWAN-t említi.",
+    "chapter_num": 18
+  },
+  {
+    "type": "fill_blank",
+    "question": "A rádiófrekvenciás azonosító rövidítése: _____.",
+    "correct_answer": "RFID",
+    "explanation": "Az RFID az egyedi azonosítás fontos technológiája.",
+    "chapter_num": 18
+  },
+  {
+    "type": "fill_blank",
+    "question": "A bendő pH-jának monitorozása különösen a szubakut bendőacidózis, azaz _____ kimutatásában hasznos.",
+    "correct_answer": "SARA",
+    "explanation": "A SARA gyakori anyagcserezavar nagy abrakhányadú takarmányozás esetén.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be a precíziós állattenyésztés háromlépéses működési logikáját, és magyarázza el, hogyan támogatja ez a gazdálkodói döntéshozatalt.",
+    "explanation": "Kulcspontok: adatgyűjtés érzékelőkkel; nyers jelek algoritmikus átalakítása biológiailag értelmes paraméterekké; döntéstámogatás vagy automatikus beavatkozás; példák riasztásokra; az emberi ítélőképesség felerősítése, nem kiváltása.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, miért vált szükségessé a PLF az állattenyésztés szerkezeti és társadalmi változásai miatt.",
+    "explanation": "Kulcspontok: nagyobb állományok; drágább és szűkösebb munkaerő; finom viselkedési jelek nehezebb észlelése; állatjóléti elvárások; antibiotikum-használat csökkentése; üvegházhatású gázok; nyomon követhetőség; megfizethető élelmiszer iránti igény.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze az egyedi állatszintű és az állományszintű adatgyűjtés jelentőségét a CITD szemlélet alapján.",
+    "explanation": "Kulcspontok: egyedi különbségek; időbeli változékonyság; dinamikus biológiai rendszerek; miért nem elegendő a csoportszint; célzott beavatkozások; korai problémafelismerés.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Értékelje a gyorsulásmérők szerepét a modern állatmonitorozásban, különös tekintettel az adatfeldolgozás és viselkedés-osztályozás kérdéseire.",
+    "explanation": "Kulcspontok: háromtengelyes mérés; nagy mintavételi frekvencia; nagy adatmennyiség; epochák és jellemzők; eredő gyorsulás, energia, entrópia; viselkedések osztályozása; gyakorlati előnyök és korlátok.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a nyakörvre és a füljelzőre szerelt gyorsulásmérők előnyeit és korlátait.",
+    "explanation": "Kulcspontok: nyakörv esetén nagyobb eszköz, nagyobb akkumulátor, akár napelem; füljelző esetén ismert felhelyezés; tömegkorlát; állatjóléti és megtartási szempontok; tervezési kompromisszumok.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, milyen menedzsmentfeladatokban lehet hasznos a GNSS/GPS nyomkövetés extenzív legeltetési rendszerekben.",
+    "explanation": "Kulcspontok: abszolút pozíció; tájhasználat térképezése; ellési események mozgásmintázatból; terelés optimalizálása; energiaigény és mintavételezési kompromisszumok.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért fontos az RFID a precíziós állattenyésztésben még akkor is, ha a passzív rendszerek nem szolgáltatnak folyamatos adatot.",
+    "explanation": "Kulcspontok: egyedi azonosítás; rögzített leolvasási pontok; fejőház, mérleghíd, takarmányozóállomás; szenzoradatok helyes állathoz rendelése; nyomon követhetőség.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan járulhatnak hozzá az aktív RFID- vagy Bluetooth-alapú közelségnaplózók az állatok közötti kapcsolatok és a betegségterjedés megértéséhez.",
+    "explanation": "Kulcspontok: kontaktusok rögzítése; szociális struktúrák; anya-utód interakciók; lehetséges betegségátviteli útvonalak; menedzsment- és járványvédelmi alkalmazások.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Értékelje a bendőbolusok előnyeit és korlátait a szarvasmarhák egészségmonitorozásában.",
+    "explanation": "Kulcspontok: lenyelhető, reticulumban rögzül; pH, hőmérséklet, esetenként gyorsulás mérése; SARA felismerése; hőmérsékleti jel értelmezési nehézségei; pH-érzékelő korlátozott élettartama; kereskedelmi elterjedés akadályai.",
+    "chapter_num": 18
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, hogyan segíthet a PLF a versengő célok összehangolásában, például az állatjólét, a termelékenység, a környezeti terhelés és a nyomon követhetőség terén.",
+    "explanation": "Kulcspontok: korai problémaészlelés; célzottabb beavatkozások; antibiotikum-használat csökkentése; jobb dokumentáció és átláthatóság; környezeti veszélyek felismerése; gazdasági és társadalmi előnyök.",
+    "chapter_num": 18
   }
 ]

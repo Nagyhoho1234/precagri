@@ -1,146 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 15 (Hozam-előrejelzés): Az ACNN-OBDLSTM hibrid modell _______ %-os pontosságot ért el padlizsán ár-trend előrejelzésében a talajtípus, a pH, a termékenység és a víztartóképesség integrálásával.",
+    "question": "Mi írja le legpontosabban a mesterséges intelligencia szerepét a fejezet szerint a mezőgazdaságban?",
     "options": [
-      "A) 976 %",
-      "B) 1464 %",
-      "C) 732 %",
-      "D) 244 %"
+      "A) Teljesen kiváltja a gazdálkodó döntéseit",
+      "B) Kizárólag képfelismerésre használható",
+      "C) Az emberi ítélőképességet kiegészítő, adatalapú döntéstámogató eszköz",
+      "D) Csak laboratóriumi környezetben működő kutatási technológia"
     ],
-    "correct": "A",
-    "explanation": "Az ACNN-OBDLSTM hibrid modell 97,6%-os pontosságot ért el padlizsán ár-trend előrejelzésében a talajtípus, a pH, a termékenység és a víztartóképesség integrálásával."
+    "correct": "C",
+    "explanation": "A fejezet hangsúlyozza, hogy az MI nem a gazdálkodó helyettesítésére, hanem döntéseinek kiegészítésére szolgál nagy mennyiségű adat feldolgozásával.",
+    "chapter_num": 15
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 15 (Tudáskinyerés és döntéstámogatás): „a cink _______ %-os levéltrágyázása 12%-kal növelte a búzahozamot meszes talajokon\"), és kereshető tudásbázisokba rendezhetik azokat, amelyek döntéstámogató rendszereket alimentálnak.",
+    "question": "Mi különbözteti meg leginkább a gépi tanulást a hagyományos, kézzel kódolt szabályalapú rendszerektől?",
     "options": [
-      "A) 2 %",
-      "B) 5 %",
-      "C) 15 %",
-      "D) 10 %"
+      "A) A gépi tanulás csak időjárási adatokkal működik",
+      "B) A gépi tanulás közvetlenül adatokból tanul mintázatokat",
+      "C) A gépi tanulás nem használ matematikai algoritmusokat",
+      "D) A gépi tanulás kizárólag kis adathalmazokon alkalmazható"
     ],
     "correct": "B",
-    "explanation": "„a cink 0,5%-os levéltrágyázása 12%-kal növelte a búzahozamot meszes talajokon\"), és kereshető tudásbázisokba rendezhetik azokat, amelyek döntéstámogató rendszereket alimentálnak."
+    "explanation": "A szöveg szerint a gépi tanulás lényege, hogy a rendszer nem explicit szabályokat követ, hanem adatokból tanul.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik példa tartozik a felügyelt tanulás osztályozási feladatai közé?",
+    "options": [
+      "A) Kukoricahozam előrejelzése tonna/hektárban",
+      "B) Talajnedvesség százalékos becslése",
+      "C) Levelek besorolása egészséges vagy fertőzött kategóriába",
+      "D) Rejtett mintázatok keresése címke nélküli adatokban"
+    ],
+    "correct": "C",
+    "explanation": "Az osztályozás diszkrét kategóriákba sorolást jelent, például egészséges vagy beteg levelek elkülönítését.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Miért jelentett fordulópontot a 2010-es évek a mezőgazdasági MI fejlődésében?",
+    "options": [
+      "A) Mert ekkor megszűntek a szakértői rendszerek",
+      "B) Mert egyszerre nőtt az adatmennyiség, javult a számítási teljesítmény és fejlődtek az algoritmusok",
+      "C) Mert a gazdálkodók felhagytak a terepi megfigyelésekkel",
+      "D) Mert az MI-t kizárólag drónokra kezdték fejleszteni"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet három tényezőt emel ki: az adatok robbanásszerű növekedését, a GPU-k által támogatott számítási kapacitást és a deep learning fejlődését.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás jellemzi legjobban a korai szakértői rendszereket?",
+    "options": [
+      "A) Rugalmasan kezelték a nem várt helyzeteket",
+      "B) Adatokból önállóan tanultak új szabályokat",
+      "C) Szűk feltételek mellett működtek jól, de törékenyek voltak",
+      "D) Főként neurális hálózatokra épültek"
+    ],
+    "correct": "C",
+    "explanation": "A korai szabályalapú rendszerek jól működtek szűk környezetben, de könnyen kudarcot vallottak előre nem látott helyzetekben.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik algoritmus előnye az, hogy sok döntési fát kombinál a nagyobb pontosság és robusztusság érdekében?",
+    "options": [
+      "A) Támaszvektor-gép",
+      "B) Véletlen erdő",
+      "C) Egyszerű lineáris szabályrendszer",
+      "D) Szakértői rendszer"
+    ],
+    "correct": "B",
+    "explanation": "A véletlen erdő több döntési fa előrejelzését aggregálja, ami általában javítja a teljesítményt és csökkenti a túlillesztés kockázatát.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik példa regressziós feladat a fejezet alapján?",
+    "options": [
+      "A) Gyom vagy kultúrnövény felismerése",
+      "B) Búza és árpa elkülönítése",
+      "C) Egészséges és beteg levelek szétválasztása",
+      "D) Várható hozam előrejelzése tonna/hektárban"
+    ],
+    "correct": "D",
+    "explanation": "A regresszió folytonos értékek becslésére szolgál, például hozam, talajnedvesség vagy napok száma.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Miért lehet hasznos egy multispektrális kamerával felszerelt drón a gazdálkodó számára?",
+    "options": [
+      "A) Mert kiváltja az összes talajvizsgálatot",
+      "B) Mert gyorsan nagy területet mér fel és olyan növényegészségügyi információkat rögzít, amelyeket emberi szem ilyen sebességgel nem tudna",
+      "C) Mert csak esztétikai célú felvételeket készít",
+      "D) Mert kizárólag öntözés nélküli gazdálkodásban működik"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg példája szerint a drón rövid idő alatt nagy területet mér fel, és részletes növényegészségügyi adatokat gyűjt.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás tükrözi legjobban a deep learning szerepét?",
+    "options": [
+      "A) Feleslegessé tette az adatok gyűjtését",
+      "B) Lehetővé tette, hogy a számítógépek bizonyos feladatokban emberi szintű vagy jobb teljesítményt érjenek el",
+      "C) Csak egyszerű, könnyen értelmezhető modelleket használ",
+      "D) Kizárólag szabályalapú rendszerek továbbfejlesztése"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet szerint a deep learning különösen képosztályozásban tette lehetővé az emberi szintű vagy azt meghaladó teljesítményt.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik megfogalmazás írja le legjobban a felügyelt tanulás lényegét?",
+    "options": [
+      "A) A modell kizárólag címke nélküli adatokból tanul",
+      "B) A modell címkézett példákból tanul, ahol a helyes válasz ismert",
+      "C) A modell jutalmak és büntetések alapján tanul környezeti interakcióból",
+      "D) A modell nem használ bemeneti adatokat"
+    ],
+    "correct": "B",
+    "explanation": "A felügyelt tanulás alapja, hogy a tanító adatokhoz ismert kimenetek, azaz címkék tartoznak.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik tényező NEM szerepel a fejezetben az MI mezőgazdasági alkalmazásának kihívásai között?",
+    "options": [
+      "A) Adatigény",
+      "B) Algoritmikus elfogultság",
+      "C) Fekete doboz modellek iránti bizalom nehézsége",
+      "D) A fotoszintézis biokémiai lehetetlensége"
+    ],
+    "correct": "D",
+    "explanation": "A fejezet kihívásként az adatigényt, az algoritmikus elfogultságot, a fekete doboz problémát és az egyenlőtlen hozzáférést említi.",
+    "chapter_num": 15
+  },
+  {
+    "type": "mcq",
+    "question": "Miért lehet előnyös a döntési fa mezőgazdasági döntéstámogatásban?",
+    "options": [
+      "A) Mert mindig pontosabb, mint minden más modell",
+      "B) Mert könnyen értelmezhető, és a döntési út követhető",
+      "C) Mert nem igényel adatokat",
+      "D) Mert kizárólag képfeldolgozásra használható"
+    ],
+    "correct": "B",
+    "explanation": "A döntési fák egyik fő előnye a jó értelmezhetőség, ami fontos lehet a gyakorlati döntések elfogadásában.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 15.3 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'Számítógépes látás a terepen'."
+    "question": "A fejezet szerint a mesterséges intelligencia egyetlen, jól körülhatárolt technológiát jelent.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint az MI gyűjtőfogalom, amely sokféle megközelítést foglal magában.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 15.5 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'Több adatforrás integrálása'."
+    "question": "John McCarthy 1956-ban alkotta meg a mesterséges intelligencia kifejezést.",
+    "correct_answer": true,
+    "explanation": "Ez a történeti adat szerepel a fejezetben.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 15.9 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'Az autonóm gazdálkodási rendszerek felé'."
+    "question": "Alan Turing már 1950-ben felvetette, hogy a gépek képesek lehetnek gondolkodni.",
+    "correct_answer": true,
+    "explanation": "A fejezet Turing 1950-es kérdésfelvetését említi.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "Alan Turing, az angol matematikus már 1950-ben feltette a kérdést, vajon a gépek képesek-e valóban „gondolkodni\", és ez a kérdés a kutatás minden következő évtizedében visszhangzott.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section '15.1 Mi a mesterséges intelligencia? Gazdálkodóbarát bevezetés'."
+    "question": "A gépi tanulás lényege, hogy minden lehetséges helyzetre külön szabályt kell előre megírni.",
+    "correct_answer": false,
+    "explanation": "Épp ellenkezőleg: a gépi tanulás adatokból tanul mintázatokat, nem minden helyzetre kézzel kódolt szabályokból.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "*International Journal of Mathematics, Statistics, and Computer Science*, 2, 75--84.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'References'."
+    "question": "A mezőgazdasági MI kizárólag műholdfelvételekre támaszkodik.",
+    "correct_answer": false,
+    "explanation": "A szöveg műholdképek mellett időjárási rekordokat, talajérzékelőket, drónokat és más adatforrásokat is említ.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "*Computers and Electronics in Agriculture*, 147, 70--90.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'References'."
+    "question": "A korai szakértői rendszerek egyik gyengesége az volt, hogy váratlan helyzetekben könnyen kudarcot vallottak.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezeket a rendszereket törékenynek nevezi.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 15.7 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'Kihívások és korlátok'."
+    "question": "A GPU-k fejlődése hozzájárult az összetett modellek nagy adathalmazokon történő betanításához.",
+    "correct_answer": true,
+    "explanation": "A számítási teljesítmény javulását, különösen a GPU-k szerepét, a szöveg kiemeli.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "Az EfficientNet-b6 93,39 százalékos pontosságot ért el a cukornád-betegségek osztályozásában, közel 7000 képből álló adathalmazon.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'Képalapú betegségfelismerés'."
+    "question": "A deep learning fejlődése különösen a képosztályozási feladatokban volt jelentős.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt konkrétan említi.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "*Annual Review of Plant Biology*, 75.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'References'."
+    "question": "Az osztályozás mindig folytonos értékek előrejelzését jelenti.",
+    "correct_answer": false,
+    "explanation": "Az osztályozás diszkrét kategóriákba sorol, míg a folytonos értékek becslése regresszió.",
+    "chapter_num": 15
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 15.2 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 15, section 'Megerősítéses tanulás'."
+    "question": "A regresszió példája lehet a talajnedvesség százalékos előrejelzése.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt a regressziós példák között sorolja fel.",
+    "chapter_num": 15
+  },
+  {
+    "type": "true_false",
+    "question": "A döntési fák egyik előnye, hogy a döntési folyamatuk könnyen követhető.",
+    "correct_answer": true,
+    "explanation": "Az értelmezhetőség a döntési fák fontos előnye.",
+    "chapter_num": 15
+  },
+  {
+    "type": "true_false",
+    "question": "A véletlen erdő algoritmus egyetlen döntési fából áll.",
+    "correct_answer": false,
+    "explanation": "A véletlen erdő több döntési fát kombinál.",
+    "chapter_num": 15
+  },
+  {
+    "type": "true_false",
+    "question": "A fejezet szerint az MI minden gazdálkodó számára egyformán hozzáférhető, ezért nincs egyenlőtlenségi kockázat.",
+    "correct_answer": false,
+    "explanation": "A szöveg kifejezetten említi az egyenlőtlen hozzáférést és a kisgazdák hátrányát.",
+    "chapter_num": 15
+  },
+  {
+    "type": "true_false",
+    "question": "A felügyelt tanulás címkézett adatokon alapul.",
+    "correct_answer": true,
+    "explanation": "Ez a felügyelt tanulás alapdefiníciója a fejezetben.",
+    "chapter_num": 15
+  },
+  {
+    "type": "true_false",
+    "question": "A mezőgazdasági MI célja a gazdálkodó teljes kizárása a döntéshozatalból.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint az MI a gazdálkodó döntéseit támogatja, nem helyettesíti őt.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "Egy tipikus növényosztályozási folyamat műholdfelvételekkel indul -- gyakran az európai ___ vagy az amerikai Landsat műholdakról --, amelyeket a tenyészidőszak több időpontjában rögzítettek.",
-    "correct": "Sentinel-2",
-    "explanation": "Egy tipikus növényosztályozási folyamat műholdfelvételekkel indul -- gyakran az európai Sentinel-2 vagy az amerikai Landsat műholdakról --, amelyeket a tenyészidőszak több időpontjában rögzítettek."
+    "question": "A mesterséges intelligencia kifejezést _____ alkotta meg 1956-ban.",
+    "correct_answer": "John McCarthy",
+    "explanation": "A fejezet történeti bevezetése szerint John McCarthy vezette be a kifejezést.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "Egy ___ rendszer 99 százalékos pontossággal ismerte fel a búzabetegségeket.",
-    "correct": "SVM-alapú",
-    "explanation": "Egy SVM-alapú rendszer 99 százalékos pontossággal ismerte fel a búzabetegségeket."
+    "question": "Alan Turing _____-ben vetette fel, hogy a gépek képesek lehetnek gondolkodni.",
+    "correct_answer": "1950",
+    "explanation": "A szöveg ezt az évet kapcsolja Turing híres kérdéséhez.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 153, 69--80.",
-    "correct": "Agricultural Systems",
-    "explanation": "*Agricultural Systems*, 153, 69--80."
+    "question": "Az adatokból tanuló, nem pedig kézzel kódolt szabályokat követő rendszereket _____ tanulásnak nevezzük.",
+    "correct_answer": "gépi",
+    "explanation": "A teljes kifejezés: gépi tanulás.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 4(2), 104--109.",
-    "correct": "Nature Machine Intelligence",
-    "explanation": "*Nature Machine Intelligence*, 4(2), 104--109."
+    "question": "A felügyelt tanulás során az algoritmust _____ példákon tanítják.",
+    "correct_answer": "címkézett",
+    "explanation": "A felügyelt tanulás alapja, hogy a helyes válasz ismert a tanító adatoknál.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "A kifejezést 1956-ban alkotta meg John ___ amerikai informatikus, de a mögötte álló ambíció ennél jóval régebbi.",
-    "correct": "McCarthy",
-    "explanation": "A kifejezést 1956-ban alkotta meg John McCarthy amerikai informatikus, de a mögötte álló ambíció ennél jóval régebbi."
+    "question": "Az egészséges vagy beteg kategóriába sorolás a _____ feladatok közé tartozik.",
+    "correct_answer": "osztályozási",
+    "explanation": "Az osztályozás diszkrét kategóriákba sorolást jelent.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "*Frontiers in ___*, 7, 1419.",
-    "correct": "Plant Science",
-    "explanation": "*Frontiers in Plant Science*, 7, 1419."
+    "question": "A várható hozam tonna/hektárban történő előrejelzése _____ feladat.",
+    "correct_answer": "regressziós",
+    "explanation": "A regresszió folytonos értékeket becsül.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "*Computers and ___ in Agriculture*, 145, 311--318.",
-    "correct": "Electronics",
-    "explanation": "*Computers and Electronics in Agriculture*, 145, 311--318."
+    "question": "A sok döntési fát kombináló algoritmus neve _____.",
+    "correct_answer": "véletlen erdő",
+    "explanation": "A random forest magyarul véletlen erdő.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "An efficient real-time weed detection technique using ___",
-    "correct": "YOLOv7.",
-    "explanation": "An efficient real-time weed detection technique using YOLOv7."
+    "question": "A különböző osztályokat elválasztó matematikai határt kereső algoritmus a _____-gép.",
+    "correct_answer": "támaszvektor",
+    "explanation": "A teljes név: támaszvektor-gép (SVM).",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "*___ of Advanced Computer Science and Applications*, 14(2).",
-    "correct": "International Journal",
-    "explanation": "*International Journal of Advanced Computer Science and Applications*, 14(2)."
+    "question": "A 2010-es évek áttörésében fontos szerepet játszottak a grafikus feldolgozóegységek, azaz a _____.",
+    "correct_answer": "GPU-k",
+    "explanation": "A fejezet a GPU-kat emeli ki a számítási teljesítmény növekedésének kulcstényezőjeként.",
+    "chapter_num": 15
   },
   {
     "type": "fill_blank",
-    "question": "A ___ adatokon betanított modellek kontrollált körülmények között 99 százalék feletti osztályozási pontosságot értek el.",
-    "correct": "PlantVillage",
-    "explanation": "A PlantVillage adatokon betanított modellek kontrollált körülmények között 99 százalék feletti osztályozási pontosságot értek el."
+    "question": "A képosztályozásban kiemelkedő fejlődést hozó megközelítés a _____.",
+    "correct_answer": "deep learning",
+    "explanation": "A szöveg szerint a deep learning tette lehetővé az emberi szintű vagy jobb teljesítményt bizonyos feladatokban.",
+    "chapter_num": 15
+  },
+  {
+    "type": "fill_blank",
+    "question": "A mezőgazdasági MI egyik kihívása az algoritmikus _____.",
+    "correct_answer": "elfogultság",
+    "explanation": "A fejezet a bias kockázatát algoritmikus elfogultságként nevezi meg.",
+    "chapter_num": 15
+  },
+  {
+    "type": "fill_blank",
+    "question": "A nehezen értelmezhető modellekkel kapcsolatos bizalmi probléma a „_____ doboz” jelenséghez kapcsolódik.",
+    "correct_answer": "fekete",
+    "explanation": "A fejezet a fekete doboz iránti bizalom nehézségeit említi.",
+    "chapter_num": 15
+  },
+  {
+    "type": "fill_blank",
+    "question": "A mezőgazdasági gépi tanulási módszereket a fejezet három nagy családba sorolja: felügyelt, felügyelet nélküli és _____ tanulás.",
+    "correct_answer": "megerősítéses",
+    "explanation": "Ez a gépi tanulás klasszikus hármas felosztása a szöveg szerint.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, hogyan segíti az MI a gazdálkodó döntéseit anélkül, hogy teljesen helyettesítené az emberi ítélőképességet.",
+    "explanation": "Kulcspontok: az MI mint döntéstámogató eszköz; nagy mennyiségű adat gyors feldolgozása; drónok, műholdak, szenzorok szerepe; ajánlások és előrejelzések készítése; a végső döntés továbbra is a gazdálkodóé.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a szabályalapú szakértői rendszereket és a gépi tanulási megközelítéseket mezőgazdasági példákon keresztül.",
+    "explanation": "Kulcspontok: explicit szabályok vs adatokból tanulás; rugalmasság; törékenység nem várt helyzetekben; alkalmazási példák; miért hozott nagyobb átalakulást a gépi tanulás.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, miért volt meghatározó a 2010-es évek technológiai fordulata a mezőgazdasági MI elterjedésében.",
+    "explanation": "Kulcspontok: adatrobbanás; műholdak, drónok, IoT és szenzorok; GPU-k és számítási teljesítmény; deep learning fejlődése; laborból a gyakorlatba való átmenet.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki a felügyelt tanulás működését egy növénybetegség-felismerési példán keresztül.",
+    "explanation": "Kulcspontok: címkézett adatok; bemenet és helyes válasz; tanulási folyamat; mintázatfelismerés; új képek osztályozása; pontosság és gyakorlati haszon.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el a különbséget az osztályozás és a regresszió között, és adjon mezőgazdasági példákat mindkettőre.",
+    "explanation": "Kulcspontok: diszkrét kategóriák vs folytonos értékek; beteg/egészséges, gyom/kultúrnövény példák; hozam, talajnedvesség, betakarításig hátralévő napok példái.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Értékelje, milyen előnyöket és korlátokat jelenthet a döntési fák használata mezőgazdasági döntéstámogatásban.",
+    "explanation": "Kulcspontok: értelmezhetőség; döntési út követhetősége; gyakorlati elfogadhatóság; lehetséges pontossági korlátok; összevetés összetettebb modellekkel.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, miért lehet a véletlen erdő robusztusabb megoldás, mint egyetlen döntési fa.",
+    "explanation": "Kulcspontok: több fa kombinálása; aggregált előrejelzés; nagyobb pontosság; túlillesztés csökkentése; kompromisszum az értelmezhetőséggel.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, milyen adatforrásokra támaszkodhatnak a mezőgazdasági MI-rendszerek, és ezek hogyan egészítik ki egymást.",
+    "explanation": "Kulcspontok: műholdfelvételek, drónképek, időjárási rekordok, talajérzékelők, IoT-eszközök, felcímkézett fényképek; térbeli és időbeli információk; döntéstámogatási érték.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze az algoritmikus elfogultság és az egyenlőtlen hozzáférés kockázatait a mezőgazdasági MI alkalmazásában.",
+    "explanation": "Kulcspontok: torz adatokból eredő hibák; eltérő gazdaságméretek; kisgazdák hátránya; technológiai és adathozzáférési különbségek; méltányossági szempontok.",
+    "chapter_num": 15
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért okozhat bizalmi problémát a „fekete doboz” jellegű MI-modellek használata a mezőgazdaságban.",
+    "explanation": "Kulcspontok: nehéz értelmezhetőség; döntések indokolhatósága; gazdálkodói elfogadás; kockázatos beavatkozások; az átláthatóság jelentősége a gyakorlatban.",
+    "chapter_num": 15
   }
 ]
