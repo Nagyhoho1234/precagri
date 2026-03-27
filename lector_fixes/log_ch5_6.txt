@@ -1,0 +1,18 @@
+=== ch05: 10 section-chunks ===
+  [1/10] \newpage — 1 EN + 2 HU fixes
+  [2/10] 5.2 Multispectral vs. Hyperspectral: What's the Di — 1 EN + 5 HU fixes
+  [3/10] 5.3 Spectral Libraries and Signatures of Crops and — 1 EN + 4 HU fixes
+  [4/10] 5.4 Vegetation Index Construction and Optimisation — 0 EN + 7 HU fixes
+  [5/10] 5.5 Chlorophyll, Nitrogen, and Leaf Area Estimatio — 1 EN + 9 HU fixes
+  [6/10] 5.6 Soil Property Estimation from Spectral Data — 2 EN + 6 HU fixes
+  [7/10] 5.7 Platforms and Sensors: From Satellites to Hand — 1 EN + 4 HU fixes
+  [8/10] 5.8 Challenges: Atmospheric Correction, Calibratio — 0 EN + 9 HU fixes
+  [9/10] 5.8 Challenges: Atmospheric Correction, Calibratio — 0 EN + 3 HU fixes
+  [10/10] References — 3 EN + 0 HU fixes
+=== ch05 done: 59 fixes (10 EN, 49 HU) ===
+
+=== ch06: 14 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch06.
+=== ch06 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

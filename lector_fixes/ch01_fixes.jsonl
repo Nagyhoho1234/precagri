@@ -1,5 +1,214 @@
 {
   "chapter": "ch01",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 26,
+  "fixes": [
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ma ez az ív meredeken kanyarodik.",
+      "suggested": "Mára ez a fejlődési ív éles fordulóponthoz érkezett.",
+      "reason": "Az angol \"that arc is bending sharply\" képi fordulatának tükörfordítása magyarul kissé esetlen. A javasolt változat természetesebb és stilárisan erősebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az inputokat a helyi adottságokhoz igazítva a gazdálkodók kevesebből többet tudnak termelni, megóvhatják a környezetet, és tartós rendszereket építhetnek ki.",
+      "suggested": "A ráfordításokat a helyi adottságokhoz igazítva a gazdálkodók kevesebb erőforrás felhasználásával is többet termelhetnek, megóvhatják a környezetet, és hosszú távon fenntartható rendszereket alakíthatnak ki.",
+      "reason": "Az \"inputok\" itt indokolatlan anglicizmus; a szakmailag és stilárisan természetesebb magyar megfelelő a \"ráfordítások\". A \"tartós rendszerek\" is gyengébb, mint a mezőgazdasági szövegkörnyezetben pontosabb \"hosszú távon fenntartható rendszerek\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "Ez a bevezető fejezet megteremti az alapokat.",
+      "suggested": "Ez a bevezető fejezet megalapozza a továbbiakat.",
+      "reason": "A \"sets the stage\" jelentését a \"megteremti az alapokat\" érthetően, de kissé idegenszerűen adja vissza. A javasolt változat természetesebb magyar könyvnyelvi megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Kifejti, miért aktuálisabb a precíziós mezőgazdaság, mint valaha, nyomon követi történeti gyökereit, meghatározza alapelveit, és felvázolja a könyv egészét vezérlő keretet.",
+      "suggested": "Bemutatja, miért időszerűbb a precíziós mezőgazdaság, mint valaha, áttekinti történeti gyökereit, meghatározza alapelveit, és felvázolja a könyv további részét meghatározó keretet.",
+      "reason": "Az \"aktuálisabb\" itt nem a legszerencsésebb szóválasztás, az \"időszerűbb\" pontosabb. A \"könyv egészét vezérlő keret\" kissé nehézkes; a javasolt sorrend és szerkezet gördülékenyebb."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "The Food and Agriculture Organization (FAO) estimates that global food production will need to increase by at least 60 percent relative to 2012 levels to meet demand in 2050.",
+      "suggested": "The Food and Agriculture Organization (FAO) estimates that global agricultural production and consumption in 2050 will need to be about 60 percent higher than in 2005/07 to meet demand.",
+      "reason": "The widely cited FAO estimate is benchmarked to 2005/07 levels, not 2012. Using 2012 as the base year misstates the original FAO projection."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Global average caloric intake per capita has risen from roughly 2,250 kilocalories per day in 1961 to about 2,750 in 2007, and is projected to approach 3,070 by 2050.",
+      "suggested": "Global average dietary energy supply per capita has risen from about 2,230 kilocalories per day in 1961/63 to about 2,770 in 2005/07, and was projected by FAO to reach roughly 3,070 by 2050.",
+      "reason": "FAO food-balance-sheet figures measure dietary energy supply (apparent food availability), not actual intake. The standard FAO reference values are also tied to 1961/63 and 2005/07, so the current wording is both terminologically and numerically imprecise."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A csapadékos növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.",
+      "suggested": "A csapadékra alapozott növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.",
+      "reason": "A „rainfed agriculture” magyarul nem „csapadékos növénytermesztés”, hanem inkább „csapadékra alapozott” vagy „öntözés nélküli” növénytermesztés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A mezőgazdasági öntözés a globális édesvíz-kitermelés mintegy 70 százalékáért felelős.",
+      "suggested": "A mezőgazdaság a globális édesvízkivételek mintegy 70 százalékáért felelős, ennek döntő része az öntözéshez kapcsolódik.",
+      "reason": "Az angol „freshwater withdrawals” pontos magyar megfelelője az „édesvízkivételek”, nem a „kitermelés”. Emellett a 70 százalékos arány általában a mezőgazdaság egészére vonatkozik, nem kizárólag az öntözésre."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "low",
+      "original": "A táblákra széleskörűen kijuttatott növényvédő szerek a vízfolyásokba és a tápláléklánc tagjaiba kerültek, károsítva a nem célszervezeteket, és hozzájárulva a gyom- és rovarpopulációk rezisztenciájának kialakulásához.",
+      "suggested": "A táblákon széles körben kijuttatott növényvédő szerek a vízfolyásokba és a táplálékláncba jutottak, károsítva a nem célzott szervezeteket, és hozzájárulva a gyom- és rovarpopulációk rezisztenciájának kialakulásához.",
+      "reason": "A „tápláléklánc tagjaiba” tükörfordítás-szerű és természetellenes. A „nem célzott szervezetek” gördülékenyebb és szakmailag bevett megoldás a „non-target species” visszaadására."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "critical",
+      "original": "Robert A. Fisher began his pioneering work on experimental design in 1919.",
+      "suggested": "Ronald A. Fisher began his pioneering work on experimental design in 1919.",
+      "reason": "R. A. Fisher teljes neve Ronald Aylmer Fisher, nem Robert. Ez egy egyértelmű névhiba."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "critical",
+      "original": "Az áttörés az angliai Rothamsted Kísérleti Állomásról érkezett, ahol Ronald A. Fisher 1919-ben kezdte meg úttörő munkáját a kísérleti tervezés terén.",
+      "suggested": "Az áttörés az angliai Rothamsted Experimental Stationről érkezett, ahol Ronald A. Fisher 1919-ben kezdte meg úttörő munkáját a kísérlettervezés terén.",
+      "reason": "Az angol névben az eredetiben hibásan „Robert A. Fisher” szerepelt; a helyes név Ronald A. Fisher. A „kísérlettervezés” a bevettebb magyar szakmai forma."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "ezeket a táblákat később a gépesített eszközök befogadása érdekében jóval nagyobb parcellákká egyesítették",
+      "suggested": "ezeket a táblákat később a gépesített műveléshez igazodva jóval nagyobb parcellákká vonták össze",
+      "reason": "A „gépesített eszközök befogadása” tükörfordítás-szerű, magyartalan megoldás. A javított változat természetesebb és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "egyetlen átlagmintát vettek az egész tábláról",
+      "suggested": "egyetlen összetett talajmintát vettek az egész tábláról",
+      "reason": "A „composite soil sample” magyar szaknyelvi megfelelője inkább „összetett talajminta” vagy „kompozit talajminta”, nem „átlagminta”."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "és csak ott alkalmazzanak meszet, ahol a talaj savasság azt indokolja",
+      "suggested": "és csak ott juttassanak ki meszet, ahol azt a talaj savanyúsága indokolja",
+      "reason": "Nyelvtani hiba van („savasság” helyett birtokos alak kell), és agronómiai szövegben a „meszet kijuttatni” természetesebb, mint az „alkalmazni”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "biztosítva a változó dózisú kezeléshez szükséges térbeli részletességet",
+      "suggested": "biztosítva a változó dózisú kijuttatáshoz szükséges térbeli részletességet",
+      "reason": "A megadott terminológiai elvárás szerint a bevett kifejezés „változó dózisú kijuttatás”; a „kezelés” itt túl általános és kevésbé szakszerű."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "The full constellation of 24 satellites was completed in 1994, and a 1993 agreement between the Departments of Defense and Transportation opened the system to civilian use.",
+      "suggested": "The 24-satellite GPS constellation was essentially completed in 1994, while full operational capability was declared in 1995. Civilian access had effectively been opened earlier, after the 1983 policy decision following the Korean Air Lines Flight 007 disaster; the 1993 DoD-DoT arrangement formalized provision of the Standard Positioning Service.",
+      "reason": "A polgári használat nem 1993-ban kezdődött, hanem politikailag már 1983-ban megnyílt; 1993 inkább formalizálás. A teljes működőképességet általában 1995-re teszik, nem egyszerűen 1994-re."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "after the removal of selective availability in 2000, sub-meter accuracy became routinely achievable with real-time kinematic (RTK) correction.",
+      "suggested": "after the removal of selective availability in 2000, markedly better civilian accuracy became routine; sub-meter performance was achievable with DGPS/SBAS, while RTK could provide centimeter-level accuracy.",
+      "reason": "Az RTK nem egyszerűen méter alatti, hanem jellemzően centiméteres pontosságot ad. A mondat összemossa a DGPS/SBAS és az RTK pontossági szintjét."
+    },
+    {
+      "language": "en",
+      "category": "outdated_info",
+      "severity": "medium",
+      "original": "Satellite-based crop yield forecasting algorithms can predict national wheat production two to three months before harvest with errors of only 5--15 percent.",
+      "suggested": "Satellite-based crop-yield forecasting algorithms have, in some studies and regions, predicted national wheat production two to three months before harvest with errors in roughly the 5--15 percent range.",
+      "reason": "Az állítás túl általános és kategorikus. Az ilyen pontosság erősen függ régiótól, modelltől, évjárattól és adatforrástól, ezért óvatosabb megfogalmazás kell."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Több fejlesztés gyors egymásutánban konvergált:",
+      "suggested": "Több fejlesztés gyors egymásutánban ért össze:",
+      "reason": "A „konvergált” itt tükörfordítás-ízű és nehézkes; magyarul természetesebb az „ért össze”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "ez a változékonyság lenyűgöző szemléltetése volt, amelyet az egyenletes kezelés figyelmen kívül hagyott.",
+      "suggested": "ez jól szemléltette azt a változékonyságot, amelyet az egységes kezelés figyelmen kívül hagyott.",
+      "reason": "Az eredeti mondat angolos szerkezetű. A „uniform management” itt inkább „egységes kezelés”, nem „egyenletes kezelés”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A SoilTeq már 1985-ben létrehozott egy szórógépet, amely menet közben képes volt az összetétel és a dózis megváltoztatására",
+      "suggested": "A SoilTeq már 1985-ben kifejlesztett egy szórógépet, amely menet közben képes volt a keverék összetételének és a kijuttatási dózisnak a változtatására",
+      "reason": "A „létrehozott” túl általános, műszaki szövegben a „kifejlesztett” pontosabb. Az „összetétel” önmagában homályos; itt a keverék összetételéről van szó."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "a szelektív hozzáférés 2000-es megszüntetése után pedig a valós idejű kinematikus (RTK) korrekcióval rutinszerűen elérhető lett a méteres alatti pontosság.",
+      "suggested": "a szelektív hozzáférés 2000-es megszüntetése után a civil GPS pontossága jelentősen javult; DGPS-szel méter alatti, RTK korrekcióval pedig centiméteres pontosság is rutinszerűen elérhetővé vált.",
+      "reason": "Műszakilag pontatlan az RTK-t „méteres alatti” pontossághoz kötni, mert annak tipikus előnye éppen a centiméteres pontosság."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Az Első Nemzetközi Precíziós Mezőgazdasági Konferenciát 1992-ben tartották Minneapolis-ban (Minnesota)",
+      "suggested": "Az első nemzetközi precíziós mezőgazdasági konferenciát 1992-ben Minneapolisban, Minnesota államban tartották",
+      "reason": "A magyar helyesírás szerint „Minneapolisban” a természetes alak. A teljes cím nagy kezdőbetűs tükörfordítása itt indokolatlanul idegenszerű."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Maga a „precíziós mezőgazdaság\" (precision agriculture) kifejezés úgy tűnik, először 1990-ben jelent meg egy montana-i állami egyetemi műhelykonferencia címeként;",
+      "suggested": "Úgy tűnik, hogy a „precíziós mezőgazdaság” (precision agriculture) kifejezést először 1990-ben használták egy, a Montana State University által szervezett workshop címében;",
+      "reason": "A „montana-i állami egyetemi műhelykonferencia címeként” erős hunglish és nehezen értelmezhető. A javasolt változat természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Ezek a digitális eszközök nem felváltják az előző évtizedekben lefektetett alapelveket, hanem megsokszorozzák hatásukat.",
+      "suggested": "Ezek a digitális eszközök nem váltják fel az előző évtizedekben lefektetett alapelveket, hanem felerősítik azok hatását.",
+      "reason": "A „nem felváltják” hibás szórendű. A „megsokszorozzák hatásukat” szintén angolos; a „felerősítik azok hatását” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A műholdas képalkotás, a pilóta nélküli légi járművek (drónok), a multispektrális és hiperspektrális szenzorok, a LiDAR, a gépi tanulás, a felhőalapú számítástechnika és a dolgok internete",
+      "suggested": "A műholdfelvételek, a pilóta nélküli légi járművek (drónok), a multispektrális és hiperspektrális szenzorok, a LiDAR, a gépi tanulás, a cloud computing és az IoT",
+      "reason": "A megadott terminológiai szabály szerint a cloud/cloud computing és az IoT maradjon angolul. A „műholdfelvételek” itt természetesebb, mint a „műholdas képalkotás”."
+    }
+  ]
 }

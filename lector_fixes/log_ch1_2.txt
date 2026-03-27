@@ -1,0 +1,22 @@
+=== ch01: 12 section-chunks ===
+  [1/12] \newpage — 0 EN + 4 HU fixes
+  [2/12] 1.1 The Global Challenge: Feeding 10 Billion — 2 EN + 3 HU fixes
+  [3/12] 1.2 A Brief History of Precision Agriculture — 1 EN + 5 HU fixes
+  [4/12] 1.2 A Brief History of Precision Agriculture — 3 EN + 8 HU fixes
+  QUOTA HIT at chunk 5. Stopping ch01.
+=== ch01 done: 26 fixes (6 EN, 20 HU) ===
+
+=== ch02: 12 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch02.
+=== ch02 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run
+nvironmental and Sustainability Arguments — 3 EN + 7 HU fixes
+  QUOTA HIT at chunk 9. Stopping ch01.
+=== ch01 done: 53 fixes (9 EN, 44 HU) ===
+
+=== ch02: 12 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch02.
+=== ch02 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

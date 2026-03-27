@@ -1,0 +1,21 @@
+=== ch17: 12 section-chunks ===
+  [1/12] \newpage — 0 EN + 5 HU fixes
+  [2/12] 17.2 Cost-Benefit Analysis Framework — 0 EN + 6 HU fixes
+  [3/12] 17.3 Return on Investment: What Does the Evidence  — 1 EN + 8 HU fixes
+  QUOTA HIT at chunk 4. Stopping ch17.
+=== ch17 done: 20 fixes (1 EN, 19 HU) ===
+
+=== ch18: 12 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch18.
+=== ch18 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run
+ovider Model vs. Own Equipment — 1 EN + 6 HU fixes
+  QUOTA HIT at chunk 8. Stopping ch17.
+=== ch17 done: 55 fixes (6 EN, 49 HU) ===
+
+=== ch18: 12 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch18.
+=== ch18 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

@@ -1,0 +1,22 @@
+=== ch11: 10 section-chunks ===
+  [1/10] \newpage — 1 EN + 6 HU fixes
+  [2/10] 11.2 Map-Based vs. Sensor-Based Approaches — 1 EN + 4 HU fixes
+  [3/10] 11.3 Variable Rate Seeding — 2 EN + 8 HU fixes
+  [4/10] 11.4 Variable Rate Fertilization — 2 EN + 4 HU fixes
+  QUOTA HIT at chunk 5. Stopping ch11.
+=== ch11 done: 28 fixes (6 EN, 22 HU) ===
+
+=== ch12: 14 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch12.
+=== ch12 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run
+N + 7 HU fixes
+  QUOTA HIT at chunk 9. Stopping ch11.
+=== ch11 done: 60 fixes (10 EN, 50 HU) ===
+
+=== ch12: 14 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch12.
+=== ch12 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

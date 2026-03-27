@@ -1,0 +1,17 @@
+=== ch19: 9 section-chunks ===
+  [1/9] \newpage — 2 EN + 4 HU fixes
+  [2/9] 19.2 Agricultural Robotics and Autonomous Systems — 1 EN + 4 HU fixes
+  [3/9] 19.3 Digital Twins for Farm Management — 1 EN + 6 HU fixes
+  [4/9] 19.4 Edge AI and On-Machine Intelligence — 2 EN + 10 HU fixes
+  [5/9] 19.5 Blockchain and Traceability in the Food Chain — 2 EN + 4 HU fixes
+  [6/9] 19.6 Swarm Robotics and Multi-Agent Systems — 1 EN + 12 HU fixes
+  [7/9] 19.8 Ethical Considerations: Data Sovereignty, Lab — 1 EN + 9 HU fixes
+  [8/9] 19.9 A Vision for 2040 — 1 EN + 7 HU fixes
+  QUOTA HIT at chunk 9. Stopping ch19.
+=== ch19 done: 67 fixes (11 EN, 56 HU) ===
+
+=== ch20: 9 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch20.
+=== ch20 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

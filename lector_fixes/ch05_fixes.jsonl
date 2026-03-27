@@ -1,5 +1,478 @@
 {
   "chapter": "ch05",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 59,
+  "fixes": [
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "With sufficient spectral resolution, it becomes possible to distinguish between stress caused by nitrogen deficiency and stress caused by drought, to separate the spectral signature of a fungal infection from that of an insect infestation, and to estimate the concentration of specific biochemical compounds within a leaf -- tasks that are simply impossible with RGB imagery alone.",
+      "suggested": "With sufficient spectral resolution, it becomes possible to more reliably distinguish between stress caused by nitrogen deficiency and stress caused by drought, to better separate the spectral signature of a fungal infection from that of an insect infestation, and to estimate the concentration of specific biochemical compounds within a leaf -- tasks that RGB imagery alone generally cannot perform reliably.",
+      "reason": "A \"simply impossible\" megfogalmazás túl kategorikus. RGB-képekből bizonyos stressztípusok néha mégis osztályozhatók vagy közelíthetők, de az oksági elkülönítés és a biokémiai becslés jellemzően kevésbé megbízható, mint hiperspektrális adatokkal."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "térképeztek vetési kiterjedéseket",
+      "suggested": "térképezték a vetésterületeket",
+      "reason": "A \"vetési kiterjedések\" tükörfordítás-ízű és magyarul nem természetes ebben a szakkontextusban. A \"vetésterületek\" a bevett, idiomatikusabb megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "és még a lombkorona vitalitására is készítettek hozzávetőleges becsléseket",
+      "suggested": "és a lombkorona vitalitását is hozzávetőlegesen megbecsülték",
+      "reason": "Az eredeti szerkezet nehézkes és angolos. A javított változat természetesebb magyar szórendű és tömörebb."
+    },
+    {
+      "language": "en",
+      "category": "terminology",
+      "severity": "low",
+      "original": "The result is a near-continuous spectrum for every pixel, often called an \"imaging spectrometer\" output.",
+      "suggested": "The result is a near-continuous spectrum for every pixel, often referred to as imaging spectrometer data.",
+      "reason": "Az \"imaging spectrometer output\" ebben a formában nem természetes angol műszaki megfogalmazás; az \"imaging spectrometer data\" a bevettebb terminus."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A „multispektrális\" és „hiperspektrális\" kifejezéseket olykor szabadon használják, de a különbség lényeges.",
+      "suggested": "A „multispektrális” és „hiperspektrális” kifejezéseket olykor nem következetesen használják, pedig a kettő közötti különbség lényeges.",
+      "reason": "A „szabadon használják” angol mintájú, tükörfordításos megoldás; magyarul a „nem következetesen használják” természetesebb és pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Az eredmény pixelenként egy közel folytonos spektrum – gyakran „képalkotó spektrométer\" kimenetnek nevezik.",
+      "suggested": "Az eredmény minden pixelhez egy közel folytonos spektrum, vagyis képalkotó spektrométeres adat.",
+      "reason": "A „kimenetnek nevezik” műszakilag és stilisztikailag idegenül hangzik; a javított változat természetesebb szaknyelvi magyar."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Olyan feladatokhoz ideálisak, ahol az érintett spektrális jellemzők már ismertek",
+      "suggested": "Olyan feladatokhoz ideálisak, ahol a releváns spektrális jellemzők már ismertek",
+      "reason": "Az „érintett spektrális jellemzők” hunglish hatású; a „releváns” vagy „fontos” illik ide szakmai magyarban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A hiperspektrális rendszerek jóval nagyobb diagnosztikai erőt kínálnak, de ennek ára van.",
+      "suggested": "A hiperspektrális rendszerek jóval nagyobb diagnosztikai információtartalmat kínálnak, de ennek ára van.",
+      "reason": "A „diagnosztikai erő” szókapcsolat magyarul szokatlan ezen a területen; az „információtartalom” vagy „diagnosztikai képesség” szakmailag természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "finom elnyelési sajátosságok kimutatásában",
+      "suggested": "finom abszorpciós jellemzők kimutatásában",
+      "reason": "Spektrális távérzékelési szövegben az „abszorpciós jellemzők” bevettebb és pontosabb szakkifejezés, mint az „elnyelési sajátosságok”."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Studies using ZY1-02D hyperspectral imagery have confirmed that soil reflectance generally decreases as total nitrogen content increases, and that prominent absorption peaks appear in the 1100--1400 nm and 1750--2000 nm ranges, largely attributable to hydroxide ions and bound water.",
+      "suggested": "Studies using ZY1-02D hyperspectral imagery have reported that soil reflectance generally decreases as total nitrogen content increases, and that marked absorption features occur in the 1100--1400 nm and 1750--2000 nm ranges, attributed mainly to O-H related absorptions in soil water and clay-associated hydroxyl groups.",
+      "reason": "A cited ZY1-02D study reports absorption features in these ranges and links them primarily to hydroxide/O-H effects; the added reference to 'bound water' is too specific for that source, and 'absorption features' is more precise than 'prominent absorption peaks' in reflectance spectroscopy."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Minden anyag jellegzetes reflektanciamintázattal rendelkezik az elektromágneses spektrumon keresztül – ez a spektrális jele (spektrális aláírása).",
+      "suggested": "Minden anyagnak jellegzetes reflektanciamintázata van az elektromágneses spektrum különböző hullámhosszain; ezt nevezzük spektrális aláírásnak.",
+      "reason": "Az „az elektromágneses spektrumon keresztül” tükörfordítás, a „spektrális jel” pedig ebben a kontextusban pontatlanabb és kevésbé természetes, mint a bevett „spektrális aláírás”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "## 5.3 Spektrális könyvtárak, valamint a növények és talajok spektrális jele",
+      "suggested": "## 5.3 Spektrális könyvtárak, valamint a növények és talajok spektrális aláírása",
+      "reason": "A fejezetcímben a 'spectral signatures' szakszerűbb megfelelője a 'spektrális aláírás', nem a 'spektrális jel'."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "meredek emelkedést a „vörös élnél\" 700 nm körül",
+      "suggested": "meredek emelkedést a red edge tartományában, 700 nm körül",
+      "reason": "A „vörös él” szokatlan, kevéssé bevett fordítás; szakmailag természetesebb a red edge kifejezés használata vagy annak pontosabb szakmai körülírása."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "A nitrogénhiányos lombkorona másként ver vissza, mint a jól trágyázott.",
+      "suggested": "A nitrogénhiányos növényállomány spektrális reflektanciája eltér a jól tápanyagellátott állományétól.",
+      "reason": "A „lombkorona másként ver vissza” pongyola és részben szó szerinti fordítás; a 'canopy reflects differently' itt precízebben adható vissza spektrális reflektanciára és növényállományra utalva."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "## 5.4 Vegetációs indexek szerkesztése és optimalizálása",
+      "suggested": "## 5.4 Vegetációs indexek kialakítása és optimalizálása",
+      "reason": "A „szerkesztése” itt tükörfordítás-ízű; szakmai magyarban természetesebb a „kialakítása” vagy „felépítése”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "**Vörös éli indexek** – a levél reflektanciájának 680 nm és 750 nm közötti meredek átmenetét – a „vörös élt\" – használják ki",
+      "suggested": "**Red-edge indexek** – a levél reflektanciájának 680 nm és 750 nm közötti meredek átmenetét, az úgynevezett red-edge tartományt használják ki",
+      "reason": "A „vörös éli” nem bevett magyar szakkifejezés, erősen hunglish hatású. A hazai és nemzetközi szaknyelvben a „red-edge” használata természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A normalizált differenciál vörös éli index (NDRE) a vörös sávot a vörös éli sávra cseréli",
+      "suggested": "A normalizált differenciál red-edge index (NDRE) a vörös sávot egy red-edge sávval helyettesíti",
+      "reason": "A „vörös éli sáv” nem szerencsés terminus; a „red-edge sáv” szakmailag bevettebb, a „helyettesíti” pedig természetesebb magyar megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Az egyszerűsített lombkorona klorofilltartalom index (SCCCI) az NDRE/NDVI arányként definiált.",
+      "suggested": "Az egyszerűsített lombkorona-klorofilltartalom indexet (SCCCI) az NDRE/NDVI arányaként definiálják.",
+      "reason": "Az eredeti mondat nyelvtanilag hibás („az ... arányként definiált”), a javított változat természetes és szabatos."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az alábbi kategóriák jól illusztrálják ennek az eszköztárnak a szélességét:",
+      "suggested": "Az alábbi kategóriák jól szemléltetik ennek az eszköztárnak a sokszínűségét:",
+      "reason": "A „szélességét” szó szerinti fordítás; magyarul itt a „sokszínűségét” vagy „gazdagságát” természetes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A spektrális adatok törtrendű differenciális feldolgozása az index-optimalizálás újabb eszközeként jelent meg.",
+      "suggested": "A spektrális adatok törtrendű differenciálása az indexoptimalizálás újabb eszközeként jelent meg.",
+      "reason": "A „differenciális feldolgozás” itt pontatlan és nehézkes; a módszer lényege a törtrendű differenciálás."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "Nem egész rendű deriváltak kiszámításával (például 0,5; 1,0; 1,5 vagy 2,0) a kutatók finomhangolhatják a zajcsökkentés és a jellemzőkiemelés közötti egyensúlyt.",
+      "suggested": "Nem egész rendű deriváltak kiszámításával (például 0,5; 1,0; 1,5 vagy 2,0 rendben) a kutatók finomhangolhatják a zajcsökkentés és a jellemzők kiemelése közötti egyensúlyt.",
+      "reason": "A „jellemzőkiemelés” ebben a formában nehézkes, a „rendben” kiegészítés pedig pontosabbá teszi a matematikai megfogalmazást."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "The optimal model differed by growth stage: PLS performed best at 7 and 14 days after heading, RF at 21 days, and AdaBoost at 28 days.",
+      "suggested": "The best-performing model differed by growth stage: PLS performed best at 7 and 14 days after heading, at 21 days performance depended on the metric used, and AdaBoost performed best at 28 days after heading.",
+      "reason": "The cited spring-wheat study does not support an unqualified claim that RF was simply the best model at 21 days. In the paper, 21-day results are metric-dependent, and one section explicitly names DNN as the most accurate at that stage, while the cross-stage comparison highlights RF only for test-set R². Source: https://www.mdpi.com/2062086"
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "high",
+      "original": "Levélbeli koncentrációját – amelyet gyakran kézi SPAD-mérővel határoznak meg, amely relatív indexértéket ad – szorosan összefügg a nitrogéntápláltsággal, a fotoszintetikus kapacitással és végső soron a termőképességgel.",
+      "suggested": "A levelek klorofillkoncentrációja – amelyet gyakran relatív indexértéket adó kézi SPAD-mérővel határoznak meg – szorosan összefügg a nitrogéntápláltsággal, a fotoszintetikus kapacitással és végső soron a termőképességgel.",
+      "reason": "Az eredeti mondat grammatikailag hibás: a tárgyas szerkezet („koncentrációját”) után alany-állítmányi kapcsolat következik („szorosan összefügg”). Emellett a „levélbeli” nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "ötsávos multispektrális felvételekből (kék, zöld, vörös, vörös él és NIR)",
+      "suggested": "ötsávos multispektrális felvételekből (kék, zöld, vörös, red-edge és NIR)",
+      "reason": "A „vörös él” ebben a szakterületi kontextusban nem bevett forma; a magyar szaknyelvben jellemzően a „red-edge” használatos."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "parciális legkisebb négyzetek regressziója (PLS), véletlen erdő (RF), AdaBoost és mély neurális hálózat (DNN)",
+      "suggested": "parciális legkisebb négyzetek regressziója (PLS), Random Forest (RF), AdaBoost és Deep Neural Network (DNN)",
+      "reason": "A „véletlen erdő” és a „mély neurális hálózat” itt tükörfordítás-szerű és kevésbé természetes. A fejezet másutt is angol rövidítéseket használ; ezeknél a modellneveknél az angol forma szakmailag természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A legmagasabb összpontosságot a PLS modell érte el a kalászolás utáni 14. napon",
+      "suggested": "A legjobb becslési pontosságot a PLS modell érte el a kalászolás utáni 14. napon",
+      "reason": "Az „összpontosság” ebben a regressziós kontextusban félrevezető és hunglish jellegű; inkább osztályozási feladatoknál használatos."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "a környezeti kimenetek javítására",
+      "suggested": "a környezeti eredmények javítására",
+      "reason": "A „kimenetek” itt angol mintájú tükörfordítás („outcomes”). Magyar szaknyelvben természetesebb az „eredmények”, adott esetben „környezeti hatások mérséklése” is lehetne."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "a szem minőségéről",
+      "suggested": "a szemtermés minőségéről",
+      "reason": "A „grain quality” fordítására a „szem minősége” túl szó szerinti és bizonytalan; agronómiai szövegben a „szemtermés minősége” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "mivel ötvözi a vörös éli és NIR sávok információit",
+      "suggested": "mivel a red-edge és az NIR sávok információit ötvözi",
+      "reason": "A „vörös éli” alak hibás, a szerkezet pedig terminológiailag természetellenes. Ebben a kontextusban a „red-edge” forma javasolt."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A PROSAIL modell, amely a PROSPECT levéloptikai modellt a SAIL lombkorona-reflektanciamodellel kapcsolja össze, a LAI visszakeresés legszélesebb körben alkalmazott fizikai modellje.",
+      "suggested": "A PROSAIL modell, amely a PROSPECT levéloptikai modellt a SAIL lombkorona-reflektancia-modellel kapcsolja össze, a LAI becslésének legszélesebb körben alkalmazott fizikai modellje.",
+      "reason": "A „visszakeresés” az angol retrieval tükörfordítása; magyar szakmai szövegben a „becslés” természetesebb. A „reflektanciamodell” kötőjeles írásmódja is jobb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az átfogó növénynövekedés-monitoring terén",
+      "suggested": "Az átfogó növénynövekedés nyomon követésében",
+      "reason": "A „monitoring” indokolatlan anglicizmus ebben a mondatban; a magyaros megoldás természetesebb és gördülékenyebb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Ground-based hyperspectral measurements of canopy reflectance have been used to estimate soil moisture content (SMC) during the crop growing season.",
+      "suggested": "Ground-based hyperspectral measurements of canopy reflectance have been used to estimate soil moisture content (SMC), in this case at the soybean flowering stage.",
+      "reason": "The cited study is not a general full-season experiment; it was conducted specifically at the soybean flowering stage, so the original sentence overgeneralises the scope."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "The RF algorithm delivered the highest accuracy, with the optimal model (1.5-order differential, RF method) achieving a validation R-squared of 0.792 and an RMSE of 0.004 g/kg.",
+      "suggested": "The RF algorithm delivered the highest accuracy, with the optimal model (1.5-order differential, RF method) achieving a validation R-squared of 0.792 and an RMSE of 0.004.",
+      "reason": "The unit \"g/kg\" is technically doubtful here: the same study reports soil moisture values on a fractional scale (~0.11-0.16), so attaching g/kg to an RMSE of 0.004 is inconsistent in magnitude and risks a unit error."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A különböző TN-tartalmú talajok spektrálgörbéi hasonló összetett alakot mutattak",
+      "suggested": "A különböző TN-tartalmú talajok spektrálgörbéi összességében hasonló lefutást mutattak",
+      "reason": "Az \"overall shapes\" jelentése itt nem \"összetett alak\", hanem \"összességében hasonló lefutás\"; az eredeti megoldás tükörfordítás-ízű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "természetes logaritmus reflektancia (NLR)",
+      "suggested": "a reflektancia természetes logaritmusa (NLR)",
+      "reason": "A magyar szaknyelvben ez természetesebb és pontosabb szerkezet; a jelenlegi forma hunglish jellegű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "parciális legkisebb négyzetek regressziója (PLSR)",
+      "suggested": "parciális legkisebb négyzetes regresszió (PLSR)",
+      "reason": "Ez a bevettebb magyar terminus; a mostani alak nehézkesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "differenciálevoluciós (DE) algoritmus",
+      "suggested": "differenciálevolúciós (DE) algoritmus",
+      "reason": "Helyesírási hiba: hiányzik az ékezetes \"ó\"."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "sávsávos számításokból optimális spektrális indexeket szerkesztettek",
+      "suggested": "sávonkénti számításokkal optimális spektrális indexeket állítottak elő",
+      "reason": "A \"sávsávos\" nem természetes magyar szakmai megfogalmazás, a \"szerkesztettek\" is idegenszerű ebben a kontextusban."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A vörös éli tartomány (670–760 nm)",
+      "suggested": "A red-edge tartomány (670–760 nm)",
+      "reason": "A \"vörös éli\" hibás és nem bevett szakkifejezés; ebben a szakmai közegben a \"red-edge\" használata természetesebb és pontosabb."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Pre-flight calibration using reflectance reference panels of known albedo (typically 20%, 40%, and 60% reflectance) is essential for converting raw digital numbers to calibrated reflectance values.",
+      "suggested": "Pre-flight calibration using reflectance reference panels with known reflectance is essential for converting raw digital numbers to calibrated reflectance values.",
+      "reason": "In remote sensing radiometric calibration, reference panels are specified by calibrated reflectance, not albedo. The listed 20/40/60% values are workflow-dependent examples rather than a general requirement."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az olyan multispektrális UAV-szenzorok, mint amelyeket a DJI Phantom 4 Multispectral és a MicaSense RedEdge sorozat integrál, a precíziós mezőgazdasági kutatás – és egyre inkább a kereskedelmi üzemeltetés – standard eszközévé váltak.",
+      "suggested": "Az olyan multispektrális UAV-szenzorok, mint a DJI Phantom 4 Multispectralbe épített érzékelő vagy a MicaSense RedEdge sorozat, a precíziós mezőgazdasági kutatásban, és egyre inkább az üzemi gyakorlatban is, alapvető eszközzé váltak.",
+      "reason": "A „kereskedelmi üzemeltetés” tükörfordítás és ebben a szövegkörnyezetben természetellenes. Az „integrál” ige is hunglishes; magyarul természetesebb a „be épített” vagy „beépített” megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A kézi klorofillmérők (SPAD-mérők) gyors, roncsolásmentes mérést biztosítanak a levél zöldségéről egyleveles szinten.",
+      "suggested": "A kézi klorofillmérők (SPAD-mérők) gyors, roncsolásmentes módon mérik a levelek zöldszínét, illetve relatív klorofilltartalmát, egyedi levél szintjén.",
+      "reason": "A „levél zöldsége” súlyos félrefordítás; itt a leaf greenness jelentése levélzöldség helyett levélszín/zöldszín. Az „egyleveles szinten” szintén természetellenes."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A legfinomabb léptékben a kézi és proximális szenzorok pontméréseket vagy keskeny sávszélességű adatokat szolgáltatnak nagyon magas spektrális felbontással.",
+      "suggested": "A legfinomabb léptékben a kézi és proximális szenzorok pontszerű méréseket vagy keskeny sávban gyűjtött adatokat szolgáltatnak, nagyon nagy spektrális felbontással.",
+      "reason": "A „keskeny sávszélességű adatok” itt tükörfordítás; a swath jelentése mérési sáv, nem sávszélesség."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A repülés előtti kalibráció ismert albedójú reflektancia-referenciapanelekkel (jellemzően 20%, 40% és 60% reflektancia) elengedhetetlen a nyers digitális értékek kalibrált reflektanciaértékekké való átváltásához.",
+      "suggested": "A repülés előtti kalibráció ismert reflektanciájú referencia panelekkel elengedhetetlen a nyers digitális értékek kalibrált reflektanciaértékekké alakításához.",
+      "reason": "A kalibrációs panelek jellemzője a reflektancia, nem az albedó. Az „átváltás” is kevésbé szakszerű ebben a kontextusban, mint az „alakítás”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az empirikus vonalas módszer – amely felszíni reflektancia-panelekkel lineáris összefüggést állapít meg a digitális értékek és a reflektancia között – az UAV-adatok leggyakoribb kalibrációs megközelítése.",
+      "suggested": "Az empirikus egyenes módszere – amely felszíni reflektancia-panelek segítségével lineáris kapcsolatot állapít meg a digitális számok és a reflektancia között – az UAV-adatok kalibrálásának leggyakoribb módja.",
+      "reason": "Az „empirikus vonalas módszer” tükörfordítás; a szaknyelvben az „empirikus egyenes módszere” természetesebb. A „digitális értékek” helyett itt pontosabb a „digitális számok”."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Innovatív stratégia a légköri korrekció közvetlen beépítése a növényi paraméterek visszakeresésébe.",
+      "suggested": "Innovatív megközelítés a légköri korrekció közvetlen beépítése a növényi paraméterek becslésébe.",
+      "reason": "A „visszakeresés” az angol retrieval tükörfordítása; ebben a műszaki szövegkörnyezetben a „becslés” vagy „meghatározás” idiomatikusabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ezt a megközelítést 0,1-től 1,0-ig terjedő aeroszol optikai mélység (AOD) feltételek mellett validálták, és a visszakeresés 0,99 feletti R²-értékeket tartott fenn, ami bizonyítja a módszer ellenállóságát a légköri változékonysággal szemben.",
+      "suggested": "Ezt a megközelítést 0,1 és 1,0 közötti aeroszol-optikai mélység (AOD) értékek mellett validálták, és a becslés R² értéke 0,99 felett maradt, ami a módszer légköri változékonysággal szembeni robusztusságát mutatja.",
+      "reason": "A „feltételek mellett” és a „tartott fenn” erős angol hatású szerkezetek. Az „AOD értékek mellett” és az „R² értéke ... maradt” természetesebb és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A radiometriai kalibráció a szenzor nyers kimenetének (digitális értékek) radiancia- vagy reflektanciaértékekké való átváltását jelenti laboratóriumi kalibrációs együtthatók, repülés közbeni kalibrációs célpontok és felszíni referenciatelepeket használó közvetett kalibráció segítségével.",
+      "suggested": "A radiometriai kalibráció a szenzor nyers kimenetének (digitális számok) radiancia- vagy reflektanciaértékekké alakítását jelenti laboratóriumban meghatározott kalibrációs együtthatók, repülés közbeni kalibrációs célpontok, valamint felszíni referenciahelyszíneken végzett közvetett kalibráció alapján.",
+      "reason": "A „referenciatelepek” ebben a kontextusban nem szerencsés; a távérzékelési szaknyelvben a „referenciahelyszín” vagy „referenciaterület” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Az időbeli konzisztencia különösen fontos többidőpontú adatok változásdetektálásra vagy növekedés-monitoringra való felhasználásakor.",
+      "suggested": "Az időbeli konzisztencia különösen fontos, amikor több időpontban rögzített adatokat használunk változásdetektálásra vagy növekedés nyomon követésére.",
+      "reason": "A „növekedés-monitoring” indokolatlan kevert alak; magyar szövegben a „növekedés nyomon követése” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Normalizálási technikák – beleértve a pszeudo-invariáns objektum módszert és a referencia-szenzorokkal történő keresztkalibrációt – segítenek fenntartani az időbeli konzisztenciát.",
+      "suggested": "A normalizálási technikák – többek között a pszeudoinvariáns felszínek módszere és a referenciaszenzorokkal végzett keresztkalibráció – segítenek fenntartani az időbeli konzisztenciát.",
+      "reason": "A „pszeudo-invariáns objektum módszer” szó szerinti fordítás; a távérzékelésben a „pszeudoinvariáns felszínek módszere” a bevettebb megnevezés."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Egyetlen hiperspektrális képkocka több száz spektrális sávot tartalmazhat több millió pixel számára, és felvételenként könnyen eléri a gigabájtos nagyságrendet.",
+      "suggested": "Egyetlen hiperspektrális adatkocka több száz spektrális sávot tartalmazhat több millió pixelre, és egy-egy felvétel mérete könnyen elérheti a több gigabájtot.",
+      "reason": "A hyperspectral image cube megfelelője itt nem „képkocka”, hanem „adatkocka”. A „pixel számára” szintén tükörfordítás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A tartóvektor-gépek, a véletlen erdők és a mélylearning-módszerek képesek kezelni a magas dimenziójú bemeneteket és nemlineáris összefüggéseket kinyerni a spektrális adatok és a célváltozók között.",
+      "suggested": "A tartóvektor-gépek, a véletlen erdők és a deep learning módszerek képesek kezelni a nagy dimenziószámú bemeneteket, és nemlineáris összefüggéseket feltárni a spektrális adatok és a célváltozók között.",
+      "reason": "A feladat szerint a „deep learning” maradjon angolul. A „magas dimenziójú” és a „kinyerni” itt kevésbé természetes, mint a „nagy dimenziószámú” és a „feltárni”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A széles sávszélességű műholdas szenzoroknál ez a variáció egyetlen képen belül is jelentős lehet.",
+      "suggested": "A nagy sávszélességű vagy széles letapogatási sávú műholdas szenzoroknál ez a változékonyság egyetlen képen belül is jelentős lehet.",
+      "reason": "A „széles sávszélességű” félreérthető; itt inkább a széles letapogatási sávból adódó nézeti geometriai eltérésről van szó, nem klasszikus értelemben vett sávszélességről."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "### 5.8.5 Léptékváltás és átvihetőség",
+      "suggested": "### 5.8.5 Skálázhatóság és átvihetőség",
+      "reason": "A „scaling” itt nem fizikai léptékváltást, hanem a modellek nagyobb térbeli, időbeli és fajspecifikus kiterjeszthetőségét jelenti; a „skálázhatóság” természetesebb és pontosabb szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "passive_voice",
+      "severity": "high",
+      "original": "Ahhoz, hogy egy becsült klorofilltartalom- vagy nitrogénállapot-térképet változó adagolású műtrágyajavaslatká alakítsunk, áthidalandó a szakadék a távérzékeléssel kapott mutató és az agronómiai válaszfüggvény között.",
+      "suggested": "Ahhoz, hogy egy becsült klorofilltartalom- vagy nitrogénállapot-térképet változó dózisú műtrágya-kijuttatási javaslattá alakítsunk, át kell hidalni a távérzékeléssel nyert mutató és az agronómiai válaszfüggvény közötti szakadékot.",
+      "reason": "Az „áthidalandó a szakadék” nehézkes, tükörfordítás jellegű szerkezet. A „változó adagolású” terminológia helyett a precíziós mezőgazdaságban a „változó dózisú” a bevett forma, és a „műtrágyajavaslatká” alak hibás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Ez az integráció növénymodelleket, gazdasági optimalizálást, gépkompatibilitást és gazdálkodói bizalmat foglal magában",
+      "suggested": "Ez az integráció növénymodelleket, gazdasági optimalizálást, a gépek kompatibilitását és a gazdálkodók bizalmát foglalja magában",
+      "reason": "A „gépkompatibilitás” és „gazdálkodói bizalom” ebben a mondatban kissé nyers, angolos főnévi tömörítés; a kibontott forma magyarosabb és gördülékenyebb."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "low",
+      "original": "Filella, I. & Penuelas, J. (1994).",
+      "suggested": "Filella, I. & Peñuelas, J. (1994).",
+      "reason": "A szerző neve hibásan van írva; az eredeti közleményben Josep Peñuelas szerepel. Forrás: https://doi.org/10.1080/01431169408954177"
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "low",
+      "original": "Jacquemoud, S., Verhoef, W., Baret, F., Bacour, C., Zarco-Tejada, P.J., Asner, G.P., Francois, C., & Ustin, S.L. (2009).",
+      "suggested": "Jacquemoud, S., Verhoef, W., Baret, F., Bacour, C., Zarco-Tejada, P.J., Asner, G.P., François, C., & Ustin, S.L. (2009).",
+      "reason": "A szerző családnevéből hiányzik az ékezet; a hivatalos bibliográfiai alak Christophe François. Forrás: https://doi.org/10.1016/j.rse.2008.01.026"
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "low",
+      "original": "Verrelst, J., Munoz, J., Alonso, L., Delegido, J., Rivera, J.P., Camps-Valls, G., & Moreno, J. (2012).",
+      "suggested": "Verrelst, J., Muñoz, J., Alonso, L., Delegido, J., Rivera, J.P., Camps-Valls, G., & Moreno, J. (2012).",
+      "reason": "A szerző neve hibásan van írva; a helyes alak Jordi Muñoz. Forrás: https://doi.org/10.1016/j.rse.2011.11.002"
+    }
+  ]
 }

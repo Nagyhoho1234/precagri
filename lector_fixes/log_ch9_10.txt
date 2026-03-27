@@ -1,0 +1,21 @@
+=== ch09: 14 section-chunks ===
+  [1/14] \newpage — 3 EN + 5 HU fixes
+  [2/14] 9.2 The Soil--Plant--Atmosphere Continuum — 2 EN + 5 HU fixes
+  [3/14] 9.3 Evapotranspiration and Crop Water Requirements — 1 EN + 7 HU fixes
+  QUOTA HIT at chunk 4. Stopping ch09.
+=== ch09 done: 23 fixes (6 EN, 17 HU) ===
+
+=== ch10: 11 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch10.
+=== ch10 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run
+rom Flood to Precision Dr — 5 EN + 4 HU fixes
+  QUOTA HIT at chunk 8. Stopping ch09.
+=== ch09 done: 55 fixes (16 EN, 39 HU) ===
+
+=== ch10: 11 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch10.
+=== ch10 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

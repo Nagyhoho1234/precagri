@@ -1,0 +1,23 @@
+=== ch13: 11 section-chunks ===
+  [1/11] \newpage — 0 EN + 6 HU fixes
+  [2/11] 13.2 How Yield Monitors Work (Mass Flow, Moisture, — 1 EN + 11 HU fixes
+  [3/11] 13.2 How Yield Monitors Work (Mass Flow, Moisture, — 1 EN + 9 HU fixes
+  QUOTA HIT at chunk 4. Stopping ch13.
+=== ch13 done: 28 fixes (2 EN, 26 HU) ===
+
+=== ch14: 9 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch14.
+=== ch14 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run
+tterns and Causes — 0 EN + 12 HU fixes
+  [8/11] 13.6 Multi-Year Yield Analysis and Stability Zones — 1 EN + 5 HU fixes
+  [9/11] 13.7 From Yield Maps to Profit Maps — 1 EN + 6 HU fixes
+  QUOTA HIT at chunk 10. Stopping ch13.
+=== ch13 done: 79 fixes (7 EN, 72 HU) ===
+
+=== ch14: 9 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch14.
+=== ch14 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

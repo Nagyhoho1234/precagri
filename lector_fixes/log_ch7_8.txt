@@ -1,0 +1,25 @@
+=== ch07: 13 section-chunks ===
+  [1/13] \newpage — 1 EN + 5 HU fixes
+  [2/13] 7.2 Global Navigation Satellite Systems (GPS, GLON — 2 EN + 6 HU fixes
+  [3/13] 7.2 Global Navigation Satellite Systems (GPS, GLON — 1 EN + 2 HU fixes
+  [4/13] 7.3 Differential Correction and RTK — 1 EN + 2 HU fixes
+  QUOTA HIT at chunk 5. Stopping ch07.
+=== ch07 done: 20 fixes (5 EN, 15 HU) ===
+
+=== ch08: 14 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch08.
+=== ch08 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run
+ + 5 HU fixes
+  [9/13] 7.5 Field Boundary Mapping and AB Lines — 1 EN + 9 HU fixes
+  [10/13] 7.6 Machine-to-Machine Communication (ISOBUS) — 3 EN + 7 HU fixes
+  [11/13] 7.6 Machine-to-Machine Communication (ISOBUS) — 1 EN + 3 HU fixes
+  QUOTA HIT at chunk 12. Stopping ch07.
+=== ch07 done: 69 fixes (18 EN, 51 HU) ===
+
+=== ch08: 14 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch08.
+=== ch08 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

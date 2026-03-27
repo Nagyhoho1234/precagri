@@ -1,0 +1,23 @@
+=== ch15: 12 section-chunks ===
+  [1/12] \newpage — 1 EN + 7 HU fixes
+  [2/12] 15.2 Machine Learning Fundamentals — 2 EN + 5 HU fixes
+  [3/12] 15.2 Machine Learning Fundamentals — 0 EN + 5 HU fixes
+  [4/12] 15.3 Deep Learning and Computer Vision for Agricul — 1 EN + 5 HU fixes
+  [5/12] 15.4 Crop Classification and Yield Prediction — 3 EN + 3 HU fixes
+  QUOTA HIT at chunk 6. Stopping ch15.
+=== ch15 done: 32 fixes (7 EN, 25 HU) ===
+
+=== ch16: 9 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch16.
+=== ch16 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run
+Bias, Explaina — 1 EN + 7 HU fixes
+  QUOTA HIT at chunk 10. Stopping ch15.
+=== ch15 done: 68 fixes (9 EN, 59 HU) ===
+
+=== ch16: 9 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch16.
+=== ch16 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

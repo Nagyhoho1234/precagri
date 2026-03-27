@@ -1,5 +1,190 @@
 {
   "chapter": "ch09",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 23,
+  "fixes": [
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Globally, irrigated agriculture accounts for approximately 70 percent of all freshwater withdrawals, consuming some 700 billion cubic meters per year.",
+      "suggested": "Globally, agriculture accounts for about 70 percent of freshwater withdrawals, and irrigation withdrawals are on the order of 2,700 billion cubic meters per year worldwide.",
+      "reason": "A 70% arány a teljes mezőgazdaságra/főként öntözésre vonatkozó vízkivételekre elfogadott, de a 700 milliárd m3/év túl alacsony. FAO AQUASTAT szerint a globális öntözési vízkivétel nagyságrendje kb. 2 673 km3/év."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "projections suggest that freshwater availability could decline by 40 percent by 2030 due to population growth, urbanization, and changing precipitation patterns",
+      "suggested": "projections suggest that global freshwater demand could exceed available supply by about 40 percent by 2030 due to population growth, urbanization, and changing precipitation patterns",
+      "reason": "A gyakran idézett 40%-os érték nem az édesvíz-elérhetőség csökkenését, hanem a várható kereslet-kínálat rést jelöli 2030-ra."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Flood irrigation, still used on roughly 45 percent of the world's irrigated land, loses 30 to 60 percent of applied water to evaporation, surface runoff, and deep percolation below the root zone.",
+      "suggested": "Surface irrigation, including flood and furrow methods, remains the dominant irrigation approach globally, and poorly managed systems can lose 30 to 60 percent of applied water through evaporation, runoff, and deep percolation below the root zone.",
+      "reason": "A globális statisztikák jellemzően a surface irrigation kategóriát adják meg, nem külön a flood irrigationt, és annak részesedése inkább jóval 45% fölött van. Az eredeti állítás ezért kategória- és arányhibásan fogalmaz."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az árteres öntözés, amelyet a világ öntözött területeinek mintegy 45 százalékán ma is alkalmaznak, a kijuttatott víz 30-60 százalékát elveszíti párolgás, felszíni lefolyás és a gyökérzóna alatti mélyszivárgás révén.",
+      "suggested": "Az árasztásos öntözésnél a kijuttatott víz jelentős része párolgás, felszíni lefolyás és a gyökérzóna alá szivárgás miatt elvész.",
+      "reason": "Az „árteres öntözés” hibás szakkifejezés; a helyes magyar terminus az „árasztásos öntözés”. Emellett az angol eredetiben szereplő 45%-os arány is vitatható."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Az arid és szemiarid régiókban ez az arány meghaladhatja a 90 százalékot.",
+      "suggested": "A száraz és félszáraz térségekben ez az arány meghaladhatja a 90 százalékot.",
+      "reason": "Az „arid” és különösen a „szemiarid” itt fölöslegesen idegenszerű, magyar szakmai szövegben a „száraz és félszáraz” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Ez azt jelenti, hogy a folyóból vagy víztartó rétegből kiszivattyúzott víz minden literéből csak egy hányadot vesz fel ténylegesen a növény gyökérzónájában.",
+      "suggested": "Ez azt jelenti, hogy a folyóból vagy a vízadó rétegből kiszivattyúzott víz minden literének csak egy része jut el ténylegesen a gyökérzónába.",
+      "reason": "A mondat tükörfordításos és logikailag is hibás: nem a növény „vesz fel” vizet a gyökérzónájában, hanem a víz jut el a gyökérzónába."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A túlöntözés belvizesedést okoz, amelyben a telített talaj megfosztja a gyökereket az oxigéntől, és elősegíti a talaj szikesedését",
+      "suggested": "A túlöntözés vízzel telített, levegőtlen talajállapotot okoz, amely megfosztja a gyökereket az oxigéntől, és elősegíti a talaj sófelhalmozódását",
+      "reason": "A „belvizesedés” nem pontos megfelelője a waterloggingnak ebben a talajtani összefüggésben, a „szikesedés” pedig szűkebb jelentésű lehet, mint az angol salinization."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "Az öntözés feleslege értékes tápanyagokat is kilúgoz, különösen nitrogént, évente akár 50 kilogrammot hektáronként a talajvízbe juttatva, ahol környezetszennyezővé válik a növényi erőforrás helyett.",
+      "suggested": "A túlzott öntözés értékes tápanyagokat, különösen nitrogént is kimos a talajból, akár évi 50 kg/ha mennyiségben a talajvízbe juttatva, ahol már szennyező anyagként jelenik meg, nem pedig a növény számára hasznos tápanyagként.",
+      "reason": "Az „öntözés feleslege” és a „növényi erőforrás” hunglishes, magyarul természetesebben a „túlzott öntözés”, illetve a „növény számára hasznos tápanyag” használható."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "Roots absorb water from the soil through osmotic gradients and transport it upward through the xylem, the plant's internal plumbing system.",
+      "suggested": "Roots absorb water from the soil along water potential gradients, and it is transported upward through the xylem, the plant's internal water-conducting system.",
+      "reason": "Plant water uptake in the SPAC is governed by total water potential gradients, not simply osmotic gradients. The original wording is too narrow and therefore technically inaccurate."
+    },
+    {
+      "language": "en",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "The management allowable depletion (MAD), also called the readily available water fraction, is the portion of total available water that can be depleted before irrigation becomes necessary.",
+      "suggested": "Management allowable depletion (MAD) is the allowable fraction of total available water that can be depleted before irrigation becomes necessary; the corresponding amount is often referred to as readily available water (RAW).",
+      "reason": "MAD is typically the allowable depletion fraction, whereas RAW usually refers to the amount of water available before stress begins. The original sentence conflates related but not identical terms."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A talaj nem tömör blokk, hanem ásványi részecskék, szervesanyag, légterek és víz porózus mátrixa.",
+      "suggested": "A talaj nem tömör közeg, hanem ásványi részecskék, szerves anyag, levegővel telt pórusok és víz porózus rendszere.",
+      "reason": "A „tömör blokk” és a „légterek” tükörfordítás-szerű, műszakilag és stilisztikailag gyenge megoldás. A „szerves anyag” különírandó."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Az agyagos talajok nagyon kis pórusaiban a víz kapilláris erőkkel szorosan kötődik, ami a növények számára hosszabb ideig hozzáférhetővé teszi, ugyanakkor a kivonást is nehezíti.",
+      "suggested": "Az agyagos talajok nagyon kis pórusaiban a víz a kapilláris erők hatására erősen kötődik, ezért hosszabb ideig maradhat a talajban, ugyanakkor a növények számára nehezebben felvehető.",
+      "reason": "A „kivonást” hibás, angolos megoldás; itt a növényi vízfelvétel nehézségéről van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A megengedett gazdálkodási kimerítés (MAD -- Management Allowable Depletion), más néven a könnyen hozzáférhető vízfrakció, a teljes hasznosítható vízkészlet azon hányada, amely kimerhető mielőtt az öntözés szükségessé válik.",
+      "suggested": "A megengedett vízkészlet-csökkenés (MAD -- Management Allowable Depletion) a teljes hasznosítható vízkészletnek az a hányada, amely öntözés előtt még biztonságosan kimerülhet; a hozzá tartozó vízmennyiséget gyakran könnyen hasznosítható vízkészletnek nevezik.",
+      "reason": "A „megengedett gazdálkodási kimerítés” és a „könnyen hozzáférhető vízfrakció” nem bevett magyar szakterminusok, és félrevezetők."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "low",
+      "original": "A légkör a végső hajtóereje a mezőgazdasági rendszerből való vízveszteségnek.",
+      "suggested": "A légkör jelenti a mezőgazdasági rendszer vízveszteségének végső hajtóerejét.",
+      "reason": "Az eredeti mondat érthető, de nehézkes és idegenszerű szórendű."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "A légköri igény nemcsak az időjárástól, hanem az évszaktól, a szélességi körtől és a tengerszint feletti magasságtól is függ.",
+      "suggested": "A légköri igény nemcsak az időjárástól, hanem az évszaktól, a földrajzi szélességtől és a tengerszint feletti magasságtól is függ.",
+      "reason": "A „szélességi kör” helyett ebben a szakmai összefüggésben a „földrajzi szélesség” a pontos kifejezés."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "K~c~ values vary through the growing season, typically following a three-stage pattern.",
+      "suggested": "K~c~ values vary through the growing season, typically following a four-stage pattern (initial, crop development, mid-season, and late season), although the curve is often parameterized with three key K~c~ values: K~c,ini~, K~c,mid~, and K~c,end~.",
+      "reason": "A FAO-56 growth-stage framework four szakaszt különböztet meg; a három érték a görbe paraméterezésére szolgál, nem a teljes szezon szakaszainak számára."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "a talajfelszínről történő párolgás és a növényi lombozaton áthaladó transzspiráció összege",
+      "suggested": "a talajfelszín párolgásának és a növényállomány transzspirációjának összege",
+      "reason": "Az „áthaladó transzspiráció” tükörfordítás és szakmailag természetellenes; magyar agronómiai szövegben a „növényállomány transzspirációja” a természetes megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Ez a standardizált referencia alapvonalat nyújt, amely különböző növényekre és fenológiai fázisokra igazítható.",
+      "suggested": "Ez a standardizált referencia olyan kiindulási alapot ad, amelyet különböző növényekre és fejlődési szakaszokra lehet igazítani.",
+      "reason": "Az „alapvonalat nyújt” angolos, a „fenológiai fázis” itt nehézkes; a „kiindulási alap” és „fejlődési szakasz” természetesebb magyar szaknyelv."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "ahol ET~0~ a referencia-evapotranszspiráció milliméter/nap-ban",
+      "suggested": "ahol ET~0~ a referencia-evapotranszspiráció mm/nap egységben",
+      "reason": "A „milliméter/nap-ban” hibás, kevert jelölés; magyar műszaki szövegben az „mm/nap egységben” a szabatos forma."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "sztómaviselkedésük",
+      "suggested": "gázcserenyílásaik működése",
+      "reason": "A „sztómaviselkedés” nehézkes, részben tükörfordítás jellegű; magyar szaknyelvben a „gázcserenyílások működése” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "E tagok monitorozásával vagy becslésével az öntöző meghatározhatja, mikor és mennyit öntözzön.",
+      "suggested": "E tagok nyomon követésével vagy becslésével meghatározható, mikor és mennyi öntözővizet kell kijuttatni.",
+      "reason": "Az „öntöző” itt hibás szereplőmegnevezés az angol „irrigator” tükörfordításaként; a mondat személytelen-szakmai formában természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A gyakorlatban a talaj vízmérlegét futó számlaként kezelik.",
+      "suggested": "A gyakorlatban a talaj vízmérlegét folyamatosan vezetett egyenlegként kezelik.",
+      "reason": "A „futó számla” szó szerinti fordítás, magyar szakmai szövegben idegenül hangzik."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "úgy számítják, hogy a talajprofilt szántóföldi vízkapacitásig töltsék fel",
+      "suggested": "úgy számítják, hogy a talajprofilt szántóföldi vízkapacitásra töltsék fel",
+      "reason": "A bevett magyar talajtani szerkezet itt a „szántóföldi vízkapacitásra feltölteni”, nem a „-ig” alak."
+    }
+  ]
 }

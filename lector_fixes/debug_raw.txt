@@ -1,0 +1,69 @@
+{"fixes":[{"language":"en","category":"factual_error","severity":"high","original":"The Food and Agriculture Organization (FAO) estimates that global food production will need to increase by at least 60 percent relative to 2012 levels to meet demand in 2050.","suggested":"The FAO's widely cited 2012 projection estimated that global agricultural production and consumption in 2050 would be about 60 percent higher than in 2005/07, not 2012. More recent FAO framing has also used a lower figure, around 50 percent more food, feed, and fibre by 2050 compared with 2012.","reason":"A '60 percent by 2050' FAO estimate exists, but its baseline is 2005/07 in the 2012 FAO paper, not 2012. Using 'relative to 2012 levels' mixes different FAO baselines and overstates the 2012-based comparison."},{"language":"hu","category":"mirror_translation","severity":"medium","original":"Ezek nem elvont számok: mögöttük konkrét emberek állnak, akiket táplálni, ruházni kell, és akiknek gazdaságot kell működtetniük.","suggested":"Ezek nem elvont számok: azt jelentik, hogy egyre több embert kell élelmezni és ruházni, miközben a gazdaságok működéséhez is több erőforrásra van szükség.","reason":"Az 'akiknek gazdaságot kell működtetniük' tükörfordítás-szerű, mert az angol 'economies that must be fueled' nem szó szerint az emberek cselekvésére utal. A javított változat természetesebb magyar megfogalmazás."},{"language":"hu","category":"terminology","severity":"medium","original":"A csapadékos növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.","suggested":"Az öntözés nélküli növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.","reason":"A 'rainfed agriculture' magyarul nem 'csapadékos növénytermesztés', hanem természetesebben 'öntözés nélküli' vagy 'csapadékra alapozott' növénytermesztés. Az eredeti forma hunglish hatású és terminológiailag pontatlan."}]}
+OpenAI Codex v0.110.0 (research preview)
+--------
+workdir: C:\precagri
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 019d2e8d-2d35-75e1-9151-989425f8397a
+--------
+user
+Te kétnyelvű (angol–magyar) precíziós mezőgazdasági lektor vagy. Két feladatod van:
+
+1. ANGOL TÉNYELLENŐRZÉS: Keress tényhibákat, hibás számokat/évszámokat, technikai pontatlanságokat, elavult állításokat.
+2. MAGYAR FORDÍTÁS JAVÍTÁSA: Keress tükörfordításokat (hunglish), szenvedő szerkezeteket ("kerül + -ásra"), szórendi hibákat, jelzőhalmozást, helytelen szakkifejezéseket.
+
+Terminológia: precíziós mezőgazdaság, változó dózisú kijuttatás, hozamtérkép, talajmintavétel, kezelési zóna, távérzékelés, döntéstámogató rendszer. GIS/DEM/GNSS/RTK/NDVI/ISOBUS/IoT/edge computing/cloud/deep learning maradjon angolul.
+
+KÖTELEZŐEN adj vissza LEGALÁBB 1 javítást ha bármilyen probléma van. Válaszolj KIZÁRÓLAG JSON-ban:
+
+{"fixes":[{"language":"en|hu","category":"factual_error|technical_inaccuracy|outdated_info|mirror_translation|passive_voice|word_order|terminology|mistranslation","severity":"critical|high|medium|low","original":"pontos idézet","suggested":"javított szöveg","reason":"indoklás"}]}
+
+Ha minden tökéletes: {"fixes":[]}
+
+
+Ellenorizd:
+
+=== ENGLISH ===
+## 1.1 The Global Challenge: Feeding 10 Billion
+
+### 1.1.1 Population growth and shifting diets
+
+The United Nations projects that the world's population will reach approximately 9.7 billion by 2050 and exceed 10 billion before the end of the century. These are not abstract numbers; they translate directly into mouths that must be fed, bodies that must be clothed, and economies that must be fueled. The Food and Agriculture Organization (FAO) estimates that global food production will need to increase by at least 60 percent relative to 2012 levels to meet demand in 2050.
+
+But the challenge is not simply about more people. It is also about changing diets. As incomes rise in rapidly developing economies, consumption patterns shift from staple grains toward animal products, fruits, vegetables, and processed foods. In China, for example, meat consumption increased approximately eightfold between 1978 and 2008. Because producing a kilogram of meat requires several kilograms of grain as feed, the dietary transition amplifies the demand on plant agriculture far beyond what population growth alone would suggest. Global average caloric intake per capita has risen from roughly 2,250 kilocalories per day in 1961 to about 2,750 in 2007, and is projected to approach 3,070 by 2050. The confluence of more people consuming more calories per person -- and more resource-intensive calories at that -- creates a compounding pressure on agricultural systems worldwide.
+
+### 1.1.2 Land and water constraints
+
+The Earth's land area suitable for rainfed agriculture is surprisingly limited. According to FAO estimates, more than 75 percent of the planet's land surface is unsuitable for rainfed cropping, and only about 3.5 percent is free of significant physical constraints. In 2009, roughly 38 percent of total land area was classified as agricultural -- encompassing arable crops, permanent crops, and pastures -- but of that total, less than one-third was actually devoted to arable farming, amount
+
+=== HUNGARIAN ===
+## 1.1 A globális kihívás: tízmilliárd ember élelmezése
+
+### 1.1.1 Népességnövekedés és változó étrendi szokások
+
+Az ENSZ előrejelzése szerint a világ népessége 2050-re megközelítőleg 9,7 milliárdra nő, és a század vége előtt meghaladja a tízmilliárdot. Ezek nem elvont számok: mögöttük konkrét emberek állnak, akiket táplálni, ruházni kell, és akiknek gazdaságot kell működtetniük. Az ENSZ Élelmezésügyi és Mezőgazdasági Szervezete (FAO) becslése szerint a globális élelmiszer-termelésnek 2050-re a 2012-es szinthez képest legalább 60 százalékkal kell növekednie ahhoz, hogy a kereslet kielégíthető legyen.
+
+A kihívás azonban nem csupán a népességszám növekedéséből fakad, hanem a változó étkezési szokásokból is. A gyorsan fejlődő gazdaságokban az emelkedő jövedelmekkel a fogyasztási szerkezet átalakul: az alapvető gabonafélékről az állati termékek, a gyümölcsök, a zöldségek és a feldolgozott élelmiszerek irányába tolódik el. Kínában például a húsfogyasztás 1978 és 2008 között mintegy nyolcszorosára nőtt. Mivel egy kilogramm hús előállításához több kilogramm takarmánygabona szükséges, az étrendi átalakulás messze a puszta népességnövekedés által indokoltnál is nagyobb mértékben növeli a növényi mezőgazdaságra nehezedő nyomást. A globális átlagos egy főre jutó napi kalóriabevitel 1961-ben körülbelül 2250 kilokalória volt, 2007-re mintegy 2750-re emelkedett, 2050-re pedig várhatóan 3070 körüli értéket ér el. Az a tény, hogy egyre több ember egyre több -- és egyre erőforrás-igényesebb -- kalóriát fogyaszt, összetett és egymást erősítő nyomást gyakorol a világ agrárrendszereire.
+
+### 1.1.2 Földterületi és vízkészlet-korlátok
+
+A csapadékos növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély. A FAO becslései szerint a Föld szárazföldi felszínének több mint 75 százaléka alkalmatlan az öntözés nélküli szántóföldi növénytermesztésre, és mindössze mintegy 3,5 százaléka mentes a jelentős fizikai korlátoktól. 2009-ben a teljes szárazföldi terület mintegy 38 százalék
+mcp startup: no servers
+codex
+A szöveg állításait elsődleges forrásokhoz mérem, és közben a magyar változatban a fordítási/szövegezési hibákat is nézem. A cél most az, hogy csak igazolható tényhibákat és valódi nyelvi problémákat adjak vissza JSON-ban.
+🌐 Searching the web...
+🌐 Searched: UN World Population Prospects 2022 9.7 billion 2050 exceed 10 billion before end of century
+🌐 Searching the web...
+🌐 Searched: site:fao.org 75 percent land unsuitable for rainfed cropping 3.5 percent free of significant physical constraints pdf
+🌐 Searching the web...
+🌐 Searched: FAO state of the world's land and water resources 75 percent unsuitable for rainfed cropping 3.5 percent physical constraints
+🌐 Searching the web...
+🌐 Searched: 2009 38 percent of total land area was classified as agricultural less than one-third devoted to arable farming amounting to source FAO
+codex
+{"fixes":[{"language":"en","category":"factual_error","severity":"high","original":"The Food and Agriculture Organization (FAO) estimates that global food production will need to increase by at least 60 percent relative to 2012 levels to meet demand in 2050.","suggested":"The FAO's widely cited 2012 projection estimated that global agricultural production and consumption in 2050 would be about 60 percent higher than in 2005/07, not 2012. More recent FAO framing has also used a lower figure, around 50 percent more food, feed, and fibre by 2050 compared with 2012.","reason":"A '60 percent by 2050' FAO estimate exists, but its baseline is 2005/07 in the 2012 FAO paper, not 2012. Using 'relative to 2012 levels' mixes different FAO baselines and overstates the 2012-based comparison."},{"language":"hu","category":"mirror_translation","severity":"medium","original":"Ezek nem elvont számok: mögöttük konkrét emberek állnak, akiket táplálni, ruházni kell, és akiknek gazdaságot kell működtetniük.","suggested":"Ezek nem elvont számok: azt jelentik, hogy egyre több embert kell élelmezni és ruházni, miközben a gazdaságok működéséhez is több erőforrásra van szükség.","reason":"Az 'akiknek gazdaságot kell működtetniük' tükörfordítás-szerű, mert az angol 'economies that must be fueled' nem szó szerint az emberek cselekvésére utal. A javított változat természetesebb magyar megfogalmazás."},{"language":"hu","category":"terminology","severity":"medium","original":"A csapadékos növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.","suggested":"Az öntözés nélküli növénytermesztésre alkalmas földterületek kiterjedése meglepően csekély.","reason":"A 'rainfed agriculture' magyarul nem 'csapadékos növénytermesztés', hanem természetesebben 'öntözés nélküli' vagy 'csapadékra alapozott' növénytermesztés. Az eredeti forma hunglish hatású és terminológiailag pontatlan."}]}
+tokens used
+20,945

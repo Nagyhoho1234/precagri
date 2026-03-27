@@ -1,5 +1,230 @@
 {
   "chapter": "ch13",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 28,
+  "fixes": [
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A műtrágyázási kezelési tervek megpróbálják növelni, a változó dózisú vetés optimalizálni, a növényvédelem megvédeni, a gazdasági elemzés pedig nyereséget termelni belőle.",
+      "suggested": "A tápanyag-kijuttatási tervek a hozam növelését célozzák, a változó tőszámú vetés az optimalizálását, a növényvédelem a megóvását, a gazdasági elemzés pedig a jövedelmezőség javítását szolgálja.",
+      "reason": "A „műtrágyázási kezelési tervek” és a „változó dózisú vetés” nem természetes szakterminusok ebben a kontextusban; magyarul a „tápanyag-kijuttatási tervek” és a „változó tőszámú vetés” pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Térben explicit hozammérés nélkül a gazdálkodó csak a tábla átlagát ismerheti",
+      "suggested": "Térben részletezett hozammérés nélkül a gazdálkodó legfeljebb a tábla átlagos hozamát ismerheti",
+      "reason": "A „térben explicit” közvetlen angol tükörfordítás; magyar szaknyelvben a „térben részletezett” vagy „helyhez kötött” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "medium",
+      "original": "Ez az egyetlen szám semmit sem árul el arról, a tábla mely részei prosperálnak és melyek küszködnek",
+      "suggested": "Ez az egyetlen szám semmit sem árul el arról, a tábla mely részei teljesítenek jól, és melyek maradnak el attól",
+      "reason": "A „prosperálnak” ebben az agronómiai szövegben idegen hangzású és publicisztikai jellegű; a „teljesítenek jól” szakmailag és stilisztikailag tisztább."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Ez határozza meg, hol írhatók meg a változó dózisú kezelési tervek bizalommal, és hol marad túl nagy a bizonytalanság a differenciált kezelés indoklásához.",
+      "suggested": "Ez határozza meg, hol készíthetők megalapozottan változó dózisú kijuttatási tervek, és hol marad túl nagy a bizonytalanság a differenciált kezeléshez.",
+      "reason": "A „bizalommal” itt angolos szerkezet, a „kezelési tervek” túl általános; a „változó dózisú kijuttatási tervek” felel meg a bevett terminológiának."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A diagnosztikán túl a hozamtérképek közvetlen inputként szolgálnak a precíziós mezőgazdasági munkafolyamat számos későbbi lépéséhez.",
+      "suggested": "A diagnosztikán túl a hozamtérképek közvetlen bemenő adatként szolgálnak a precíziós mezőgazdasági munkafolyamat számos további lépéséhez.",
+      "reason": "Az „inputként” felesleges anglicizmus; a „bemenő adatként” természetesebb magyar szaknyelvi megoldás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "Jövedelmezőségi elemzésekbe táplálják, amelyek az agronómiai eredményeket gazdaságiakká alakítják.",
+      "suggested": "Jövedelmezőségi elemzésekben is felhasználják őket, amelyek az agronómiai eredményeket gazdasági mutatókká fordítják le.",
+      "reason": "A „táplálják” itt angol mintájú szóhasználat („feed into”); magyarul a „felhasználják” idiomatikus és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "A hozammérő nem egyetlen szenzor, hanem szenzorok rendszere, amelyek mindegyike más változót mér, és amelyek kimeneti jeleit a fülkében elhelyezett számítógép kombinálja a hozam folyamatos becslésévé, miközben az arató-cséplő gép halad a táblán.",
+      "suggested": "A hozammérő nem egyetlen szenzor, hanem több szenzorból álló rendszer: az egyes szenzorok eltérő változókat mérnek, jeleiket pedig a fülkében elhelyezett fedélzeti számítógép egyesíti, hogy a kombájn haladása közben folyamatos hozambecslést adjon.",
+      "reason": "Az eredeti mondat erősen angolos szerkezetű, túlterhelt és részben tükörfordítás. Az „arató-cséplő gép” itt indokolatlanul nehézkes; a szaknyelvben a „kombájn” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "### A fülkében lévő kijelző és adatnaplózó",
+      "suggested": "### A fülkében lévő kijelző és adatgyűjtő",
+      "reason": "Az „adatnaplózó” érthető, de ebben a műszaki kontextusban a „fedélzeti kijelző és adatgyűjtő” vagy „adatgyűjtő egység” a természetesebb magyar szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "A megjelenítésen túl a fülkei egység kezeli a kalibrációs rutinokat, lehetővé teszi a kezelő számára a tábla- és növénynevek, valamint a metaadatok -- vágóasztal szélesség, szállítmányazonosítók, fajtanevek -- bevitelét.",
+      "suggested": "A megjelenítésen túl a fülkében elhelyezett egység kezeli a kalibrálási műveleteket, és lehetővé teszi a kezelő számára a táblanevek, a növénytípusok, valamint az olyan metaadatok megadását, mint a vágóasztal szélessége, a rakományazonosítók és a fajta neve.",
+      "reason": "A „fülkei egység” magyartalan; a „növénynevek” félrefordítás, mert az angol „crop types” inkább „növénytípusok” vagy „kultúrák”. A felsorolás nyelvtanilag is tisztább így."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Bár a haladási sebesség alternatívaként radarszenzorról vagy keréktengely-forgásszámlálóról is származhat, a GNSS-alapú sebesség előnye, hogy nem befolyásolja a kerékcsúszás sáros vagy laza talajban.",
+      "suggested": "Bár a haladási sebesség radarszenzorból vagy kerékfordulat-érzékelőből is származhat, a GNSS-alapú sebesség előnye, hogy független a kerékcsúszástól sáros vagy laza talajon.",
+      "reason": "Az eredeti mondat logikailag hibás: nem a GNSS-sebesség „befolyásolja” a kerékcsúszást, hanem a kerékcsúszás nem torzítja a GNSS-alapú sebességmérést."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Ez az eltolás, a szemtermés vágóasztaltól a cséplőszerkezeten át a tömegáram-szenzorig tartó szállítási időkéséssel együtt, meghatározza, hogy minden egyes hozammérés milyen pontosan rendelődik a helyes táblapozícióhoz.",
+      "suggested": "Ez az eltolás, valamint a szemtermés vágóasztaltól a cséplőszerkezeten át a tömegáram-szenzorig tartó haladási idejéből adódó késés együtt határozza meg, hogy az egyes hozammérési értékek milyen pontosan rendelhetők a megfelelő térbeli pozícióhoz a táblán.",
+      "reason": "A „táblapozíció” természetellenes, a „szállítási időkésés” pedig nehézkes tükörfordítás. A javított változat szakmailag és stilárisan pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az **ütközőlemezek** a leggyakoribb tömegáram-szenzorok a gabonavágó kombájnokban. Az ütközőlemez egy kis acéllemez, amely a tisztamagelevátor teteje közelében van felszerelve.",
+      "suggested": "Az **ütközőlemezes érzékelők** a leggyakoribb tömegáram-szenzorok a gabonakombájnokban. Az ütközőlemez egy kis acéllemez, amely a tisztamag-elevátor felső része közelében van felszerelve.",
+      "reason": "A „gabonavágó kombájn” nem bevett magyar szakkifejezés; a „gabonakombájn” a természetes forma. A „tisztamagelevátor” helyett a kötőjeles „tisztamag-elevátor” a szabályosabb és jobban olvasható alak."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Ahogy a szemtermést az elevátorlapátok felfelé szállítják és a szállítószalag tetejéről leröpítik, az a lemeznek ütközik.",
+      "suggested": "Ahogy a szemtermést az elevátorlapátok felfelé szállítják, majd az elevátor felső végén kivetik, a szemek az ütközőlemeznek csapódnak.",
+      "reason": "Itt nem „szállítószalagról” van szó, hanem elevátorról. A jelenlegi fordítás műszakilag pontatlan."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A mért erő az becsült sebességgel kombinálva tömegáramot ad.",
+      "suggested": "A mért erő a becsült sebességgel együtt számítható át tömegárammá.",
+      "reason": "Az „az becsült” nyelvtanilag hibás, a teljes szerkezet pedig magyartalan."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "A nyaláb takarásban és szabadon töltött ideje közötti arány arányos az áthaladó anyag térfogatával.",
+      "suggested": "Az, hogy a fénynyaláb az idő mekkora részében takart, arányos az áthaladó anyag térfogatával.",
+      "reason": "Az eredeti mondat tükörfordítás-szerű és nehezen olvasható; a javított változat természetesebb magyar műszaki szöveg."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "A szenzorok energianyalábokat bocsátanak ki, amelyek megvilágítják az áramló anyag sugárát; a visszavert energia mennyisége a csatornában lévő anyag sűrűségével nő.",
+      "suggested": "A szenzorok energianyalábokat bocsátanak ki, amelyek áthaladnak az anyagáramon; a visszavert energia mennyisége a csatornában lévő anyag sűrűségének növekedésével nő.",
+      "reason": "Az „áramló anyag sugara” hibás tükörfordítás; itt az angol „stream of material” jelentése „anyagáram” vagy „anyagáramlás”."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "Az adagolócsiga aljára szerelve egy lapátkerék szabályozott sebességgel forog.",
+      "suggested": "A kirakócsiga alsó részén elhelyezett lapátkerék szabályozott sebességgel forog.",
+      "reason": "A „loading auger” ebben a kombájnos kontextusban nem „adagolócsiga”, hanem inkább „kirakócsiga” vagy „ürítőcsiga”; az eredeti magyar változat félrevezető lehet."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "low",
+      "original": "On a grain combine, optical sensors measure the volume of grain on each elevator paddle.",
+      "suggested": "On a grain combine, optical sensors can estimate the volume of grain being carried by the elevator paddles as material passes through the sensing zone.",
+      "reason": "The original wording is too absolute and overly specific. Optical systems generally infer flow or occupied volume in the sensing area rather than directly measuring a fixed volume 'on each elevator paddle' in all implementations."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "On cotton harvesters, a **fan speed sensor** measures air velocity through the conveyance duct to improve the accuracy of material flow estimates.",
+      "suggested": "On cotton harvesters, a **fan speed sensor** measures fan RPM; that signal is then used to infer or stabilize estimates of air-conveyed material flow through the duct.",
+      "reason": "A fan speed sensor directly measures rotational speed, not duct air velocity. Air velocity is inferred from fan operation and system characteristics, so the original wording is technically too direct."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "high",
+      "original": "mivel a gabonát szabványos nedvességszinten kereskedik és jelentik",
+      "suggested": "mivel a gabonával szabványos nedvességtartalomra átszámítva kereskednek, és így is jelentik",
+      "reason": "Az eredeti mondat tükörfordítás és magyartalan; hiányzik az alanyos, természetes magyar szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "a piaci nedvesség egyenértékű tömegére kell átszámítania",
+      "suggested": "a piaci nedvességtartalomra átszámított egyenértékű tömegre kell átszámítania",
+      "reason": "A magyar szaknyelvben a „piaci nedvességtartalomra átszámított tömeg” a természetesebb és pontosabb megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "eltolva az alkalmazott feszültség és az áram közötti fáziskapcsolatot",
+      "suggested": "megváltoztatva az alkalmazott feszültség és az áram közötti fázisviszonyt",
+      "reason": "A „fáziskapcsolat” itt nem természetes műszaki magyar; a „fázisviszony” a bevett szakkifejezés."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "ahol a gabonaáram egy részét mintázza",
+      "suggested": "ahol a gabonaáram egy részéből mintát vesz",
+      "reason": "A „mintázza” ebben a jelentésben hunglish; magyarul itt a „mintát vesz” természetes."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "potenciométer vagy elektronikus kapcsoló az adagolóházon",
+      "suggested": "potenciométer vagy elektronikus kapcsoló a ferdefelhordóházon",
+      "reason": "A combine feeder house szokásos magyar megfelelője a „ferdefelhordóház”, nem az „adagolóház”."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "Ez kritikus fontosságú az adatgyűjtés elindításához és leállításához a táblamenetszélek és a fordulók határán",
+      "suggested": "Ez alapvető az adatgyűjtés elindításához és leállításához a menetek végén és a táblavégi fordulókban",
+      "reason": "A „táblamenetszélek” nem természetes magyar szakmai kifejezés; a mondat szórendje és szóválasztása is nehézkes."
+    },
+    {
+      "language": "hu",
+      "category": "mistranslation",
+      "severity": "high",
+      "original": "Gyapotszedő gépeken a **ventilátorsebesség-érzékelő** a szállítócsatorna légáramlási sebességét méri",
+      "suggested": "Gyapotszedő gépeken a **ventilátorsebesség-érzékelő** a ventilátor fordulatszámát méri",
+      "reason": "A forrásszöveg műszakilag is pontatlan: a szenzor közvetlenül a ventilátor fordulatszámát méri, nem a légáramlási sebességet."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "a vágóasztal szélességet",
+      "suggested": "a vágóasztal-szélességet",
+      "reason": "Összetett főnév, kötőjellel természetesebb és egyértelműbb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "low",
+      "original": "Egy jellemző szójababaratási adatrekord",
+      "suggested": "Egy jellemző szójabetakarítási adatrekord",
+      "reason": "Elírás: „szójababaratási” helyett „szójabetakarítási”."
+    }
+  ]
 }

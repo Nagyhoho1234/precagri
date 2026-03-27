@@ -1,0 +1,25 @@
+=== ch03: 12 section-chunks ===
+  [1/12] \newpage — 1 EN + 2 HU fixes
+  [2/12] 3.1 From Gut Feeling to Data-Driven Decisions — 3 EN + 7 HU fixes
+  [3/12] 3.2 Types of Agricultural Data — 3 EN + 5 HU fixes
+  QUOTA HIT at chunk 4. Stopping ch03.
+=== ch03 done: 21 fixes (7 EN, 14 HU) ===
+
+=== ch04: 13 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch04.
+=== ch04 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run
+on the Farm — 3 EN + 6 HU fixes
+  [8/12] 3.5 Cloud Computing and Edge Processing — 2 EN + 8 HU fixes
+  [9/12] 3.6 Big Data Analytics for Agriculture — 3 EN + 9 HU fixes
+  [10/12] 3.7 Data Standards, Interoperability, and Ownershi — 2 EN + 5 HU fixes
+  [11/12] 3.7 Data Standards, Interoperability, and Ownershi — 1 EN + 9 HU fixes
+  QUOTA HIT at chunk 12. Stopping ch03.
+=== ch03 done: 81 fixes (19 EN, 62 HU) ===
+
+=== ch04: 13 section-chunks ===
+  QUOTA HIT at chunk 1. Stopping ch04.
+=== ch04 done: 0 fixes (0 EN, 0 HU) ===
+
+Done. Review: python scripts/apply_lector_fixes.py --dry-run

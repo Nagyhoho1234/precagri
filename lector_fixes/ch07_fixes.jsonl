@@ -1,5 +1,166 @@
 {
   "chapter": "ch07",
-  "total_issues": 0,
-  "fixes": []
+  "total_issues": 20,
+  "fixes": [
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "how corrections sharpen that knowledge from meters to millimeters",
+      "suggested": "how corrections sharpen that knowledge from meters to centimeters",
+      "reason": "In precision agriculture, practical GNSS correction services typically improve accuracy from meter level to sub-meter or centimeter level. Millimeter-level accuracy is not a realistic general claim for routine field guidance and overstates typical agricultural performance."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "high",
+      "original": "hogyan javítják a korrekciós módszerek a méterszintű pontosságot milliméteres szintre",
+      "suggested": "hogyan javítják a korrekciós módszerek a méteres pontosságot centiméteres szintre",
+      "reason": "Szakterületileg pontosabb: a precíziós mezőgazdaságban a gyakorlati GNSS/RTK alkalmazások jellemzően centiméteres, nem általánosan milliméteres pontosságot adnak."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "hogyan vezetik a vezetési rendszerek a gépeket láthatatlan nyomvonalak mentén",
+      "suggested": "hogyan irányítják a kormányzási rendszerek a gépeket láthatatlan nyomvonalak mentén",
+      "reason": "A „vezetési rendszerek” tükörfordítás-szerű és bizonytalan. A mezőgazdasági szaknyelvben a „kormányzási rendszerek” vagy „automata kormányzási rendszerek” természetesebb."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Egy olyan alkalmazási térkép, amely az egyik zónában hektáronként 150, a szomszédos zónában 100 kilogramm nitrogént ír elő",
+      "suggested": "Egy olyan kijuttatási térkép, amely az egyik zónában hektáronként 150, a szomszédos zónában pedig 100 kilogramm nitrogént ír elő",
+      "reason": "Az „alkalmazási térkép” nem bevett precíziós mezőgazdasági szakkifejezés; a „kijuttatási térkép” vagy „előírástérkép” a megfelelő terminus."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "minden talajtípusnak a kontúrjai",
+      "suggested": "minden talajfoltnak megvannak a maga lehatárolható mintázatai",
+      "reason": "A „talajtípusnak a kontúrjai” angolos, képszerű, de magyarul szakmailag és stilárisan kevésbé természetes megfogalmazás."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "az összkidobás igen jelentőssé válik",
+      "suggested": "az összesített veszteség igen jelentőssé válik",
+      "reason": "Az „összkidobás” magyarul darabos és nem szakszerű; az „összesített veszteség” természetesebb és pontosabb."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "The Global Positioning System, developed by the United States Department of Defense beginning in the 1970s and reaching full operational capability in 1993, was the first GNSS to become widely available for civilian use.",
+      "suggested": "The Global Positioning System, developed by the United States Department of Defense beginning in the 1970s, reached initial operational capability in 1993 and full operational capability in 1995, and was the first GNSS to become widely available for civilian use.",
+      "reason": "1993 was the GPS initial operational capability (IOC), not full operational capability (FOC); FOC was achieved in 1995."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "A globális helymeghatározó rendszert (GPS) az Egyesült Államok Védelmi Minisztériuma fejlesztette ki az 1970-es évektől kezdve, és 1993-ban érte el a teljes üzemi készültséget.",
+      "suggested": "A globális helymeghatározó rendszert (GPS) az Egyesült Államok Védelmi Minisztériuma fejlesztette ki az 1970-es évektől kezdve; 1993-ban érte el a kezdeti működőképességet, a teljes üzemi készültséget pedig 1995-ben.",
+      "reason": "A magyar szöveg ugyanazt a történeti pontatlanságot ismétli: 1993 IOC, 1995 FOC."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Newer GLONASS satellites are transitioning to CDMA signals as well, which simplifies receiver design and improves interoperability with GPS.",
+      "suggested": "Newer GLONASS-K satellites add CDMA signals alongside the legacy FDMA signals, which improves interoperability with GPS while maintaining compatibility with the traditional GLONASS signal structure.",
+      "reason": "A GLONASS nem egyszerűen FDMA-ról CDMA-ra \"tér át\"; a korszerűbb műholdak CDMA-jeleket is adnak a hagyományos FDMA-jelek mellett."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "medium",
+      "original": "Az újabb GLONASS-műholdak már szintén CDMA-jelekre térnek át, ami egyszerűsíti a vevő felépítését és javítja a GPS-szel való együttműködést.",
+      "suggested": "Az újabb GLONASS-K műholdak a hagyományos FDMA-jelek mellett CDMA-jeleket is sugároznak, ami javítja a GPS-szel való együttműködést.",
+      "reason": "A magyar mondat is túl leegyszerűsítő: nem teljes átállásról, hanem párhuzamos jelstruktúráról van szó."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "valamint egy időkódot, amelyből a vevő kiszámítja a saját maga és a műhold közötti távolságot.",
+      "suggested": "valamint egy mérőkódot, amelynek alapján a vevő meghatározza a saját maga és a műhold közötti távolságot.",
+      "reason": "Az „időkód” itt pontatlan, kissé tükörfordítás-szerű megoldás; GNSS-környezetben a „mérőkód” vagy „kódsorozat” természetesebb és szakmailag pontosabb."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "A kettő közötti csekély késleltetés megadja, mennyi ideig tartott a jelnek az utat megtenni.",
+      "suggested": "A kettő közötti csekély késleltetés megmutatja, mennyi idő alatt jutott el a jel a műholdtól a vevőig.",
+      "reason": "A „a jelnek az utat megtenni” tükörfordítás-ízű, magyarul nehézkes szerkezet."
+    },
+    {
+      "language": "hu",
+      "category": "word_order",
+      "severity": "medium",
+      "original": "A negyedik műhold jelére a vevő belső órájának időhibáját kell korrigálni, mivel az messze nem olyan pontos, mint a műholdakon lévő atomórák.",
+      "suggested": "A negyedik műhold jele a vevő belső órájának időhibája miatti eltérés korrigálásához szükséges, mivel ez az óra messze nem olyan pontos, mint a műholdakon működő atomórák.",
+      "reason": "Az eredeti mondat szórendje és vonzata magyarul esetlen; a javított változat világosabban adja vissza az ok-okozati viszonyt."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "low",
+      "original": "így biztosítva a vezetési és vezérlőrendszerek számára szükséges valós idejű koordináta-áramot.",
+      "suggested": "így biztosítva a kormányzási és gépvezérlő rendszerek számára szükséges, folyamatos valós idejű koordinátaadatokat.",
+      "reason": "A „koordináta-áram” hunglish jellegű, a „vezetési és vezérlőrendszerek” pedig ebben a mezőgazdasági műszaki kontextusban kevésbé természetes, mint a „kormányzási és gépvezérlő rendszerek”."
+    },
+    {
+      "language": "en",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "BeiDou's completed constellation comprises 30 satellites providing global coverage, with additional regional satellites enhancing accuracy in Asia.",
+      "suggested": "BeiDou's BDS-3 global constellation is nominally composed of 30 satellites that provide global coverage: 24 in medium Earth orbit, 3 in geostationary orbit, and 3 in inclined geosynchronous orbit. The GEO and IGSO satellites are part of that 30-satellite architecture and strengthen coverage over the Asia-Pacific region.",
+      "reason": "This sentence is misleading because the regional GEO/IGSO satellites are not additional to the 30-satellite global constellation; they are part of it."
+    },
+    {
+      "language": "hu",
+      "category": "technical_inaccuracy",
+      "severity": "high",
+      "original": "A BeiDou teljes konstellációja 30 műholdból áll, amelyek globális lefedettséget nyújtanak, és további regionális műholdak növelik a pontosságot Ázsiában.",
+      "suggested": "A BeiDou BDS-3 globális konstellációja névlegesen 30 műholdból áll: 24 közepes Föld körüli pályán keringő, 3 geostacionárius és 3 ferde geoszinkron műholdból. A geostacionárius és ferde geoszinkron műholdak nem ezen felül értendők, hanem a 30 műholdas rendszer részei, és az ázsiai-csendes-óceáni térségben javítják a lefedettséget.",
+      "reason": "A magyar szöveg ugyanazt a műszaki pontatlanságot ismétli meg: azt sugallja, hogy a regionális műholdak a 30 műholdon felül vannak, holott azok a névleges BDS-3 konstelláció részei."
+    },
+    {
+      "language": "hu",
+      "category": "mirror_translation",
+      "severity": "medium",
+      "original": "Szabadon elérhető Nyílt Szolgáltatása egy méternél jobb vízszintes pontossággal céloz.",
+      "suggested": "A szabadon elérhető Open Service célja az egy méternél jobb vízszintes pontosság biztosítása.",
+      "reason": "A „pontossággal céloz” tükörfordításos és magyartalan; a „célja ... biztosítása” természetesebb szaknyelvi megfogalmazás."
+    },
+    {
+      "language": "en",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "A typical accuracy specification for an RTK system might be expressed as \"2 cm + 5 ppm,\" meaning the fundamental accuracy is 2 centimeters when the rover is very close to the base station, degrading by 5 centimeters for every 10 kilometers of separation. In practical terms, RTK accuracy degrades by approximately 1 centimeter per 10 kilometers of baseline distance.",
+      "suggested": "A typical accuracy specification for an RTK system might be expressed as \"2 cm + 5 ppm,\" meaning the fundamental accuracy is 2 centimeters when the rover is very close to the base station, degrading by 5 centimeters for every 10 kilometers of separation.",
+      "reason": "The last sentence contradicts the stated 5 ppm specification. A 5 ppm term equals 5 mm/km, i.e. 5 cm over 10 km, not 1 cm over 10 km."
+    },
+    {
+      "language": "hu",
+      "category": "factual_error",
+      "severity": "high",
+      "original": "Egy RTK-rendszer jellemző pontossági specifikációja lehet például „2 cm + 5 ppm\", ami azt jelenti, hogy az alappontosság 2 centiméter, amikor a rover nagyon közel van a bázisállomáshoz, és minden 10 kilométeres távolságnövekedéssel 5 centiméterrel romlik. A gyakorlatban az RTK pontossága 10 kilométerenként körülbelül 1 centiméterrel csökken.",
+      "suggested": "Egy RTK-rendszer jellemző pontossági specifikációja lehet például „2 cm + 5 ppm”, ami azt jelenti, hogy az alappontosság 2 centiméter, amikor a rover nagyon közel van a bázisállomáshoz, és minden 10 kilométeres bázistávolság-növekedéssel 5 centiméterrel romlik.",
+      "reason": "A második mondat számszerűen ellentmond az előzőnek: 5 ppm = 5 mm/km, vagyis 10 km-en 5 cm, nem 1 cm."
+    },
+    {
+      "language": "hu",
+      "category": "terminology",
+      "severity": "medium",
+      "original": "Ezt a geometriai minőséget a DOP (Dilution of Precision – pontosságromlási) mutatóval számszerűsítik.",
+      "suggested": "Ezt a geometriai minőséget a DOP (Dilution of Precision) mutatóval számszerűsítik.",
+      "reason": "A „pontosságromlási” forma magyartalan és nem bevett szakkifejezés. Itt célszerű a rövidítést angolul meghagyni, ahogy a megadott terminológiai szabály is kéri."
+    }
+  ]
 }

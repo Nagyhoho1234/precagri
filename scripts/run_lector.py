@@ -107,13 +107,16 @@ def call_codex(prompt_text, user_msg):
 
 def extract_fixes(raw):
     """Extract JSON fixes from codex response."""
-    matches = list(re.finditer(r'\{[^{}]*"fixes"\s*:\s*\[.*?\]\s*\}', raw, re.DOTALL))
-    if matches:
+    # Find all {"fixes":[...]} blocks
+    for m in re.finditer(r'\{"fixes":\[.*?\]\}', raw, re.DOTALL):
         try:
-            data = json.loads(matches[-1].group())
-            return data.get('fixes', [])
+            data = json.loads(m.group())
+            fixes = data.get('fixes', [])
+            # Skip empty fixes and template/example blocks
+            if fixes and not any('...' in str(f.get('original','')) for f in fixes):
+                return fixes
         except json.JSONDecodeError:
-            pass
+            continue
     return []
 
 def process_chapter(ch_num, prompt):
