@@ -14,10 +14,10 @@ Modeled after the hidroinformatics project at `c:\maidment_hidroGIS\`.
 - **scripts/** — Build, translate, ingest utilities
 
 ## Content Rules
-- Writing style: prose, textbook-depth (~8000+ words/chapter), accessible to wide audience
+- Writing style: prose, textbook-depth, as long as the topic requires (no word limit), accessible to wide audience
 - Target: university students, farmers, agronomists, tech professionals, policy makers
 - RAG-optimized: self-contained sections, clear H2/H3 headings, ~1000-1500 word chunks
-- Bilingual: English first, then Hungarian translation (hunglish acceptable)
+- Bilingual: English first, then HIGH-QUALITY Hungarian translation (hunglish is NOT acceptable — requires multi-pass lection with domain-specific terminology review; the hidroinformatics project needed 3+ GPT passes and was still terrible)
 - Figures: use `<!-- FIGURE X.Y: PROMPT -->` placeholders for future image generation
 - Equations: use LaTeX notation within `$...$` or `$$...$$`
 - Hungarian EOV coordinates: identify by VALUE RANGE (Northing 0-400k, Easting 400k-1M)
