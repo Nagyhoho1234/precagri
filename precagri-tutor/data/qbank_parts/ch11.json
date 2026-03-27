@@ -1,170 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 11 (11.1 The Concept of Variable Rate Application): A spinner-disc dry fertilizer spreader, with its wide and overlapping throw pattern, may only be able to change rates meaningfully at resolutions of _______ metres or more.",
+    "question": "According to Section 11.1, what is the main purpose of Variable Rate Technology (VRT)?",
     "options": [
-      "A) 90 m",
-      "B) 22 m",
-      "C) 45 m",
-      "D) 30 m"
+      "A) To make all parts of a field receive identical input rates",
+      "B) To apply inputs at rates that change according to spatial variability in the field",
+      "C) To replace all agronomic decision making with automation",
+      "D) To eliminate the need for soil and crop data"
+    ],
+    "correct": "B",
+    "explanation": "Section 11.1 explains that VRT allows seeds, fertilizers, pesticides, and water to be applied at rates that vary across the field in response to spatial variability.",
+    "chapter_num": 11
+  },
+  {
+    "type": "mcq",
+    "question": "Why does uniform field-wide application often reduce both profit and environmental performance? (Section 11.1)",
+    "options": [
+      "A) Because it always increases labour costs beyond the value of the crop",
+      "B) Because it ignores weather entirely",
+      "C) Because it under-applies in high-potential areas and over-applies in low-potential areas",
+      "D) Because it prevents the use of GNSS"
+    ],
+    "correct": "C",
+    "explanation": "The chapter states that uniform management inherently under-applies inputs in the most productive parts of a field and over-applies them in the least productive parts.",
+    "chapter_num": 11
+  },
+  {
+    "type": "mcq",
+    "question": "Which of the following is NOT one of the three practical requirements of variable rate application listed in Section 11.1?",
+    "options": [
+      "A) Spatial information about the factor being managed",
+      "B) An agronomic decision rule that converts information into rates",
+      "C) Equipment capable of changing rate on the fly",
+      "D) A requirement that all decisions be made from satellite imagery only"
     ],
     "correct": "D",
-    "explanation": "A spinner-disc dry fertilizer spreader, with its wide and overlapping throw pattern, may only be able to change rates meaningfully at resolutions of 30 metres or more."
+    "explanation": "Section 11.1 lists spatial information, a decision rule, and responsive equipment as the three requirements. It does not require satellite imagery specifically.",
+    "chapter_num": 11
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 11 (11.5 Variable Rate Spraying and Weed Management): The chemical savings from such targeted application can be enormous -- studies have shown reductions in herbicide use of _______ to 90 per cent in fields with patchy weed distributions.",
+    "question": "In Section 11.1, what mainly determines the spatial resolution at which VRA can be practiced?",
     "options": [
-      "A) 30 t",
-      "B) 45 t",
-      "C) 60 t",
-      "D) 120 t"
+      "A) Only the size of the farm",
+      "B) The equipment's ability to change rates meaningfully and the economics of the variability",
+      "C) Only the crop species grown",
+      "D) The number of workers available"
     ],
-    "correct": "C",
-    "explanation": "The chemical savings from such targeted application can be enormous -- studies have shown reductions in herbicide use of 60 to 90 per cent in fields with patchy weed distributions."
+    "correct": "B",
+    "explanation": "The chapter notes that achievable resolution depends on equipment capability, while economically worthwhile resolution depends on variability structure, technology cost, and input price.",
+    "chapter_num": 11
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 11 (Agronomic Evaluation): Sensor-based VRT nitrogen systems have consistently shown improvements in nitrogen use efficiency of _______ to 20 per cent relative to uniform applications, with the magnitude of improvement depending on the degree of within-field variability.",
+    "question": "Which example from Section 11.1 best illustrates very fine-scale control?",
     "options": [
-      "A) 30 t",
-      "B) 15 t",
-      "C) 10 t",
-      "D) 2 t"
+      "A) A spinner-disc dry fertilizer spreader changing rates at 30 m or more",
+      "B) A planter with individual row-unit electric drives changing seeding rate row by row",
+      "C) A field-average soil test used for one fertilizer recommendation",
+      "D) A single herbicide concentration sprayed from boundary to boundary"
     ],
-    "correct": "C",
-    "explanation": "Sensor-based VRT nitrogen systems have consistently shown improvements in nitrogen use efficiency of 10 to 20 per cent relative to uniform applications, with the magnitude of improvement depending on the degree of within-field variability."
+    "correct": "B",
+    "explanation": "The text specifically notes that a modern planter with individual row-unit electric drives can change seeding rate from one row to the next within a fraction of a second.",
+    "chapter_num": 11
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 11 (Phosphorus, Potassium, and Lime): Grid sampling at intervals of _______ to 1 hectare provides a direct measurement of nutrient status at each grid cell.",
+    "question": "What is the defining feature of map-based VRT in Section 11.2.1?",
     "options": [
-      "A) 0.2 t",
-      "B) 0.8 t",
-      "C) 0.4 t",
-      "D) 0.6 t"
+      "A) Rates are computed entirely from sensors during application",
+      "B) All information gathering and decision making occur before entering the field",
+      "C) It does not use GNSS position information",
+      "D) It cannot integrate multiple data layers"
+    ],
+    "correct": "B",
+    "explanation": "Map-based VRT relies on a pre-made prescription map, so the analysis and rate assignment are completed before field operation begins.",
+    "chapter_num": 11
+  },
+  {
+    "type": "mcq",
+    "question": "Which combination of data layers is presented in Section 11.2.1 as possible inputs for a prescription map?",
+    "options": [
+      "A) Soil nutrient maps, yield maps, vegetation indices, and ECa surveys",
+      "B) Only rainfall records and tractor fuel use",
+      "C) Only seed company recommendations",
+      "D) Livestock weight records and grain prices"
+    ],
+    "correct": "A",
+    "explanation": "Section 11.2.1 lists soil nutrient maps, previous yield maps, satellite-derived vegetation indices, and apparent soil electrical conductivity surveys as examples.",
+    "chapter_num": 11
+  },
+  {
+    "type": "mcq",
+    "question": "What is one major advantage of map-based VRT noted in Section 11.2.1?",
+    "options": [
+      "A) It automatically adjusts to every in-season change without prior data",
+      "B) It eliminates the need for agronomic expertise",
+      "C) It allows careful human review of the prescription before application",
+      "D) It works without any controller or actuators"
     ],
     "correct": "C",
-    "explanation": "Grid sampling at intervals of 0.4 to 1 hectare provides a direct measurement of nutrient status at each grid cell."
+    "explanation": "The chapter highlights that map-based VRT allows integration of many data sources and careful human review before application.",
+    "chapter_num": 11
+  },
+  {
+    "type": "mcq",
+    "question": "What is a key limitation of map-based VRT according to Section 11.2.1?",
+    "options": [
+      "A) It cannot produce documented plans",
+      "B) It may not reflect changes that occur between data collection and application",
+      "C) It does not require GIS software",
+      "D) It cannot use yield maps"
+    ],
+    "correct": "B",
+    "explanation": "The text explains that conditions may change after the data are collected, so a pre-made prescription may become outdated.",
+    "chapter_num": 11
+  },
+  {
+    "type": "mcq",
+    "question": "In sensor-based VRT, what role do mounted sensors play? (Section 11.2.2)",
+    "options": [
+      "A) They replace the need for any controller algorithm",
+      "B) They collect continuous measurements used to compute rates in real time",
+      "C) They are used only after application to make as-applied maps",
+      "D) They are limited to measuring soil texture before planting"
+    ],
+    "correct": "B",
+    "explanation": "Section 11.2.2 states that sensors mounted on the machine take continuous measurements, and the controller algorithm uses them to compute desired rates in real time.",
+    "chapter_num": 11
+  },
+  {
+    "type": "mcq",
+    "question": "Which sensing application is identified as a best-known commercial example of sensor-based VRT? (Section 11.2.2)",
+    "options": [
+      "A) Optical crop-canopy sensors for in-season nitrogen management",
+      "B) Manual weed scouting for post-season reports",
+      "C) Grain moisture sensors in storage bins",
+      "D) Weather stations used only for annual summaries"
+    ],
+    "correct": "A",
+    "explanation": "The chapter specifically identifies optical crop-canopy sensors used for in-season nitrogen management as a leading commercial example.",
+    "chapter_num": 11
+  },
+  {
+    "type": "mcq",
+    "question": "Why is sensor-based VRT described as particularly well suited to nitrogen management? (Section 11.2.2)",
+    "options": [
+      "A) Because nitrogen status changes rapidly during the season and is hard to predict from pre-season samples alone",
+      "B) Because nitrogen never leaches or volatilises",
+      "C) Because nitrogen rates do not require algorithms",
+      "D) Because nitrogen can only be applied with satellite guidance"
+    ],
+    "correct": "A",
+    "explanation": "The text notes that crop nitrogen status changes rapidly during the growing season and is difficult to predict from pre-season soil samples alone.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "If precision agriculture is the philosophy of managing spatial and temporal variability, then VRT is the mechanism that translates that philosophy into physical action on the ground.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section 'Chapter 11: Variable Rate Technology'."
+    "question": "Section 11.1 states that VRT is the mechanism that turns the philosophy of precision agriculture into physical action in the field.",
+    "correct_answer": true,
+    "explanation": "The chapter explicitly contrasts precision agriculture as the philosophy and VRT as the mechanism for acting on variability.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 11.4 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section 'Nitrogen'."
+    "question": "Uniform application is described as adequate because most fields are naturally uniform over short distances.",
+    "correct_answer": false,
+    "explanation": "The opening of the chapter emphasizes that fields are anything but uniform, with substantial variation over short distances.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "Together, these technologies ensure that the seeds delivered by a variable-rate prescription actually establish uniformly, which is a prerequisite for realising the agronomic benefit of VRS.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section '11.3 Variable Rate Seeding'."
+    "question": "One economic justification for VRA is that it reallocates inputs from areas of diminishing returns to areas of increasing returns.",
+    "correct_answer": true,
+    "explanation": "Section 11.1 presents this as a central economic argument for variable rate application.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "A field where the variable-rate prescription reduces total nitrogen by 10 per cent without reducing yield, for example, may save enough in fertiliser cost to cover the annual cost of the sensing system and data processing.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section 'Economic Evaluation'."
+    "question": "According to Section 11.1, reducing unnecessary applications can help reduce leaching, runoff, volatilisation, and off-target movement.",
+    "correct_answer": true,
+    "explanation": "These environmental benefits are listed directly in the chapter.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "*Agronomy Journal* 102:71--84.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section 'References'."
+    "question": "A field can practice VRA even if there is no information about spatial variability, as long as the applicator has GNSS.",
+    "correct_answer": false,
+    "explanation": "Spatial information is one of the three practical requirements of VRA.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "Critical information such as ground speed and position is sent at high frequency -- typically ten times per second -- while less urgent data may be sent once per second or less.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section 'ISOBUS: The Universal Language'."
+    "question": "Section 11.1 suggests that all VRA equipment can operate meaningfully at sub-metre resolution.",
+    "correct_answer": false,
+    "explanation": "The chapter explains that resolution depends on equipment; for example, spinner-disc spreaders may only manage about 30 m or more.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 11.7 -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section 'From Zones to Rates'."
+    "question": "A pulse-width-modulated sprayer may adjust application at the individual nozzle level if the sensing system supports it.",
+    "correct_answer": true,
+    "explanation": "This is given as an example of high-resolution control in Section 11.1.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "*Transactions of the ASABE* 51(2):385--390.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section 'References'."
+    "question": "Map-based and sensor-based VRT are presented as mutually exclusive systems that cannot be combined.",
+    "correct_answer": false,
+    "explanation": "Section 11.2 says many modern systems combine both approaches.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "The key components of this chain are the GNSS receiver, the task controller, the rate controller or electronic control unit (ECU), and the actuators.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section '11.8 Equipment, Controllers, and ISOBUS'."
+    "question": "In map-based VRT, the controller uses GNSS position to look up the prescribed rate for the machine's current location.",
+    "correct_answer": true,
+    "explanation": "This is a core operational step described in Section 11.2.1.",
+    "chapter_num": 11
   },
   {
     "type": "true_false",
-    "question": "*Agronomy Journal* 103:1683--1691.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 11, section 'References'."
+    "question": "One advantage of map-based VRT is that it creates a documented plan that can later be compared with an as-applied map.",
+    "correct_answer": true,
+    "explanation": "The chapter lists this as one of the advantages of the map-based approach.",
+    "chapter_num": 11
+  },
+  {
+    "type": "true_false",
+    "question": "A nitrogen prescription based on pre-season soil samples can perfectly account for mineralisation during a warm, wet spring.",
+    "correct_answer": false,
+    "explanation": "The text uses this as an example of why map-based prescriptions may become outdated.",
+    "chapter_num": 11
+  },
+  {
+    "type": "true_false",
+    "question": "Sensor-based VRT eliminates the need for any algorithm because the sensor directly sets the rate mechanically.",
+    "correct_answer": false,
+    "explanation": "The chapter states that sensor data feed into an algorithm running on the controller, which computes the desired rate.",
+    "chapter_num": 11
+  },
+  {
+    "type": "true_false",
+    "question": "Optical crop-canopy sensors typically measure reflectance in the red and near-infrared wavelengths.",
+    "correct_answer": true,
+    "explanation": "Section 11.2.2 identifies these spectral regions as typical inputs for vegetation indices such as NDVI.",
+    "chapter_num": 11
+  },
+  {
+    "type": "true_false",
+    "question": "NDVI is described as being correlated with crop biomass and nitrogen uptake.",
+    "correct_answer": true,
+    "explanation": "The chapter directly states this relationship in the discussion of sensor-based nitrogen management.",
+    "chapter_num": 11
+  },
+  {
+    "type": "true_false",
+    "question": "Section 11.2.2 argues that sensor-based VRT is especially useful where crop status changes quickly and pre-season predictions are limited.",
+    "correct_answer": true,
+    "explanation": "This is the reason given for its suitability in nitrogen management.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "ISO 11783: ___ and machinery for agriculture and forestry -- Serial control and communications data network.",
-    "correct": "Tractors",
-    "explanation": "ISO 11783: Tractors and machinery for agriculture and forestry -- Serial control and communications data network."
+    "question": "Variable Rate Technology is commonly abbreviated as _____.",
+    "correct_answer": "VRT",
+    "explanation": "The chapter introduces Variable Rate Technology and notes that it is commonly abbreviated VRT.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "*Communications in ___ and Plant Analysis* 36:2759--2781.",
-    "correct": "Soil Science",
-    "explanation": "*Communications in Soil Science and Plant Analysis* 36:2759--2781."
+    "question": "Variable rate application replaces a single field-wide rate with a spatially explicit set of _____ matched to local conditions. (Section 11.1)",
+    "correct_answer": "rates",
+    "explanation": "Section 11.1 defines VRA as using location-specific rates rather than one uniform rate.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "___ use efficiency is another important metric.",
-    "correct": "Nutrient",
-    "explanation": "Nutrient use efficiency is another important metric."
+    "question": "One practical requirement of VRA is an agronomic decision _____ that converts spatial information into a recommended rate. (Section 11.1)",
+    "correct_answer": "rule",
+    "explanation": "The chapter lists an agronomic decision rule, such as an algorithm, model, or expert judgement, as a requirement.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "___ formally known as ISO 11783, is the international standard for serial control and communications data networks on tractors and agricultural implements.",
-    "correct": "ISOBUS,",
-    "explanation": "ISOBUS, formally known as ISO 11783, is the international standard for serial control and communications data networks on tractors and agricultural implements."
+    "question": "A spinner-disc dry fertilizer spreader may only be able to change rates meaningfully at resolutions of _____ metres or more. (Section 11.1)",
+    "correct_answer": "30",
+    "explanation": "The text gives 30 metres or more as an example of coarse resolution for spinner-disc spreaders.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "*___* 94:815--820.",
-    "correct": "Agronomy Journal",
-    "explanation": "*Agronomy Journal* 94:815--820."
+    "question": "A modern planter with individual row-unit electric drives can change _____ rate from one row to the next. (Section 11.1)",
+    "correct_answer": "seeding",
+    "explanation": "The chapter uses seeding rate as the example of rapid row-by-row adjustment.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "*___* 95:352--364.",
-    "correct": "Agronomy Journal",
-    "explanation": "*Agronomy Journal* 95:352--364."
+    "question": "A pulse-width-modulated sprayer can adjust application at the individual _____ level. (Section 11.1)",
+    "correct_answer": "nozzle",
+    "explanation": "Section 11.1 states that this type of sprayer can respond at the individual nozzle level.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "*Computers and ___ in Agriculture* 46:11--43.",
-    "correct": "Electronics",
-    "explanation": "*Computers and Electronics in Agriculture* 46:11--43."
+    "question": "The two fundamentally different ways to drive a VRT system are map-based and _____-based approaches. (Section 11.2)",
+    "correct_answer": "sensor",
+    "explanation": "Section 11.2 contrasts map-based VRT with sensor-based VRT.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "*___* 102:85--95.",
-    "correct": "Agronomy Journal",
-    "explanation": "*Agronomy Journal* 102:85--95."
+    "question": "In map-based VRT, data layers are commonly loaded into _____ software for analysis and prescription creation. (Section 11.2.1)",
+    "correct_answer": "GIS",
+    "explanation": "The chapter states that prescription maps are built in geographic information system (GIS) software.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "*___* 91:357--363.",
-    "correct": "Agronomy Journal",
-    "explanation": "*Agronomy Journal* 91:357--363."
+    "question": "During map-based application, a _____ receiver continuously reports the machine's position. (Section 11.2.1)",
+    "correct_answer": "GNSS",
+    "explanation": "GNSS positioning allows the controller to match location with the prescribed rate.",
+    "chapter_num": 11
   },
   {
     "type": "fill_blank",
-    "question": "*___* 6(12).",
-    "correct": "Field Facts",
-    "explanation": "*Field Facts* 6(12)."
+    "question": "A satellite-derived vegetation _____ can be one of the data layers used to build a prescription map. (Section 11.2.1)",
+    "correct_answer": "index",
+    "explanation": "The chapter lists satellite-derived vegetation index layers among possible inputs.",
+    "chapter_num": 11
+  },
+  {
+    "type": "fill_blank",
+    "question": "Apparent soil electrical conductivity is abbreviated as _____. (Section 11.2.1)",
+    "correct_answer": "ECa",
+    "explanation": "The chapter uses the abbreviation ECa for apparent soil electrical conductivity.",
+    "chapter_num": 11
+  },
+  {
+    "type": "fill_blank",
+    "question": "In sensor-based VRT, optical crop-canopy sensors often calculate a vegetation index such as _____. (Section 11.2.2)",
+    "correct_answer": "NDVI",
+    "explanation": "NDVI is the named vegetation index used in the chapter's example of sensor-based nitrogen management.",
+    "chapter_num": 11
+  },
+  {
+    "type": "fill_blank",
+    "question": "The _____ index is calculated as (NIR-Red)/(NIR+Red).",
+    "correct_answer": "NDVI",
+    "explanation": "NDVI stands for Normalised Difference Vegetation Index and uses near-infrared and red reflectance.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Using Section 11.1, explain why field variability makes uniform input application inefficient and potentially harmful.",
+    "explanation": "Key points: fields vary in soil texture, organic matter, nutrient reserves, and yield potential; one rate cannot fit all locations; uniform management under-applies in productive zones and over-applies in poor zones; this can reduce profit and increase environmental risks such as leaching, runoff, volatilisation, and off-target movement.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Describe the three practical requirements for successful variable rate application and explain why each is necessary. (Section 11.1)",
+    "explanation": "Key points: spatial information about the factor being managed; an agronomic decision rule to convert information into recommended rates; equipment capable of changing rate on the fly under controller command; discuss how missing any one of these prevents effective VRA.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Compare coarse- and fine-resolution VRA systems using the examples given in Section 11.1.",
+    "explanation": "Key points: spinner-disc fertilizer spreaders have wide overlapping patterns and coarser practical resolution; planters with electric row drives can vary seeding rate row by row; PWM sprayers can control individual nozzles; discuss how equipment design affects meaningful spatial resolution and economic usefulness.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Explain the workflow of map-based VRT from data collection to field execution. (Section 11.2.1)",
+    "explanation": "Key points: gather data layers such as soil nutrient maps, yield maps, vegetation indices, ECa; load into GIS; delineate management zones; assign rates based on models or experience; export prescription map; transfer to controller; use GNSS position in the field; controller looks up prescribed rate and commands actuators.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Evaluate the strengths and weaknesses of map-based VRT for nutrient management. (Section 11.2.1)",
+    "explanation": "Key points: strengths include integration of multiple data sources, human review, documented plans, comparison with as-applied maps; weaknesses include labour and expertise requirements, dependence on data quality and agronomic models, and inability to fully capture changes between data collection and application.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Why might a pre-season nitrogen prescription become less accurate by the time fertilizer is applied? Use the chapter's example. (Section 11.2.1)",
+    "explanation": "Key points: conditions can change after data collection; mineralisation during a warm, wet spring can alter nitrogen availability; pre-season soil samples may not reflect in-season dynamics; discuss implications for management decisions.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Describe how sensor-based VRT works in real time and identify the role of the controller algorithm. (Section 11.2.2)",
+    "explanation": "Key points: sensors mounted on the machine collect continuous measurements; data feed into an algorithm on the controller; algorithm computes desired rate in real time; controller commands actuators; emphasize responsiveness to current field conditions.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Discuss why optical crop-canopy sensing is particularly useful for in-season nitrogen management. (Section 11.2.2)",
+    "explanation": "Key points: sensors measure canopy reflectance in red and near-infrared wavelengths; NDVI relates to biomass and nitrogen uptake; crop nitrogen status changes rapidly during the season; pre-season soil tests alone may not predict in-season need well; sensor-based systems respond to current crop condition.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "Compare map-based and sensor-based VRT in terms of timing, data needs, and responsiveness. (Section 11.2)",
+    "explanation": "Key points: map-based relies on pre-collected data and pre-made prescriptions; sensor-based relies on real-time measurements and algorithms; map-based supports integration and review; sensor-based offers immediacy and responsiveness; note that modern systems may combine both approaches.",
+    "chapter_num": 11
+  },
+  {
+    "type": "essay",
+    "question": "A farmer wants to choose between a map-based nitrogen program and a sensor-based nitrogen program. Based on the chapter excerpt, what factors should guide the decision?",
+    "explanation": "Key points: consider how quickly nitrogen status changes, availability and quality of historical/spatial data, labour and expertise for prescription creation, need for responsiveness to current conditions, equipment capability, and whether combining both approaches may offer advantages.",
+    "chapter_num": 11
   }
 ]

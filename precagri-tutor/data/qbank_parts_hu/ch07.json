@@ -1,242 +1,421 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 7 (7.2.2 A GPS-műholdrendszer): A szelektív hozzáférhetőség _______ májusi megszüntetése fordulópontot jelentett a precíziós mezőgazdaság számára.",
+    "question": "Miért tekinthető a pontos helymeghatározás a precíziós mezőgazdaság alapjának?",
     "options": [
-      "A) 6000 m",
-      "B) 3000 m",
-      "C) 2000 m",
-      "D) 4000 m"
-    ],
-    "correct": "C",
-    "explanation": "A szelektív hozzáférhetőség 2000 májusi megszüntetése fordulópontot jelentett a precíziós mezőgazdaság számára."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 7 (7.2.4 Galileo): A Galileo 2016-ban kezdte meg korlátozott szolgáltatásait, és folyamatosan bővíti flottáját a tervezett _______ műhold (24 üzemelő plusz 6 tartalék) felé, amelyek három pályasíkon, megközelítőleg 23 222 kilométeres magasságban keringenek.",
-    "options": [
-      "A) 22 m",
-      "B) 30 m",
-      "C) 60 m",
-      "D) 90 m"
+      "A) Mert kiváltja a talajvizsgálatot minden esetben",
+      "B) Mert lehetővé teszi a helyspecifikus kijuttatást, az adatrétegek összevetését és az automatizálást",
+      "C) Mert csökkenti a műholdak számát, amelyekre a vevőnek szüksége van",
+      "D) Mert megszünteti a gépkezelő szerepét minden munkaműveletben"
     ],
     "correct": "B",
-    "explanation": "A Galileo 2016-ban kezdte meg korlátozott szolgáltatásait, és folyamatosan bővíti flottáját a tervezett 30 műhold (24 üzemelő plusz 6 tartalék) felé, amelyek három pályasíkon, megközelítőleg 23 222 kilométeres magasságban keringenek."
+    "explanation": "A fejezet szerint a pontos pozíció a változó dózisú kijuttatás, a többéves térbeli adatok összehasonlítása és az automatizált gépirányítás közös alapja.",
+    "chapter_num": 7
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 7 (7.1 Miért fontos a helymeghatározás a mezőgazdaságban?): Egy előírásos térkép, amely egy zónában _______ kg/ha, a szomszédosban 100 kg/ha nitrogént ír elő, használhatatlan, ha a szórószerkezet valós időben nem tudja megbízhatóan megkülönböztetni e zónákat.",
+    "question": "Mi a pontatlan helymeghatározás egyik közvetlen következménye műtrágyaszóráskor?",
     "options": [
-      "A) 225 kg",
-      "B) 112 kg",
-      "C) 150 kg",
-      "D) 450 kg"
+      "A) A műholdjel erősödése",
+      "B) A talajmintavétel automatikus javulása",
+      "C) Átfedések és kihagyott sávok kialakulása",
+      "D) A növények genetikai változása"
     ],
     "correct": "C",
-    "explanation": "Egy előírásos térkép, amely egy zónában 150 kg/ha, a szomszédosban 100 kg/ha nitrogént ír elő, használhatatlan, ha a szórószerkezet valós időben nem tudja megbízhatóan megkülönböztetni e zónákat."
+    "explanation": "Pontatlan vezetés esetén a gépkezelő becsüli a következő menet helyét, ami átfedésekhez és kihagyásokhoz vezet.",
+    "chapter_num": 7
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 7 (7.3.3 A differenciális korrekció kategóriái): Az SBAS-korrekciók a helymeghatározási pontosságot megközelítőleg _______ méterre vagy valamivel az alá javíthatják, ami elegendő az alapvető térképezéshez, a hozammonitorozáshoz és a széles szórássávú vezetéshez.",
+    "question": "Miért haszontalan egy változó dózisú kijuttatási térkép, ha a gép helyzete nem ismert megbízhatóan valós időben?",
     "options": [
-      "A) 1 m",
-      "B) 0 m",
-      "C) 3 m",
-      "D) 2 m"
-    ],
-    "correct": "A",
-    "explanation": "Az SBAS-korrekciók a helymeghatározási pontosságot megközelítőleg 1 méterre vagy valamivel az alá javíthatják, ami elegendő az alapvető térképezéshez, a hozammonitorozáshoz és a széles szórássávú vezetéshez."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 7 (7.2.5 BeiDou): A BeiDou teljes flottája _______ műholdból áll, amelyek globális lefedettséget nyújtanak, és további regionális műholdak fokozzák a pontosságot Ázsiában.",
-    "options": [
-      "A) 8 m",
-      "B) 30 m",
-      "C) 90 m",
-      "D) 22 m"
+      "A) Mert a térkép csak papíralapon működik",
+      "B) Mert a gép nem tudja, melyik zónában jár, így nem a megfelelő dózist juttatja ki",
+      "C) Mert a műholdak csak éjszaka láthatók",
+      "D) Mert a kijuttatási térképek nem tartalmaznak mennyiségi adatokat"
     ],
     "correct": "B",
-    "explanation": "A BeiDou teljes flottája 30 műholdból áll, amelyek globális lefedettséget nyújtanak, és további regionális műholdak fokozzák a pontosságot Ázsiában."
+    "explanation": "A helyspecifikus kijuttatás lényege, hogy a gép a megfelelő helyen a megfelelő mennyiséget adja ki; ehhez pontos pozíció kell.",
+    "chapter_num": 7
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 7 (7.3.1 A GNSS-hibaforrások): Egy önálló GNSS-vevő, még ha több műholdrendszert is követ, számos hibaforrásnak van kitéve, amelyek jellemző körülmények között nagyjából 3--_______ méterre korlátozzák a helymeghatározási pontosságot.",
+    "question": "Mit nevezünk trilaterációnak a GNSS működésében?",
     "options": [
-      "A) 10 m",
-      "B) 8 m",
-      "C) 1 m",
-      "D) 5 m"
+      "A) A műholdak pályájának mechanikai stabilizálását",
+      "B) A rádiójelek frekvenciaváltását",
+      "C) A pozíció kiszámítását több ismert helyzetű objektumtól mért távolság alapján",
+      "D) A kijuttatási térképek rétegezését"
     ],
-    "correct": "D",
-    "explanation": "Egy önálló GNSS-vevő, még ha több műholdrendszert is követ, számos hibaforrásnak van kitéve, amelyek jellemző körülmények között nagyjából 3--5 méterre korlátozzák a helymeghatározási pontosságot."
+    "correct": "C",
+    "explanation": "A trilateráció több távolságmérésből számítja ki a vevő helyzetét.",
+    "chapter_num": 7
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 7 (7.2.2 A GPS-műholdrendszer): Egyik napról a másikra a polgári vevők 5--_______ méteres nagyságrendű helymeghatározási pontossághoz jutottak, ami önmagában még elégtelen volt számos mezőgazdasági művelethez, de alapvető térképezési feladatokra alkalmas volt, és differenciális korrekciós technikákkal drámaian javítható.",
+    "question": "Miért szükséges legalább négy műhold jele a gyakorlatban a helymeghatározáshoz?",
     "options": [
-      "A) 22 m",
-      "B) 11 m",
-      "C) 45 m",
-      "D) 15 m"
+      "A) Mert három műhold csak kétdimenziós térképet ad",
+      "B) Mert a negyedik műhold segít korrigálni a vevő órájának hibáját",
+      "C) Mert a negyedik műhold méri a talajnedvességet",
+      "D) Mert a GPS szabvány ezt jogilag előírja"
     ],
-    "correct": "D",
-    "explanation": "Egyik napról a másikra a polgári vevők 5--15 méteres nagyságrendű helymeghatározási pontossághoz jutottak, ami önmagában még elégtelen volt számos mezőgazdasági művelethez, de alapvető térképezési feladatokra alkalmas volt, és differenciális korrekciós technikákkal drámaian javítható."
+    "correct": "B",
+    "explanation": "A műholdak atomóráihoz képest a vevő órája pontatlan, ezért a negyedik mérés az időhiba becsléséhez kell.",
+    "chapter_num": 7
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 7 (7.7.2 Beltéri helymeghatározási technológiák): A **Bluetooth Low Energy (BLE)** jeladók alacsonyabb pontosságot nyújtanak --- jellemzően 1--_______ métert ---, de rendkívül alacsony költséggel és energiafogyasztással.",
+    "question": "Miért okozhat nagy távolsághibát már nagyon kicsi időmérési hiba is?",
     "options": [
-      "A) 4 m",
-      "B) 1 m",
-      "C) 6 m",
-      "D) 3 m"
+      "A) Mert a rádióhullámok lassan terjednek a légkörben",
+      "B) Mert a műholdak folyamatosan állnak a Föld felett",
+      "C) Mert a rádiójelek közel fénysebességgel terjednek",
+      "D) Mert a vevő csak percenként egyszer mér"
     ],
-    "correct": "D",
-    "explanation": "A **Bluetooth Low Energy (BLE)** jeladók alacsonyabb pontosságot nyújtanak --- jellemzően 1--3 métert ---, de rendkívül alacsony költséggel és energiafogyasztással."
+    "correct": "C",
+    "explanation": "A jel terjedési sebessége rendkívül nagy, ezért kis időeltérés is nagy úthibát jelent.",
+    "chapter_num": 7
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 7 (7.2.1 A műholdas távolságmérés elve): Mivel a rádióhullámok fénysebességgel, körülbelül 299 _______ km/s-mal haladnak, a legkisebb időmérési hiba is nagy távolsághibát eredményez.",
+    "question": "Mit tartalmaznak az efemeris-adatok?",
     "options": [
-      "A) 792 km",
-      "B) 2376 km",
-      "C) 1584 km",
-      "D) 594 km"
+      "A) A tábla terméshozamát",
+      "B) A műhold adott pillanatbeli pályapozícióját leíró információt",
+      "C) A gépkezelő munkasebességét",
+      "D) A talaj tápanyagtartalmát"
+    ],
+    "correct": "B",
+    "explanation": "Az efemeris-adatok a műhold helyzetének meghatározásához szükséges pályaadatok.",
+    "chapter_num": 7
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le legjobban az egységes térbeli referencia szerepét?",
+    "options": [
+      "A) Lehetővé teszi különböző évek és források adatainak összehasonlítását ugyanazon koordináták mentén",
+      "B) Csak a vetés során hasznos, máskor nem",
+      "C) Kiváltja a hozamtérképezést",
+      "D) Megszünteti a domborzat hatását"
     ],
     "correct": "A",
-    "explanation": "Mivel a rádióhullámok fénysebességgel, körülbelül 299 792 km/s-mal haladnak, a legkisebb időmérési hiba is nagy távolsághibát eredményez."
+    "explanation": "A hozamtérképek, talajminták, felderítési adatok és távérzékelési felvételek akkor vethetők össze, ha közös koordinátarendszerhez kötöttek.",
+    "chapter_num": 7
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 7 (7.3.2 A differenciális korrekció elve): Egy RTK-rendszer jellemző pontossági specifikációja „_______ cm + 5 ppm\" formájú, ami azt jelenti, hogy az alappontosság 2 centiméter, ha a rover nagyon közel van a bázisállomáshoz, és minden 10 kilométeres távolságnövekedéssel 5 centiméterrel romlik.",
+    "question": "Mi volt a GPS-rendszer egyik eredeti tervezési célja a látható műholdak számát illetően?",
     "options": [
-      "A) 2 cm",
-      "B) 4 cm",
-      "C) 1 cm",
-      "D) 3 cm"
+      "A) Hogy a Föld bármely pontjáról legalább egy műhold legyen látható",
+      "B) Hogy a Föld bármely pontjáról legalább négy műhold legyen látható",
+      "C) Hogy minden traktor egyszerre pontosan tizenkét műholdat lásson",
+      "D) Hogy csak katonai felhasználók láthassanak műholdakat"
     ],
-    "correct": "A",
-    "explanation": "Egy RTK-rendszer jellemző pontossági specifikációja „2 cm + 5 ppm\" formájú, ami azt jelenti, hogy az alappontosság 2 centiméter, ha a rover nagyon közel van a bázisállomáshoz, és minden 10 kilométeres távolságnövekedéssel 5 centiméterrel romlik."
+    "correct": "B",
+    "explanation": "A rendszer célja az volt, hogy bárhonnan bármikor legalább négy műhold legyen elérhető a helymeghatározáshoz.",
+    "chapter_num": 7
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik frekvenciához tartozik az L1 GPS-jel a szöveg szerint?",
+    "options": [
+      "A) 1227,60 MHz",
+      "B) 1575,42 MHz",
+      "C) 299 792 MHz",
+      "D) 55,00 MHz"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg szerint az L1 frekvencia 1575,42 MHz, míg az L2 1227,60 MHz.",
+    "chapter_num": 7
+  },
+  {
+    "type": "mcq",
+    "question": "Miért használ a legtöbb vevő a minimálisan szükségesnél több műholdat?",
+    "options": [
+      "A) Mert így csökken a rádióhullámok sebessége",
+      "B) Mert így javul a pozíció pontossága és megbízhatósága",
+      "C) Mert három műholdnál több esetén nincs szükség efemeris-adatokra",
+      "D) Mert a mezőgazdasági gépek csak nyolc műholddal működnek"
+    ],
+    "correct": "B",
+    "explanation": "A több műholdból származó redundáns információ növeli a számítás stabilitását és pontosságát.",
+    "chapter_num": 7
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik példa mutatja legjobban, hogy a helymeghatározás a többéves tudás térbeli kerete is?",
+    "options": [
+      "A) A traktor színe megkönnyíti a felismerést",
+      "B) A hozamtérképek, talajminták és távérzékelési felvételek egymásra helyezhetők és összevethetők",
+      "C) A műtrágyaszóró tartálya nagyobb lesz",
+      "D) A vetőmag csírázóképessége automatikusan nő"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet hangsúlyozza, hogy az adatrétegek térbeli összehasonlíthatósága teszi lehetővé a mintázatok felismerését.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "Az eredeti rendszer 24 műholdból állt, hat pályasíkon elosztva, amelyek az Egyenlítővel 55 fokos szöget zártak be.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section '7.2.2 A GPS-műholdrendszer'."
+    "question": "A precíziós mezőgazdaságban a pontos helymeghatározás csak a vetésnél fontos, a többi műveletnél nem lényeges.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint a pontatlan helymeghatározás a termelési ciklus minden szakaszában problémát okozhat, például vetésnél, permetezésnél és betakarításnál is.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 7.6: Examples of guidance patterns: straight AB line, AB curve, contour-adaptive curve, and headland turning sequence -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section '7.5.3 Lefedettségi térképezés'."
+    "question": "Az átfedések miatt egyes területek dupla nitrogénadagot kaphatnak, ami növeli a tápanyag-lemosódás kockázatát.",
+    "correct_answer": true,
+    "explanation": "Ez közvetlenül szerepel a műtrágyaszórás példájában.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "Tractors and machinery for agriculture and forestry: Test procedures for positioning and guidance systems in agriculture, Part 1.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section 'References'."
+    "question": "A kihagyott sávok általában javítják a növényfejlődést, mert elkerülik a túltrágyázást.",
+    "correct_answer": false,
+    "explanation": "A kihagyott sávok nem kapnak kijuttatást, ami visszafogja a növényfejlődést.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 7.5: Comparison of manual steering versus auto-steering showing reduced overlap, uniform swath spacing, and input savings -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section '7.4.4 Az automatikus kormányzás előnyei'."
+    "question": "A helyspecifikus gazdálkodás működése pontos, megbízható és ismételhető helymeghatározást igényel.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt a helyspecifikus gazdálkodás alapfeltételeként írja le.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "ISO 11783 Part 10: Task Controller and Management Information System Data Interchange, Tractors and Machinery for Agriculture and Forestry.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section 'References'."
+    "question": "A hozamtérképek és talajmintavételi adatok elemzési ereje abból fakad, hogy konkrét koordinátákhoz köthetők.",
+    "correct_answer": true,
+    "explanation": "Az adatrétegek térbeli összevetése csak koordinátákhoz kötve lehetséges.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "Science 327(5967):828-831.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section 'References'."
+    "question": "Egységes térbeli referencia nélkül is könnyen felismerhetők a többéves adatokból származó mintázatok.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint ilyen összefüggések felismerése egységes térbeli referencia nélkül lehetetlen.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "Az UWB beltéri környezetben 10--30 centiméteres helymeghatározási pontosságot érhet el, ami alkalmassá teszi a precíz nyomon követést igénylő alkalmazásokra.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section '7.7.2 Beltéri helymeghatározási technológiák'."
+    "question": "Az automatizálás felé tett minden lépés kevésbé pontos helymeghatározást igényel, mert a gépek önállóak.",
+    "correct_answer": false,
+    "explanation": "Éppen ellenkezőleg: az autonómia pontosabb és megbízhatóbb helymeghatározást igényel.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "Az ISOBUS hálózaton minden üzenet egy 29 bites azonosítót tartalmaz, amely magában foglalja a küldő címét, a célcímet és egy paramétercsoportszámot (PGN), amely az üzenet tartalmát írja le.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section '7.6.2 Az ISOBUS működése'."
+    "question": "A GNSS alapelve szerint, ha több ismert helyzetű objektumtól mért távolságunk ismert, akkor saját helyzetünk kiszámítható.",
+    "correct_answer": true,
+    "explanation": "Ez a műholdas helymeghatározás alapelve.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "Egy 300 hektáros gazdaságban a nitrogénműtrágyázásnál ez évente több ezer dollár megtakarítást jelenthet.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section '7.4.4 Az automatikus kormányzás előnyei'."
+    "question": "A műholdak által sugárzott jelek egyik fontos eleme az időkód, amelyből a vevő távolságot számít.",
+    "correct_answer": true,
+    "explanation": "A vevő a jel késleltetéséből határozza meg a távolságot.",
+    "chapter_num": 7
   },
   {
     "type": "true_false",
-    "question": "Mindössze egy ezredmásodperces pontatlanság közel 300 kilométeres távolsághibát okozna.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 7, section '7.2.1 A műholdas távolságmérés elve'."
+    "question": "A rádióhullámok terjedési sebessége miatt egy ezredmásodpercnyi időhiba elhanyagolható távolsághibát okoz.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint egy ezredmásodpercnyi eltérés közel 300 km távolsághibát eredményezhet.",
+    "chapter_num": 7
+  },
+  {
+    "type": "true_false",
+    "question": "Egyetlen távolságmérés a vevő helyét egy gömb felszínére korlátozza.",
+    "correct_answer": true,
+    "explanation": "Az adott műholdtól mért azonos távolságok egy gömbfelületet alkotnak.",
+    "chapter_num": 7
+  },
+  {
+    "type": "true_false",
+    "question": "Három műhold jele a gyakorlatban mindig elegendő, mert a vevő órája pontosabb a műholdakénál.",
+    "correct_answer": false,
+    "explanation": "A vevő órája nem olyan pontos, mint a műholdak atomórái, ezért kell a negyedik műhold.",
+    "chapter_num": 7
+  },
+  {
+    "type": "true_false",
+    "question": "A mezőgazdasági vevők általában másodpercenként többször frissítik a pozíciójukat.",
+    "correct_answer": true,
+    "explanation": "Ez szükséges a valós idejű kormányzási és vezérlési feladatokhoz.",
+    "chapter_num": 7
+  },
+  {
+    "type": "true_false",
+    "question": "A GPS eredetileg az Egyesült Államok Védelmi Minisztériumának fejlesztése volt.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt történeti háttérként említi.",
+    "chapter_num": 7
+  },
+  {
+    "type": "true_false",
+    "question": "Az eredeti GPS-konstelláció nyolc műholdból állt, két pályasíkon elosztva.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint az eredeti rendszer 24 műholdból állt, hat pályasíkon elosztva.",
+    "chapter_num": 7
+  },
+  {
+    "type": "true_false",
+    "question": "Az L1 és L2 GPS-jelek frekvenciái a szöveg szerint 1575,42 MHz és 1227,60 MHz.",
+    "correct_answer": true,
+    "explanation": "Ezek a megadott frekvenciaértékek.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "___ 5:359-387.",
-    "correct": "Precision Agriculture",
-    "explanation": "Precision Agriculture 5:359-387."
+    "question": "A precíziós mezőgazdaságot alapvetően az a képesség tette lehetővé, hogy egy munkagép pontos _____ meghatározható a Föld felszínén.",
+    "correct_answer": "helyzete",
+    "explanation": "A fejezet központi állítása, hogy a munkagép pontos helyzetének ismerete tette lehetővé a precíziós gazdálkodást.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "Minden műhold körülbelül 12 óra alatt tesz meg egy keringést, naponta kétszer kerüli meg a ___",
-    "correct": "Földet.",
-    "explanation": "Minden műhold körülbelül 12 óra alatt tesz meg egy keringést, naponta kétszer kerüli meg a Földet."
+    "question": "A pontatlan helymeghatározás műtrágyaszóráskor _____ és kihagyott sávokat okozhat.",
+    "correct_answer": "átfedéseket",
+    "explanation": "Az átfedések és kihagyások a pontatlan vezetés tipikus következményei.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "A ___ hasonlóan a GLONASS is közepes földkörüli pályán keringő műholdflottát alkalmaz, 24 műholddal hat helyett három pályasíkon elosztva.",
-    "correct": "GPS-hez",
-    "explanation": "A GPS-hez hasonlóan a GLONASS is közepes földkörüli pályán keringő műholdflottát alkalmaz, 24 műholddal hat helyett három pályasíkon elosztva."
+    "question": "A helyspecifikus gazdálkodás teljes logikája a pontos, megbízható és _____ helymeghatározáson áll vagy bukik.",
+    "correct_answer": "ismételhető",
+    "explanation": "A szöveg ezt a három tulajdonságot együtt emeli ki.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "Az alapvető tábla-bejáráshoz, talajmintavételhez és területméréshez egy 3--5 méteres pontosságú kézi ___ vagy okostelefon teljesen elegendő.",
-    "correct": "GNSS-készülék",
-    "explanation": "Az alapvető tábla-bejáráshoz, talajmintavételhez és területméréshez egy 3--5 méteres pontosságú kézi GNSS-készülék vagy okostelefon teljesen elegendő."
+    "question": "A több év alatt gyűjtött adatok elemzéséhez közös térbeli _____ szükséges.",
+    "correct_answer": "referencia",
+    "explanation": "Az adatrétegek összehasonlításához egységes térbeli referencia kell.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "A gyakorlatban az ___ nagyjából 1 centiméterrel romlik 10 kilométerenként a bázistávolsággal.",
-    "correct": "RTK-pontosság",
-    "explanation": "A gyakorlatban az RTK-pontosság nagyjából 1 centiméterrel romlik 10 kilométerenként a bázistávolsággal."
+    "question": "A több távolságmérésből végzett pozíciószámítást _____ nevezzük.",
+    "correct_answer": "trilaterációnak",
+    "explanation": "Ez a GNSS helymeghatározás alapfogalma.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 7.8: ___ of livestock positioning: GPS collar tracking of grazing cattle in pasture, RFID-based identification at a robotic milking station, and UWB-based tracking of animals in a housed dairy facility -->",
-    "correct": "Examples",
-    "explanation": "<!-- FIGURE 7.8: Examples of livestock positioning: GPS collar tracking of grazing cattle in pasture, RFID-based identification at a robotic milking station, and UWB-based tracking of animals in a housed dairy facility -->"
+    "question": "A műholdak által sugárzott egyik alapvető információ az _____, amely a műhold pályapozícióját írja le.",
+    "correct_answer": "efemeris-adat",
+    "explanation": "Az efemeris-adatok a műhold helyzetének meghatározásához szükségesek.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "___ and Electronics in Agriculture 30(1-3):31-43.",
-    "correct": "Computers",
-    "explanation": "Computers and Electronics in Agriculture 30(1-3):31-43."
+    "question": "A rádióhullámok megközelítőleg _____ kilométer/másodperc sebességgel terjednek.",
+    "correct_answer": "299 792",
+    "explanation": "A szöveg ezt az értéket adja meg a fénysebesség közelítéseként.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "___ in Agronomy 67:1-85.",
-    "correct": "Advances",
-    "explanation": "Advances in Agronomy 67:1-85."
+    "question": "Egyetlen ezredmásodpercnyi időeltérés közel _____ kilométeres távolsághibát okozhat.",
+    "correct_answer": "300",
+    "explanation": "A nagy terjedési sebesség miatt a kis időhiba is jelentős távolsághibát eredményez.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "IFAC ___ 38(1):69-74.",
-    "correct": "Proceedings Volumes",
-    "explanation": "IFAC Proceedings Volumes 38(1):69-74."
+    "question": "A vevő belső órájának hibája miatt a gyakorlatban legalább _____ műhold jele szükséges.",
+    "correct_answer": "négy",
+    "explanation": "A negyedik műhold segít az órahiba korrigálásában.",
+    "chapter_num": 7
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 7.2: ___ illustrating the trilateration principle: position determination using distance measurements from one, two, three, and four satellites -->",
-    "correct": "Diagram",
-    "explanation": "<!-- FIGURE 7.2: Diagram illustrating the trilateration principle: position determination using distance measurements from one, two, three, and four satellites -->"
+    "question": "A legtöbb vevő a minimumnál több, gyakran _____ vagy több műhold jelét használja.",
+    "correct_answer": "nyolc",
+    "explanation": "A több műhold javítja a pontosságot és a megbízhatóságot.",
+    "chapter_num": 7
+  },
+  {
+    "type": "fill_blank",
+    "question": "A GPS teljes műveleti képességét _____-ben érte el.",
+    "correct_answer": "1995",
+    "explanation": "A fejezet történeti áttekintése szerint 1995-ben vált teljesen működőképessé.",
+    "chapter_num": 7
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az eredeti GPS-rendszer _____ műholdból állt, hat pályasíkon elosztva.",
+    "correct_answer": "24",
+    "explanation": "Ez volt az eredeti alapkonstelláció.",
+    "chapter_num": 7
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az L1 GPS-jel frekvenciája _____ MHz.",
+    "correct_answer": "1575,42",
+    "explanation": "A szöveg ezt az értéket adja meg az L1 frekvenciára.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért nem pusztán „mérnöki luxus” a centiméteres pontosságú helymeghatározás a mezőgazdaságban.",
+    "explanation": "Kulcspontok: átfedések és kihagyások gazdasági következményei; inputpazarlás és környezeti kockázat; vetés, permetezés, betakarítás érintettsége; a pontosság szerepe a teljes termelési ciklusban.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan kapcsolódik össze a pontos helymeghatározás és a változó dózisú kijuttatás gyakorlata.",
+    "explanation": "Kulcspontok: zónák szerinti eltérő előírások; valós idejű pozíció szükségessége; a megfelelő dózis megfelelő helyre juttatása; a térkép önmagában nem elég pontos pozíció nélkül.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, hogyan segíti a helymeghatározás a több év alatt gyűjtött mezőgazdasági adatok értelmezését.",
+    "explanation": "Kulcspontok: hozamtérképek, talajminták, kártevő-felderítés, távérzékelés; közös koordináták; adatrétegek egymásra helyezése; rejtett mintázatok és ok-okozati összefüggések felismerése.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Írja le a trilateráció elvét lépésről lépésre a GNSS helymeghatározásban.",
+    "explanation": "Kulcspontok: egy távolságmérés = gömbfelület; két mérés = metszéskör; három mérés = két lehetséges pont; negyedik műhold = órahiba korrekció; több műhold = jobb pontosság és megbízhatóság.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért kritikus az időmérés pontossága a műholdas helymeghatározásban.",
+    "explanation": "Kulcspontok: távolság számítása a jel terjedési idejéből; rádióhullámok közel fénysebességgel terjednek; kis időhiba nagy távolsághibát okoz; atomórák és vevőórák közötti különbség.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a hagyományos, tapasztalati tájékozódást és a koordinátákon alapuló precíziós helymeghatározást mezőgazdasági szempontból.",
+    "explanation": "Kulcspontok: helyismeret értéke; szubjektivitás és megoszthatatlanság; gépi végrehajtás igénye; objektív, ismételhető, digitálisan kezelhető koordináták előnye.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan válik a helymeghatározás az automatizálás és autonómia alapjává a modern mezőgazdaságban.",
+    "explanation": "Kulcspontok: automatikus kormányzás, célzott kezelés, gépflották koordinációja; minimális emberi beavatkozás; növekvő pontossági és megbízhatósági igény az autonóm rendszerekben.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, milyen gazdasági és környezeti következményei lehetnek az 5–10%-os átfedésnek egy nagyobb táblán.",
+    "explanation": "Kulcspontok: felesleges inputköltség; szezonális összkidobás; túltrágyázás; tápanyag-lemosódás; más műveletekben ismétlődő hibák halmozódása.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Ismertesse a GPS-rendszer főbb, a szövegben szereplő műszaki jellemzőit és azok jelentőségét.",
+    "explanation": "Kulcspontok: amerikai fejlesztés; 1970-es évektől, teljes működés 1995; 24 műholdas alapkonstelláció; hat pályasík; 55° pályahajlás; kb. 12 órás keringési idő; legalább négy látható műhold célja.",
+    "chapter_num": 7
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért javítja a pozíciószámítás minőségét, ha a vevő a minimálisan szükségesnél több műhold jelét használja.",
+    "explanation": "Kulcspontok: redundáns mérések; pontosság és megbízhatóság növekedése; órahiba és geometriai bizonytalanság csökkentése; valós idejű mezőgazdasági vezérlés támogatása.",
+    "chapter_num": 7
   }
 ]

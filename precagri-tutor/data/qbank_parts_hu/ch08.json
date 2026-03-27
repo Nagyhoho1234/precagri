@@ -1,218 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 8 (8.2.1 Rácshálós mintavétel): A rácscellás mintavételnél a fúrásokat a teljes cella területén belül véletlenszerű helyekről gyűjtik, olykor a csomóponttól _______ méter sugarú körben.",
+    "question": "Miért vezet az inputok egyenletes kijuttatása problémához egy változékony talajú táblán?",
     "options": [
-      "A) 8 m",
-      "B) 24 m",
-      "C) 12 m",
-      "D) 2 m"
+      "A) Mert minden talajpont azonos mennyiségű vizet és tápanyagot igényel",
+      "B) Mert az egyenletes kijuttatás megszünteti a talaj természetes különbségeit",
+      "C) Mert egyes helyeken túladagolást, máshol alulellátottságot okoz",
+      "D) Mert csak a dombtetőkön hatékony"
     ],
-    "correct": "A",
-    "explanation": "A rácscellás mintavételnél a fúrásokat a teljes cella területén belül véletlenszerű helyekről gyűjtik, olykor a csomóponttól 8 méter sugarú körben."
+    "correct": "C",
+    "explanation": "A fejezet hangsúlyozza, hogy a táblán belüli talajkülönbségek miatt az egységes kijuttatás szükségszerűen túl sok inputot ad egyes részekre, míg máshol túl keveset.",
+    "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 8 (8.2.1 Rácshálós mintavétel): _______ méter), és egyetlen kevert mintát készítenek.",
+    "question": "Melyik tényező NEM szerepel a klasszikus öt talajképző tényező között a szöveg szerint?",
     "options": [
-      "A) 6 m",
-      "B) 3 m",
-      "C) 4 m",
-      "D) 2 m"
+      "A) Kiindulási kőzet",
+      "B) Domborzat",
+      "C) Gépesítettség",
+      "D) Idő"
+    ],
+    "correct": "C",
+    "explanation": "A felsorolt öt tényező: kiindulási kőzet, növényzet, éghajlat, domborzat és idő. A gépesítettség nem klasszikus talajképző tényező.",
+    "chapter_num": 8
+  },
+  {
+    "type": "mcq",
+    "question": "Miért viszonylag egységesek a felszíni talajjellemzők ott, ahol a lösz vastag?",
+    "options": [
+      "A) Mert a lösz teljesen megakadályozza az eróziót",
+      "B) Mert a lösz dominálja a felszíni talaj tulajdonságait",
+      "C) Mert a glaciális till mindenütt azonos összetételű",
+      "D) Mert a vastag lösz csökkenti a mikroklíma hatását nullára"
     ],
     "correct": "B",
-    "explanation": "3 méter), és egyetlen kevert mintát készítenek."
+    "explanation": "A szöveg szerint vastag lösztakaró esetén a felszíni talajjellemzőket elsősorban a lösz határozza meg, ezért azok egységesebbek.",
+    "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 8 (8.1.1 Öröklött változatosság és talajképző tényezők): Ahol a lösz vastag -- akár _______ méter a Mississippi folyó közelében kelet-Iowában --, ott a felszíni talajjellemzők viszonylag egységesek, mivel a lösz dominál.",
+    "question": "Melyik lerakódási környezethez kapcsolja a szöveg az agyag lerakódását a glaciális üledékek mozaikjában?",
     "options": [
-      "A) 60 m",
-      "B) 30 m",
-      "C) 45 m",
-      "D) 90 m"
+      "A) Gyors olvadékvizekhez",
+      "B) Szeles dombtetőkhöz",
+      "C) Álló vizekhez",
+      "D) Mély talajvízhez"
+    ],
+    "correct": "C",
+    "explanation": "A fejezet szerint a gyors olvadékvizek homokot, a lassabbak vályogot, az álló vizek pedig agyagot raktak le.",
+    "chapter_num": 8
+  },
+  {
+    "type": "mcq",
+    "question": "Mi jellemző leginkább a dombtetők és domború lejtők talajára a leírás alapján?",
+    "options": [
+      "A) Vastag, szervesanyagban gazdag A-szint",
+      "B) Elvékonyodott vagy eltávolított A-szint és kisebb hasznosítható vízkészlet",
+      "C) Tartós vízborítás és redukált viszonyok",
+      "D) Kiemelkedően jó vízáteresztés a szódásodás miatt"
     ],
     "correct": "B",
-    "explanation": "Ahol a lösz vastag -- akár 30 méter a Mississippi folyó közelében kelet-Iowában --, ott a felszíni talajjellemzők viszonylag egységesek, mivel a lösz dominál."
+    "explanation": "A dombtetőkön az erózió gyakran lepusztítja az A-szintet, ezért kisebb a szervesanyag-tartalom és a növényileg hasznosítható vízkészlet.",
+    "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 8 (8.5.1 Adatforrások a zóna-kijelöléshez): A műholdkonstellációk elterjedése 3--_______ méteres pixelfelbontású felvételeket tett könnyen elérhetővé, bár a felhőborítottság továbbra is korlátozó tényező.",
+    "question": "Miért gazdagabb gyakran a mélyedések és lejtőalji helyzetek talaja?",
     "options": [
-      "A) 15 m",
-      "B) 5 m",
-      "C) 1 m",
-      "D) 10 m"
+      "A) Mert ott mindig homokosabb a talaj",
+      "B) Mert a víz felhalmozódik, erősebb a növényzet, és lassabb a bomlás",
+      "C) Mert ott nincs emberi beavatkozás",
+      "D) Mert a mész teljesen kimosódik minden esetben"
     ],
     "correct": "B",
-    "explanation": "A műholdkonstellációk elterjedése 3--5 méteres pixelfelbontású felvételeket tett könnyen elérhetővé, bár a felhőborítottság továbbra is korlátozó tényező."
+    "explanation": "A mélyebb fekvésű helyeken kedvezőbb a talajképződés: több víz, erősebb vegetáció és lassabb bomlás vastagabb, gazdagabb A-szintet eredményezhet.",
+    "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 8 (References): (1988) 'Mapping soil test results from large irrigation circles', in *Proceedings of the _______ th Annual Far West Regional Fertilizer Conference*, Pasco, WA, pp.",
+    "question": "Mekkora szintkülönbség is elegendő lehet a szöveg szerint jelentős pH-különbség kialakulásához a Northern Great Plains térségében?",
     "options": [
-      "A) 39 t",
-      "B) 10 t",
-      "C) 117 t",
-      "D) 78 t"
-    ],
-    "correct": "A",
-    "explanation": "(1988) 'Mapping soil test results from large irrigation circles', in *Proceedings of the 39th Annual Far West Regional Fertilizer Conference*, Pasco, WA, pp."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 8 (8.3.3 Blokk-krigelés és méretváltás): Egy modern műtrágyaszóró munkaszélessége _______ méter vagy több, és a legkisebb kezelési egység jellemzően ilyen szélességű blokk.",
-    "options": [
-      "A) 36 m",
-      "B) 24 m",
-      "C) 72 m",
-      "D) 12 m"
+      "A) 1 centiméter",
+      "B) 15 centiméter",
+      "C) 1 méter",
+      "D) 15 méter"
     ],
     "correct": "B",
-    "explanation": "Egy modern műtrágyaszóró munkaszélessége 24 méter vagy több, és a legkisebb kezelési egység jellemzően ilyen szélességű blokk."
+    "explanation": "A szöveg konkrétan kiemeli, hogy már 15 cm szintkülönbség is elég lehet jelentős pH- és karbonáttartalom-különbséghez.",
+    "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 8 (References): (2012) 'Spatial management of potassium, accounting for the uncertainty of kriged predictions', in *Proceedings of the _______ th Global Workshop on Digital Soil Mapping*, Rome: FAO.",
+    "question": "Miért tekinthető az erózió a régóta művelt területeken a talajvariabilitás egyik legfontosabb alakítójának?",
     "options": [
-      "A) 1 t",
-      "B) 4 t",
-      "C) 6 t",
-      "D) 2 t"
+      "A) Mert teljesen megszünteti a domborzat hatását",
+      "B) Mert a feltalajt lepusztítja a magasabb helyekről és máshol lerakja",
+      "C) Mert csak a káliumtartalmat változtatja meg",
+      "D) Mert kizárólag szél által történik"
     ],
     "correct": "B",
-    "explanation": "(2012) 'Spatial management of potassium, accounting for the uncertainty of kriged predictions', in *Proceedings of the 4th Global Workshop on Digital Soil Mapping*, Rome: FAO."
+    "explanation": "Az erózió átrendezi a talajanyagot: a magasabb helyekről lehordja a feltalajt, az alacsonyabb helyeken pedig felhalmozza.",
+    "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 8 (8.3.1 Térbeli korreláció és a variogram): lag-re, h) eső összes mérési pár összehasonlításával és a párosított értékek közötti átlagos négyzetes különbség kiszámításával kapjuk:\n\n$$\\hat{\\gamma}(h) = \\frac{1}{_______ m(h)} \\sum_{i=1}^{m(h)} [z(\\mathbf{x}_i) - z(\\mathbf{x}_i + h)]^2$$\n\nahol $m(h)$ a $h$ távolságra eső párok száma.",
+    "question": "Mi a szódás talajok egyik legfontosabb fizikai következménye?",
     "options": [
-      "A) 1 m",
-      "B) 2 m",
-      "C) 3 m",
-      "D) 2 m"
+      "A) Az agyag aggregálódása és javuló szerkezet",
+      "B) A talaj szerkezetének pusztulása és nagyon gyenge vízáteresztés",
+      "C) A pH gyors csökkenése savanyú tartományba",
+      "D) A szervesanyag-tartalom azonnali növekedése"
     ],
     "correct": "B",
-    "explanation": "lag-re, h) eső összes mérési pár összehasonlításával és a párosított értékek közötti átlagos négyzetes különbség kiszámításával kapjuk:\n\n$$\\hat{\\gamma}(h) = \\frac{1}{2m(h)} \\sum_{i=1}^{m(h)} [z(\\mathbf{x}_i) - z(\\mathbf{x}_i + h)]^2$$\n\nahol $m(h)$ a $h$ távolságra eső párok száma."
+    "explanation": "A nátrium által uralt kicserélődési komplex diszpergálja az agyagot, rontja a szerkezetet és erősen csökkenti a vízáteresztést.",
+    "chapter_num": 8
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le legjobban a szikes és szódás foltok időbeli viselkedését?",
+    "options": [
+      "A) Kiterjedésük állandó, nem függ az időjárástól",
+      "B) Nedves időszakokban terjednek, szárazakban összehúzódnak",
+      "C) Csak öntözés nélküli területeken jelennek meg",
+      "D) Csak egyszer alakulnak ki, utána nem változnak"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet szerint a sóval érintett foltok kiterjedése évről évre változhat, és a csapadékviszonyok erősen befolyásolják.",
+    "chapter_num": 8
+  },
+  {
+    "type": "mcq",
+    "question": "Milyen mintázatot hozhat létre a röpítőtárcsás műtrágyaszóró egyenetlen működése?",
+    "options": [
+      "A) Körkörös, a táblaközép felé csökkenő sófoltokat",
+      "B) Véletlenszerű, minden irányban azonos mintázatot",
+      "C) A haladási iránnyal párhuzamos váltakozó tápanyagsávokat",
+      "D) Csak a táblaszéleken jelentkező pH-változást"
+    ],
+    "correct": "C",
+    "explanation": "Az átfedések és kihagyások miatt a haladási iránnyal párhuzamos, váltakozó magas és alacsony tápanyagszintű sávok alakulhatnak ki.",
+    "chapter_num": 8
+  },
+  {
+    "type": "mcq",
+    "question": "Miért nehezíti meg a sávos műtrágyázás a talajmintavételt hosszú időn át?",
+    "options": [
+      "A) Mert teljesen megszünteti a foszfor és kálium jelenlétét a talajban",
+      "B) Mert tartós, koncentrált tápanyag-feldúsulást hoz létre a sávokban",
+      "C) Mert csak homoktalajon alkalmazható",
+      "D) Mert kizárólag a pH-t változtatja meg"
+    ],
+    "correct": "B",
+    "explanation": "A sávos kijuttatás koncentrált csíkokban halmozza fel a tápanyagokat, ami torzíthatja a mintavételi eredményeket még évekkel később is.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Mivel a gamma-sugárzás a talaj felső 30-50 centiméteréből származik, a gamma-sugár spektrometria elsősorban a felszíni rétegről nyújt információt.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section '8.4.2 Gamma-sugár spektrometria'."
+    "question": "A talajvariabilitás csak különböző táblák között jelentős, egy táblán belül általában elhanyagolható.",
+    "correct_answer": false,
+    "explanation": "A fejezet nyitó állítása szerint egyetlen táblán belül is jelentős eltérések lehetnek akár néhány tucat méteren belül.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "(2004) 'On-the-go soil sensors for precision agriculture', *Computers and Electronics in Agriculture*, 44, 71--91.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section 'References'."
+    "question": "A precíziós gazdálkodás első lépése annak megértése, hogy hol és miért változik a talaj.",
+    "correct_answer": true,
+    "explanation": "Ez közvetlenül szerepel a szövegben mint alapvető kiindulópont.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "80) lényegesen nagyobb, mint a levegőé (1) vagy az ásványoké (3--6), a GPR különösen hasznos a talajnedvesség térképezésére, valamint a textúrahatárok, a talplemezek és a felszín alatti üregek felismerésére.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section '8.4.4 Egyéb érzékelési technológiák'."
+    "question": "A kiindulási kőzet vagy üledék a talajvariabilitás egyik legerősebb meghatározó tényezője.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt kifejezetten hangsúlyozza.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "(2003) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *Agronomy Journal*, 95, 455--71.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section 'References'."
+    "question": "A vastag lösztakaróval fedett területeken az alatta lévő anyagok mindig erősebben meghatározzák a felszíni talajt, mint maga a lösz.",
+    "correct_answer": false,
+    "explanation": "Éppen ellenkezőleg: vastag lösz esetén a lösz dominálja a felszíni talaj tulajdonságait.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 8.7: Conceptual diagram of data integration in precision agriculture -- multiple spatial layers (soil, terrain, yield, imagery) combined in a GIS to produce management zones and variable-rate prescriptions -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section '8.7.4 Döntéstámogatás'."
+    "question": "A glaciális till kis térléptékben is lehet erősen heterogén.",
+    "correct_answer": true,
+    "explanation": "A szöveg szerint a különböző lerakódási folyamatok kaotikus mozaikot hoztak létre.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Sampling strategy', *Journal of Soil Science*, 32, 643--54.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section 'References'."
+    "question": "A dombtetőkön az erózió gyakran vastagabb, szervesanyagban gazdagabb A-szintet eredményez.",
+    "correct_answer": false,
+    "explanation": "A dombtetőkön az erózió inkább elvékonyítja vagy eltávolítja az A-szintet.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Az egyes csatornák ($^{40}$K, $^{238}$U, $^{232}$Th és összszámlálás) eltérően reagálnak a különböző talaj-összetevőkre, és arányaik segíthetnek megkülönböztetni az eltérő alapkőzetű, mállási intenzitású és textúraosztályú talajokat.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section '8.4.2 Gamma-sugár spektrometria'."
+    "question": "A mélyedésekben a víz felhalmozódása és a lassabb bomlás hozzájárulhat vastagabb A-szint kialakulásához.",
+    "correct_answer": true,
+    "explanation": "Ez a mélyebb fekvésű helyek egyik jellemző talajképződési következménye.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Egyes becslések szerint 2150-re a világ szántóterületeinek fele szembesülhet sóhatárokkal, ami a sóval érintett területek pontos azonosítását és kezelését egyre sürgetőbb feladattá teszi.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section '8.1.3 Szikesedés és szodicítás'."
+    "question": "A mikroklimatikus különbségek, például a lejtőkitettség vagy a fagyzugok, teljesen jelentéktelenek a táblán belüli talajváltozatosság szempontjából.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint ezek szintén számíthatnak a táblán belüli különbségek kialakulásában.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "(1941) *Factors of Soil Formation: A System of Quantitative Pedology*, New York: McGraw-Hill.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section 'References'."
+    "question": "A növényzettörténet befolyásolhatja a talaj szervesanyag-tartalmát és biológiai aktivitását.",
+    "correct_answer": true,
+    "explanation": "A korábbi erdő, legelő vagy vizes élőhely eltérő talajállapotot hagyhat maga után.",
+    "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "A nugget ($c_0$) a zéró távolságnál mutatkozó látszólagos szemi-variancia, és a mérési hibát, valamint a mintavételi távolságnál kisebb léptékű térbeli változatosságot képviseli.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 8, section '8.3.1 Térbeli korreláció és a variogram'."
+    "question": "A vízerózió jellemzően a magasabb helyekről hordja le a feltalajt, és alacsonyabb pozíciókban rakja le.",
+    "correct_answer": true,
+    "explanation": "Ez a szövegben leírt jellegzetes eróziós mintázat.",
+    "chapter_num": 8
+  },
+  {
+    "type": "true_false",
+    "question": "Az Észak-Dakotában elveszett foszfor mennyisége 1930 és 2015 között elhanyagolható volt a modern műtrágyázáshoz képest.",
+    "correct_answer": false,
+    "explanation": "A becslés szerint ez a veszteség 70 évnyi modern ütemű foszforműtrágyázásnak felel meg.",
+    "chapter_num": 8
+  },
+  {
+    "type": "true_false",
+    "question": "Az erózió után felszínre került mészben gazdag altalaj fokozhatja a vas-hiányos klorózis kockázatát.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt az erodált talajok egyik következményeként említi.",
+    "chapter_num": 8
+  },
+  {
+    "type": "true_false",
+    "question": "A szódás talajokban a nátrium dominanciája javítja a talajszerkezetet és a vízáteresztést.",
+    "correct_answer": false,
+    "explanation": "A nátrium diszpergálja az agyagot, rontja a szerkezetet és csökkenti a vízáteresztést.",
+    "chapter_num": 8
+  },
+  {
+    "type": "true_false",
+    "question": "A szikes és szódás foltok kiterjedése évről évre változhat a csapadékviszonyok függvényében.",
+    "correct_answer": true,
+    "explanation": "A szöveg szerint nedves időszakokban terjedhetnek, szárazakban összehúzódhatnak.",
+    "chapter_num": 8
+  },
+  {
+    "type": "true_false",
+    "question": "A gazdálkodásból eredő talajváltozékonyság mindig véletlenszerű, és nem hoz létre tartós mintázatokat.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint az emberi tevékenység gyakran szisztematikus, évekig fennmaradó mintázatokat hoz létre.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "Az elektromágneses indukciós (EMI) műszerek, mint a ___ EM-38, talajérintkezés nélkül működnek.",
-    "correct": "Geonics",
-    "explanation": "Az elektromágneses indukciós (EMI) műszerek, mint a Geonics EM-38, talajérintkezés nélkül működnek."
+    "question": "A precíziós gazdálkodás első lépése annak megértése, hogy hol és miért változik a _____, majd e változékonyság térképi ábrázolása.",
+    "correct_answer": "talaj",
+    "explanation": "A fejezet ezt nevezi a precíziós gazdálkodás kiindulópontjának.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "(2005) 'Soil electrical conductivity as a crop productivity measure for claypan soils', *Journal of ___*, 12, 607--17.",
-    "correct": "Production Agriculture",
-    "explanation": "(2005) 'Soil electrical conductivity as a crop productivity measure for claypan soils', *Journal of Production Agriculture*, 12, 607--17."
+    "question": "A klasszikus talajtan öt talajképző tényezője közé tartozik a kiindulási kőzet, a növényzet, az éghajlat, a domborzat és az _____.",
+    "correct_answer": "idő",
+    "explanation": "Jenny klasszikus keretrendszere ezt az öt tényezőt különíti el.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 8.1: ___ of within-field soil variability -- schematic cross-section of a landscape showing how parent material, topography, erosion, and management history create spatial patterns in soil properties -->",
-    "correct": "Sources",
-    "explanation": "<!-- FIGURE 8.1: Sources of within-field soil variability -- schematic cross-section of a landscape showing how parent material, topography, erosion, and management history create spatial patterns in soil properties -->"
+    "question": "Ahol a lösz vastag, ott a felszíni talajjellemzők viszonylag egységesek, mert a _____ dominál.",
+    "correct_answer": "lösz",
+    "explanation": "A vastag lösztakaró elfedi az alatta lévő anyagok hatását a felszíni talajban.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "(2005) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and ___ in Agriculture*, 46, 11--43.",
-    "correct": "Electronics",
-    "explanation": "(2005) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, 11--43."
+    "question": "A gyors olvadékvizek homokot, a lassabb vizek vályogot, az álló vizek pedig _____ raktak le.",
+    "correct_answer": "agyagot",
+    "explanation": "A glaciális üledékek mozaikosságát ez a differenciált lerakódás magyarázza.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "___ 15 centiméteres szintkülönbség elég ahhoz, hogy az egyik ponton a pH 6, a szomszédos ponton viszont meghaladja a 7,5-öt, és a kalcium-karbonát-tartalom eléri a tömeg 20 százalékát.",
-    "correct": "Mindössze",
-    "explanation": "Mindössze 15 centiméteres szintkülönbség elég ahhoz, hogy az egyik ponton a pH 6, a szomszédos ponton viszont meghaladja a 7,5-öt, és a kalcium-karbonát-tartalom eléri a tömeg 20 százalékát."
+    "question": "Dombtetőkön és domború lejtőkön az erózió gyakran elvékonyítja vagy eltávolítja az eredeti, szerves anyagban gazdag _____-szintet.",
+    "correct_answer": "A",
+    "explanation": "A feltalaj, vagyis az A-szint lepusztulása kulcsfontosságú következmény.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "___ a szántóterület felének legalább 15 centiméter termőrétege pusztult el az 1930-as évek katasztrofális porviharai során, és kilencmillió acre olyan súlyosan degradálódott, hogy legelőnek minősítették át.",
-    "correct": "Észak-Dakotában",
-    "explanation": "Észak-Dakotában a szántóterület felének legalább 15 centiméter termőrétege pusztult el az 1930-as évek katasztrofális porviharai során, és kilencmillió acre olyan súlyosan degradálódott, hogy legelőnek minősítették át."
+    "question": "Mélyedésekben és lejtőalji helyzetekben a víz felhalmozódik, ezért gyakran vastagabb és gazdagabb _____-szint alakul ki.",
+    "correct_answer": "A",
+    "explanation": "A kedvezőbb talajképződési feltételek vastagabb felső szintet eredményeznek.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "(2004) 'Efficacy of grid and zone soil sampling approaches for site-specific assessment of phosphorus, potassium, pH, and organic matter', *___*, 5, 131--44.",
-    "correct": "Precision Agriculture",
-    "explanation": "(2004) 'Efficacy of grid and zone soil sampling approaches for site-specific assessment of phosphorus, potassium, pH, and organic matter', *Precision Agriculture*, 5, 131--44."
+    "question": "A Northern Great Plains térségében a száraz nyarak során a kapilláris vízemelkedés meszet és oldható _____ halmozhat fel.",
+    "correct_answer": "sókat",
+    "explanation": "A belső vízmozgás oldható anyagokat rendez át a tájban.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "(2007) *Geostatistics for ___*, 2nd edn, Chichester: John Wiley & Sons.",
-    "correct": "Environmental Scientists",
-    "explanation": "(2007) *Geostatistics for Environmental Scientists*, 2nd edn, Chichester: John Wiley & Sons."
+    "question": "Mindössze _____ centiméteres szintkülönbség is elegendő lehet jelentős pH-különbség kialakulásához.",
+    "correct_answer": "15",
+    "explanation": "A szöveg konkrét példája szerint már 15 cm eltérés is számottevő.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "(1963) 'Principles of geostatistics', *___*, 58, 1246--66.",
-    "correct": "Economic Geology",
-    "explanation": "(1963) 'Principles of geostatistics', *Economic Geology*, 58, 1246--66."
+    "question": "A régóta művelt területeken a táblán belüli talajvariabilitás egyik legjelentősebb átalakítója az _____.",
+    "correct_answer": "erózió",
+    "explanation": "A fejezet ezt emeli ki a hosszú ideje művelt tájakon.",
+    "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "(eds) (2008) *Handbook of ___*, Boca Raton, FL: CRC Press.",
-    "correct": "Agricultural Geophysics",
-    "explanation": "(eds) (2008) *Handbook of Agricultural Geophysics*, Boca Raton, FL: CRC Press."
+    "question": "Az erózió után felszínre került magas mésztartalmú altalaj fokozhatja a vas-hiányos _____ kockázatát.",
+    "correct_answer": "klorózis",
+    "explanation": "Ez gyakori növényi tünet az ilyen talajokon.",
+    "chapter_num": 8
+  },
+  {
+    "type": "fill_blank",
+    "question": "A szódás talajokban a _____ uralja a kicserélődési komplexet, ezért az agyag diszpergálódik.",
+    "correct_answer": "nátrium",
+    "explanation": "A szodicitás lényege a nátrium dominanciája a kicserélődési helyeken.",
+    "chapter_num": 8
+  },
+  {
+    "type": "fill_blank",
+    "question": "Nedves időszakokban a szikes és szódás foltok általában _____, száraz időszakokban pedig összehúzódnak.",
+    "correct_answer": "terjednek",
+    "explanation": "A sóval érintett területek kiterjedése a csapadékviszonyokkal együtt változik.",
+    "chapter_num": 8
+  },
+  {
+    "type": "fill_blank",
+    "question": "A röpítőtárcsás műtrágyaszóró átfedései vagy kihagyásai miatt a haladási iránnyal párhuzamos tápanyag-_____ alakulhatnak ki.",
+    "correct_answer": "sávok",
+    "explanation": "Ez a gazdálkodásból eredő szisztematikus változékonyság tipikus példája.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért alapvető a talajvariabilitás megértése a precíziós gazdálkodásban.",
+    "explanation": "Kulcspontok: a talaj táblán belüli változékonysága; az egységes inputkijuttatás következményei; túladagolás és alulellátottság; a térképi ábrázolás szerepe; döntéstámogatás.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan alakítja a kiindulási kőzet vagy üledék a táblán belüli talajkülönbségeket.",
+    "explanation": "Kulcspontok: parent material szerepe; lösz és glaciális till példája; vastag és vékony lösz eltérő hatása; üledékek heterogenitása; textúra és vízgazdálkodás kapcsolata.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a dombtetők és a mélyedések talajképződési viszonyait és ezek mezőgazdasági következményeit.",
+    "explanation": "Kulcspontok: erózió a magasabb helyeken; A-szint elvékonyodása; kisebb vízkészlet; mélyedésekben vízfelhalmozódás, vastagabb A-szint, nagyobb termékenység; termelési kockázatok különbsége.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, hogyan vezethet a kis domborzati különbség is jelentős kémiai eltérésekhez a talajban.",
+    "explanation": "Kulcspontok: belső vízmozgás; kapilláris vízemelkedés; párolgás és csapadék viszonya; mész- és sófelhalmozódás; pH-változás kis szintkülönbség mellett.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, miért tekinthető az erózió történelmi öröksége ma is meghatározó tényezőnek a táblán belüli termékenységi mintázatokban.",
+    "explanation": "Kulcspontok: feltalajveszteség; tápanyag-átrendeződés; Észak-Dakota példája; foszforveszteség jelentősége; trágyázás ellenére fennmaradó mintázatok.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be az erózió talajfizikai és növényélettani következményeit.",
+    "explanation": "Kulcspontok: kérgesedés; kisebb vízvisszatartás; altalaj felszínre kerülése; magas mésztartalom; vas-hiányos klorózis; terméskockázat.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el a szalinitás és a szodicitás kialakulásának lehetséges okait és azok gyakorlati jelentőségét.",
+    "explanation": "Kulcspontok: nátriumos alapkőzet; sekély sós talajvíz; öntözés és elégtelen drénezés; szerkezetromlás; vízáteresztés csökkenése; kezelés sürgőssége.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Értelmezze, miért fontos a sóval érintett foltok pontos azonosítása, ha azok kiterjedése évről évre változhat.",
+    "explanation": "Kulcspontok: időbeli dinamika; csapadékfüggés; menedzsment rugalmassága; célzott beavatkozás; monitoring szükségessége.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, hogyan hozhat létre a gazdálkodás tartós, szisztematikus talajmintázatokat egy táblán belül.",
+    "explanation": "Kulcspontok: egyenetlen műtrágya- vagy szervestrágya-kijuttatás; átfedések és kihagyások; hidraulikus nyomásingadozás; régi parcellahatárok; sávos trágyázás.",
+    "chapter_num": 8
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, milyen kihívásokat okoz a sávos műtrágyázás a talajmintavételben és az adatok értelmezésében.",
+    "explanation": "Kulcspontok: koncentrált tápanyagcsíkok; tartós feldúsulás; reprezentativitás problémája; mintavételi stratégia megválasztása; félrevezető eredmények veszélye.",
+    "chapter_num": 8
   }
 ]

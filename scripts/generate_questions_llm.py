@@ -143,7 +143,7 @@ def main():
             total_q += len(questions)
         else:
             print("0 Qs")
-        time.sleep(1)
+        time.sleep(30)  # long delay to stay under rate limits
 
     print(f"\nTotal: {total_q} questions for {args.lang.upper()}")
 
