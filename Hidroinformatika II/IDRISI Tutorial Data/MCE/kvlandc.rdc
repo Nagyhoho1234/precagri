@@ -1,0 +1,31 @@
+file format : IDRISI Raster A.1
+file title  : Kathmandu Valley - Land Capability
+data type   : byte
+file type   : binary
+columns     : 761
+rows        : 490
+ref. system : utm-45n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 329120.0000000
+max. X      : 351950.0000000
+min. Y      : 3055500.0000000
+max. Y      : 3070200.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 6
+display min : 1
+display max : 6
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 7
+code      0 : 
+code      1 : IIBh2st     1-5 deg slope / deep soils / 15-20 temp / humid
+code      2 : IIIBh       5-30 slope / 50-100cm soils / 15-20 temp / humid
+code      3 : IIICp       5-30 slope / 50-100cm soils / 10-15 temp / perhumid
+code      4 : IVBh        >30 slope or too high / >20cm deep / 15-20 / humid
+code      5 : IBh1        <1 deg slope / deep / 15-20 / humid / diversified
+code      6 : IBh1R       <1 deg / deep / 15-20 / humid / wetland rice

@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Digital Elevation Model: Cua-Lo
+data type   : real
+file type   : binary
+columns     : 534
+rows        : 300
+ref. system : viettm48
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 561000.0000000
+max. X      : 577020.0000000
+min. Y      : 2080000.0000000
+max. Y      : 2089000.0000000
+pos'n error : unknown
+resolution  : 30.0000000
+min. value  : 0.0000000
+max. value  : 422.9880981
+display min : 0.0000000
+display max : 422.9880981
+value units : m
+value error : unknown
+flag value  : 0.0000000
+flag def'n  : none
+legend cats : 0

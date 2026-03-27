@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Paxton Quadrant, Control Points
+id type     : integer
+file type   : binary
+object type : point
+ref. system : plane
+ref. units  : m
+unit dist.  : 1
+min. X      : 0
+max. X      : 512
+min. Y      : 0
+max. Y      : 512
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 22
+display min : 1
+display max : 22
+value units : 
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

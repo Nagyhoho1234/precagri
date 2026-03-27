@@ -1,0 +1,28 @@
+file format : IDRISI Raster A.1
+file title  : 
+data type   : integer
+file type   : binary
+columns     : 72
+rows        : 86
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 2160.0000000
+min. Y      : 0.0000000
+max. Y      : 2580.0000000
+pos'n error : unknown
+resolution  : 30.0000000
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 2
+code      0 : Target & In-buffer
+code      1 : Out of buffer
+lineage     : This file was created by the BUFFER module with the command line: 
+lineage     : D:\IDRISI Tutorial Data\Introductory GIS\tmp007.rst*D:\IDRISI Tutorial Data\Introductory GIS\tmp008.rst*0*0*1*250

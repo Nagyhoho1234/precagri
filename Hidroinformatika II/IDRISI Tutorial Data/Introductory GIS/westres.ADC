@@ -1,0 +1,29 @@
+file format : IDRISI Values A.1
+file title  : 
+file type   : ascii
+records     : 1
+fields      : 2
+field 0     : idr_id
+data type   : integer
+format      : 0
+min. value  : 5
+max. value  : 5
+display min : 5
+display max : 5
+value units : identifiers
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 1     : values
+data type   : integer
+format      : 0
+min. value  : 1
+max. value  : 1
+display min : 1
+display max : 1
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0

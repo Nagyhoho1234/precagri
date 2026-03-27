@@ -1,0 +1,31 @@
+file format : IDRISI Raster A.1
+file title  : NDVI February, 1986
+data type   : byte
+file type   : binary
+columns     : 2160
+rows        : 781
+ref. system : lat/long
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -180.0000000
+max. X      : 180.0000000
+min. Y      : -55.0000000
+max. Y      : 75.1666667
+pos'n error : unknown
+resolution  : 0.1666667
+min. value  : 0
+max. value  : 191
+display min : 0
+display max : 191
+value units : uncalibrated
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+lineage     : This data set was adapted from the NOAA-EPA Global Ecosystems Database 
+lineage     : Project. 1992. Global Ecosystems Database Version 1.0. User’s Guide, 
+lineage     : Documentation, Reprints, and Digital Data on CD-ROM. USDOC/NOAA 
+lineage     : National Geophysical Data Center, Boulder, Colorado, USA.
+comment     : Distributed as part of the UNITAR
+comment     : Explorations in Geographic Information Systems Technology
+comment     : Vol 1: Change and Time Series Analysis

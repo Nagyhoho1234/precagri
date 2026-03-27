@@ -1,0 +1,11 @@
+Log file started on 2010.01.25. at 10:55:12
+------------------------------------------
+
+CROSSTAB  1*C:\IDRISI Tutorial Data\LCM\CMA\HabitatSuitability85CMA.rst*C:\IDRISI Tutorial Data\LCM\CMA\HabitatSuitability99CMA.rst*NONE*NONE*10*C:\IDRISI Tutorial Data\LCM\CMA\r_crosstab.rst*N
+Crosstab  Error -1038
+Input image must contain either byte or integer data. Use CONVERT.
+Output file C:\IDRISI Tutorial Data\LCM\CMA\r.lcm already exists. Overwrite?
+CROSSTAB  1*C:\IDRISI Tutorial Data\LCM\CMA\HabitatSuitability85CMA.rst*C:\IDRISI Tutorial Data\LCM\CMA\HabitatSuitability99CMA.rst*NONE*NONE*10*C:\IDRISI Tutorial Data\LCM\CMA\r_crosstab.rst*N
+Crosstab  Error -1038
+Input image must contain either byte or integer data. Use CONVERT.
+DISPLAY image file C:\IDRISI Tutorial Data\LCM\CMA\Landcover85CMA.rst with symbol file C:\IDRISI Tutorial Data\LCM\CMA\Landcover85CMA.smp.  Title, Legend.

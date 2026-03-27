@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Dirol Plain, Mauritania: Relief
+data type   : real
+file type   : binary
+columns     : 510
+rows        : 406
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 15300.0000000
+min. Y      : 0.0000000
+max. Y      : 12180.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 5.0000000
+max. value  : 15.9999666
+display min : 5.0000000
+display max : 15.9999666
+value units : m
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

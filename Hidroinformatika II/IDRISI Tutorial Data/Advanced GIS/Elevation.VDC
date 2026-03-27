@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Elevation Sample Data, Massachusetts, USA
+id type     : real
+file type   : binary
+object type : point
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 741580.0000000
+max. X      : 745660.0000000
+min. Y      : 522570.0000000
+max. Y      : 526100.0000000
+pos'n error : unknown
+resolution  : 13.6000004
+min. value  : 1
+max. value  : 32
+display min : 1
+display max : 32
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : missing
+legend cats : 0

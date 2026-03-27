@@ -1,0 +1,26 @@
+file format : IDRISI Vector A.1
+file title  : Africa Country Boundaries from Micro World Data Bank II
+id type     : integer
+file type   : binary
+object type : line
+ref. system : lat/long
+ref. units  : deg
+unit dist.  : 0.0167
+min. X      : -1200
+max. X      : 3600
+min. Y      : -2100
+max. Y      : 2280
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1010
+max. value  : 2237
+display min : 1010
+display max : 2237
+value units : 
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+comment     : Distributed as part of the UNITAR
+comment     : Explorations in Geographic Information Systems Technology
+comment     : Vol 1: Change and Time Series Analysis

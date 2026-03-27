@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Water Mask
+data type   : byte
+file type   : binary
+columns     : 1110
+rows        : 1556
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -83.0049973
+max. X      : -33.4603577
+min. Y      : -55.9535370
+max. Y      : 13.5018063
+pos'n error : unknown
+resolution  : 0.04463711
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

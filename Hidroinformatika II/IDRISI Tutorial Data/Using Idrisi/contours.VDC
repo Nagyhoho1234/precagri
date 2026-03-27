@@ -1,0 +1,25 @@
+file format : IDRISI Vector A.1
+file title  : 100 m Contours from SIERRADEM
+id type     : real
+file type   : binary
+object type : line
+ref. system : utm-30n
+ref. units  : m
+unit dist.  : 1
+min. X      : 343000
+max. X      : 371020
+min. Y      : 4457000
+max. Y      : 4478000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 500
+max. value  : 1900
+display min : 500
+display max : 1900
+value units : m
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the CONTOUR module with the command line: 
+lineage     : C:\Idrisi Tutorial\Using Idrisi\sierradem.rst*C:\Idrisi Tutorial\Using Idrisi\contours.vct*400*2000*100*y*n

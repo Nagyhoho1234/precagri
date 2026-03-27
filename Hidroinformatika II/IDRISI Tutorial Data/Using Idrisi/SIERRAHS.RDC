@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : 
+data type   : real
+file type   : binary
+columns     : 934
+rows        : 700
+ref. system : utm-30n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 343000.0000000
+max. X      : 371020.0000000
+min. Y      : 4457000.0000000
+max. Y      : 4478000.0000000
+pos'n error : unknown
+resolution  : 30.0000000
+min. value  : -0.2246407
+max. value  : 1.3675276
+display min : -0.2246407
+display max : 1.3675276
+value units : relative illumination
+value error : unknown
+flag value  : 0.0000000
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the SURFACE module with the command line: 
+lineage     : 4*C:\Idrisi Tutorial\Using Idrisi\SIERRADEM.rst*C:\Idrisi Tutorial\Using Idrisi\SIERRAHS.rst*315*30

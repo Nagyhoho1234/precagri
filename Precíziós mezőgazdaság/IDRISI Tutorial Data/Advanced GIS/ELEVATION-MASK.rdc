@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Elevation Mask, Ocean=0
+data type   : real
+file type   : binary
+columns     : 408
+rows        : 353
+ref. system : plane
+ref. units  : ft
+unit dist.  : 1.0000000
+min. X      : 741580.0000000
+max. X      : 745660.0000000
+min. Y      : 522570.0000000
+max. Y      : 526100.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0.0000000
+max. value  : 1.0000000
+display min : 0.0000000
+display max : 1.0000000
+value units : boolean
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

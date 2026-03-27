@@ -1,0 +1,27 @@
+file format : IDRISI Raster A.1
+file title  : Component 36
+data type   : integer
+file type   : binary
+columns     : 240
+rows        : 219
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 79.9996796
+min. Y      : 0.0000000
+max. Y      : 72.9997101
+pos'n error : unknown
+resolution  : unknown
+min. value  : -66
+max. value  : 78
+display min : -66
+display max : 78
+value units : unknown
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+comment     : Distributed as part of the UNITAR
+comment     : Explorations in Geographic Information Systems Technology
+comment     : Vol 1: Change and Time Series Analysis

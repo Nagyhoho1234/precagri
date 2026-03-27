@@ -1,0 +1,35 @@
+file format : IDRISI Raster A.1
+file title  : Rutland Farm Fields
+data type   : byte
+file type   : binary
+columns     : 264
+rows        : 157
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 165284.7618492
+max. X      : 165917.8501676
+min. Y      : 903985.8150285
+max. Y      : 904561.1791907
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 7
+display min : 0
+display max : 7
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : background
+legend cats : 0
+lineage     : This file was created by the RECLASS module with the command line: 
+lineage     : I*C:\RutlandMay2003\example rusle fields id windowed.rst*C:\RutlandMay2003\corrected example rusle fields id windowed.rst*3*C:\RutlandMay2003\idrtemp.rcl*1
+lineage     : File C:\RutlandMay2003\idrtemp.rcl contains the following:
+lineage     :     1 6 7
+lineage     :     2 7 8
+lineage     :     3 9 10
+lineage     :     4 10 11
+lineage     :     5 11 12
+lineage     :     6 12 13
+lineage     :     7 13 14
+lineage     :     -9999

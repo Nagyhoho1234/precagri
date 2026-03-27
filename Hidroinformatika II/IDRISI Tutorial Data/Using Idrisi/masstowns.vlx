@@ -1,0 +1,5 @@
+vector file : masstowns
+database    : massachusetts
+file type   : access
+table       : census2000
+link field  : TOWN_ID

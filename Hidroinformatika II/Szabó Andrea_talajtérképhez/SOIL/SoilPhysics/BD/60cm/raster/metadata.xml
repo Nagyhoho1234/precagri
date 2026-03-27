@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220120</CreaDate><CreaTime>15223600</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><GeoStats><OutputType>PREDICTION</OutputType></GeoStats><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Geostatistical Analyst Tools.tbx\GALayerToGrid" Date="20220120" Time="152237">GALayerToGrid Kriging "U:\Fehér Zsolt\___WATERAGRI_ADATBÁZIS\Soil\SoilPhysics\BD\60cm\Raster" 1 1 1</Process></lineage></DataProperties></Esri></metadata>

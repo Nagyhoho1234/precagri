@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : 
+data type   : byte
+file type   : binary
+columns     : 322
+rows        : 319
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -70.7304230
+max. X      : -56.3580170
+min. Y      : -23.3059547
+max. Y      : -9.0667171
+pos'n error : unknown
+resolution  : 0.044637108
+min. value  : 0
+max. value  : 3
+display min : 0
+display max : 3
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the OVERLAY module with the command line:
+lineage     : 7*C:\CI\Bolivia_case_study\tmp006.rst*C:\CI\Bolivia_case_study\tmp005.rst*C:\CI\Bolivia_case_study\tmp007.rst

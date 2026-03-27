@@ -1,0 +1,35 @@
+file format : IDRISI Raster A.1
+file title  : Land Cover 2000
+data type   : byte
+file type   : binary
+columns     : 987
+rows        : 923
+ref. system : utm-20s
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 544320.2353000
+max. X      : 692370.2353000
+min. Y      : 8170450.7479000
+max. Y      : 8308900.7479000
+pos'n error : unknown
+resolution  : 150
+min. value  : 1
+max. value  : 9
+display min : 1
+display max : 9
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 9
+code      1 : Woodland Savanna
+code      2 : Amazonian Mature Forest
+code      3 : Cusisales
+code      4 : Water
+code      5 : Savanna
+code      6 : Inundated Forest
+code      7 : Deciduous Mature Forest
+code      8 : Anthropogenic Disturbance
+code      9 : Inundated Savanna
+lineage     : This file was created by the OVERLAY module with the command line:
+lineage     : 7*C:\Data\Archive\Chiquitania\tmp008.rst*C:\Data\Archive\Chiquitania\vegetation_reconstructed.rst*C:\Data\Archive\Chiquitania\landcover00.rst

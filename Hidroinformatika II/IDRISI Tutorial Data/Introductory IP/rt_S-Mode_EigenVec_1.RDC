@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : S-Mode Eigenvector Image 1
+data type   : real
+file type   : binary
+columns     : 72
+rows        : 86
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 3930.0000000
+max. X      : 6090.0000000
+min. Y      : 1020.0000000
+max. Y      : 3600.0000000
+pos'n error : unknown
+resolution  : 30.0000000
+min. value  : -0.0016848
+max. value  : 0.0210768
+display min : -0.0016848
+display max : 0.0210768
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the PCA module with the command line: 
+lineage     : 2*1*D:\IDRISI Tutorial Data\Introductory IP\rt.rgf*1*D:\IDRISI Tutorial Data\Introductory IP\rt*none

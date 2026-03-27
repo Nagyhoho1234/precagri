@@ -1,0 +1,38 @@
+file format : IDRISI Vector A.1
+file title  : WWF Ecoregions Latin America and Caribbean
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1
+min. X      : -95
+max. X      : -25
+min. Y      : -59.4758377075195
+max. Y      : 30
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 14
+display min : 1
+display max : 14
+value units : classes
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 15
+code      1 : Deserts and xeric shrublands
+code      2 : Flooded grasslands
+code      3 : Mangroves
+code      4 : Mediterranean scrub
+code      5 : Montane grasslands
+code      6 : Snow, ice, glaciers, and rock
+code      7 : Temperate broadleaf and mixed forests
+code      8 : Temperate coniferous forests
+code      9 : Temperate grasslands, savannas, and shrublands
+code     10 : Tropical and subtropical coniferous forests
+code     11 : Tropical and subtropical dry broadleaf forests
+code     12 : Tropical and subtropical grasslands, savannas, and shrublands
+code     13 : Tropical and subtropical moist broadleaf forests
+code     14 : Tundra
+code     15 : Water

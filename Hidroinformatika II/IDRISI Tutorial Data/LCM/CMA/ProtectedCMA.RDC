@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Protected Lands
+data type   : byte
+file type   : binary
+columns     : 1155
+rows        : 1160
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 150249.5595499
+max. X      : 222287.7861124
+min. Y      : 866064.7566890
+max. Y      : 938414.8426265
+pos'n error : unknown
+resolution  : 62.370764
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

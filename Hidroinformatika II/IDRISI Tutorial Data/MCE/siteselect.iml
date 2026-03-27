@@ -1,0 +1,38 @@
+rem    This macro identifies suitable sites based on a suitability threshold and minimum area
+rem    The user must supply four macro parameters:
+rem    1: the name of the original suitability image 
+rem    2: the suitability score threshold to be used
+rem    3: the minimum site size threshold (in hectares) to be used
+rem    4: the name for the output image with original suitability scores of selected sites only
+rem
+rem    create a boolean image from a suitability image (%1) and a user-defined threshold (%2)
+reclass x i*%1*thresholded by suitability*2*0*0*%2*1*%2*256*-9999
+rem
+rem    create contiguous groups from the thresholded image
+group x thresholded by suitability*y*groups
+rem
+rem    calculate the area of each group
+area x groups*1*2*group area
+rem
+rem    mask out the groups that were unsuitable (background) according to suitability score
+overlay x 3*group area*thresholded by suitability*group area no background
+rem
+rem    create a boolean image based on a user-defined (%3) minimum site size in hectares
+reclass x i*group area no background*thresholded by area*2*0*0*%3*1*%3*99999*-9999
+rem
+rem    create an image (%4) of the chosen sites with their original suitability scores
+overlay x 3*thresholded by area*%1*%4
+rem
+rem    create an image showing the group IDs of only those chosen sites
+overlay x 3*groups*thresholded by area*siteid
+rem
+rem    display the chosen sites with their individual IDs
+display x n*siteid*qual256*n*0*0*-1*0*-1
+rem
+rem    calculate and display tables of statistics and area for the selected sites
+extract x siteid*%1*2*8
+area x siteid*3*2
+rem
+rem    display the selected sites with their original suitability scores
+display x n*%4*idris256*n*0*0*-1*0*-1
+

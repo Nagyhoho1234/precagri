@@ -1,0 +1,38 @@
+file format : IDRISI Raster A.1
+file title  : Land Cover 1999
+data type   : byte
+file type   : binary
+columns     : 1155
+rows        : 1160
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 150249.5595499
+max. X      : 222287.7861124
+min. Y      : 866064.7623809
+max. Y      : 938414.8426265
+pos'n error : unknown
+resolution  : 62.370759
+min. value  : 1
+max. value  : 14
+display min : 1
+display max : 14
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 14
+code      1 : Industrial / Commercial
+code      2 : Residential (<2 acre + multi-family)
+code      3 : Residential (>2 acre)
+code      4 : Transportation
+code      5 : Other Urban
+code      6 : Barren / Waste Disposal / Mining
+code      7 : Cropland
+code      8 : Pasture
+code      9 : Open land
+code     10 : Deciduous Forest
+code     11 : Mixed Forest
+code     12 : Conifer Forest
+code     13 : Wetland
+code     14 : Water

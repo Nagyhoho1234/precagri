@@ -1,0 +1,35 @@
+file format : IDRISI Raster A.1
+file title  : Rosso 1979 Unsupervised Classification
+data type   : byte
+file type   : binary
+columns     : 475
+rows        : 410
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 26600.0000000
+min. Y      : 0.0000000
+max. Y      : 32390.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 7
+display min : 1
+display max : 7
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 8
+code      0 : 
+code      1 : Water
+code      2 : Bare Soils
+code      3 : Encr. Dunes
+code      4 : Sparse Veg
+code      5 : Moderate Veg
+code      6 : Marsh/Irrig
+code      7 : Harvested
+comment     : Distributed as part of the UNITAR
+comment     : Explorations in Geographic Information Systems Technology
+comment     : Vol 1: Change and Time Series Analysis

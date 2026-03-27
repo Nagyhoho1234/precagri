@@ -1,0 +1,137 @@
+file format : IDRISI Values A.1
+file title  : Access Database
+file type   : access
+records     : 480
+fields      : 11
+field 0     : idr_id
+data type   : long
+format      : 0
+min. value  : 123
+max. value  : 527
+display min : 123
+display max : 527
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 1     : name
+data type   : text
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 2     : zipcode
+data type   : text
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 3     : areasqkm
+data type   : double
+format      : 0
+min. value  : 0.0282424949109554
+max. value  : 256.292053222656
+display min : 0.0282424949109554
+display max : 256.292053222656
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 4     : households
+data type   : long
+format      : 0
+min. value  : 39
+max. value  : 27903
+display min : 39
+display max : 27903
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 5     : medhomval
+data type   : double
+format      : 0
+min. value  : 1023
+max. value  : 460084
+display min : 1023
+display max : 460084
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 6     : population
+data type   : long
+format      : 0
+min. value  : 66
+max. value  : 64980
+display min : 66
+display max : 64980
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 7     : families
+data type   : long
+format      : 0
+min. value  : 17
+max. value  : 16151
+display min : 17
+display max : 16151
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 8     : males
+data type   : long
+format      : 0
+min. value  : 34
+max. value  : 30658
+display min : 34
+display max : 30658
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 9     : females
+data type   : long
+format      : 0
+min. value  : 31
+max. value  : 34322
+display min : 31
+display max : 34322
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 10    : medhhinc
+data type   : double
+format      : 0
+min. value  : 10706
+max. value  : 100489
+display min : 10706
+display max : 100489
+value units : unknown
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0

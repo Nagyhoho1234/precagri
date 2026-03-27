@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : MSS Band 1, 1980, Southern Mauritania
+data type   : byte
+file type   : binary
+columns     : 256
+rows        : 256
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 1297.6389160
+max. X      : 1553.5676270
+min. Y      : 1193.5026855
+max. Y      : 1449.3959961
+pos'n error : unknown
+resolution  : 0.9997218
+min. value  : 29
+max. value  : 58
+display min : 29
+display max : 58
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

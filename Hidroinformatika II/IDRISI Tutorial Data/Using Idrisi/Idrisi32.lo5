@@ -1,0 +1,15 @@
+Log file started on 2009.10.22. at 15:28:32
+------------------------------------------
+
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\STATEENVREGIONS.RST with symbol file C:\IDRISI Tutorial Data\Using IDRISI\STATEENVREGIONS.smp.  Title, Legend.
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\sierrandvi.rst with symbol file C:\Program Files\IDRISI Taiga\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY vector file C:\IDRISI Tutorial Data\Using IDRISI\westroad.vct with symbol file C:\IDRISI Tutorial Data\Using IDRISI\westroad.sm1.  Title, Legend.
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\westluse.rst with symbol file C:\IDRISI Tutorial Data\Using IDRISI\westluse.smp.  Title, Legend.
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\westelev.rst with symbol file C:\Program Files\IDRISI Taiga\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\SierraFireRisk.rst with symbol file C:\IDRISI Tutorial Data\Using IDRISI\SierraFireRisk.smp.  Title, Legend.
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\sierradem.rst with symbol file C:\Program Files\IDRISI Taiga\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\Ikonos2.rst with symbol file C:\Program Files\IDRISI Taiga\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\Ikonos1.rst with symbol file C:\Program Files\IDRISI Taiga\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file C:\IDRISI Tutorial Data\Using IDRISI\Ikonos1.rst with symbol file C:\Program Files\IDRISI Taiga\Symbols\quant.smp.  Autoscale, Title, Legend.
+ORTHO  C:\IDRISI Tutorial Data\Using IDRISI\Ikonos1.rst*C:\IDRISI Tutorial Data\Using IDRISI\orthotmp.rst*2*50*50*1*#*#*C:\IDRISI Tutorial Data\Using IDRISI\Ikonos2.rst*C:\Program Files\IDRISI Taiga\Symbols\UniformBlue1.smp
+DISPLAY image file orthotmp with symbol file UniformBlue1. 

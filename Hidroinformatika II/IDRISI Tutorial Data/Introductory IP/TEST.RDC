@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : 
+data type   : real
+file type   : binary
+columns     : 480
+rows        : 438
+ref. system : lat/long
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -20.0000000
+max. X      : 60.0000000
+min. Y      : -35.0000000
+max. Y      : 38.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0.0000000
+max. value  :  1.0E+0037
+display min : 0.0000000
+display max :  1.0E+0037
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the OVERLAY module with the command line: 
+lineage     : 4*D:\IDRISI TUTORIAL DATA\INTRODUCTORY IP\AFDEC87.rst*D:\IDRISI TUTORIAL DATA\INTRODUCTORY IP\AFDEC88.rst*D:\IDRISI TUTORIAL DATA\INTRODUCTORY IP\TMP-1.rst

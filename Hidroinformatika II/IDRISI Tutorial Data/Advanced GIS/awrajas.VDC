@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Ethiopia Awrajas (third level administrative districts)
+id type     : integer
+file type   : binary
+object type : polygon
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1
+min. X      : 33.314
+max. X      : 47.81
+min. Y      : 3.4029
+max. Y      : 14.7349
+pos'n error : unknown
+resolution  : unknown
+min. value  : 101
+max. value  : 1412
+display min : 101
+display max : 1412
+value units : id
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

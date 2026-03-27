@@ -1,0 +1,37 @@
+file format : IDRISI Raster A.1
+file title  : Howe Hill : Land Use / Land Cover
+data type   : byte
+file type   : binary
+columns     : 640
+rows        : 480
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 640.0000000
+min. Y      : 0.0000000
+max. Y      : 480.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 11
+display min : 7
+display max : 11
+value units : classes
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 11
+code      1 : Lakes
+code      2 : Reservoirs
+code      3 : For. Wetland
+code      4 : Other Urban
+code      5 : Residential
+code      6 : Transport.
+code      7 : Crops & Past
+code      8 : Orchards
+code      9 : Decid.Forest
+code     10 : Conif.Forest
+code     11 : Transitional
+lineage     : This file was created by the ORTHO module with the command line: 
+lineage     : D:\IDRISI Tutorial Data\Introductory GIS\relief.rst*D:\IDRISI Tutorial Data\Introductory GIS\orthotmp.rst*2*50*50*1*#*#*D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst*D:\IDRISI Tutorial Data\Introductory GIS\LANDUSE.smp

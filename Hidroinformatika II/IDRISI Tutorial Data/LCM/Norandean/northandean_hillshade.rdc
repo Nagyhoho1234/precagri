@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : North Andean Hillshade
+data type   : real
+file type   : binary
+columns     : 152
+rows        : 226
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -75.3278099
+max. X      : -68.5433187
+min. Y      : 2.6103511
+max. Y      : 12.6983383
+pos'n error : 0.0000000
+resolution  : 0.044637112
+min. value  : -23867.5527344
+max. value  : 27864.8203125
+display min : -23868.0000000
+display max : 18330.0000000
+value units : relative illumination
+value error : unknown
+flag value  : 0.0000000
+flag def'n  : no data
+legend cats : 0

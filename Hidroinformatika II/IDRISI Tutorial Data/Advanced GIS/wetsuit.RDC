@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : Wetland Suitability Map
+data type   : byte
+file type   : binary
+columns     : 565
+rows        : 452
+ref. system : spc27ma1
+ref. units  : ft
+unit dist.  : 1.0000000
+min. X      : 552065.0000000
+max. X      : 588790.0000000
+min. Y      : 446665.0000000
+max. Y      : 476045.0000000
+pos'n error : unknown
+resolution  : 65.0000000
+min. value  : 0
+max. value  : 255
+display min : 0
+display max : 255
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the OVERLAY module with the command line: 
+lineage     : 7*c:\pass\new westboro\wetsuit wo cover.rst*c:\pass\new westboro\wet85fac.rst*c:\pass\new westboro\wetsuit.rst

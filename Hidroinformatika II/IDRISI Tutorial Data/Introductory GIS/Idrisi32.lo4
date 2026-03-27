@@ -1,0 +1,46 @@
+Log file started on 2013.02.25. at 12:10:12
+------------------------------------------
+
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst with symbol file D:\IDRISI Tutorial Data\Introductory GIS\landuse.smp.  Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\relief.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+ORTHO  D:\IDRISI Tutorial Data\Introductory GIS\relief.rst*D:\IDRISI Tutorial Data\Introductory GIS\orthotmp.rst*2*50*50*1*#*#*D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst*D:\IDRISI Tutorial Data\Introductory GIS\LANDUSE.smp
+DISPLAY image file orthotmp with symbol file LANDUSE. 
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\relief.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst with symbol file D:\IDRISI Tutorial Data\Introductory GIS\landuse.smp.  Title, Legend.
+ORTHO  D:\IDRISI Tutorial Data\Introductory GIS\relief.rst*D:\IDRISI Tutorial Data\Introductory GIS\orthotmp.rst*2*50*50*1*#*#*D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst*D:\IDRISI Tutorial Data\Introductory GIS\LANDUSE.smp
+DISPLAY image file orthotmp with symbol file LANDUSE. 
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst with symbol file D:\IDRISI Tutorial Data\Introductory GIS\landuse.smp.  Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\relief.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+Collection editor accessed.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\mad82jan.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\mad83jan.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\mad84jan.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\mad91jan.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\mad94jan.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\mad95jan.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\mad96jan.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+Collection editor accessed.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\madgroup.mad82jan with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.
+Prefix not specified.
+Minimum must be a real number between -1e37 - 1e37
+Number of valid observation must be an integer value between 1 - 32768
+TStats  111*D:\IDRISI Tutorial Data\Introductory GIS\madgroup.rgf*D:\IDRISI Tutorial Data\Introductory GIS\stamad*0*255*0*10
+DISPLAY image file stamad_SD with symbol file quant.  Autoscale, Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst with symbol file D:\IDRISI Tutorial Data\Introductory GIS\landuse.smp.  Title, Legend.
+Output file D:\IDRISI Tutorial Data\Introductory GIS\reserv.rst already exists. Overwrite?
+RECLASS  I*D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst*D:\IDRISI Tutorial Data\Introductory GIS\reserv.rst*3*D:\IDRISI Tutorial Data\Introductory GIS\idrtemp.rcl*1
+DISPLAY image file reserv with symbol file quant.  Autoscale, Title, Legend.
+RECLASS  I*D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst*D:\IDRISI Tutorial Data\Introductory GIS\tmp003.rst*3*D:\IDRISI Tutorial Data\Introductory GIS\Reserv.rcl*1
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\tmp003.rst with symbol file qual.  Legend.
+BUFFER  D:\IDRISI Tutorial Data\Introductory GIS\reserv.rst*D:\IDRISI Tutorial Data\Introductory GIS\resboof.rst*0*0*1*250
+DISPLAY image file resboof with symbol file qual.  Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\resbuf.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\qual.smp.  Title, Legend.
+RECLASS  I*D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst*D:\IDRISI Tutorial Data\Introductory GIS\tmp007.rst*3*D:\IDRISI Tutorial Data\Introductory GIS\Reserv.rcl*1
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\tmp007.rst with symbol file qual.  Legend.
+RECLASS  I*D:\IDRISI Tutorial Data\Introductory GIS\landuse.rst*D:\IDRISI Tutorial Data\Introductory GIS\tmp007.rst*3*D:\IDRISI Tutorial Data\Introductory GIS\Reserv.rcl*1
+BUFFER  D:\IDRISI Tutorial Data\Introductory GIS\tmp007.rst*D:\IDRISI Tutorial Data\Introductory GIS\tmp008.rst*0*0*1*250
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\tmp008.rst with symbol file qual.  Legend.
+OVERLAY  1*D:\IDRISI TUTORIAL DATA\INTRODUCTORY GIS\LANDUSE.rst*D:\IDRISI TUTORIAL DATA\INTRODUCTORY GIS\SLOPE.rst*D:\IDRISI TUTORIAL DATA\INTRODUCTORY GIS\TMP-1.rst
+DISPLAY image file D:\IDRISI TUTORIAL DATA\INTRODUCTORY GIS\H.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\QUANT.smp.  Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\forest.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\qual.smp.  Title, Legend.
+DISPLAY image file D:\IDRISI Tutorial Data\Introductory GIS\nrelief.rst with symbol file C:\Program Files (x86)\IDRISI Selva\Symbols\quant.smp.  Autoscale, Title, Legend.

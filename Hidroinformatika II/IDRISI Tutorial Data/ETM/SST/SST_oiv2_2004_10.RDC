@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : 
+data type   : real
+file type   : binary
+columns     : 360
+rows        : 180
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -180.0000000
+max. X      : 180.0000000
+min. Y      : -90.0000000
+max. Y      : 90.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : -1.7900000
+max. value  : 31.5599995
+display min : -1.7900000
+display max : 31.5599995
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by SCALAR with the command line: 
+lineage     : C:\SST_OiMonth\sst\SST_oi_masked_2004_10.rst*C:\SST_OiMonth\cSST_oi_masked_2004_10.rst*4*100

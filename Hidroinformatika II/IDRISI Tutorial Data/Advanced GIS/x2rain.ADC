@@ -1,0 +1,29 @@
+file format : IDRISI Values A.1
+file title  : Rainfall values extracted from etrain based on markets
+file type   : ascii
+records     : 95
+fields      : 2
+field 0     : identifiers
+data type   : integer
+format      : 0
+min. value  : 0
+max. value  : 96
+display min : 0
+display max : 96
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 1     : min
+data type   : integer
+format      : 0
+min. value  : 0
+max. value  : 2043
+display min : 0
+display max : 2043
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0

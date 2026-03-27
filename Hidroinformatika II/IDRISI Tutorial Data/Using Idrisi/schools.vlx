@@ -1,0 +1,13 @@
+vector file : schools
+database    : massachusetts
+file type   : access
+table       : schools
+link field  : IDR_ID
+image cols  : 
+image rols  : 
+ref. system : 
+ref. units  : 
+min. X      : 
+max. X      : 
+min. Y      : 
+max. Y      : 

@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Westborough, MA Streams
+id type     : integer
+file type   : binary
+object type : line
+ref. system : spc27ma1
+ref. units  : m
+unit dist.  : 1
+min. X      : 556500.8125
+max. X      : 584740.5
+min. Y      : 447267.3125
+max. Y      : 475576.09375
+pos'n error : unknown
+resolution  : unknown
+min. value  : 12029
+max. value  : 21528
+display min : 12029
+display max : 21528
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

@@ -1,0 +1,16 @@
+rem    This macro identifies suitable sites based on an area threshold
+rem    The user must supply three macro parameters:
+rem    1: the name of the original suitability image 
+rem    2: the number of pixels to select
+rem    3: the name for the output image with original suitability scores of selected sites only
+rem
+rem    rank-order the pixels of the suitability image (highest suitability = rank 1)
+rank x %1*none*ranked*d
+rem
+rem    select the best user-defined (%2) number of pixels
+reclass x i*ranked*thresholded by area*2*1*1*%2*0*%2*999999999*-9999
+rem
+rem    create and display an image (%3) of the chosen sites with their original suitability scores
+overlay x 3*thresholded by area*%1*%3
+display x n*%3*idris256*n*0*0*-1*0*-1
+

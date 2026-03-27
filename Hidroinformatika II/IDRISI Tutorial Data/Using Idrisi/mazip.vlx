@@ -1,0 +1,5 @@
+vector file : ma_zipcodes
+database    : ma_zipstats
+file type   : access
+table       : Demographics
+link field  : IDR_ID

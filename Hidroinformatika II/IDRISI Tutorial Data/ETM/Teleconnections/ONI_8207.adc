@@ -1,0 +1,29 @@
+file format : IDRISI Values A.1
+file title  : Database: telec; Table: Sheet1
+file type   : ascii
+records     : 312
+fields      : 2
+field 0     : ID
+data type   : real
+format      : 0
+min. value  : 1
+max. value  : 312
+display min : 1
+display max : 312
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 1     : VALUE
+data type   : real
+format      : 0
+min. value  : -2.04
+max. value  : 2.51
+display min : -2.04
+display max : 2.51
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0

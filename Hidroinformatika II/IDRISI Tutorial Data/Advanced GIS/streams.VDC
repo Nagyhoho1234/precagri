@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Westboro Streams
+id type     : integer
+file type   : binary
+object type : line
+ref. system : spc27ma1
+ref. units  : ft
+unit dist.  : 1
+min. X      : 532196.200528638
+max. X      : 600000.306283405
+min. Y      : 409946.462561363
+max. Y      : 501144.935870671
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1
+max. value  : 1
+display min : 1
+display max : 1
+value units : classes
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

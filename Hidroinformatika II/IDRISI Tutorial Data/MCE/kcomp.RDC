@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : 
+data type   : RGB24
+file type   : binary
+columns     : 800
+rows        : 513
+ref. system : utm-45n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 329160.7500000
+max. X      : 351960.7500000
+min. Y      : 3055556.2500000
+max. Y      : 3070176.7500000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 1 6 9
+max. value  : 254 254 254
+display min : 22 29 15
+display max : 146 118 74
+value units : m
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by COMPOSITE with the command line: 
+lineage     : C:\Data\Kathmandu\tm88\k141r41_5t19881012_nn3_image1.rst*C:\Data\Kathmandu\tm88\k141r41_5t19881012_nn4_image1.rst*C:\Data\Kathmandu\tm88\k141r41_5t19881012_nn5_image1.rst*C:\Data\Kathmandu\tm88\kcomp.rst*1*2*1.0*3

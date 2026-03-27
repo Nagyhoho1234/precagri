@@ -1,0 +1,1 @@
+select * from [census2000] , [hospitals] where [census2000].[town] = [hospitals].[town] 

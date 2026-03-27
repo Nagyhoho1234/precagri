@@ -1,0 +1,77 @@
+file format : IDRISI Values A.1
+file title  : Database: northandean_protected; Table: Northandean_protected
+file type   : ascii
+records     : 103
+fields      : 6
+field 0     : IDR_ID
+data type   : byte
+format      : 0
+min. value  : 1
+max. value  : 103
+display min : 1
+display max : 103
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 1     : ID
+data type   : real
+format      : 0
+min. value  : 0
+max. value  : 43
+display min : 0
+display max : 43
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 2     : NOMBRE
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 3     : TIPO
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 4     : CAT_UICN
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0
+field 5     : PAIS
+data type   : string
+format      : 0
+min. value  : na
+max. value  : na
+display min : na
+display max : na
+value units : value
+value error : unknown
+flag value  : none
+flag def'n  : na
+legend cats : 0

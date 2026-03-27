@@ -1,0 +1,23 @@
+file format : IDRISI Vector A.1
+file title  : Westboro MA Roads
+id type     : integer
+file type   : binary
+object type : line
+ref. system : spc27ma1
+ref. units  : m
+unit dist.  : 1
+min. X      : 552761.375
+max. X      : 587725.875
+min. Y      : 446983.5
+max. Y      : 475786.5
+pos'n error : unknown
+resolution  : unknown
+min. value  : -5450
+max. value  : 1450
+display min : -5450
+display max : 1450
+value units : unspecified
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

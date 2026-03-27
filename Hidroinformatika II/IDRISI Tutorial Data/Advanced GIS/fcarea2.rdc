@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Predicted forest change for 1991 (baseline 1985)
+data type   : integer
+file type   : binary
+columns     : 511
+rows        : 405
+ref. system : spc27ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 552094.0000000
+max. X      : 588882.0000000
+min. Y      : 446700.0000000
+max. Y      : 475860.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0
+max. value  : 1
+display min : 0
+display max : 1
+value units : boolean
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

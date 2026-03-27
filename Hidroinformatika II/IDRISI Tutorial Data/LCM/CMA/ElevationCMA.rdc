@@ -1,0 +1,24 @@
+file format : IDRISI Raster A.1
+file title  : Elevation
+data type   : integer
+file type   : binary
+columns     : 1155
+rows        : 1160
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 150249.5595783
+max. X      : 222287.7783283
+min. Y      : 866064.7890616
+max. Y      : 938414.8146432
+pos'n error : unknown
+resolution  : 62.370712
+min. value  : 0
+max. value  : 608
+display min : 0
+display max : 608
+value units : m
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0

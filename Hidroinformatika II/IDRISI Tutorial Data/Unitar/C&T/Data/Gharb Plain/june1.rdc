@@ -1,0 +1,27 @@
+file format : IDRISI Raster A.1
+file title  : Gharb Plain, June 13, 1986, SPOT Green Band
+data type   : byte
+file type   : binary
+columns     : 512
+rows        : 512
+ref. system : plane
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 0.0000000
+max. X      : 10240.0000000
+min. Y      : 0.0000000
+max. Y      : 10240.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : 24
+max. value  : 119
+display min : 24
+display max : 119
+value units : unspecified
+value error : unknown
+flag value  : 0
+flag def'n  : none
+legend cats : 0
+comment     : Distributed as part of the UNITAR
+comment     : Explorations in Geographic Information Systems Technology
+comment     : Vol 1: Change and Time Series Analysis

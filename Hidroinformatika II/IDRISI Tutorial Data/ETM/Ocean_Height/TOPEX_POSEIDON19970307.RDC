@@ -1,0 +1,30 @@
+file format : IDRISI Raster A.1
+file title  : 
+data type   : real
+file type   : binary
+columns     : 360
+rows        : 180
+ref. system : latlong
+ref. units  : deg
+unit dist.  : 1.0000000
+min. X      : -180.0000000
+max. X      : 180.0000000
+min. Y      : -90.0000000
+max. Y      : 90.0000000
+pos'n error : unknown
+resolution  : unknown
+min. value  : -1.0010000
+max. value  : 0.3220000
+display min : -0.2000000
+display max : 0.2000000
+value units : meters
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the RECLASS module with the command line: 
+lineage     : I*C:\IDRISI\TOPEX\scalar.rst*C:\IDRISI\TOPEX\reclass_SSH_10D_19970307.rst*3*C:\IDRISI\TOPEX\Idrtemp.rcl*2
+lineage     : File C:\IDRISI\TOPEX\Idrtemp.rcl contains the following:
+lineage     :     -1 32.767 999
+lineage     :     -1.001 32.766 32.767
+lineage     :     -9999

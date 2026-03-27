@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : K Value Image
+data type   : real
+file type   : binary
+columns     : 264
+rows        : 157
+ref. system : spc83ma1
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 165284.7618492
+max. X      : 165917.8501676
+min. Y      : 903985.8150285
+max. Y      : 904561.1791907
+pos'n error : unknown
+resolution  : unknown
+min. value  : 0.0000000
+max. value  : 0.2000000
+display min : 0.0000000
+display max : 0.2000000
+value units : unspecified
+value error : unknown
+flag value  : 0.0000000
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the WINDOW module with the command line: 
+lineage     : C:\RutlandMay2003\example rusle k values.rst*C:\RutlandMay2003\example rusle k values windowed.rst*2*165284.7618492*904561.1791907*165917.8501676*903985.8150285*0

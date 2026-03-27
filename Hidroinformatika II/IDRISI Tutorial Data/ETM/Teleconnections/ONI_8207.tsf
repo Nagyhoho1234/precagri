@@ -1,0 +1,38 @@
+Version     : IDRISI Time Series A.2
+Title       : Oceanic Nino Index
+Units       : 
+CharsB4Date : 0
+Series N    : 312
+Series Type : index
+Start Date  : 01/01/1982
+Start Time  : 00/00/00
+End Date    : 12/31/2007
+End Time    : 23/59/59
+Interval    : monthly
+Cyclelength : 12
+Cycles/Year : 1
+Start Posn  : 1
+DoY   1     : 15.5
+DoY   2     : 45
+DoY   3     : 74.5
+DoY   4     : 105
+DoY   5     : 135.5
+DoY   6     : 166
+DoY   7     : 196.5
+DoY   8     : 227.5
+DoY   9     : 258
+DoY  10     : 288.5
+DoY  11     : 319
+DoY  12     : 349.5
+Caption   1 : Jan
+Caption   2 : Feb
+Caption   3 : Mar
+Caption   4 : Apr
+Caption   5 : May
+Caption   6 : Jun
+Caption   7 : Jul
+Caption   8 : Aug
+Caption   9 : Sep
+Caption  10 : Oct
+Caption  11 : Nov
+Caption  12 : Dec
