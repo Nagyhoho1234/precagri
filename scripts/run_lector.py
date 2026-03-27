@@ -79,14 +79,25 @@ def build_chunks(en_sections, hu_sections):
         chunks.append((cur_label, cur_en, cur_hu))
     return chunks
 
+CODEX_PATH = os.path.expanduser("~/AppData/Roaming/npm/codex.cmd")
+if not os.path.exists(CODEX_PATH):
+    # Try common locations
+    for p in ["/c/Users/de8xh/AppData/Roaming/npm/codex.cmd",
+              os.path.expanduser("~/AppData/Roaming/npm/codex"),
+              "codex"]:
+        if os.path.exists(p) or os.path.exists(p + ".cmd"):
+            CODEX_PATH = p
+            break
+
 def call_codex(prompt_text, user_msg):
     """Call codex exec via subprocess, passing prompt via stdin (using '-')."""
     full_prompt = prompt_text + "\n\n" + user_msg
     try:
         result = subprocess.run(
-            ['codex', 'exec', '--model', 'gpt-5.4', '-'],
+            [CODEX_PATH, 'exec', '--model', 'gpt-5.4', '-'],
             input=full_prompt,
-            capture_output=True, text=True, timeout=180, encoding='utf-8'
+            capture_output=True, text=True, timeout=180, encoding='utf-8',
+            shell=True
         )
         return result.stdout + result.stderr
     except subprocess.TimeoutExpired:
