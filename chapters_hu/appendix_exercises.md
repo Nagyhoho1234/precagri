@@ -1,10 +1,10 @@
 # A függelék: Gyakorlati feladatok
 
-Ez a függelék húsz gyakorlati feladatot tartalmaz, amelyek közül egy-egy a könyv minden fejezetéhez kapcsolódik. A feladatok a desktop GIS-elemzéstől és a statisztikai értelmezéstől a terepi adatgyűjtési protokollokon át a gazdasági megvalósíthatósági értékelésekig terjednek. Céljuk, hogy megerősítsék a főszövegben tárgyalt fogalmak megértését, és gyakorlati tapasztalatot adjanak a hallgatóknak azokkal az eszközökkel, adatokkal és munkafolyamatokkal kapcsolatban, amelyekre a modern precíziós mezőgazdaság épül.
+Ez a függelék húsz gyakorlati feladatot tartalmaz, amelyek közül egy-egy a könyv minden fejezetéhez kapcsolódik. A feladatok a asztali GIS-elemzéstől és a statisztikai értelmezéstől a terepi adatgyűjtési protokollokon át a gazdasági megvalósíthatósági értékelésekig terjednek. Céljuk, hogy megerősítsék a főszövegben tárgyalt fogalmak megértését, és gyakorlati tapasztalatot adjanak a hallgatóknak azokkal az eszközökkel, adatokkal és munkafolyamatokkal kapcsolatban, amelyekre a modern precíziós mezőgazdaság épül.
 
-Minden feladat meghatározza a célt, a szükséges eszközöket és adatokat, a lépésről lépésre követhető útmutatót, valamint az elvárt beadandókat. Számos feladat szabadon hozzáférhető szoftvereket használ (QGIS, R, Python, Google Earth Engine) és az open data forrásokat, amelyeket a C függelék sorol fel. Ahol a szöveg proprietáris eszközökre hivatkozik, ott open-source alternatívákat is megjelöl.
+Minden feladat meghatározza a célt, a szükséges eszközöket és adatokat, a lépésről lépésre követhető útmutatót, valamint az elvárt beadandókat. Számos feladat szabadon hozzáférhető szoftvereket használ (QGIS, R, Python, Google Earth Engine) és az nyílt adatforrásokat, amelyeket a C függelék sorol fel. Ahol a szöveg zárt forráskódú vagy kereskedelmi eszközökre hivatkozik, ott open-source alternatívákat is megjelöl.
 
-## 1. gyakorlat: Az érvrendszer feltérképezése a precíziós mezőgazdaság mellett
+## 1. gyakorlat: A precíziós mezőgazdaság indokoltságának feltérképezése
 
 **Fejezethivatkozás:** 1. fejezet — Miért van szükség precíziós mezőgazdaságra?
 
@@ -12,15 +12,15 @@ Minden feladat meghatározza a célt, a szükséges eszközöket és adatokat, a
 
 **Szükséges eszközök/adatok:**
 - QGIS (ingyenes, nyílt forráskódú)
-- Minta hozamtérképezési adatállomány (CSV szélességi és hosszúsági koordinátákkal, valamint hozamértékekkel — a kurzusplatformon elérhető, vagy letölthető a USDA NRCS Soil Data Access portálról)
+- Minta hozamadat-állomány (CSV szélességi és hosszúsági koordinátákkal, valamint hozamértékekkel — a kurzusplatformon elérhető, vagy más nyilvános kutatási vagy oktatási adatforrásból szerezhető be)
 - Táblázatkezelő szoftver (Excel, LibreOffice Calc)
 
 **Lépésről lépésre követhető útmutató:**
-1. Importálja a hozamtérképezési CSV-fájlt a QGIS-be tagolt szövegfájl-rétegként, és a geometria létrehozásához használja a hosszúsági és szélességi koordinátákat tartalmazó oszlopokat.
+1. Importálja a hozamtérképezési CSV-fájlt a QGIS-be tagolt szövegrétegként, és a pontgeometria létrehozásához használja a hosszúsági és szélességi koordinátákat tartalmazó oszlopokat.
 2. Jelenítse meg a pontokat osztályozott színskálával a hozamot tartalmazó oszlop alapján. Sorolja az adatokat öt kvantilis osztályba.
-3. Számítsa ki a hozamoszlop alapvető leíró statisztikáit (átlag, szórás, variációs együttható, minimum, maximum) a mezőszámoló segítségével, vagy az adatok táblázatkezelőbe exportálásával.
-4. Készítsen hisztogramot a hozamértékekről táblázatkezelőben vagy R/Python környezetben.
-5. Írjon egy egyoldalas összefoglalót (300--500 szó), amely értelmezi a térbeli mintázatot. Hol helyezkednek el a magas és alacsony hozamú zónák? Mi magyarázhatja a mintázatot? Mekkora termés- és árbevétel-kiesést okoz az, ha a teljes táblára a táblaszintű átlaghoz optimalizált egységes kezelési rátát alkalmaznak?
+3. Számítsa ki a hozamoszlop alapvető leíró statisztikáit (átlag, szórás, variációs együttható, minimum, maximum) a mezőkalkulátor segítségével, vagy az adatok táblázatkezelőbe exportálásával.
+4. Készítsen hisztogramot a hozamértékekről táblázatkezelőben, illetve R- vagy Python-környezetben.
+5. Írjon egy egyoldalas összefoglalót (300--500 szó), amely értelmezi a térbeli mintázatot. Hol helyezkednek el a magas és alacsony hozamú zónák? Mi magyarázhatja a mintázatot? Mekkora termés- és árbevétel-kiesést okoz az, ha a teljes táblára a táblaszintű átlaghoz optimalizált egységes kijuttatási dózist alkalmaznak?
 
 **Elvárt beadandók:**
 - Stílusozott hozamponttérkép PDF- vagy képfájlformátumban exportálva.
@@ -34,20 +34,20 @@ Minden feladat meghatározza a célt, a szükséges eszközöket és adatokat, a
 
 **Fejezethivatkozás:** 2. fejezet — A mezőgazdasági táj
 
-**Cél:** Olyan topográfiai attribútumok levezetése egy digital elevation model (DEM) alapján, amelyek befolyásolják a táblán belüli változékonyságot.
+**Cél:** Olyan topográfiai attribútumok levezetése egy digitális domborzatmodell (DEM) alapján, amelyek befolyásolják a táblán belüli változékonyságot.
 
 **Szükséges eszközök/adatok:**
 - QGIS SAGA vagy GRASS GIS feldolgozószolgáltatóval
-- Mezőgazdasági területet lefedő DEM-csempe (pl. EU-DEM a Copernicusból, SRTM az USGS-től, vagy Magyarországon a FÖMI DDM-5)
-- Tábla-határvonalat tartalmazó polygon (rajzoljon sajátot, vagy használjon MePAR-parcellát)
+- Mezőgazdasági területet lefedő DEM-részlet (pl. EU-DEM a Copernicusból, SRTM az USGS-től, vagy Magyarországon a FÖMI DDM-5)
+- táblahatárt tartalmazó poligon (rajzoljon sajátot, vagy használjon MePAR-parcellát)
 
 **Lépésről lépésre követhető útmutató:**
 1. Töltse be a DEM-et a QGIS-be. Vágja a tábla határvonalára a Raster > Extraction > Clip Raster by Mask Layer eszközzel.
-2. Származtassa a lejtőt (fokban) a SAGA > Terrain Analysis > Slope eszközzel.
-3. Származtassa a kitettséget ugyanebben az eszköztárban.
+2. Számítsa ki a lejtőt (fokban) a SAGA > Terrain Analysis > Slope eszközzel.
+3. Számítsa ki a kitettséget ugyanebben az eszköztárban.
 4. Számítsa ki a Topographic Wetness Index (TWI) értékeit a SAGA > Terrain Analysis > SAGA Wetness Index eszközzel.
-5. Készítsen négypaneles térképi elrendezést, amely egymás mellett mutatja a tengerszint feletti magasságot, a lejtőt, a kitettséget és a TWI-t, mindegyiket a tábla határvonalára vágva.
-6. Azonosítsa azokat a zónákat, ahol valószínű a vízfelhalmozódás (magas TWI), valamint az erózióra hajlamos zónákat (meredek lejtő). Lásson el a térképet magyarázó jelölésekkel.
+5. Készítsen négypaneles térképi elrendezést, amely egymás mellett mutatja a a domborzatmagasságot, a lejtőt, a kitettséget és a TWI-t, mindegyiket a tábla határvonalára vágva.
+6. Azonosítsa azokat a zónákat, ahol valószínű a vízfelhalmozódás (magas TWI), valamint az erózióra hajlamos zónákat (meredek lejtő). Lássa el a térképet magyarázó jelölésekkel.
 
 **Elvárt beadandók:**
 - Egy négypaneles térképi elrendezés (PDF vagy képformátum).
@@ -55,18 +55,18 @@ Minden feladat meghatározza a célt, a szükséges eszközöket és adatokat, a
 
 ---
 
-## 3. gyakorlat: Gazdasági adatleltár összeállítása
+## 3. gyakorlat: A gazdaság adatleltárának összeállítása
 
 **Fejezethivatkozás:** 3. fejezet — Az adatrevolúció a mezőgazdaságban
 
-**Cél:** A valós vagy hipotetikus gazdaságban rendelkezésre álló összes adatfolyam leltárba vétele, valamint térbeli, időbeli és tematikus felbontásuk értékelése.
+**Cél:** A valós vagy hipotetikus gazdaságban rendelkezésre álló összes adatforrás leltárba vétele, valamint térbeli, időbeli és tematikus felbontásuk értékelése.
 
 **Szükséges eszközök/adatok:**
 - Táblázatkezelő szoftver
 - Hozzáférés egy valós gazdaság adataihoz (ha rendelkezésre áll), vagy a kurzusplatformon megadott hipotetikus gazdaságleírás használata
 
 **Lépésről lépésre követhető útmutató:**
-1. Sorolja fel a gazdaságban elérhető valamennyi adatforrást (pl. hozamtérképező monitor, talajminták, meteorológiai állomás, műholdfelvétel-előfizetések, talaj elektromos vezetőképességi térképei, kijuttatási térképek, drónrepülések, szemlereportok).
+1. Sorolja fel a gazdaságban elérhető valamennyi adatforrást (pl. hozammonitor, talajminták, meteorológiai állomás, műholdképi előfizetések, talaj elektromos vezetőképességi térképeiei, kijuttatási térképek, drónrepülések, szemlereportok).
 2. Minden adatforrás esetében rögzítse a következőket: adattípus (raster/vector/tabular), térbeli felbontás vagy mintavételi sűrűség, időbeli gyakoriság, fájlformátum, tárolási hely és becsült éves adatmennyiség.
 3. Sorolja be az egyes forrásokat a 3. fejezet valamelyik kategóriájába: remote sensing, proximal sensing, manuális megfigyelés, gép által generált vagy külső/harmadik féltől származó adat.
 4. Azonosítsa a hiányosságokat: mely agronómiai szempontból fontos változókat (pl. talaj szerves széntartalma, kártevőnyomás, mikroklíma) nem mérik jelenleg?

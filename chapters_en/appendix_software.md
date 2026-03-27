@@ -40,7 +40,7 @@ This appendix provides an overview of software tools commonly used in precision 
 
 ### Google Earth Engine (GEE)
 
-- **Type:** Free for research and education (Google)
+- **Type:** Commercial platform with limited no-cost access for some noncommercial, research, education, and nonprofit uses (Google)
 - **URL:** https://earthengine.google.com/
 - **Key Features:** Cloud-based platform for planetary-scale geospatial analysis. JavaScript and Python APIs for scripting. Access to petabytes of satellite imagery (Sentinel, Landsat, MODIS), climate data, and land cover products. No local data storage or processing power required.
 - **Relevance:** Chapters 4, 5, 12, 15, 19. Ideal for time-series vegetation monitoring, large-area classification, and educational demonstrations without hardware constraints.

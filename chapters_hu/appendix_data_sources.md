@@ -12,13 +12,13 @@ Ez a függelék azokat a nyílt adatportálokat és adatállományokat sorolja f
 
 **USGS EarthExplorer** — https://earthexplorer.usgs.gov/ — Hozzáférést biztosít a Landsat (30 m, 1972--napjainkig), ASTER, MODIS és számos további műholdas és légifelvétel-archívum adataihoz. Ingyenes USGS-fiók szükséges. — *Globális*
 
-**Google Earth Engine (GEE)** — https://earthengine.google.com/ — cloud-alapú platform, amely petabájtnyi műholdas felvételhez (Sentinel, Landsat, MODIS és sok más adatforrás) biztosít hozzáférést beépített elemzőeszközökkel. Kutatási és oktatási célra ingyenesen használható. — *Globális*
+**Google Earth Engine (GEE)** — https://earthengine.google.com/ — Felhőalapú geotérinformatikai elemzőplatform, amely petabájtnyi műholdas és egyéb téradat elérését teszi lehetővé beépített elemzőeszközökkel. Nem kereskedelmi célra — többek között kutatásban és oktatásban — a szolgáltatási feltételek szerint használható. — *Globális*
 
 **NASA Earthdata** — https://earthdata.nasa.gov/ — Központi hozzáférési pont a NASA valamennyi földmegfigyelési adatához, többek között a MODIS, VIIRS, SMAP (talajnedvesség), GPM (csapadék) és más adatkészletekhez. — *Globális*
 
 **Planet** — https://www.planet.com/ — Kereskedelmi szolgáltató, amely a PlanetScope konstellációból származó, napi gyakoriságú, 3--5 m térbeli felbontású felvételeket kínál. Oktatási és kutatási programjai ingyenes vagy kedvezményes hozzáférést is lehetővé tesznek. — *Globális*
 
-**ESA Earth Observation Portal** — https://earth.esa.int/ — Dokumentációt, eszközöket és adathozzáférést nyújt az ESA valamennyi földmegfigyelési missziójához. — *Globális*
+**ESA Earth Observation Portal** — https://earth.esa.int/ — Dokumentációt, misszióleírásokat, valamint eszközökre és adathozzáférési szolgáltatásokra mutató hivatkozásokat kínál az ESA földmegfigyelési misszióihoz. — *Globális*
 
 **Sentinel Hub EO Browser** — https://apps.sentinel-hub.com/eo-browser/ — Felhasználóbarát webes eszköz Sentinel, Landsat, MODIS és más műholdas adatok böngészésére és megjelenítésére, menet közbeni indexszámítással. — *Globális*
 
@@ -32,9 +32,9 @@ Ez a függelék azokat a nyílt adatportálokat és adatállományokat sorolja f
 
 **Copernicus Climate Data Store (CDS)** — https://cds.climate.copernicus.eu/ — Hozzáférést ad az ERA5 reanalízis adataihoz (órás, 0,25°), szezonális előrejelzésekhez, éghajlati projekciókhoz és agrometeorológiai indikátorokhoz. Ingyenes regisztráció szükséges. — *Globális*
 
-**Open-Meteo** — https://open-meteo.com/ — Ingyenes, nyílt forráskódú időjárási API, amely történeti és előrejelzett meteorológiai adatokat szolgáltat, nemzeti meteorológiai szolgálatok adataiból aggregálva. REST API-n keresztül egyszerűen programozható. — *Globális*
+**Open-Meteo** — https://open-meteo.com/ — Ingyenes időjárási API, amely történeti és előrejelzett meteorológiai adatokat szolgáltat különböző numerikus modellek és megfigyelési források alapján. REST API-n keresztül egyszerűen elérhető. — *Globális*
 
-**EUMETSAT** — https://www.eumetsat.int/ — A Meteorológiai Műholdak Hasznosításának Európai Szervezete. Műholdas eredetű időjárási termékeket kínál, többek között Meteosat-felvételeket, felszínhőmérsékleti és sugárzási adatokat. — *Európa / Globális*
+**EUMETSAT** — https://www.eumetsat.int/ — A Meteorológiai Műholdak Hasznosításának Európai Szervezete. Műholdas időjárási és földmegfigyelési termékeket kínál, többek között Meteosat-felvételeket, felszínhőmérsékleti és sugárzási adatokat. — *Európa / Globális*
 
 **Agrometeorology Hungary (OMSZ Agrometeorológia)** — https://www.met.hu/idojaras/agrometeorologia/ — Magyar mezőgazdaságra szabott agrometeorológiai bulletinokat, talajnedvesség-térképeket, fagyriasztásokat és tenyészidőszaki összefoglalókat közöl. — *Magyarország*
 

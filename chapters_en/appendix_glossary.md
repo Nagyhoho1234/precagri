@@ -32,7 +32,7 @@ This glossary defines key terms used throughout the book. Each entry provides an
 
 **Auto-steering** — A GNSS-based system that automatically steers a tractor or implement along a predefined path, reducing overlap and operator fatigue. (Hungarian: *automata kormányzás*)
 
-**Band (spectral)** — A specific range of wavelengths measured by a sensor. Multispectral sensors typically have 4--12 bands; hyperspectral sensors may have hundreds. (Hungarian: *spektrális sáv*)
+**Band (spectral)** — A specific range of wavelengths measured by a sensor. Multispectral sensors typically have a small number of discrete bands, often about 4-12; hyperspectral sensors may have dozens to hundreds of narrow bands. (Hungarian: *spektrális sáv*)
 
 **Base station** — A GNSS receiver at a known location that broadcasts correction signals to nearby rovers, enabling RTK or DGPS positioning. (Hungarian: *bázisállomás*)
 

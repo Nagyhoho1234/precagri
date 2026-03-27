@@ -12,13 +12,13 @@ This appendix lists open data portals and datasets that are useful for precision
 
 **USGS EarthExplorer** — https://earthexplorer.usgs.gov/ — Access to Landsat (30 m, 1972--present), ASTER, MODIS, and many other satellite and aerial imagery archives. Free USGS account required. — *Global*
 
-**Google Earth Engine (GEE)** — https://earthengine.google.com/ — A cloud-based platform providing access to petabytes of satellite imagery (Sentinel, Landsat, MODIS, and many others) with built-in analysis tools. Free for research and education. — *Global*
+**Google Earth Engine (GEE)** — https://earthengine.google.com/ — A cloud-based geospatial analysis platform providing access to petabytes of satellite imagery and geospatial datasets (including Sentinel, Landsat, MODIS, and many others) with built-in analysis tools. Access is available for noncommercial use, including research, education, and nonprofit applications, subject to Google Earth Engine terms. — *Global*
 
 **NASA Earthdata** — https://earthdata.nasa.gov/ — Central access to all NASA Earth observation data, including MODIS, VIIRS, SMAP (soil moisture), GPM (precipitation), and more. — *Global*
 
 **Planet** — https://www.planet.com/ — Commercial provider of daily 3--5 m resolution imagery from the PlanetScope constellation. Education and research programs available with free or reduced-cost access. — *Global*
 
-**ESA Earth Observation Portal** — https://earth.esa.int/ — Documentation, tools, and data access for all ESA Earth observation missions. — *Global*
+**ESA Earth Observation Portal** — https://earth.esa.int/ — Documentation, mission information, and links to tools and data access services for ESA Earth observation missions. — *Global*
 
 **Sentinel Hub EO Browser** — https://apps.sentinel-hub.com/eo-browser/ — A user-friendly web tool for browsing and visualizing Sentinel, Landsat, MODIS, and other satellite data with on-the-fly index calculation. — *Global*
 
@@ -32,7 +32,7 @@ This appendix lists open data portals and datasets that are useful for precision
 
 **Copernicus Climate Data Store (CDS)** — https://cds.climate.copernicus.eu/ — Access to ERA5 reanalysis data (hourly, 0.25°), seasonal forecasts, climate projections, and agrometeorological indicators. Free registration required. — *Global*
 
-**Open-Meteo** — https://open-meteo.com/ — A free, open-source weather API providing historical and forecast weather data aggregated from national weather services. Easy programmatic access via REST API. — *Global*
+**Open-Meteo** — https://open-meteo.com/ — A free weather API providing historical and forecast weather data from a combination of numerical weather models and observational sources, with easy programmatic access via REST API. — *Global*
 
 **EUMETSAT** — https://www.eumetsat.int/ — European Organisation for the Exploitation of Meteorological Satellites. Provides satellite-derived weather products including Meteosat imagery, land surface temperature, and radiation data. — *Europe / Global*
 
@@ -48,7 +48,7 @@ This appendix lists open data portals and datasets that are useful for precision
 
 **European Soil Data Centre (ESDAC)** — https://esdac.jrc.ec.europa.eu/ — Managed by the European Commission Joint Research Centre. Hosts the European Soil Database, LUCAS topsoil data, erosion maps, and soil organic carbon maps. Free access for most datasets after registration. — *Europe*
 
-**LUCAS Topsoil Database** — https://esdac.jrc.ec.europa.eu/content/lucas-topsoil-data — Laboratory-analyzed topsoil samples from approximately 22,000 locations across the EU, with data on texture, pH, organic carbon, nutrients, and heavy metals. — *European Union*
+**LUCAS Topsoil Database** — https://esdac.jrc.ec.europa.eu/content/lucas-topsoil-data — Laboratory-analyzed topsoil samples from tens of thousands of locations across the EU, with data on texture, pH, organic carbon, nutrients, and, for some survey years, additional parameters including selected contaminants. — *European Union*
 
 **Hungarian Soil Information and Monitoring System (TIM)** — Available through the Hungarian Institute of Soil Science (MTA ATK TAKI) or the NATéR portal. Soil monitoring data from a network of permanent observation points across Hungary. — *Hungary*
 

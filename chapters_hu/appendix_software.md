@@ -11,7 +11,7 @@ Ez a függelék áttekintést ad a precíziós mezőgazdasági kutatásban, okta
 - **Típus:** Open-source (ingyenes)
 - **URL:** https://qgis.org/
 - **Fő funkciók:** Teljes értékű asztali GIS vektoros és raszteres elemzési lehetőségekkel, térképszerkesztéssel, geofeldolgozási eszköztárral, kiterjedt bővítmény-ökoszisztémával (>1 000 plugin), az összes fontos térbeli adatformátum támogatásával, beépített WMS/WFS-kapcsolatokkal, valamint GRASS GIS- és SAGA-feldolgozók integrációjával.
-- **Kapcsolódás:** A könyv szinte teljes egészében használja (2., 4--13., 20. fejezet, valamint az A. függelék gyakorlatai). A gyakorlati feladatokhoz a QGIS az ajánlott GIS-környezet. Ingyenes elérhetősége miatt hallgatók és kisebb gazdaságok számára egyaránt jól hozzáférhető.
+- **Kapcsolódás:** A könyv szinte teljes egészében erre támaszkodik (2., 4–13. és 20. fejezet, valamint az A. függelék gyakorlatai). A gyakorlati feladatokhoz a QGIS az ajánlott GIS-környezet. Ingyenes elérhetősége miatt hallgatók és kisebb gazdaságok számára egyaránt jól hozzáférhető.
 
 ### ArcGIS Pro
 
@@ -24,8 +24,8 @@ Ez a függelék áttekintést ad a precíziós mezőgazdasági kutatásban, okta
 
 - **Típus:** Kereskedelmi (Esri), cloud-alapú
 - **URL:** https://www.arcgis.com/
-- **Fő funkciók:** Cloudban működő GIS-platform térbeli adatok közzétételéhez, megosztásához és elemzéséhez webes térképek és alkalmazások segítségével. A Story Maps, Dashboards és Field Maps eszközök támogatják a gazdasági adatok együttműködésen alapuló kezelését.
-- **Kapcsolódás:** 14., 16. fejezet. Különösen hasznos előírási térképek és táblaszintű adatok csapaton belüli megosztására.
+- **Fő funkciók:** Felhőalapú GIS-platform térbeli adatok webes térképeken és alkalmazásokban történő közzétételéhez, megosztásához és elemzéséhez. A Story Maps, Dashboards és Field Maps eszközök támogatják a gazdaság adataival kapcsolatos közös munkát és adatkezelést.
+- **Kapcsolódás:** 14., 16. fejezet. Különösen hasznos kijuttatási tervekhez kapcsolódó térképek és táblaszintű adatok csapaton belüli megosztására.
 
 ---
 
@@ -40,9 +40,9 @@ Ez a függelék áttekintést ad a precíziós mezőgazdasági kutatásban, okta
 
 ### Google Earth Engine (GEE)
 
-- **Típus:** Kutatási és oktatási célra ingyenes (Google)
+- **Típus:** Kereskedelmi platform, bizonyos nem kereskedelmi, kutatási, oktatási és nonprofit felhasználásokhoz korlátozott díjmentes hozzáféréssel (Google)
 - **URL:** https://earthengine.google.com/
-- **Fő funkciók:** Cloud-alapú platform bolygóléptékű térinformatikai elemzésekhez. JavaScript- és Python-API áll rendelkezésre szkripteléshez. Petabájtos nagyságrendben biztosít hozzáférést műholdképekhez (Sentinel, Landsat, MODIS), klímaadatokhoz és felszínborítási termékekhez. Nem igényel helyi adattárolást vagy nagy számítási kapacitást.
+- **Fő funkciók:** Cloud-alapú platform bolygóléptékű térinformatikai elemzésekhez. JavaScript- és Python-API is rendelkezésre áll a programozott feldolgozáshoz. Petabájtos nagyságrendben biztosít hozzáférést műholdképekhez (Sentinel, Landsat, MODIS), klímaadatokhoz és felszínborítási termékekhez. Nem igényel helyi adattárolást vagy nagy számítási kapacitást.
 - **Kapcsolódás:** 4., 5., 12., 15., 19. fejezet. Különösen alkalmas vegetációs idősorok monitorozására, nagy területek osztályozására és hardverkorlátok nélküli oktatási bemutatókra.
 
 ### Orfeo ToolBox (OTB)

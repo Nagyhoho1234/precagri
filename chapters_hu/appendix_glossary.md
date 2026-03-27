@@ -4,7 +4,7 @@ Ez a szójegyzék a könyvben használt kulcsfogalmakat határozza meg. Minden b
 
 ---
 
-**Accuracy** -- A mért vagy becsült érték valódi értékhez való közelsége. A GNSS esetében azt jelenti, hogy a jelentett pozíció mennyire van közel a tényleges földi helyzethez. (Hungarian: *pontosság*)
+**Accuracy** -- A mért vagy becsült érték valódi értékhez való közelsége. A GNSS esetében azt jelenti, hogy a számított pozíció mennyire van közel a tényleges helyzethez a terepen. (Hungarian: *pontosság*)
 
 **Active sensor** -- Olyan érzékelő, amely saját megvilágítási vagy energiaforrást használ (pl. radar, LiDAR), nem pedig a környezeti energiára, például a napfényre támaszkodik. (Hungarian: *aktív érzékelő*)
 
@@ -16,37 +16,37 @@ Ez a szójegyzék a könyvben használt kulcsfogalmakat határozza meg. Minden b
 
 **Algorithm** -- Lépésről lépésre végrehajtott számítási eljárás egy probléma megoldására vagy döntés meghozatalára, amelyet gyakran szoftverben valósítanak meg. (Hungarian: *algoritmus*)
 
-**Apparent electrical conductivity (ECa)** -- A talaj azon képességének összesített mérése, hogy milyen könnyen vezeti az elektromos áramot; ezt befolyásolja az agyagtartalom, a nedvesség, a sótartalom és a szervesanyag-tartalom. Közeli talajérzékelőkkel mérik. (Hungarian: *látszólagos elektromos vezetőképesség*)
+**Apparent electrical conductivity (ECa)** -- A talaj azon képességének összesített mérése, hogy milyen könnyen vezeti az elektromos áramot; ezt befolyásolja az agyagtartalom, a nedvesség, a sótartalom és a szervesanyag-tartalom. Proximal soil sensorokkal mérik. (Hungarian: *látszólagos elektromos vezetőképesség*)
 
 **Application map** -- Lásd: *prescription map*. (Hungarian: *kijuttatási térkép*)
 
-**Application rate** -- Egy inputanyag (műtrágya, vetőmag, növényvédő szer, víz) egységnyi területre kijuttatott mennyisége, amelyet jellemzően kg/ha, L/ha vagy mag/ha formában fejeznek ki. (Hungarian: *kijuttatási dózis*)
+**Application rate** -- Egy inputanyag (műtrágya, vetőmag, növényvédő szer, víz) egységnyi területre kijuttatott mennyisége; szokásos magyar szakkifejezéssel: kijuttatási mennyiség vagy dózis, amelyet jellemzően kg/ha, L/ha vagy mag/ha formában fejeznek ki. (Hungarian: *kijuttatási dózis*)
 
-**AquaCrop** -- Az FAO által fejlesztett növekedési modell, amely a terméshozam vízre adott válaszát szimulálja, és öntözéstervezésre, valamint az éghajlati hatások értékelésére használják. (Hungarian: *AquaCrop (FAO termésbecslő modell)*)
+**AquaCrop** -- Az FAO által fejlesztett növénynövekedési modell, amely a terméshozam vízellátásra adott válaszát szimulálja; öntözéstervezésre és az éghajlati hatások értékelésére használják. (Hungarian: *AquaCrop (FAO termésbecslő modell)*)
 
-**As-applied map** -- Térinformatikai nyilvántartás arról, hogy ténylegesen mit juttattak ki a táblára, amelyet a vezérlőegység hoz létre a művelet során. Vesd össze a *prescription map* kifejezéssel. (Hungarian: *kijuttatási megvalósulási térkép*)
+**As-applied map** -- Térinformatikai nyilvántartás arról, hogy ténylegesen mit juttattak ki a táblán, amelyet a vezérlőegység a művelet során rögzít. Vö. *prescription map*. (Hungarian: *megvalósult kijuttatási térkép*)
 
 **Atmospheric correction** -- A légköri hatások (szórás, elnyelés) eltávolítása a műhold- vagy légifelvételekből annak érdekében, hogy felszíni reflektanciaértékeket kapjunk. (Hungarian: *atmoszférikus korrekció*)
 
 **Auto-guidance** -- Lásd: *auto-steering*. (Hungarian: *automata kormányzás*)
 
-**Auto-steering** -- GNSS-alapú rendszer, amely automatikusan vezeti a traktort vagy a munkagépet egy előre meghatározott nyomvonal mentén, csökkentve az átfedést és a kezelő fáradtságát. (Hungarian: *automata kormányzás*)
+**Auto-steering** -- GNSS-alapú rendszer, amely automatikusan kormányozza a traktort egy előre meghatározott nyomvonal mentén, csökkentve az átfedést és a kezelő fáradtságát. (Hungarian: *automata kormányzás*)
 
 **Band (spectral)** -- Az a meghatározott hullámhossz-tartomány, amelyet egy érzékelő mér. A multispektrális érzékelők jellemzően 4--12 sávval rendelkeznek; a hiperspektrális érzékelők akár több száz sávot is tartalmazhatnak. (Hungarian: *spektrális sáv*)
 
-**Base station** -- Ismert helyen telepített GNSS-vevő, amely korrekciós jeleket sugároz a közeli mozgó vevőknek, lehetővé téve az RTK- vagy DGPS-helymeghatározást. (Hungarian: *bázisállomás*)
+**Base station** -- Ismert helyen telepített GNSS-vevő, amely korrekciós jeleket továbbít a közeli rovereknek, lehetővé téve az RTK- vagy DGPS-helymeghatározást. (Hungarian: *bázisállomás*)
 
 **Biomass** -- Egy adott területen található élő vagy nemrég még élő szervezetek teljes tömege, amelyet gyakran távérzékelési indexekből becsülnek a növényállomány vitalitásának helyettesítő mutatójaként. (Hungarian: *biomassza*)
 
-**Canopy** -- A kultúrnövény vagy fa összes lombja és ágrendszere, amely a növényzet felső rétegét alkotja. (Hungarian: *lombkorona, növényállomány*)
+**Canopy** -- A növényállomány felső, levélzettel borított rétege; fák esetében a lombkorona. (Hungarian: *növényállomány, lombkorona*)
 
-**Canopy reflectance sensor** -- Járműre szerelt közeli érzékelő, amely valós időben méri a növényállományról visszavert fényt, és gyakran használják menet közbeni nitrogén-gazdálkodásra. (Hungarian: *lombkoronareflektancia-érzékelő*)
+**Canopy reflectance sensor** -- Járműre szerelt proximal sensor, amely valós időben méri a növényállományról visszavert fényt, és gyakran használják menet közbeni nitrogén-kijuttatás szabályozására. (Hungarian: *lombkoronareflektancia-érzékelő*)
 
-**Chlorophyll** -- A növények zöld színanyaga, amely a fotoszintézishez szükséges fényenergia elnyeléséért felelős. Koncentrációja szoros összefüggést mutat a nitrogénellátottsággal. (Hungarian: *klorofill*)
+**Chlorophyll** -- A növények zöld színanyaga, amely a fotoszintézishez szükséges fényenergia elnyeléséért felelős. Koncentrációja gyakran összefügg a növény nitrogénellátottságával, bár a kapcsolat kultúrától és körülményektől is függ. (Hungarian: *klorofill*)
 
-**Classification (image)** -- Az a folyamat, amely során egy távérzékelt képen minden pixelt vagy objektumot egy kategóriába sorolnak (pl. növénytípus, földhasználat) spektrális vagy térbeli jellemzők alapján. (Hungarian: *képosztályozás*)
+**Classification (image)** -- Az a folyamat, amely során egy távérzékelt képen minden pixelt vagy objektumot egy kategóriába sorolnak (pl. kultúratípus, földhasználat) spektrális vagy térbeli jellemzők alapján. (Hungarian: *képosztályozás*)
 
-**Cloud computing** -- Igény szerint elérhető számítástechnikai erőforrások (tárolás, feldolgozási kapacitás), amelyek interneten keresztül hozzáférhetők, és amelyeket egyre gyakrabban használnak nagy mezőgazdasági adathalmazok feldolgozására. (Hungarian: *felhőalapú számítástechnika*)
+**Cloud computing** -- Igény szerint elérhető számítástechnikai erőforrások (tárolás, feldolgozási kapacitás), amelyek interneten keresztül hozzáférhetők, és amelyeket egyre gyakrabban használnak nagy mezőgazdasági adatkészletek feldolgozására. (Hungarian: *felhőalapú számítástechnika*)
 
 **Coefficient of variation (CV)** -- A szórás és az átlag hányadosa, százalékban kifejezve. A terméshozam vagy más mérések relatív változékonyságának számszerűsítésére használják. (Hungarian: *variációs koefficiens*)
 

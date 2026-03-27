@@ -32,7 +32,7 @@ The book can be read sequentially, from Chapter 1 through Chapter 20. Each chapt
 
 This book is also available as an interactive web application. The platform offers several features that go beyond what a printed page can provide:
 
-- **RAG-Powered Chat Assistant.** A retrieval-augmented generation (RAG) chatbot has been trained on the full text of this book and its source materials. You can ask it questions in English or Hungarian, and it will retrieve the most relevant passages and generate a contextualized answer. Think of it as a knowledgeable teaching assistant available around the clock.
+- **RAG-Powered Chat Assistant.** A retrieval-augmented generation (RAG) chatbot is grounded in the full text of this book and its source materials. You can ask it questions in English or Hungarian, and it will retrieve the most relevant passages and generate a contextualized answer. Think of it as a knowledgeable teaching assistant available around the clock.
 - **Chapter Quizzes.** Each chapter is accompanied by a bank of multiple-choice and short-answer questions that test comprehension and encourage active recall. Quizzes can be taken as many times as you like, and the platform tracks your progress.
 - **Flashcards.** Key terms, definitions, and concepts from every chapter are available as digital flashcards, supporting spaced-repetition study methods that research consistently shows to be among the most effective ways to retain technical material.
 - **Concept Graph.** An interactive knowledge graph links the concepts, technologies, and methods discussed across all twenty chapters, helping you see how ideas connect and build on one another.

@@ -14,7 +14,7 @@ Each exercise specifies an objective, the tools and data required, step-by-step 
 
 **Required Tools/Data:**
 - QGIS (free, open-source)
-- Sample yield monitor dataset (CSV with latitude, longitude, yield values — provided on the course platform or downloadable from the USDA NRCS Soil Data Access portal)
+- Sample yield monitor dataset (CSV with latitude, longitude, yield values — provided on the course platform or obtained from a university extension dataset, public research repository, or another yield-monitor data source)
 - Spreadsheet software (Excel, LibreOffice Calc)
 
 **Step-by-Step Instructions:**
