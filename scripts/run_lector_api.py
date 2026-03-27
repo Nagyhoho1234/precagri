@@ -16,12 +16,13 @@ load_dotenv()
 from openai import OpenAI
 client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
 
-MODEL = "gpt-4.1"  # fast, good at structured output
+MODEL = "gpt-5.4"  # available on this API key
 PROMPT = open('scripts/lector_prompt.md', 'r', encoding='utf-8').read()
 MAX_CHARS = 10000
 
 
 def split_sections(filepath):
+    """Split into sections, keyed by section number (e.g., '2.1', '2.2')."""
     with open(filepath, 'r', encoding='utf-8') as f:
         content = f.read()
     parts = re.split(r'(?=^## )', content, flags=re.MULTILINE)
@@ -30,15 +31,29 @@ def split_sections(filepath):
         part = part.strip()
         if not part:
             continue
-        heading = part.split('\n', 1)[0].strip().lstrip('#').strip()
-        sections.append((heading, part))
+        heading_line = part.split('\n', 1)[0].strip().lstrip('#').strip()
+        # Extract section number like "2.1" or "10.3.2"
+        num_match = re.match(r'^([\d.]+)', heading_line)
+        sec_num = num_match.group(1) if num_match else heading_line[:30]
+        sections.append((sec_num, heading_line, part))
     return sections
 
 
 def build_chunks(en_sections, hu_sections):
+    """Match EN and HU sections by section number, then group into chunks."""
+    # Build lookup by section number for HU
+    hu_by_num = {}
+    for sec_num, heading, text in hu_sections:
+        hu_by_num[sec_num] = (heading, text)
+
     pairs = []
-    for i, (en_h, en_t) in enumerate(en_sections):
-        hu_h, hu_t = hu_sections[i] if i < len(hu_sections) else ('', '')
+    used_hu = set()
+    for sec_num, en_h, en_t in en_sections:
+        if sec_num in hu_by_num:
+            hu_h, hu_t = hu_by_num[sec_num]
+            used_hu.add(sec_num)
+        else:
+            hu_h, hu_t = '', ''
         pairs.append((en_h, en_t, hu_h, hu_t))
     for j in range(len(en_sections), len(hu_sections)):
         pairs.append(('', '', hu_sections[j][0], hu_sections[j][1]))
@@ -114,7 +129,7 @@ def process_chapter(ch_num):
                     {"role": "user", "content": user_msg},
                 ],
                 temperature=0.3,
-                max_tokens=4000,
+                max_completion_tokens=8000,
             )
             result = response.choices[0].message.content
 
