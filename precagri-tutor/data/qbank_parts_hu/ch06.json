@@ -1,182 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 6 (6.2.3 Elektromágneses indukció: az EM38): _______ méteres mélységet ér el.",
+    "question": "Mi különbözteti meg leginkább a közeli érzékelést a távérzékeléstől a fejezet alapján?",
     "options": [
-      "A) 56 m",
-      "B) 75 m",
-      "C) 112 m",
-      "D) 19 m"
+      "A) A közeli érzékelés csak növényeket mér, a távérzékelés csak talajt",
+      "B) A közeli érzékelésnél az érzékelő általában a célponttól kb. két méteren belül van",
+      "C) A távérzékelés mindig aktív, a közeli érzékelés mindig passzív",
+      "D) A közeli érzékeléshez nincs szükség kalibrációra"
     ],
     "correct": "B",
-    "explanation": "0,75 méteres mélységet ér el."
+    "explanation": "A fejezet szerint közeli érzékelésnek azt tekintjük, amikor a műszer a célponttól körülbelül két méteren belül helyezkedik el.",
+    "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 6 (6.2.2 Galvanikus kontaktmódszerek: a Veris rendszer): A műszert jellemzően 10--_______ km/h sebességgel vontatják, a leolvasásokat egy-két másodpercenként rögzítik GNSS-koordinátákkal együtt, ami hektáronként több száztól több ezer mérési pont sűrűséget eredményez.",
+    "question": "Mi a közeli érzékelők egyik fő előnye a hagyományos rácshálós talajmintavétellel szemben?",
     "options": [
-      "A) 11 km",
-      "B) 30 km",
-      "C) 4 km",
-      "D) 15 km"
+      "A) Kevesebb adatot gyűjtenek, de pontosabban",
+      "B) Csak időbeli változásokat mutatnak meg",
+      "C) Nagy sűrűségű adatokat gyűjtenek, így finom térbeli mintázatokat is feltárnak",
+      "D) Teljesen kiváltják a laboratóriumi vizsgálatokat"
     ],
-    "correct": "D",
-    "explanation": "A műszert jellemzően 10--15 km/h sebességgel vontatják, a leolvasásokat egy-két másodpercenként rögzítik GNSS-koordinátákkal együtt, ami hektáronként több száztól több ezer mérési pont sűrűséget eredményez."
+    "correct": "C",
+    "explanation": "A szöveg hangsúlyozza, hogy a menet közbeni érzékelők hektáronként több ezer mérést is rögzíthetnek, így olyan mintázatokat is feltárnak, amelyeket a ritkább mintavétel nem.",
+    "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 6 (6.2.3 Elektromágneses indukció: az EM38): _______ méteres effektív kutatási mélységet biztosít, míg a vertikális koplanáris (VCP) üzemmód sekélyebb, kb.",
+    "question": "Melyik példa illik legjobban a stop-and-go rendszerre?",
     "options": [
-      "A) 22 m",
-      "B) 15 m",
-      "C) 11 m",
-      "D) 30 m"
+      "A) Folyamatosan vontatott elektromos vezetőképesség-mérő szánkó",
+      "B) Állandó helyen telepített meteorológiai állomás",
+      "C) Előre kijelölt pontokon a talajba nyomott kúpos penetrométer",
+      "D) Műholdas multispektrális kamera"
+    ],
+    "correct": "C",
+    "explanation": "A stop-and-go rendszerek mérési pontonként megállnak; a fejezet klasszikus példaként a kúpos penetrométert említi.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Mi jellemzi leginkább a helyhez kötött érzékelőket?",
+    "options": [
+      "A) Elsősorban a térbeli mintázatokat ragadják meg nagy felbontásban",
+      "B) Egy teljes tenyészidőszakon át ugyanazon a ponton mérhetnek, így az időbeli dinamikát jól követik",
+      "C) Csak nappal működnek",
+      "D) Kizárólag talajkémiai tulajdonságokat mérnek"
     ],
     "correct": "B",
-    "explanation": "1,5 méteres effektív kutatási mélységet biztosít, míg a vertikális koplanáris (VCP) üzemmód sekélyebb, kb."
+    "explanation": "Az állandó helyen telepített érzékelők fő előnye az időbeli változások követése óráról órára, napról napra.",
+    "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 6 (6.3.2 Ionszelektív elektródák a talaj pH-jának méréséhez): Minden mintát egy pH-szelektív üvegelektród sík felületéhez nyomnak, és a leolvasás stabilizálódása után (jellemzően 5--_______ másodperc) az elektródát leöblítik, majd újabb mintát vesznek.",
+    "question": "Miért tekinthető a GreenSeeker aktív érzékelőnek?",
     "options": [
-      "A) 22 m",
-      "B) 4 m",
-      "C) 11 m",
-      "D) 15 m"
+      "A) Mert a napfényt használja energiaforrásként",
+      "B) Mert természetes gamma-sugárzást detektál",
+      "C) Mert saját, modulált vörös és közeli infravörös fényt bocsát ki",
+      "D) Mert csak laboratóriumban használható"
     ],
-    "correct": "D",
-    "explanation": "Minden mintát egy pH-szelektív üvegelektród sík felületéhez nyomnak, és a leolvasás stabilizálódása után (jellemzően 5--15 másodperc) az elektródát leöblítik, majd újabb mintát vesznek."
+    "correct": "C",
+    "explanation": "Az aktív érzékelők saját energiát használnak; a GreenSeeker modulált fényimpulzusokat bocsát ki és ezek visszaverődését méri.",
+    "chapter_num": 6
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 6 (6.2.2 Galvanikus kontaktmódszerek: a Veris rendszer): 0--_______ cm) és egy mélyebb (0--90 cm) leolvasást biztosít.",
+    "question": "Miért adnak az aktív érzékelők gyakran reprodukálhatóbb eredményeket, mint a passzívak?",
     "options": [
-      "A) 30 cm",
-      "B) 22 cm",
-      "C) 8 cm",
-      "D) 45 cm"
+      "A) Mert mindig közvetlenül a vizsgált agronómiai tulajdonságot mérik",
+      "B) Mert kevésbé függenek a környezeti feltételektől",
+      "C) Mert nincs szükség hozzájuk járműre",
+      "D) Mert csak száraz talajon működnek"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet szerint az aktív érzékelők saját energiaforrással dolgoznak, ezért kevésbé befolyásolja őket a felhőzet, napmagasság vagy más környezeti tényező.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Melyik állítás írja le helyesen a közeli érzékelők és az agronómiai tulajdonságok kapcsolatát?",
+    "options": [
+      "A) A legtöbb közeli érzékelő közvetlenül a végső agronómiai tulajdonságot méri",
+      "B) Az érzékelők jelei gyakran közvetett mérések, amelyekből kalibrációval következtetünk a fontos tulajdonságokra",
+      "C) Az érzékelőadatok minden helyen és évben azonos jelentésűek",
+      "D) Kalibráció csak műholdas adatoknál szükséges"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet kiemeli, hogy sok érzékelő közvetett jelet mér, és abból modellek, illetve helyszíni hitelesítés segítségével következtetünk a talajtulajdonságokra.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Miért nélkülözhetetlen a megfelelő kalibráció a proximális érzékelésben?",
+    "options": [
+      "A) Mert nélküle az érzékelő egyáltalán nem képes adatot gyűjteni",
+      "B) Mert csak így lehet az érzékelőt műholdhoz csatlakoztatni",
+      "C) Mert az érzékelőjel és a vizsgált tulajdonság kapcsolata hely- és állapotfüggő lehet",
+      "D) Mert a kalibráció növeli a jármű haladási sebességét"
+    ],
+    "correct": "C",
+    "explanation": "A jel és a vizsgált tulajdonság közötti kapcsolat helytől, évszaktól és talajállapottól is függhet, ezért szükséges a hitelesítés és kalibráció.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Miért terjedtek el széles körben az ECa-mérő műszerek a precíziós mezőgazdaságban?",
+    "options": [
+      "A) Mert közvetlenül a terméshozamot mérik",
+      "B) Mert egyetlen jelben több fontos talajtulajdonság hatását integrálják",
+      "C) Mert kizárólag a talaj pH-ját mérik nagy pontossággal",
+      "D) Mert csak laboratóriumi körülmények között használhatók"
+    ],
+    "correct": "B",
+    "explanation": "Az ECa számos fontos talajtényező — például agyagtartalom, nedvesség, sótartalom — együttes hatását tükrözi.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Mit jelezhet gyakran egy magas ECa-jú zóna a táblán?",
+    "options": [
+      "A) Homokos textúrát és jó vízelvezetést",
+      "B) Kötöttebb, agyagos talajt vagy szikes/sós viszonyokat",
+      "C) Kizárólag magas nitrogéntartalmat",
+      "D) Biztosan alacsony szervesanyag-tartalmat"
+    ],
+    "correct": "B",
+    "explanation": "A fejezet szerint a magas ECa-zónák gyakran kötöttebb, agyagos vagy sós/szikes területekhez kapcsolódnak.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Mit jelezhet gyakran egy alacsony ECa-jú terület?",
+    "options": [
+      "A) Homokos textúrát vagy jó vízelvezetésű fekvést",
+      "B) Minden esetben magas agyagtartalmat",
+      "C) Kizárólag tömörödött altalajt",
+      "D) Biztosan magas sótartalmat"
     ],
     "correct": "A",
-    "explanation": "0--30 cm) és egy mélyebb (0--90 cm) leolvasást biztosít."
+    "explanation": "Az alacsony ECa gyakran homokosabb talajra vagy jobb vízelvezetésre utal.",
+    "chapter_num": 6
+  },
+  {
+    "type": "mcq",
+    "question": "Miért lehetnek az ECa-térképek jó alapjai a kezelési zónák kijelölésének?",
+    "options": [
+      "A) Mert teljesen függetlenek a talaj tulajdonságaitól",
+      "B) Mert mintázataik időben gyakran stabilak",
+      "C) Mert csak egyetlen talajtulajdonságot mutatnak",
+      "D) Mert nincs szükség hozzájuk helymeghatározásra"
+    ],
+    "correct": "B",
+    "explanation": "A szöveg szerint az ECa-mintázatok időben stabilak lehetnek, ezért jól használhatók zónalehatárolásra.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "(2003) 'A comparison of EMI and DC methods used in soil mapping --- theoretical considerations for precision agriculture', in Stafford, J.V.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section 'References'."
+    "question": "A közeli érzékelésnél a műszert jellemzően a célponttól körülbelül két méteren belül helyezik el.",
+    "correct_answer": true,
+    "explanation": "Ez a fejezetben megadott alapdefiníció.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "A mezőgazdasági talajokban három fő természetesen előforduló radioaktív izotóp mutatható ki: a kálium-40 (40K), az urán-238 (238U és bomlástermékei) és a tórium-232 (232Th).",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.7.1 Gamma-sugár spektrometria'."
+    "question": "A területen belüli érzékelők fogalma szűkebb, mint a közeli érzékelőké, mert nem tartalmazza az állandó telepítésű eszközöket.",
+    "correct_answer": false,
+    "explanation": "Épp ellenkezőleg: tágabb fogalom, és magában foglalja a tartósan telepített eszközöket is.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 6.5: Layout of a field-deployed weather station and wireless sensor network, showing a central weather station and distributed soil/air sensor nodes communicating to a cloud platform -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.5.3 Integrálás döntéstámogató rendszerekbe'."
+    "question": "A hagyományos talajmintavétel egyik korlátja, hogy még sűrű rácsháló mellett is kevés adatpontot ad hektáronként.",
+    "correct_answer": true,
+    "explanation": "A fejezet szerint ez drága, munkaigényes, és viszonylag kevés megfigyelést szolgáltat.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "A műszer talaj feletti magasságának változtatása szintén befolyásolja a mélységi válaszfüggvényt, és elméleti elemzések kimutatták, hogy a különböző magasságokon végzett kalibráció több százalékos hibát okozhat, különösen rétegzett talajokon (Dabas és Tabbagh, 2003).",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.2.3 Elektromágneses indukció: az EM38'."
+    "question": "Az egy hektáros mintavételi rácsháló egy megfigyelést ad 100 négyzetméterenként.",
+    "correct_answer": false,
+    "explanation": "A szöveg szerint 10 000 négyzetméterenként ad egy megfigyelést.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "Az EM38 szánkón szállítható, járműre szerelhető, vagy akár kézben is tartható, ami köves vagy nagyon nedves talajokon is alkalmassá teszi, ahol a coulter-alapú rendszerek nehézségekkel küzdhetnének.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.2.3 Elektromágneses indukció: az EM38'."
+    "question": "A menet közbeni rendszerek folyamatosan gyűjtenek adatot, miközben a jármű halad a táblán.",
+    "correct_answer": true,
+    "explanation": "Ez a menet közbeni rendszerek meghatározó jellemzője.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "<!-- FIGURE 6.8: Conceptual diagram of sensor data fusion workflow: multiple sensor data layers feeding into calibration models, producing predicted soil property maps that inform variable-rate application prescriptions -->",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.8.5 Az adatoktól a döntésekig'."
+    "question": "A stop-and-go rendszerek fő előnye, hogy a lehető legnagyobb térképezési sebességet biztosítják.",
+    "correct_answer": false,
+    "explanation": "Ezek a rendszerek a sebességet feláldozzák a részletesebb mérés érdekében.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "(2013) 'Proximal soil sensing', in Oliver, M.A.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section 'References'."
+    "question": "A helyhez kötött érzékelők különösen alkalmasak az időbeli változások követésére.",
+    "correct_answer": true,
+    "explanation": "Az állandó telepítésű szenzorok órás-napos dinamikát is jól megragadnak.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "A jelenlegi CropCircle-modellek három hullámhosszon dolgoznak --- például az ACS-430 670, 730 és 780 nm-en biztosít adatokat ---, ami az NDVI-n túl további vegetációs indexek kiszámítását is lehetővé teszi, beleértve a spektrum vörös határ (red-edge) tartományát (730 nm körül) hasznosító indexeket.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.4.4 CropCircle'."
+    "question": "A passzív növényállomány-érzékelők méréseit befolyásolhatja a felhőzet és a napmagasság.",
+    "correct_answer": true,
+    "explanation": "Mivel a visszavert napfényt mérik, a környezeti fényviszonyok hatnak rájuk.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "(2018) 'Proximal soil and plant sensing', in Shannon, D.K., Clay, D.E.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section 'References'."
+    "question": "A GreenSeeker működéséhez általában szükség van reflektancia-kalibrációs panelekre.",
+    "correct_answer": false,
+    "explanation": "A fejezet szerint saját megvilágítása miatt nincs szükség ilyen panelekre.",
+    "chapter_num": 6
   },
   {
     "type": "true_false",
-    "question": "Az Oklahoma State University-n végzett kutatások kimutatták, hogy az NDVI szoros korrelációban áll az őszi búza összesített nitrogénfelvételével (Sembiring et al., 2000), és felhasználható a tenyészidőszakon belüli hozampotenciál előrejelzésére (Raun et al., 2001).",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 6, section '6.4.2 A normalizált differenciált vegetációs index'."
+    "question": "Az EM38 az elektromágneses indukció elvén működő aktív műszer példája.",
+    "correct_answer": true,
+    "explanation": "A szöveg ezt konkrét példaként említi.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "Az elektromos vezetőképesség-érzékelő közvetlenül az agyagtartalmat méri.",
+    "correct_answer": false,
+    "explanation": "A műszer az elektromos vezetőképességet méri, amelyet több tényező is befolyásol.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "A közeli infravörös spektrométer közvetlenül a szervesanyag-tartalmat méri, kalibráció nélkül.",
+    "correct_answer": false,
+    "explanation": "Valójában a fényelnyelést méri, és abból kalibrációs modellekkel következtet a szervesanyag-tartalomra.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "A megfelelő kalibráció hiányában a szenzoradatok félrevezetőek lehetnek.",
+    "correct_answer": true,
+    "explanation": "A fejezet ezt kifejezetten hangsúlyozza.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "Az ECa egyetlen talajtulajdonság tiszta, közvetlen térképe.",
+    "correct_answer": false,
+    "explanation": "Az ECa több talajtényező együttes hatását integrálja.",
+    "chapter_num": 6
+  },
+  {
+    "type": "true_false",
+    "question": "A magas ECa-jú zónák gyakran kötöttebb vagy sósabb talajviszonyokra utalnak.",
+    "correct_answer": true,
+    "explanation": "Ez a fejezetben szereplő tipikus értelmezés.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2000) 'Detection of nitrogen and phosphorus nutrient status in winter wheat using spectral radiance', *Journal of ___*, 23, pp.",
-    "correct": "Plant Nutrition",
-    "explanation": "(2000) 'Detection of nitrogen and phosphorus nutrient status in winter wheat using spectral radiance', *Journal of Plant Nutrition*, 23, pp."
+    "question": "Közeli érzékelésnek nevezzük a mérést, ha a műszert a célponttól körülbelül _____ méteres távolságon belül helyezik el.",
+    "correct_answer": "két",
+    "explanation": "A definíció szerint a közeli érzékelés határa nagyjából két méter.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "A **Veris 3100** (___, Salina, Kansas) a legelterjedtebb kereskedelmi forgalomban kapható ilyen típusú műszer.",
-    "correct": "Veris Technologies",
-    "explanation": "A **Veris 3100** (Veris Technologies, Salina, Kansas) a legelterjedtebb kereskedelmi forgalomban kapható ilyen típusú műszer."
+    "question": "A tartósan telepített, helyben működő eszközöket is magában foglaló tágabb kategória neve: területen belüli vagy _____ érzékelők.",
+    "correct_answer": "helyben telepített",
+    "explanation": "A fejezet ezt a kifejezést használja a tágabb fogalomra.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2007) 'Development, construction, and field evaluation of a soil compaction profile sensor', *Transactions of the ___ 50, pp.",
-    "correct": "ASABE*,",
-    "explanation": "(2007) 'Development, construction, and field evaluation of a soil compaction profile sensor', *Transactions of the ASABE*, 50, pp."
+    "question": "Az egy hektáros sűrűségű mintavételi rácsháló egy megfigyelést ad _____ négyzetméterenként.",
+    "correct_answer": "10 000",
+    "explanation": "A szöveg ezt a számot említi a ritka mintavétel szemléltetésére.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "___ és Adamchuk (2013) lépcsős többszörös lineáris regresszióval modellezte a talaj szerves szén tartalmát egy többérzékelős platform adataiból, amely gamma-sugár spektrométert, ECa-szenzort, vis-NIR spektrométert és nagy pontosságú GNSS-t tartalmazott.",
-    "correct": "Viscarra Rossel",
-    "explanation": "Viscarra Rossel és Adamchuk (2013) lépcsős többszörös lineáris regresszióval modellezte a talaj szerves szén tartalmát egy többérzékelős platform adataiból, amely gamma-sugár spektrométert, ECa-szenzort, vis-NIR spektrométert és nagy pontosságú GNSS-t tartalmazott."
+    "question": "A folyamatosan haladás közben adatot gyűjtő rendszerek neve: _____ közbeni rendszerek.",
+    "correct_answer": "menet",
+    "explanation": "A fejezet a „menet közbeni” megnevezést használja.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2007) 'Multivariate calibration of hyperspectral γ-ray energy spectra for proximal soil sensing', *___ of Soil Science*, 58, pp.",
-    "correct": "European Journal",
-    "explanation": "(2007) 'Multivariate calibration of hyperspectral γ-ray energy spectra for proximal soil sensing', *European Journal of Soil Science*, 58, pp."
+    "question": "Az a rendszer, amelyben a jármű az egyes mérési pontokon megáll, a _____ rendszer.",
+    "correct_answer": "stop-and-go",
+    "explanation": "Ez a kategória neve a fejezetben.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "Kis, hordozható gamma-sugár érzékelőket jármű-alapú platformokra szerelve tábla szintű térképezésre alkalmaztak (___ et al., 2007; Wong et al., 2009).",
-    "correct": "Viscarra Rossel",
-    "explanation": "Kis, hordozható gamma-sugár érzékelőket jármű-alapú platformokra szerelve tábla szintű térképezésre alkalmaztak (Viscarra Rossel et al., 2007; Wong et al., 2009)."
+    "question": "A teljes tenyészidőszakon át egy ponton hagyott érzékelők egyik példája a talajnedvesség-_____.",
+    "correct_answer": "szonda",
+    "explanation": "A talajnedvesség-szondák tipikus helyhez kötött érzékelők.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "(2012) 'Sensing soil properties in the laboratory, in situ, and on-line: a review', *Advances in ___ 114, pp.",
-    "correct": "Agronomy*,",
-    "explanation": "(2012) 'Sensing soil properties in the laboratory, in situ, and on-line: a review', *Advances in Agronomy*, 114, pp."
+    "question": "A környezetből származó energiát használó érzékelőket _____ érzékelőknek nevezzük.",
+    "correct_answer": "passzív",
+    "explanation": "A passzív érzékelők nem bocsátanak ki saját energiát a méréshez.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "A ___ igen nagy frekvenciájú elektromágneses hullámokat (30 MHz--1,2 GHz) sugároz a talajba egy felszínen mozgatott antennán keresztül.",
-    "correct": "GPR-rendszer",
-    "explanation": "A GPR-rendszer igen nagy frekvenciájú elektromágneses hullámokat (30 MHz--1,2 GHz) sugároz a talajba egy felszínen mozgatott antennán keresztül."
+    "question": "A saját energiával működő érzékelőket _____ érzékelőknek nevezzük.",
+    "correct_answer": "aktív",
+    "explanation": "Az aktív érzékelők saját energiaforrást használnak.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "___ kísérletek sík felületű kombinált elektródákkal pH-ra, káliumra és nitrátra azt mutatták, hogy valamennyi szenzor hasonló ismételhetőséget ér el, az ionaktivitás logaritmikus skáláján körülbelül 0,25 négyzetes középhibával.",
-    "correct": "Laboratóriumi",
-    "explanation": "Laboratóriumi kísérletek sík felületű kombinált elektródákkal pH-ra, káliumra és nitrátra azt mutatták, hogy valamennyi szenzor hasonló ismételhetőséget ér el, az ionaktivitás logaritmikus skáláján körülbelül 0,25 négyzetes középhibával."
+    "question": "A GreenSeeker modulált vörös és közeli _____ impulzusokat bocsát ki.",
+    "correct_answer": "infravörös",
+    "explanation": "A fejezet szerint a GreenSeeker vörös és közeli infravörös tartományban működik.",
+    "chapter_num": 6
   },
   {
     "type": "fill_blank",
-    "question": "___ kimutatták, hogy a szenzor-hálózat adatain alapuló optimalizált öntözés jelentősen csökkentheti a vízfelhasználást, miközben a hozamokat fenntartja vagy javítja (Pan et al., 2013).",
-    "correct": "Kutatások",
-    "explanation": "Kutatások kimutatták, hogy a szenzor-hálózat adatain alapuló optimalizált öntözés jelentősen csökkentheti a vízfelhasználást, miközben a hozamokat fenntartja vagy javítja (Pan et al., 2013)."
+    "question": "Az EM38 egy _____ indukciós műszer példája.",
+    "correct_answer": "elektromágneses",
+    "explanation": "A szöveg így nevezi meg az EM38 működési elvét.",
+    "chapter_num": 6
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az elektromos vezetőképesség-érzékelő nem az agyagtartalmat, hanem a talaj elektromos _____ méri.",
+    "correct_answer": "vezetőképességét",
+    "explanation": "Ez a kulcsfontosságú különbség a közvetett mérés megértéséhez.",
+    "chapter_num": 6
+  },
+  {
+    "type": "fill_blank",
+    "question": "A közeli infravörös spektrométer a talaj fényelnyelését méri adott _____, és ebből következtet a tulajdonságokra.",
+    "correct_answer": "hullámhosszokon",
+    "explanation": "A NIR-spektrometria a különböző hullámhosszokon mért elnyelésre épül.",
+    "chapter_num": 6
+  },
+  {
+    "type": "fill_blank",
+    "question": "A látszólagos elektromos vezetőképesség rövidítése: _____.",
+    "correct_answer": "ECa",
+    "explanation": "A fejezet ezt a rövidítést használja az apparent electrical conductivity jelölésére.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, miért fontos a közeli érzékelés a táblán belüli változékonyság kezelésében a precíziós mezőgazdaságban.",
+    "explanation": "Kulcspontok: a táblák nem egyneműek; a talaj és növényállomány erősen változó; a hagyományos mintavétel ritka és költséges; a közeli érzékelők nagy sűrűségű adatokat adnak; ezek alapján pontosabb zónák és beavatkozások tervezhetők.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Hasonlítsa össze a menet közbeni, a stop-and-go és a helyhez kötött érzékelő rendszereket alkalmazási cél, adatjelleg és kompromisszumok szempontjából.",
+    "explanation": "Kulcspontok: menet közbeni = nagy térbeli sűrűség, gyors térképezés; stop-and-go = lassabb, de részletesebb pontmérés; helyhez kötött = időbeli dinamika követése; mindegyik más döntést támogat.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, miben különböznek az aktív és passzív érzékelők, és milyen gyakorlati következményei vannak ennek a terepi használat során.",
+    "explanation": "Kulcspontok: passzív = környezeti energia, érzékeny fényviszonyokra; aktív = saját energiaforrás, stabilabb mérés; példák GreenSeeker, gamma-szenzor; üzemeltetési és kalibrációs következmények.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, miért veszélyes azt feltételezni, hogy egy szenzor közvetlenül az agronómiai tulajdonságot méri.",
+    "explanation": "Kulcspontok: sok szenzor közvetett jelet mér; több tényező együttes hatása jelenik meg a jelben; helyfüggő kapcsolatok; félreértelmezés veszélye; kalibráció és terepi hitelesítés szükségessége.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Magyarázza el, hogyan használható az ECa-térkép a kezelési zónák kijelölésére, és milyen korlátokat kell figyelembe venni.",
+    "explanation": "Kulcspontok: ECa több talajtényezőt integrál; stabil térbeli mintázatok; magas/alacsony ECa lehetséges jelentései; zónaképzés alapja; de nem egyetlen tulajdonság közvetlen térképe, ezért helyi értelmezés kell.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Értelmezze, miért nem helyettesíti teljesen a közeli érzékelés a hagyományos talajmintavételt.",
+    "explanation": "Kulcspontok: szenzorok gyakran közvetett mérést adnak; laboratóriumi minták kellenek kalibrációhoz és hitelesítéshez; a két módszer kiegészíti egymást; a szenzor nagy sűrűséget, a minta referenciaértéket ad.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Adjon példát arra, hogyan befolyásolhatják a környezeti feltételek a passzív érzékelők mérését, és hogyan csökkenthető ez a probléma.",
+    "explanation": "Kulcspontok: napfény, felhőzet, napmagasság, pára hatása; időzítés, kalibráció, referenciafelületek, vagy aktív érzékelő használata mint megoldás.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Mutassa be, miért lehet agronómiailag értékes egy olyan jel, mint az ECa, még akkor is, ha nem egyetlen talajtulajdonságot mér közvetlenül.",
+    "explanation": "Kulcspontok: integrált jel; több termékenységi és vízgazdálkodási tényező összhatása; zónák és mintázatok feltárása; döntéstámogatás a heterogenitás kezelésében.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Elemezze, milyen döntési helyzetekben előnyösebb a helyhez kötött érzékelőhálózat, mint a menet közbeni térképezés.",
+    "explanation": "Kulcspontok: időbeli dinamika, öntözés, mikroklíma, talajnedvesség-változás, események követése; szemben a menet közbeni rendszerek térbeli részletességével.",
+    "chapter_num": 6
+  },
+  {
+    "type": "essay",
+    "question": "Fejtse ki, hogyan segítheti a közeli érzékelés a gazdálkodót abban, hogy ne kezelje a táblát egynemű területként.",
+    "explanation": "Kulcspontok: finom térbeli mintázatok feltárása; eltérő talaj- és állományzónák azonosítása; differenciált inputkijuttatás alapja; jobb erőforrás-hatékonyság és célzottabb beavatkozás.",
+    "chapter_num": 6
   }
 ]

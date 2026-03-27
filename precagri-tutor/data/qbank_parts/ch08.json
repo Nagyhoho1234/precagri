@@ -1,414 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to the chapter introduction, why is a uniform application of fertilizer, seed, or water often inefficient within a field?",
+    "question": "According to the chapter introduction, why is uniform application of inputs such as fertilizer, seed, or water often inefficient within a field?",
     "options": [
-      "A) Because crop varieties always respond identically across the field",
-      "B) Because within-field soil variability causes some areas to be over-supplied and others under-supplied",
-      "C) Because weather eliminates all management benefits",
-      "D) Because soil properties only vary between farms, not within fields"
+      "A) Because crop varieties respond identically across all soils",
+      "B) Because within-field soil properties can differ substantially over short distances",
+      "C) Because weather is always more important than soil",
+      "D) Because machinery cannot operate consistently in large fields"
     ],
     "correct": "B",
-    "explanation": "The introduction explains that soil can vary substantially within a field, so uniform application inevitably over-supplies some areas and under-supplies others.",
+    "explanation": "The introduction states that points only a few dozen metres apart may differ in clay content, nutrient status, water-holding capacity, or pH, so uniform application over-supplies some areas and under-supplies others.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "In Section 8.1.1, which set correctly lists the five classic soil-forming factors identified by Jenny (1941)?",
+    "question": "In Section 8.1.1, which of the following is NOT listed as one of Jenny's five soil-forming factors?",
     "options": [
-      "A) Parent material, vegetation, climate, topography, and time",
-      "B) Texture, pH, drainage, tillage, and yield",
-      "C) Rainfall, fertilizer, salinity, erosion, and irrigation",
-      "D) Organic matter, compaction, slope, pests, and temperature"
+      "A) Parent material",
+      "B) Topography",
+      "C) Irrigation method",
+      "D) Time"
     ],
-    "correct": "A",
-    "explanation": "Section 8.1.1 states that the five soil-forming factors are parent material, vegetation, climate, topography, and time.",
+    "correct": "C",
+    "explanation": "Section 8.1.1 lists parent material, vegetation, climate, topography, and time as the five soil-forming factors.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "Why are surface soil properties relatively uniform in areas of eastern Iowa with deep loess deposits? [Section 8.1.1]",
+    "question": "Why are surface soil properties relatively uniform where loess is deep, such as near the Mississippi River in eastern Iowa?",
     "options": [
-      "A) Because glacial till is absent everywhere in Iowa",
+      "A) Because glacial till is absent everywhere below the loess",
       "B) Because deep loess dominates the surface soil properties",
-      "C) Because erosion has completely removed the A horizon",
-      "D) Because irrigation homogenizes the soil"
+      "C) Because erosion has completely removed all subsoil variation",
+      "D) Because irrigation homogenizes the soil profile"
     ],
     "correct": "B",
-    "explanation": "The chapter notes that where loess is deep, such as near the Mississippi River in eastern Iowa, the loess dominates and surface soil properties are relatively uniform.",
+    "explanation": "Section 8.1.1 explains that where loess is deep, the loess dominates the surface soil properties, making them relatively uniform.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "What happens in areas where loess is thin, such as parts of Indiana? [Section 8.1.1]",
+    "question": "As loess becomes thin moving east into Indiana, what becomes more important in determining soil properties?",
     "options": [
-      "A) The underlying glacial till becomes important in determining soil properties",
-      "B) Soil variability disappears because the field is smaller",
-      "C) Only climate controls soil properties",
-      "D) Salinity always becomes the dominant issue"
+      "A) The properties of the underlying glacial till",
+      "B) Daily weather changes only",
+      "C) Fertilizer band placement alone",
+      "D) Crop variety selection"
     ],
     "correct": "A",
-    "explanation": "Section 8.1.1 explains that where loess is less than half a metre thick, the properties of the underlying glacial till become important.",
+    "explanation": "The chapter notes that where loess is less than half a metre thick, the underlying glacial till has a stronger influence on soil properties.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "Which statement best explains why glacial till often creates strong small-scale soil variability? [Section 8.1.1]",
+    "question": "Which landscape position is most likely to have a thinner or removed organic-rich A horizon due to erosion over time?",
     "options": [
-      "A) It is chemically identical across landscapes",
-      "B) It forms only under tropical climates",
-      "C) Meltwater deposited sands, loams, and clays in a chaotic mosaic",
-      "D) It prevents any textural differences from forming"
+      "A) Depressions and toe-slopes",
+      "B) Valley floors",
+      "C) Hilltops and convex slopes",
+      "D) Wetland margins only"
     ],
     "correct": "C",
-    "explanation": "The chapter describes glacial till as highly heterogeneous because meltwater of different flow conditions deposited different textures in a chaotic mosaic.",
+    "explanation": "Section 8.1.1 states that hilltops and convex slopes often lose the original A horizon through long-term erosion, exposing subsoil.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "In the coastal plains of the eastern United States, ancient shoreline processes are important because they created patterns that affect which soil property most directly? [Section 8.1.1]",
+    "question": "What combination of conditions is associated with depressions and toe-slopes?",
     "options": [
-      "A) Magnetic susceptibility",
-      "B) Water-holding capacity",
-      "C) Nitrogen fixation rate",
-      "D) Soil temperature only"
+      "A) Less water accumulation, faster decomposition, thinner A horizon",
+      "B) Greater water accumulation, greater plant growth, slower decomposition, thicker A horizon",
+      "C) Lower fertility caused by constant wind erosion only",
+      "D) Uniform pH regardless of hydrology"
     ],
     "correct": "B",
-    "explanation": "The text states that shoreline-created textural differences directly affect water-holding capacity and susceptibility to drought.",
+    "explanation": "The chapter explains that depressions and toe-slopes tend to accumulate water, support greater plant growth, experience slower decomposition under reducing conditions, and develop thicker, richer A horizons.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "How does topography commonly affect hilltops and convex slopes? [Section 8.1.1]",
+    "question": "In the semi-arid Northern Great Plains, what process has concentrated lime and soluble salts in slight landscape rises?",
     "options": [
-      "A) They usually have thicker A horizons and more organic matter",
-      "B) They often accumulate salts because they are always waterlogged",
-      "C) Erosion thins or removes the A horizon, exposing lower-organic-matter subsoil",
-      "D) They are unaffected by erosion over long time periods"
-    ],
-    "correct": "C",
-    "explanation": "Section 8.1.1 explains that hilltops and convex slopes often lose the original organic-rich A horizon through erosion, exposing subsoil with lower organic matter and less plant-available water.",
-    "chapter_num": 8
-  },
-  {
-    "type": "mcq",
-    "question": "Why do depressions and toe-slopes often have thicker, richer A horizons? [Section 8.1.1]",
-    "options": [
-      "A) Because plant growth is greater and decomposition is slower under more reducing conditions",
-      "B) Because they are always drier than hilltops",
-      "C) Because calcium carbonate is rapidly removed from all lower positions",
-      "D) Because tillage eliminates organic matter losses there"
-    ],
-    "correct": "A",
-    "explanation": "The chapter states that water accumulates in these positions, plant growth is greater, and decomposition is slower, leading to thicker and richer A horizons.",
-    "chapter_num": 8
-  },
-  {
-    "type": "mcq",
-    "question": "In the semi-arid Northern Great Plains, what process has concentrated lime and soluble salts in slight landscape 'bumps'? [Section 8.1.1]",
-    "options": [
-      "A) Downward leaching during humid summers",
+      "A) Downward leaching during wet winters only",
       "B) Upward capillary movement during dry summers",
-      "C) Deep plowing into bedrock",
-      "D) Freeze-thaw mixing of the entire profile"
+      "C) Deep ploughing into bedrock",
+      "D) Freeze-thaw mixing of topsoil"
     ],
     "correct": "B",
-    "explanation": "Section 8.1.1 attributes this pattern to centuries of upward capillary movement during dry summers where evaporation exceeds precipitation.",
+    "explanation": "Section 8.1.1 attributes salt and lime concentration in landscape bumps to centuries of upward capillary movement during dry summers.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "According to Section 8.1.2, what is a characteristic effect of water erosion on landscape fertility patterns?",
+    "question": "According to Section 8.1.1, a rise in elevation of only about 15 centimetres can correspond to which major soil change?",
     "options": [
-      "A) Upper slopes become more fertile than lower slopes",
-      "B) Nutrients become evenly distributed across all positions",
-      "C) Upper positions become nutrient-poor and drought-prone while lower positions become more fertile",
-      "D) Valley floors always lose more topsoil than hilltops"
+      "A) A change from acidic to strongly alkaline conditions with high calcium carbonate",
+      "B) Complete loss of all clay minerals",
+      "C) Conversion of loam to peat",
+      "D) Elimination of all nutrient variability"
     ],
-    "correct": "C",
-    "explanation": "The chapter describes a typical erosion pattern in which topsoil is removed from upper positions and deposited lower in the landscape, making upper areas poorer and lower areas more fertile.",
+    "correct": "A",
+    "explanation": "The text states that a 15 cm rise can separate a soil with pH 6 from one above pH 7.5 with calcium carbonate levels exceeding 20% by weight.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "What is one major consequence of sodicity described in Section 8.1.3?",
+    "question": "Which statement best captures the long-term effect of erosion described in Section 8.1.2?",
     "options": [
-      "A) Improved aggregation and permeability",
-      "B) Dispersed clay and destroyed soil structure",
-      "C) Permanent elimination of all salts",
-      "D) Increased phosphorus fixation only"
+      "A) Erosion always improves water-holding capacity",
+      "B) Erosion can create persistent fertility patterns that remain despite decades of fertilisation",
+      "C) Erosion affects only uncultivated land",
+      "D) Erosion removes salinity from all soils permanently"
     ],
     "correct": "B",
-    "explanation": "Sodic soils are described as having sodium-dominated exchange complexes that cause clay dispersion, destroyed structure, and very poor permeability.",
+    "explanation": "Section 8.1.2 notes that phosphorus and potassium patterns still reflect landscape position in North Dakota fields despite decades of fertilisation.",
     "chapter_num": 8
   },
   {
     "type": "mcq",
-    "question": "Which example best represents systematic variability caused by management rather than natural soil-forming factors? [Section 8.1.4]",
+    "question": "What is a key physical problem in sodic soils?",
     "options": [
-      "A) Different textures caused by sandstone versus siltstone",
-      "B) pH differences caused by capillary rise in semi-arid landscapes",
-      "C) Alternating nutrient strips caused by overlapping or gapped spinner spreader passes",
-      "D) Organic matter differences caused by former wetland versus cultivated land"
+      "A) Excessive aggregation and rapid drainage",
+      "B) Dispersed clay and destroyed soil structure leading to poor permeability",
+      "C) Permanent nitrogen fixation",
+      "D) Uniformly high organic matter"
     ],
-    "correct": "C",
-    "explanation": "Section 8.1.4 identifies uneven fertilizer application, including overlap and gaps from spinner spreaders, as a common source of management-induced systematic variability.",
+    "correct": "B",
+    "explanation": "Section 8.1.3 explains that sodic soils have sodium-dominated exchange complexes, causing clay dispersion, structural collapse, and very poor permeability.",
+    "chapter_num": 8
+  },
+  {
+    "type": "mcq",
+    "question": "Why may saline and sodic patches become more evident during dry periods?",
+    "options": [
+      "A) Because salts concentrate near the soil surface",
+      "B) Because rainfall dissolves all salts instantly",
+      "C) Because crop roots stop interacting with soil",
+      "D) Because topography becomes less important"
+    ],
+    "correct": "A",
+    "explanation": "Section 8.1.3 states that during dry periods salts concentrate near the surface, making salt-affected patches more visible.",
+    "chapter_num": 8
+  },
+  {
+    "type": "mcq",
+    "question": "Which management practice can leave residual enrichment that complicates soil sampling for many subsequent years?",
+    "options": [
+      "A) Random grazing",
+      "B) Banded fertilizer application",
+      "C) Cover cropping only",
+      "D) Reduced traffic farming"
+    ],
+    "correct": "B",
+    "explanation": "Section 8.1.4 explains that phosphorus and potassium placed in concentrated bands can leave residual enrichment that complicates later sampling.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
     "question": "The chapter states that soil variability occurs only between fields, not within individual fields.",
     "correct_answer": false,
-    "explanation": "The introduction emphasizes that soils vary not only from field to field but also within fields, even over short distances.",
+    "explanation": "The introduction emphasizes that soil can vary substantially within fields, even over distances of only a few dozen metres.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Understanding where and why soil varies is described as a first step toward precision agriculture.",
+    "question": "Understanding where and why soil varies is presented as a first step toward precision agriculture.",
     "correct_answer": true,
-    "explanation": "The introduction explicitly says that the first step toward precision agriculture is to understand and map soil variability.",
+    "explanation": "The introduction explicitly says that the first step toward precision agriculture is to understand and map soil variation.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Parent material is presented as one of the strongest drivers of soil variability.",
+    "question": "Section 8.1.1 identifies climate, vegetation, and topography as soil-forming factors.",
     "correct_answer": true,
-    "explanation": "Section 8.1.1 says parent material is one of the most powerful drivers of soil variability.",
+    "explanation": "These are three of the five factors listed in the classic soil-forming framework.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Deep loess deposits always increase the influence of underlying glacial till on surface soil properties.",
+    "question": "Glacial till is described as highly uniform at small spatial scales.",
     "correct_answer": false,
-    "explanation": "Where loess is deep, it tends to dominate the surface soil properties and reduce the influence of underlying materials.",
+    "explanation": "The chapter says glacial till is highly heterogeneous at small spatial scales because of varied meltwater deposition environments.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Glacial till is described as highly heterogeneous at small spatial scales.",
+    "question": "Ancient shoreline processes in the eastern U.S. coastal plains created textural patterns that affect drought susceptibility.",
     "correct_answer": true,
-    "explanation": "The chapter directly states that glacial till is highly heterogeneous because of varied meltwater deposition.",
+    "explanation": "The text notes that swirling sand, silt, and clay patterns directly affect water-holding capacity and drought susceptibility.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Topography affects soil only through erosion and has no effect on water movement or decomposition.",
+    "question": "On hilltops and convex slopes, the A horizon is often thicker and richer than in depressions.",
     "correct_answer": false,
-    "explanation": "Section 8.1.1 explains that topography influences erosion, water accumulation, internal water flow, plant growth, and decomposition conditions.",
+    "explanation": "The opposite is stated: erosion thins or removes the A horizon on hilltops and convex slopes, while depressions tend to have thicker, richer A horizons.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "A slight rise in elevation of about 15 centimetres can be associated with a major pH difference in the Northern Great Plains.",
+    "question": "Micro-climatic differences such as aspect, wind exposure, and frost pockets can contribute to within-field soil variability.",
     "correct_answer": true,
-    "explanation": "The text notes that a rise of only 15 cm can separate a soil with pH 6 from one above 7.5 with high calcium carbonate.",
+    "explanation": "Section 8.1.1 says that although climate often acts at larger scales, micro-climatic differences within a field can matter.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Vegetation history can influence soil organic matter and nutrient cycling within a field.",
-    "correct_answer": true,
-    "explanation": "Section 8.1.1 states that vegetation history shapes soil organic matter, nutrient cycling, and biological activity.",
-    "chapter_num": 8
-  },
-  {
-    "type": "true_false",
-    "question": "Erosion is described as a minor and temporary contributor to within-field soil variability in long-cultivated landscapes.",
+    "question": "Erosion is described as a minor contributor to within-field variability in long-cultivated landscapes.",
     "correct_answer": false,
-    "explanation": "Section 8.1.2 calls erosion perhaps the single largest reshaper of within-field soil variability in long-cultivated landscapes.",
+    "explanation": "Section 8.1.2 calls erosion perhaps the single largest reshaper of within-field soil variability in such landscapes.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "The chapter notes that wind erosion in North Dakota during the 1930s caused severe topsoil loss on a large share of cropland.",
+    "question": "The chapter reports that at least 15 centimetres of topsoil were lost from half of North Dakota cropland during the 1930s dust storms.",
     "correct_answer": true,
-    "explanation": "It reports that at least 15 cm of topsoil was lost from half of the cropland during the dust storms of the 1930s.",
+    "explanation": "This is a specific figure given in Section 8.1.2.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Historical erosion patterns can continue to influence phosphorus and potassium availability despite decades of fertilization.",
-    "correct_answer": true,
-    "explanation": "The chapter says current P and K patterns in North Dakota still reflect landscape position as a legacy of erosion.",
-    "chapter_num": 8
-  },
-  {
-    "type": "true_false",
-    "question": "Conservation tillage and cover crops can instantly erase the spatial imprint of historical erosion.",
+    "question": "Eroded soils are said to crust less readily and hold more water than uneroded soils.",
     "correct_answer": false,
-    "explanation": "The text says these practices can slow erosion and begin rebuilding soil quality, but the historical spatial imprint remains dominant.",
+    "explanation": "The chapter states that erosion leaves soils that crust more readily and hold less water.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Saline and sodic patches are completely fixed in space and do not fluctuate from year to year.",
+    "question": "Salinity can result from inadequate drainage in irrigated soils.",
+    "correct_answer": true,
+    "explanation": "Section 8.1.3 lists accumulation of salts in irrigated soils with inadequate drainage as one origin of salinity.",
+    "chapter_num": 8
+  },
+  {
+    "type": "true_false",
+    "question": "Sodic soils generally have excellent structure and permeability because sodium stabilizes clay particles.",
     "correct_answer": false,
-    "explanation": "Section 8.1.3 states that the spatial extent of saline and sodic patches fluctuates with rainfall patterns.",
+    "explanation": "The text says the opposite: sodium causes clay dispersion, destroys structure, and leads to very poor permeability.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Dry periods often make salinity more evident because salts concentrate near the soil surface.",
+    "question": "The spatial extent of saline and sodic patches can change from year to year with rainfall patterns.",
     "correct_answer": true,
-    "explanation": "The chapter explains that salts become more evident during dry periods as they concentrate near the surface.",
+    "explanation": "Section 8.1.3 explicitly states that these patches fluctuate in response to rainfall patterns.",
     "chapter_num": 8
   },
   {
     "type": "true_false",
-    "question": "Management-induced nutrient patterns can sometimes overwhelm natural soil fertility patterns, especially in heavily fertilized regions.",
+    "question": "All systematic soil variability discussed in the chapter is natural rather than human-induced.",
+    "correct_answer": false,
+    "explanation": "Section 8.1.4 focuses on management-induced systematic variability such as uneven fertilizer or manure application.",
+    "chapter_num": 8
+  },
+  {
+    "type": "true_false",
+    "question": "In heavily fertilised regions, management-induced nutrient patterns can overwhelm natural fertility patterns.",
     "correct_answer": true,
-    "explanation": "Section 8.1.4 states that in heavily fertilized areas such as the Corn Belt, management-induced patterns can overwhelm natural fertility patterns.",
+    "explanation": "The chapter says this can occur in places like the heavily fertilised Corn Belt.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "Soil is the foundation of agriculture, yet it is remarkably _____ within and between fields.",
-    "correct_answer": "variable",
-    "explanation": "The chapter opens by emphasizing that soil is remarkably variable.",
+    "question": "According to the chapter introduction, two points separated by only a few dozen _____ may differ substantially in soil properties.",
+    "correct_answer": "metres",
+    "explanation": "The introduction emphasizes that important soil differences can occur over very short distances measured in metres.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "The first step toward precision agriculture is to understand where and why the soil varies, and to capture that variation in _____.",
-    "correct_answer": "maps",
-    "explanation": "The introduction says variation must be captured in maps that can guide management decisions.",
-    "chapter_num": 8
-  },
-  {
-    "type": "fill_blank",
-    "question": "The classic framework in soil science identifies five soil-forming factors: parent material, vegetation, climate, topography, and _____.",
+    "question": "The five classic soil-forming factors include parent material, vegetation, climate, topography, and _____.",
     "correct_answer": "time",
-    "explanation": "Section 8.1.1 lists time as the fifth soil-forming factor.",
+    "explanation": "Section 8.1.1 cites Jenny's framework, which includes time as the fifth factor.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "In eastern Iowa near the Mississippi River, wind-deposited _____ may be up to 30 metres deep.",
+    "question": "In eastern Iowa near the Mississippi River, deep wind-deposited _____ can dominate surface soil properties.",
     "correct_answer": "loess",
-    "explanation": "The chapter gives loess as the deep wind-deposited material in that region.",
+    "explanation": "The chapter identifies loess as a major parent material influencing soil uniformity where it is deep.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "Where loess is thin in places such as Indiana, the properties of the underlying glacial _____ become important.",
+    "question": "Where loess is thin in Indiana, the properties of underlying glacial _____ become important.",
     "correct_answer": "till",
-    "explanation": "Section 8.1.1 explains that thin loess allows glacial till to influence soil properties.",
+    "explanation": "Section 8.1.1 explains that thin loess allows the underlying glacial till to influence soil properties.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
     "question": "On hilltops and convex slopes, erosion may expose subsoil with lower organic matter and less plant-available _____.",
     "correct_answer": "water",
-    "explanation": "The text states that exposed subsoil often has less plant-available water.",
+    "explanation": "The text states that exposed subsoil in these positions often has less plant-available water.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "In depressions and toe-slopes, decomposition is slower under more _____ conditions.",
-    "correct_answer": "reducing",
-    "explanation": "Section 8.1.1 uses the term reducing conditions to describe wetter lower landscape positions.",
+    "question": "In depressions and toe-slopes, the A horizon tends to be thicker and more _____.",
+    "correct_answer": "rich",
+    "explanation": "Section 8.1.1 describes these lower positions as having thicker and richer A horizons.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "In the semi-arid Northern Great Plains, upward capillary movement has concentrated lime and soluble _____ in slight landscape bumps.",
-    "correct_answer": "salts",
-    "explanation": "The chapter specifically mentions lime and soluble salts accumulating in these positions.",
+    "question": "In the semi-arid Northern Great Plains, upward _____ movement during dry summers has concentrated lime and soluble salts.",
+    "correct_answer": "capillary",
+    "explanation": "The chapter specifically names upward capillary movement as the process involved.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "A slight rise in elevation of only _____ centimetres can separate a soil with pH 6 from one above 7.5.",
-    "correct_answer": "15",
-    "explanation": "Section 8.1.1 gives 15 centimetres as the striking elevation difference associated with large pH changes.",
+    "question": "A slight rise in elevation of only 15 centimetres can separate a soil with pH 6 from one with pH above _____.",
+    "correct_answer": "7.5",
+    "explanation": "This numeric threshold is given in Section 8.1.1 to illustrate strong topographic effects on soil chemistry.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "Water erosion strips topsoil from convex hilltops and steep slopes and deposits it in concavities and along _____ floors.",
-    "correct_answer": "valley",
-    "explanation": "Section 8.1.2 states that eroded material is deposited in concavities and along valley floors.",
+    "question": "Section 8.1.2 describes erosion as perhaps the single largest _____ of within-field soil variability in long-cultivated landscapes.",
+    "correct_answer": "reshaper",
+    "explanation": "The chapter uses the term 'reshaper' to emphasize erosion's major role.",
+    "chapter_num": 8
+  },
+  {
+    "type": "fill_blank",
+    "question": "During the 1930s dust storms, nine million acres in North Dakota were so degraded that they were reclassified as _____.",
+    "correct_answer": "rangeland",
+    "explanation": "This example illustrates the severity of erosion's long-term impacts.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
     "question": "Sodic soils suffer from dispersed clay, destroyed soil structure, and extremely poor _____.",
     "correct_answer": "permeability",
-    "explanation": "The text identifies poor permeability as a major consequence of sodicity.",
+    "explanation": "Section 8.1.3 identifies poor permeability as a key consequence of sodicity.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "Overlapping or gapped passes with a spinner spreader create alternating strips of high and low _____ concentration.",
+    "question": "Overlapping or gapped passes with a spinner spreader can create alternating strips of high and low _____ concentration.",
     "correct_answer": "nutrient",
-    "explanation": "Section 8.1.4 describes these strips as alternating areas of high and low nutrient concentration.",
+    "explanation": "Section 8.1.4 explains that uneven spreading creates striping in nutrient concentration.",
     "chapter_num": 8
   },
   {
     "type": "fill_blank",
-    "question": "Banded fertilizer applications can leave residual enrichment in the band zone that complicates soil _____ for many subsequent years.",
-    "correct_answer": "sampling",
-    "explanation": "The chapter notes that residual enrichment from banding complicates soil sampling for years.",
+    "question": "Formerly separate fields merged into a larger field may show step-changes in nutrient levels at the old _____.",
+    "correct_answer": "boundaries",
+    "explanation": "The chapter notes that past management histories can leave abrupt differences at former field boundaries.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "Explain why within-field soil variability makes uniform input application inefficient, and discuss how this idea supports the logic of precision agriculture. [Introduction]",
-    "explanation": "Key points: soil properties can vary greatly over short distances; differences in clay, nutrients, water-holding capacity, and pH affect crop response; uniform fertilizer, seed, or water causes over-application in some areas and under-application in others; mapping variability enables site-specific management.",
+    "question": "Explain why understanding within-field soil variability is essential for precision agriculture. Refer to the chapter introduction.",
+    "explanation": "Key points: soil properties can differ over short distances; uniform input application causes over-supply in some areas and under-supply in others; mapping variability supports better management decisions for fertilizer, seed, and water.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "Discuss how parent material can create contrasting patterns of soil variability in regions with deep loess, thin loess over glacial till, coastal plain sediments, and layered sedimentary rocks. [Section 8.1.1]",
-    "explanation": "Key points: deep loess can homogenize surface properties; thin loess allows heterogeneous glacial till to influence soil texture and fertility; shoreline processes create swirling textural patterns affecting drought risk; sandstone versus siltstone can produce elevation-linked texture differences.",
+    "question": "Using Section 8.1.1, discuss how parent material can create contrasting soil patterns across regions such as eastern Iowa, Indiana, the eastern coastal plains, and western North Dakota.",
+    "explanation": "Key points: deep loess creates relative uniformity; thin loess allows glacial till influence; glacial till is heterogeneous due to varied meltwater deposits; coastal shoreline processes create textural mosaics affecting water-holding capacity; layered sedimentary rocks can produce elevation-related texture differences.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "Analyze the role of topography in shaping soil properties across a hillslope, from convex upper slopes to depressions and toe-slopes. [Section 8.1.1]",
-    "explanation": "Key points: erosion removes A horizon from upper slopes; exposed subsoil has lower organic matter and less plant-available water; lower positions accumulate water and organic matter; decomposition slows under reducing conditions; internal water flow redistributes soluble materials.",
+    "question": "Compare the effects of topography on soils at hilltops/convex slopes versus depressions/toe-slopes.",
+    "explanation": "Key points: erosion thins or removes A horizon on upper positions; exposed subsoil has lower organic matter, less plant-available water, and sometimes more calcium carbonate; lower positions accumulate water, support more growth, have slower decomposition under reducing conditions, and develop thicker, richer A horizons.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "How can very small elevation differences lead to major soil chemical differences in semi-arid landscapes? Use the chapter's Northern Great Plains example. [Section 8.1.1]",
-    "explanation": "Key points: upward capillary movement during dry summers; evaporation exceeds precipitation; salts and lime accumulate in slight rises; even 15 cm elevation difference can shift pH from about 6 to above 7.5; calcium carbonate can exceed 20% by weight.",
+    "question": "How can very small elevation differences produce major differences in soil chemistry and crop response in semi-arid landscapes?",
+    "explanation": "Key points: internal water flow and upward capillary movement redistribute soluble materials; slight rises can accumulate lime and salts where evaporation exceeds precipitation; even 15 cm elevation difference can shift pH from about 6 to above 7.5 and increase calcium carbonate strongly; implications for crop stress and management.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "Evaluate erosion as a long-term driver of within-field variability and explain why its effects may persist despite modern fertilizer use. [Section 8.1.2]",
-    "explanation": "Key points: erosion redistributes topsoil and nutrients across landscape positions; upper slopes become nutrient-poor and drought-prone; lower positions become enriched; historical wind erosion caused major topsoil and phosphorus losses; present nutrient patterns can still reflect erosion legacy despite decades of fertilization.",
+    "question": "Evaluate the long-term agronomic consequences of erosion described in Section 8.1.2.",
+    "explanation": "Key points: topsoil loss redistributes fertility across landscapes; upper slopes become nutrient-poor and drought-prone while lower areas become more fertile; erosion leaves soils prone to crusting, lower water-holding capacity, and possible iron deficiency chlorosis; historical erosion can leave patterns that persist despite later fertilization.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "Describe the agronomic consequences of erosion beyond simple soil loss. [Section 8.1.2]",
-    "explanation": "Key points: crusting increases; water-holding capacity declines; exposed high-lime subsoil can increase iron deficiency chlorosis risk; crop productivity becomes more spatially uneven; management must account for these secondary effects.",
+    "question": "Discuss the significance of the North Dakota erosion example for understanding legacy effects in soil management.",
+    "explanation": "Key points: severe 1930s topsoil loss; large land degradation and reclassification to rangeland; phosphorus losses equivalent to many decades of fertilizer application; present-day P and K patterns still reflect erosion history; importance of accounting for legacy effects in precision management.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "Compare salinity and sodicity in terms of origin, behavior over time, and agronomic impact. [Section 8.1.3]",
-    "explanation": "Key points: salinity may come from parent material, shallow saline water tables, or irrigation with poor drainage; sodicity involves sodium-dominated exchange complex; saline/sodic patches fluctuate with rainfall; dry periods increase surface salt expression; sodicity destroys structure and reduces permeability.",
+    "question": "Explain the difference between salinity and sodicity and why the distinction matters for management.",
+    "explanation": "Key points: salinity involves salt accumulation from parent material, shallow saline water tables, or irrigation with poor drainage; sodicity involves sodium dominance on the exchange complex; sodicity causes clay dispersion, structural collapse, and poor permeability; management needs differ because physical degradation is especially severe in sodic soils.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "Why does the chapter suggest that precise identification and management of salt-affected areas may become increasingly important in the future? [Section 8.1.3]",
-    "explanation": "Key points: salt-affected soils are already widespread in western regions; their extent fluctuates with weather; some estimates suggest expansion during this century; impacts on crop growth and soil physical condition justify precise mapping and targeted management.",
+    "question": "Why do saline and sodic patches vary from year to year, and how should that influence field monitoring?",
+    "explanation": "Key points: rainfall patterns alter salt movement; dry periods concentrate salts near the surface and make patches more visible; wetter periods may leach salts downward if drainage is adequate; monitoring should be repeated and timed with seasonal conditions rather than assumed static.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "Explain how management practices can create systematic soil variability that differs from natural variability. Give several examples from the chapter. [Section 8.1.4]",
-    "explanation": "Key points: variability may align with machinery travel or historical field boundaries; examples include overlap/gap patterns from spinner spreaders, hydraulic pressure issues concentrating nutrients, merged fields with different histories, and residual nutrient bands from banded fertilizer placement.",
+    "question": "Analyze how management practices can create systematic soil variability that may be mistaken for natural patterns.",
+    "explanation": "Key points: uneven fertilizer or manure application creates striping; spinner spreader overlap/gaps and hydraulic pressure issues create directional patterns; merged fields create step-changes at old boundaries; banded fertilizer leaves residual enriched strips; these human-made patterns can persist and complicate interpretation.",
     "chapter_num": 8
   },
   {
     "type": "essay",
-    "question": "A farmer observes striping in soil test phosphorus values aligned with the direction of machinery travel. Using the chapter, propose likely causes and discuss how this pattern should influence future sampling and management. [Section 8.1.4]",
-    "explanation": "Key points: likely uneven fertilizer spreading, overlap/gaps, or applicator distribution problems; striping indicates systematic management-induced variability; sampling should account for directional patterns; management may require equipment calibration, adjusted sampling design, and possibly variable-rate correction.",
+    "question": "Design a conceptual sampling strategy for a field with both natural topographic variability and historical banded fertilizer application.",
+    "explanation": "Key points: recognize multiple sources of variability; account for topographic positions such as hilltops, slopes, depressions; avoid or explicitly sample fertilizer bands; consider directional management patterns and old field boundaries; use sampling and mapping approaches that distinguish natural from management-induced variation.",
     "chapter_num": 8
   }
 ]

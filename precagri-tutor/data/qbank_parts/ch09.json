@@ -1,239 +1,414 @@
 [
   {
     "type": "mcq",
-    "question": "According to Chapter 9 (9.5.1 Surface Irrigation): Improvements such as surge irrigation (intermittent application that improves advance uniformity) and cutback irrigation (reducing inflow as the water front reaches the end of the field) can improve efficiencies to _______ to 75 percent without major capital investment.",
+    "question": "According to Section 9.1, why is precision irrigation considered a fundamentally different approach from traditional irrigation?",
     "options": [
-      "A) 49 t",
-      "B) 65 t",
-      "C) 130 t",
-      "D) 98 t"
-    ],
-    "correct": "B",
-    "explanation": "Improvements such as surge irrigation (intermittent application that improves advance uniformity) and cutback irrigation (reducing inflow as the water front reaches the end of the field) can improve efficiencies to 65 to 75 percent without major capital investment."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 9 (9.4.2 Sensor Networks and IoT Integration): A typical deployment for a 50-hectare field might include _______ to 20 sensor nodes, providing sufficient spatial coverage to capture the major patterns of soil moisture variability.",
-    "options": [
-      "A) 8 t",
-      "B) 15 t",
-      "C) 2 t",
-      "D) 10 t"
-    ],
-    "correct": "D",
-    "explanation": "A typical deployment for a 50-hectare field might include 10 to 20 sensor nodes, providing sufficient spatial coverage to capture the major patterns of soil moisture variability."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 9 (9.6.2 VRI Technology for Center-Pivot Systems): For example, a zone that needs only _______ percent of the normal application rate would have its sprinklers operating for _______ percent of the time, while a zone needing the full rate would have its sprinklers running continuously.",
-    "options": [
-      "A) 150 percent",
-      "B) 75 percent",
-      "C) 38 percent",
-      "D) 50 percent"
-    ],
-    "correct": "D",
-    "explanation": "For example, a zone that needs only 50 percent of the normal application rate would have its sprinklers operating for 50 percent of the time, while a zone needing the full rate would have its sprinklers running continuously."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 9 (9.6.4 Economic and Environmental Benefits): The return on investment for VRI retrofits on existing center pivots is typically achieved within _______ to 5 years, depending on water costs and crop value.",
-    "options": [
-      "A) 3 t",
-      "B) 6 t",
-      "C) 2 t",
-      "D) 1 t"
-    ],
-    "correct": "A",
-    "explanation": "The return on investment for VRI retrofits on existing center pivots is typically achieved within 3 to 5 years, depending on water costs and crop value."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 9 (9.6.2 VRI Technology for Center-Pivot Systems): The operator uses information from soil maps, yield maps, aerial imagery, and field knowledge to assign application rates (expressed as a percentage of the full rate, from _______ to 200 percent) to each zone.",
-    "options": [
-      "A) 0 t"
-    ],
-    "correct": "A",
-    "explanation": "The operator uses information from soil maps, yield maps, aerial imagery, and field knowledge to assign application rates (expressed as a percentage of the full rate, from 0 to 200 percent) to each zone."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 9 (9.1 Water as the Most Limiting Factor): In arid and semi-arid regions, that figure can exceed _______ percent.",
-    "options": [
-      "A) 270 percent",
-      "B) 68 percent",
-      "C) 180 percent",
-      "D) 90 percent"
-    ],
-    "correct": "D",
-    "explanation": "In arid and semi-arid regions, that figure can exceed 90 percent."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 9 (9.2.1 Water in the Soil): The difference between field capacity and the permanent wilting point is the total available water (TAW), which varies enormously with soil texture: a sandy soil might hold _______ to 80 millimeters of available water per meter of depth, while a clay loam might hold 150 to 200 millimeters per meter.",
-    "options": [
-      "A) 60 t",
-      "B) 30 t",
-      "C) 180 t",
-      "D) 120 t"
-    ],
-    "correct": "A",
-    "explanation": "The difference between field capacity and the permanent wilting point is the total available water (TAW), which varies enormously with soil texture: a sandy soil might hold 60 to 80 millimeters of available water per meter of depth, while a clay loam might hold 150 to 200 millimeters per meter."
-  },
-  {
-    "type": "mcq",
-    "question": "According to Chapter 9 (9.7.4 Smart Decision Support and AI Integration): Machine learning approaches, including neural networks, random forests, and support vector machines, have been applied to predict crop water requirements with _______ to 90 percent accuracy by learning patterns in historical data that traditional models might miss.",
-    "options": [
-      "A) 42 t",
-      "B) 170 t",
-      "C) 85 t",
-      "D) 64 t"
+      "A) It eliminates the need for pumps and energy inputs",
+      "B) It applies the same amount of water more quickly across the whole field",
+      "C) It aims to deliver the right amount of water in the right place at the right time",
+      "D) It relies only on rainfall forecasts instead of field measurements"
     ],
     "correct": "C",
-    "explanation": "Machine learning approaches, including neural networks, random forests, and support vector machines, have been applied to predict crop water requirements with 85 to 90 percent accuracy by learning patterns in historical data that traditional models might miss."
+    "explanation": "Section 9.1 emphasizes that precision irrigation differs from uniform application by targeting water amount, location, and timing to crop needs.",
+    "chapter_num": 9
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 9 (9.1 Water as the Most Limiting Factor): Flood irrigation, still used on roughly _______ percent of the world's irrigated land, loses 30 to 60 percent of applied water to evaporation, surface runoff, and deep percolation below the root zone.",
+    "question": "In Section 9.1, agriculture's share of global freshwater withdrawals is described as approximately:",
     "options": [
-      "A) 135 percent",
-      "B) 34 percent",
-      "C) 90 percent",
-      "D) 45 percent"
+      "A) 30 percent",
+      "B) 50 percent",
+      "C) 70 percent",
+      "D) 90 percent"
     ],
-    "correct": "D",
-    "explanation": "Flood irrigation, still used on roughly 45 percent of the world's irrigated land, loses 30 to 60 percent of applied water to evaporation, surface runoff, and deep percolation below the root zone."
+    "correct": "C",
+    "explanation": "The chapter states that agriculture accounts for about 70 percent of global freshwater withdrawals.",
+    "chapter_num": 9
   },
   {
     "type": "mcq",
-    "question": "According to Chapter 9 (9.5.3 Micro-irrigation: Drip and Micro-sprinkler Systems): Subsurface drip irrigation (SDI), where the tubing is buried _______ to 40 centimeters below the surface, eliminates surface evaporation entirely and protects the tubing from sun damage and mechanical disturbance, but it is more expensive to install and harder to inspect and repair.",
+    "question": "What is the main reason traditional surface irrigation methods are considered inefficient in Section 9.1?",
     "options": [
-      "A) 15 t",
-      "B) 10 t",
-      "C) 30 t",
-      "D) 20 t"
+      "A) They require no labor",
+      "B) Large amounts of applied water are lost to evaporation, runoff, and deep percolation",
+      "C) They always cause drought stress",
+      "D) They can only be used in humid climates"
     ],
     "correct": "B",
-    "explanation": "Subsurface drip irrigation (SDI), where the tubing is buried 10 to 40 centimeters below the surface, eliminates surface evaporation entirely and protects the tubing from sun damage and mechanical disturbance, but it is more expensive to install and harder to inspect and repair."
+    "explanation": "Section 9.1 explains that flood and furrow systems lose substantial water before it reaches crop roots.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "Which consequence is most directly associated with over-irrigation according to Section 9.1?",
+    "options": [
+      "A) Improved oxygen supply to roots",
+      "B) Reduced nutrient leaching",
+      "C) Waterlogging and salinization",
+      "D) Lower pumping costs"
+    ],
+    "correct": "C",
+    "explanation": "The text links over-irrigation to saturated soils, oxygen deprivation, and salinization.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "Why can under-irrigation during flowering and grain filling be especially damaging?",
+    "options": [
+      "A) Plants no longer absorb nutrients at those stages",
+      "B) Plant water demand peaks, so even brief deficits can reduce yield directly",
+      "C) Soil salinity always decreases at those stages",
+      "D) Roots stop functioning completely"
+    ],
+    "correct": "B",
+    "explanation": "Section 9.1 notes that flowering and grain filling are critical stages with high water demand, making deficits particularly harmful.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "From an economic perspective in Section 9.1, water and pumping energy typically represent what share of total farming costs in irrigated systems?",
+    "options": [
+      "A) 5 to 10 percent",
+      "B) 15 to 25 percent",
+      "C) 30 to 40 percent",
+      "D) 50 to 60 percent"
+    ],
+    "correct": "B",
+    "explanation": "The chapter states that water and pumping energy account for about 15 to 25 percent of total farming costs in irrigated systems.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "What does the soil-plant-atmosphere continuum (SPAC) describe in Section 9.2?",
+    "options": [
+      "A) The nutrient cycle between fertilizer and microbes",
+      "B) The continuous pathway of water from soil through plants to the atmosphere",
+      "C) The movement of machinery across a field",
+      "D) The exchange of carbon between roots and soil"
+    ],
+    "correct": "B",
+    "explanation": "Section 9.2 defines SPAC as the continuous pathway water follows from soil, through the plant, and into the atmosphere.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "Water movement in the SPAC is driven primarily by differences in:",
+    "options": [
+      "A) Soil color",
+      "B) Water potential",
+      "C) Root diameter",
+      "D) Field slope"
+    ],
+    "correct": "B",
+    "explanation": "The chapter explains that water moves from higher to lower water potential.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "Which soil type is described as draining quickly because of large pore spaces?",
+    "options": [
+      "A) Clay soil",
+      "B) Clay loam",
+      "C) Sandy soil",
+      "D) Organic peat"
+    ],
+    "correct": "C",
+    "explanation": "Section 9.2.1 states that sandy soils have large pores and therefore drain rapidly under gravity.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "Field capacity is best defined as:",
+    "options": [
+      "A) The point when soil is completely dry",
+      "B) The amount of water left after gravitational drainage has ceased",
+      "C) The maximum amount of fertilizer a field can hold",
+      "D) The moisture content at which roots die"
+    ],
+    "correct": "B",
+    "explanation": "Section 9.2.1 defines field capacity as the water remaining after gravitational drainage, usually one to two days after wetting.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "What is total available water (TAW) in Section 9.2.1?",
+    "options": [
+      "A) The difference between rainfall and irrigation",
+      "B) The water stored only in large pores",
+      "C) The difference between field capacity and permanent wilting point",
+      "D) The amount of water lost to transpiration"
+    ],
+    "correct": "C",
+    "explanation": "TAW is defined as the difference between field capacity and the permanent wilting point.",
+    "chapter_num": 9
+  },
+  {
+    "type": "mcq",
+    "question": "How does precision irrigation use the concept of management allowable depletion (MAD)?",
+    "options": [
+      "A) It irrigates only after plants reach permanent wilting point",
+      "B) It keeps soil moisture between field capacity and the MAD threshold",
+      "C) It ignores soil texture differences",
+      "D) It maximizes deep percolation to flush salts"
+    ],
+    "correct": "B",
+    "explanation": "Section 9.2.1 says precision irrigation aims to keep soil moisture within a narrow band between field capacity and MAD.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "The oldest and most fundamental method of measuring soil moisture is gravimetric sampling: a soil core is extracted, weighed, oven-dried at 105 degrees Celsius for 24 hours, and weighed again.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.4.1 Direct and Indirect Measurement Methods'."
+    "question": "Section 9.1 states that agriculture is the largest consumer of freshwater on Earth.",
+    "correct_answer": true,
+    "explanation": "The chapter explicitly identifies agriculture as the largest consumer of freshwater globally.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "Research in Australian cotton fields and vineyards has demonstrated that aerial thermal mapping with high-resolution cameras (0.1-meter pixel resolution) can clearly distinguish between recently irrigated sections, sections approaching irrigation, and sections under severe stress.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.4.3 Remote Sensing of Crop Water Status'."
+    "question": "In arid and semi-arid regions, agriculture may account for more than 90 percent of freshwater withdrawals.",
+    "correct_answer": true,
+    "explanation": "Section 9.1 notes that in such regions the agricultural share can exceed 90 percent.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "Low Energy Precision Application (LEPA) systems, which deliver water through drop tubes hanging close to the ground, address the last two problems and can achieve efficiencies approaching 95 percent.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.5.2 Sprinkler Irrigation'."
+    "question": "Traditional irrigation inefficiency is only a supply problem and has no environmental consequences.",
+    "correct_answer": false,
+    "explanation": "The text explains that poor water management also causes waterlogging, salinization, and nutrient leaching.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "Plant-based methods have the advantage of integrating all factors affecting the crop's water status, but they are reactive rather than predictive and may require expensive instruments.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.7.1 Scheduling Approaches'."
+    "question": "Over-irrigation can reduce oxygen availability to roots by causing waterlogging.",
+    "correct_answer": true,
+    "explanation": "Saturated soils deprive roots of oxygen, which is a direct effect of waterlogging.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "Agriculture is the largest consumer of freshwater on Earth.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.1 Water as the Most Limiting Factor'."
+    "question": "Salinization is described as affecting roughly 20 percent of irrigated land worldwide.",
+    "correct_answer": true,
+    "explanation": "Section 9.1 gives this approximate global figure.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "Critically, the on-off cycling of sprinklers did not degrade the overall uniformity of water distribution, a key concern that had to be addressed before the technology could be considered practical.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.6.2 VRI Technology for Center-Pivot Systems'."
+    "question": "The chapter suggests that excess irrigation can help retain nitrogen in the root zone.",
+    "correct_answer": false,
+    "explanation": "It states the opposite: excess irrigation leaches nitrogen into groundwater.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "Even conventional sprinkler systems, while a significant improvement, rarely achieve water use efficiencies above 70 percent.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.1 Water as the Most Limiting Factor'."
+    "question": "Under-irrigation during critical growth stages can reduce yields by 40 percent or more in water-sensitive crops such as wheat.",
+    "correct_answer": true,
+    "explanation": "Section 9.1 specifically gives this example.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "In the Hungarian Great Plain, for example, potential evapotranspiration during summer can exceed 5 to 6 millimeters per day, while winter values may be negligible.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.2.3 The Atmospheric Demand'."
+    "question": "According to Section 9.1, saving water necessarily means accepting lower yields.",
+    "correct_answer": false,
+    "explanation": "The chapter says precision irrigation aims to break this traditional tradeoff by reducing waste rather than crop water supply.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "*Agriculture*, 14, 1141.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section 'References'."
+    "question": "Smart irrigation systems are described as routinely achieving water use efficiencies of 80 to 95 percent.",
+    "correct_answer": true,
+    "explanation": "This range is given in contrast to lower efficiencies for traditional methods.",
+    "chapter_num": 9
   },
   {
     "type": "true_false",
-    "question": "Conventional wisdom holds that saving water means accepting lower yields, but precision technologies aim to achieve more crop per drop by eliminating waste rather than reducing supply.",
-    "correct": true,
-    "explanation": "This statement is directly from Chapter 9, section '9.1 Water as the Most Limiting Factor'."
+    "question": "Water in the SPAC moves from lower water potential to higher water potential.",
+    "correct_answer": false,
+    "explanation": "Water moves from higher potential to lower potential.",
+    "chapter_num": 9
+  },
+  {
+    "type": "true_false",
+    "question": "Soil texture influences water behavior because pore size affects drainage and retention.",
+    "correct_answer": true,
+    "explanation": "Section 9.2.1 explains that sandy and clay soils behave differently because of pore size differences.",
+    "chapter_num": 9
+  },
+  {
+    "type": "true_false",
+    "question": "Clay soils generally hold water less tightly than sandy soils.",
+    "correct_answer": false,
+    "explanation": "The chapter states that clay soils hold water tightly through capillary forces.",
+    "chapter_num": 9
+  },
+  {
+    "type": "true_false",
+    "question": "Field capacity usually occurs immediately during irrigation before drainage begins.",
+    "correct_answer": false,
+    "explanation": "Field capacity is reached after gravitational drainage has ceased, typically one to two days after wetting.",
+    "chapter_num": 9
+  },
+  {
+    "type": "true_false",
+    "question": "Most crops begin to experience water stress only after the permanent wilting point is reached.",
+    "correct_answer": false,
+    "explanation": "The text says crops usually experience stress well before permanent wilting point.",
+    "chapter_num": 9
+  },
+  {
+    "type": "true_false",
+    "question": "For shallow-rooted vegetables and high-value horticultural crops, MAD may be as low as 30 percent of TAW.",
+    "correct_answer": true,
+    "explanation": "Section 9.2.1 gives this lower MAD value for such crops.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "<!-- FIGURE 9.3: ___ of the soil water balance for a cropped field, showing inputs (rainfall, irrigation) and outputs (evapotranspiration, deep drainage, runoff), with a soil profile schematic indicating field capacity, MAD threshold, and permanent wilting point -->",
-    "correct": "Diagram",
-    "explanation": "<!-- FIGURE 9.3: Diagram of the soil water balance for a cropped field, showing inputs (rainfall, irrigation) and outputs (evapotranspiration, deep drainage, runoff), with a soil profile schematic indicating field capacity, MAD threshold, and permanent wilting point -->"
+    "question": "Globally, agriculture accounts for about _____ percent of freshwater withdrawals. (Section 9.1)",
+    "correct_answer": "70",
+    "explanation": "Section 9.1 states that agriculture uses about 70 percent of global freshwater withdrawals.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "___ wide-area network (LPWAN) protocols such as LoRaWAN can transmit data over distances of up to 15 kilometers with battery lifetimes of 5 to 10 years, making them well suited to agricultural applications where sensor nodes may be distributed over large areas with limited infrastructure.",
-    "correct": "Low-power",
-    "explanation": "Low-power wide-area network (LPWAN) protocols such as LoRaWAN can transmit data over distances of up to 15 kilometers with battery lifetimes of 5 to 10 years, making them well suited to agricultural applications where sensor nodes may be distributed over large areas with limited infrastructure."
+    "question": "Traditional surface irrigation methods can lose _____ to _____ percent of applied water to evaporation, runoff, and deep percolation. (Section 9.1)",
+    "correct_answer": "30 to 60",
+    "explanation": "The chapter gives a loss range of 30 to 60 percent for surface irrigation methods.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "___ irrigation systems have become one of the most important developments in large-scale irrigated agriculture.",
-    "correct": "Center-pivot",
-    "explanation": "Center-pivot irrigation systems have become one of the most important developments in large-scale irrigated agriculture."
+    "question": "Soil salinization affects roughly _____ percent of irrigated land worldwide. (Section 9.1)",
+    "correct_answer": "20",
+    "explanation": "The text estimates that salinization affects about 20 percent of irrigated land.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "___ irrigation monitoring has been shown to reduce water use by 30 percent in cotton while improving yields by 10 percent.",
-    "correct": "Drone-assisted",
-    "explanation": "Drone-assisted irrigation monitoring has been shown to reduce water use by 30 percent in cotton while improving yields by 10 percent."
+    "question": "Excess irrigation can leach up to _____ kilograms of nitrogen per hectare per year into groundwater. (Section 9.1)",
+    "correct_answer": "50",
+    "explanation": "Section 9.1 notes nitrogen losses of up to 50 kg/ha/year.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "In *Proceedings of the 3rd ___ on Precision Agriculture* (pp.",
-    "correct": "European Conference",
-    "explanation": "In *Proceedings of the 3rd European Conference on Precision Agriculture* (pp."
+    "question": "Water stress during _____ and grain filling is especially damaging to yield. (Section 9.1)",
+    "correct_answer": "flowering",
+    "explanation": "The chapter identifies flowering and grain filling as especially sensitive stages.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "___ scheduling is the process of answering these questions, and decision support systems (DSS) are the tools that make accurate scheduling accessible to practitioners.",
-    "correct": "Irrigation",
-    "explanation": "Irrigation scheduling is the process of answering these questions, and decision support systems (DSS) are the tools that make accurate scheduling accessible to practitioners."
+    "question": "Water and pumping energy represent about _____ to _____ percent of total farming costs in irrigated systems. (Section 9.1)",
+    "correct_answer": "15 to 25",
+    "explanation": "This cost range is given in the economic discussion of irrigation.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "In *Proceedings of the 4th ___* (pp.",
-    "correct": "Decennial National Irrigation Symposium",
-    "explanation": "In *Proceedings of the 4th Decennial National Irrigation Symposium* (pp."
+    "question": "Smart irrigation systems routinely achieve water use efficiencies of _____ to _____ percent. (Section 9.1)",
+    "correct_answer": "80 to 95",
+    "explanation": "The chapter contrasts this range with lower efficiencies of traditional systems.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "First, it calculates reference evapotranspiration from monthly or dekadal (ten-day) climate data, which can be entered manually or imported from the ___ database, a companion FAO product containing climate data for more than 5,000 stations worldwide.",
-    "correct": "CLIMWAT",
-    "explanation": "First, it calculates reference evapotranspiration from monthly or dekadal (ten-day) climate data, which can be entered manually or imported from the CLIMWAT database, a companion FAO product containing climate data for more than 5,000 stations worldwide."
+    "question": "The soil-plant-atmosphere continuum is abbreviated as _____. (Section 9.2)",
+    "correct_answer": "SPAC",
+    "explanation": "SPAC is the standard abbreviation used in the chapter.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "*___*, 17, 1133--1138.",
-    "correct": "Water Resources Research",
-    "explanation": "*Water Resources Research*, 17, 1133--1138."
+    "question": "Water moves through the SPAC along gradients in water _____. (Section 9.2)",
+    "correct_answer": "potential",
+    "explanation": "Water movement is driven by differences in water potential.",
+    "chapter_num": 9
   },
   {
     "type": "fill_blank",
-    "question": "___ drainage uses perforated pipes (tile drains) buried 0.8 to 1.5 meters below the surface at regular intervals (typically 10 to 50 meters apart, depending on soil permeability).",
-    "correct": "Subsurface",
-    "explanation": "Subsurface drainage uses perforated pipes (tile drains) buried 0.8 to 1.5 meters below the surface at regular intervals (typically 10 to 50 meters apart, depending on soil permeability)."
+    "question": "The amount of water remaining in soil after gravitational drainage has ceased is called _____. (Section 9.2.1)",
+    "correct_answer": "field capacity",
+    "explanation": "Field capacity is the post-drainage water content that remains in the soil.",
+    "chapter_num": 9
+  },
+  {
+    "type": "fill_blank",
+    "question": "The moisture content below which plants can no longer extract water is the permanent _____ point. (Section 9.2.1)",
+    "correct_answer": "wilting",
+    "explanation": "Permanent wilting point is the lower threshold of plant-available water.",
+    "chapter_num": 9
+  },
+  {
+    "type": "fill_blank",
+    "question": "The difference between field capacity and permanent wilting point is called total available _____. (Section 9.2.1)",
+    "correct_answer": "water",
+    "explanation": "TAW stands for total available water.",
+    "chapter_num": 9
+  },
+  {
+    "type": "fill_blank",
+    "question": "Management allowable depletion is also called the readily available water _____. (Section 9.2.1)",
+    "correct_answer": "fraction",
+    "explanation": "The chapter uses this alternate term for MAD.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "Using Section 9.1, explain why water is described as the most limiting factor in agriculture and how this challenge is intensified by global trends.",
+    "explanation": "Key points: agriculture's dominant share of freshwater withdrawals; water stress affecting billions of people; projected decline in freshwater availability; effects of population growth, urbanization, and changing precipitation; implications for agricultural production.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "Compare traditional irrigation methods with precision irrigation in terms of water use efficiency, losses, and management philosophy. Refer to Section 9.1.",
+    "explanation": "Key points: traditional flood/furrow/sprinkler inefficiencies; losses to evaporation, runoff, and deep percolation; precision goal of right amount, place, and time; smart systems reaching higher efficiencies; reducing waste rather than simply reducing water use.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "Discuss the agronomic and environmental consequences of over-irrigation described in Section 9.1.",
+    "explanation": "Key points: waterlogging, oxygen deprivation in roots, salinization, reduced nutrient uptake, disruption of soil microbial communities, yield reduction in sensitive crops, nitrogen leaching, groundwater pollution.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "Why can under-irrigation at specific growth stages cause disproportionate yield losses? Use examples from Section 9.1.",
+    "explanation": "Key points: critical stages such as flowering and grain filling; peak crop water demand; brief deficits causing direct yield loss; example of wheat and large yield declines in water-sensitive species.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "Evaluate the economic case for improving irrigation efficiency based on Section 9.1.",
+    "explanation": "Key points: water and pumping costs as a significant share of farm expenses; wasted pumped water as wasted money; rising scarcity and cost of freshwater; efficiency as both economic necessity and environmental imperative.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "Explain the concept of the soil-plant-atmosphere continuum (SPAC) and why it is foundational for precision irrigation. Refer to Section 9.2.",
+    "explanation": "Key points: continuous water pathway from soil through roots and xylem to leaves and atmosphere; role of water potential gradients; importance for understanding when and where irrigation is needed.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "How does soil texture influence plant-available water and irrigation management? Use Section 9.2.1 in your answer.",
+    "explanation": "Key points: sandy versus clay soils; pore size differences; rapid drainage in sand; tighter water retention in clay; implications for irrigation frequency, storage capacity, and extraction difficulty.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "Define field capacity, permanent wilting point, and total available water, and explain how these concepts guide irrigation scheduling. Refer to Section 9.2.1.",
+    "explanation": "Key points: definitions of each threshold; TAW as the difference between field capacity and permanent wilting point; use in determining when irrigation should occur and how much water the root zone can store.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "What is management allowable depletion (MAD), and why does it vary among crop types? Use examples from Section 9.2.1.",
+    "explanation": "Key points: MAD as portion of TAW that can be depleted before irrigation; typical values for field crops versus shallow-rooted vegetables and horticultural crops; relation to rooting depth, crop sensitivity, and management goals.",
+    "chapter_num": 9
+  },
+  {
+    "type": "essay",
+    "question": "The chapter claims precision irrigation can help achieve 'more crop per drop.' Explain this idea using both technical and practical reasoning from Sections 9.1 and 9.2.1.",
+    "explanation": "Key points: breaking the tradeoff between water savings and yield; targeting irrigation to crop need; maintaining moisture between field capacity and MAD; reducing waste while protecting crop growth and profitability.",
+    "chapter_num": 9
   }
 ]
