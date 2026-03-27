@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.2.2 A GPS-műholdrendszer): A szelektív hozzáférhetőség _______ májusi megszüntetése fordulópontot jelentett a precíziós mezőgazdaság számára.",
+    "options": [
+      "A) 6000 m",
+      "B) 3000 m",
+      "C) 2000 m",
+      "D) 4000 m"
+    ],
+    "correct": "C",
+    "explanation": "A szelektív hozzáférhetőség 2000 májusi megszüntetése fordulópontot jelentett a precíziós mezőgazdaság számára."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.2.4 Galileo): A Galileo 2016-ban kezdte meg korlátozott szolgáltatásait, és folyamatosan bővíti flottáját a tervezett _______ műhold (24 üzemelő plusz 6 tartalék) felé, amelyek három pályasíkon, megközelítőleg 23 222 kilométeres magasságban keringenek.",
+    "options": [
+      "A) 22 m",
+      "B) 30 m",
+      "C) 60 m",
+      "D) 90 m"
+    ],
+    "correct": "B",
+    "explanation": "A Galileo 2016-ban kezdte meg korlátozott szolgáltatásait, és folyamatosan bővíti flottáját a tervezett 30 műhold (24 üzemelő plusz 6 tartalék) felé, amelyek három pályasíkon, megközelítőleg 23 222 kilométeres magasságban keringenek."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.1 Miért fontos a helymeghatározás a mezőgazdaságban?): Egy előírásos térkép, amely egy zónában _______ kg/ha, a szomszédosban 100 kg/ha nitrogént ír elő, használhatatlan, ha a szórószerkezet valós időben nem tudja megbízhatóan megkülönböztetni e zónákat.",
+    "options": [
+      "A) 225 kg",
+      "B) 112 kg",
+      "C) 150 kg",
+      "D) 450 kg"
+    ],
+    "correct": "C",
+    "explanation": "Egy előírásos térkép, amely egy zónában 150 kg/ha, a szomszédosban 100 kg/ha nitrogént ír elő, használhatatlan, ha a szórószerkezet valós időben nem tudja megbízhatóan megkülönböztetni e zónákat."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.3 A differenciális korrekció kategóriái): Az SBAS-korrekciók a helymeghatározási pontosságot megközelítőleg _______ méterre vagy valamivel az alá javíthatják, ami elegendő az alapvető térképezéshez, a hozammonitorozáshoz és a széles szórássávú vezetéshez.",
+    "options": [
+      "A) 1 m",
+      "B) 0 m",
+      "C) 3 m",
+      "D) 2 m"
+    ],
+    "correct": "A",
+    "explanation": "Az SBAS-korrekciók a helymeghatározási pontosságot megközelítőleg 1 méterre vagy valamivel az alá javíthatják, ami elegendő az alapvető térképezéshez, a hozammonitorozáshoz és a széles szórássávú vezetéshez."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.2.5 BeiDou): A BeiDou teljes flottája _______ műholdból áll, amelyek globális lefedettséget nyújtanak, és további regionális műholdak fokozzák a pontosságot Ázsiában.",
+    "options": [
+      "A) 8 m",
+      "B) 30 m",
+      "C) 90 m",
+      "D) 22 m"
+    ],
+    "correct": "B",
+    "explanation": "A BeiDou teljes flottája 30 műholdból áll, amelyek globális lefedettséget nyújtanak, és további regionális műholdak fokozzák a pontosságot Ázsiában."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.1 A GNSS-hibaforrások): Egy önálló GNSS-vevő, még ha több műholdrendszert is követ, számos hibaforrásnak van kitéve, amelyek jellemző körülmények között nagyjából 3--_______ méterre korlátozzák a helymeghatározási pontosságot.",
+    "options": [
+      "A) 10 m",
+      "B) 8 m",
+      "C) 1 m",
+      "D) 5 m"
+    ],
+    "correct": "D",
+    "explanation": "Egy önálló GNSS-vevő, még ha több műholdrendszert is követ, számos hibaforrásnak van kitéve, amelyek jellemző körülmények között nagyjából 3--5 méterre korlátozzák a helymeghatározási pontosságot."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.2.2 A GPS-műholdrendszer): Egyik napról a másikra a polgári vevők 5--_______ méteres nagyságrendű helymeghatározási pontossághoz jutottak, ami önmagában még elégtelen volt számos mezőgazdasági művelethez, de alapvető térképezési feladatokra alkalmas volt, és differenciális korrekciós technikákkal drámaian javítható.",
+    "options": [
+      "A) 22 m",
+      "B) 11 m",
+      "C) 45 m",
+      "D) 15 m"
+    ],
+    "correct": "D",
+    "explanation": "Egyik napról a másikra a polgári vevők 5--15 méteres nagyságrendű helymeghatározási pontossághoz jutottak, ami önmagában még elégtelen volt számos mezőgazdasági művelethez, de alapvető térképezési feladatokra alkalmas volt, és differenciális korrekciós technikákkal drámaian javítható."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.7.2 Beltéri helymeghatározási technológiák): A **Bluetooth Low Energy (BLE)** jeladók alacsonyabb pontosságot nyújtanak --- jellemzően 1--_______ métert ---, de rendkívül alacsony költséggel és energiafogyasztással.",
+    "options": [
+      "A) 4 m",
+      "B) 1 m",
+      "C) 6 m",
+      "D) 3 m"
+    ],
+    "correct": "D",
+    "explanation": "A **Bluetooth Low Energy (BLE)** jeladók alacsonyabb pontosságot nyújtanak --- jellemzően 1--3 métert ---, de rendkívül alacsony költséggel és energiafogyasztással."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.2.1 A műholdas távolságmérés elve): Mivel a rádióhullámok fénysebességgel, körülbelül 299 _______ km/s-mal haladnak, a legkisebb időmérési hiba is nagy távolsághibát eredményez.",
+    "options": [
+      "A) 792 km",
+      "B) 2376 km",
+      "C) 1584 km",
+      "D) 594 km"
+    ],
+    "correct": "A",
+    "explanation": "Mivel a rádióhullámok fénysebességgel, körülbelül 299 792 km/s-mal haladnak, a legkisebb időmérési hiba is nagy távolsághibát eredményez."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.2 A differenciális korrekció elve): Egy RTK-rendszer jellemző pontossági specifikációja „_______ cm + 5 ppm\" formájú, ami azt jelenti, hogy az alappontosság 2 centiméter, ha a rover nagyon közel van a bázisállomáshoz, és minden 10 kilométeres távolságnövekedéssel 5 centiméterrel romlik.",
+    "options": [
+      "A) 2 cm",
+      "B) 4 cm",
+      "C) 1 cm",
+      "D) 3 cm"
+    ],
+    "correct": "A",
+    "explanation": "Egy RTK-rendszer jellemző pontossági specifikációja „2 cm + 5 ppm\" formájú, ami azt jelenti, hogy az alappontosság 2 centiméter, ha a rover nagyon közel van a bázisállomáshoz, és minden 10 kilométeres távolságnövekedéssel 5 centiméterrel romlik."
+  },
+  {
+    "type": "true_false",
+    "question": "Az eredeti rendszer 24 műholdból állt, hat pályasíkon elosztva, amelyek az Egyenlítővel 55 fokos szöget zártak be.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.2.2 A GPS-műholdrendszer'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 7.6: Examples of guidance patterns: straight AB line, AB curve, contour-adaptive curve, and headland turning sequence -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.5.3 Lefedettségi térképezés'."
+  },
+  {
+    "type": "true_false",
+    "question": "Tractors and machinery for agriculture and forestry: Test procedures for positioning and guidance systems in agriculture, Part 1.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 7.5: Comparison of manual steering versus auto-steering showing reduced overlap, uniform swath spacing, and input savings -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.4.4 Az automatikus kormányzás előnyei'."
+  },
+  {
+    "type": "true_false",
+    "question": "ISO 11783 Part 10: Task Controller and Management Information System Data Interchange, Tractors and Machinery for Agriculture and Forestry.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Science 327(5967):828-831.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az UWB beltéri környezetben 10--30 centiméteres helymeghatározási pontosságot érhet el, ami alkalmassá teszi a precíz nyomon követést igénylő alkalmazásokra.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.7.2 Beltéri helymeghatározási technológiák'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az ISOBUS hálózaton minden üzenet egy 29 bites azonosítót tartalmaz, amely magában foglalja a küldő címét, a célcímet és egy paramétercsoportszámot (PGN), amely az üzenet tartalmát írja le.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.6.2 Az ISOBUS működése'."
+  },
+  {
+    "type": "true_false",
+    "question": "Egy 300 hektáros gazdaságban a nitrogénműtrágyázásnál ez évente több ezer dollár megtakarítást jelenthet.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.4.4 Az automatikus kormányzás előnyei'."
+  },
+  {
+    "type": "true_false",
+    "question": "Mindössze egy ezredmásodperces pontatlanság közel 300 kilométeres távolsághibát okozna.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.2.1 A műholdas távolságmérés elve'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 5:359-387.",
+    "correct": "Precision Agriculture",
+    "explanation": "Precision Agriculture 5:359-387."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Minden műhold körülbelül 12 óra alatt tesz meg egy keringést, naponta kétszer kerüli meg a ___",
+    "correct": "Földet.",
+    "explanation": "Minden műhold körülbelül 12 óra alatt tesz meg egy keringést, naponta kétszer kerüli meg a Földet."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A ___ hasonlóan a GLONASS is közepes földkörüli pályán keringő műholdflottát alkalmaz, 24 műholddal hat helyett három pályasíkon elosztva.",
+    "correct": "GPS-hez",
+    "explanation": "A GPS-hez hasonlóan a GLONASS is közepes földkörüli pályán keringő műholdflottát alkalmaz, 24 műholddal hat helyett három pályasíkon elosztva."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az alapvető tábla-bejáráshoz, talajmintavételhez és területméréshez egy 3--5 méteres pontosságú kézi ___ vagy okostelefon teljesen elegendő.",
+    "correct": "GNSS-készülék",
+    "explanation": "Az alapvető tábla-bejáráshoz, talajmintavételhez és területméréshez egy 3--5 méteres pontosságú kézi GNSS-készülék vagy okostelefon teljesen elegendő."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A gyakorlatban az ___ nagyjából 1 centiméterrel romlik 10 kilométerenként a bázistávolsággal.",
+    "correct": "RTK-pontosság",
+    "explanation": "A gyakorlatban az RTK-pontosság nagyjából 1 centiméterrel romlik 10 kilométerenként a bázistávolsággal."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 7.8: ___ of livestock positioning: GPS collar tracking of grazing cattle in pasture, RFID-based identification at a robotic milking station, and UWB-based tracking of animals in a housed dairy facility -->",
+    "correct": "Examples",
+    "explanation": "<!-- FIGURE 7.8: Examples of livestock positioning: GPS collar tracking of grazing cattle in pasture, RFID-based identification at a robotic milking station, and UWB-based tracking of animals in a housed dairy facility -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ and Electronics in Agriculture 30(1-3):31-43.",
+    "correct": "Computers",
+    "explanation": "Computers and Electronics in Agriculture 30(1-3):31-43."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ in Agronomy 67:1-85.",
+    "correct": "Advances",
+    "explanation": "Advances in Agronomy 67:1-85."
+  },
+  {
+    "type": "fill_blank",
+    "question": "IFAC ___ 38(1):69-74.",
+    "correct": "Proceedings Volumes",
+    "explanation": "IFAC Proceedings Volumes 38(1):69-74."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 7.2: ___ illustrating the trilateration principle: position determination using distance measurements from one, two, three, and four satellites -->",
+    "correct": "Diagram",
+    "explanation": "<!-- FIGURE 7.2: Diagram illustrating the trilateration principle: position determination using distance measurements from one, two, three, and four satellites -->"
+  }
+]

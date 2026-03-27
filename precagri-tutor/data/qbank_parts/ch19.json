@@ -1,0 +1,170 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 19 (19.9 A Vision for 2040): Lobell and colleagues documented gaps ranging from _______ to 80 percent for maize, rice, and wheat across multiple countries.",
+    "options": [
+      "A) 60 t",
+      "B) 20 t",
+      "C) 5 t",
+      "D) 15 t"
+    ],
+    "correct": "B",
+    "explanation": "Lobell and colleagues documented gaps ranging from 20 to 80 percent for maize, rice, and wheat across multiple countries."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 19 (References): (2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *Proceedings of the _______ th International Conference on Service Systems and Service Management (ICSSSM)*.",
+    "options": [
+      "A) 13 t",
+      "B) 39 t",
+      "C) 26 t",
+      "D) 20 t"
+    ],
+    "correct": "A",
+    "explanation": "(2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *Proceedings of the 13th International Conference on Service Systems and Service Management (ICSSSM)*."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 19 (19.1 Where Are We Now? The State of Adoption): Only _______ percent of rural India had stable internet connectivity at the time of the study.",
+    "options": [
+      "A) 90 percent",
+      "B) 135 percent",
+      "C) 22 percent",
+      "D) 45 percent"
+    ],
+    "correct": "D",
+    "explanation": "Only 45 percent of rural India had stable internet connectivity at the time of the study."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 19 (19.1 Where Are We Now? The State of Adoption): Estimates place its value at more than 117 billion dollars by 2034, with a compound annual growth rate approaching _______ percent.",
+    "options": [
+      "A) 38 percent",
+      "B) 19 percent",
+      "C) 28 percent",
+      "D) 14 percent"
+    ],
+    "correct": "B",
+    "explanation": "Estimates place its value at more than 117 billion dollars by 2034, with a compound annual growth rate approaching 19 percent."
+  },
+  {
+    "type": "true_false",
+    "question": "Removing the human operator means transferring the burden of supervisory control entirely to machine intelligence, and achieving that level of reliability in the unpredictable outdoor environment of a farm field is a fundamentally harder problem than autonomy on a warehouse floor or a highway.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.2 Agricultural Robotics and Autonomous Systems'."
+  },
+  {
+    "type": "true_false",
+    "question": "The leader-follower paradigm of the 2010s will have given way to genuine multi-agent coordination, with machines negotiating tasks among themselves in real time.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.9 A Vision for 2040'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2022) 'Soil priorities for Hungary', *Geoderma Regional*, 29, e00521.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Precision agriculture data will form the backbone of these systems, and farms that invested early in data-generating capabilities will have a structural advantage.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.9 A Vision for 2040'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2018) 'Research and development in agricultural robotics: a perspective of digital farming', *International Journal of Agricultural and Biological Engineering*, 11(4), 1--14.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 19.9 -->\n\nEdge AI will have matured to the point where individual machines possess a sophisticated understanding of their environment.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.9 A Vision for 2040'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 19.8 -->\n\nThis is not an inevitable outcome.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.8.3 Equity and the digital divide'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2024) 'Smart farming: integrating IoT, AI, and big data for sustainable agriculture', in Fiaz, S.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "John Deere's Machine Sync, Case IH's V2V system, and Fendt's GuideConnect all demonstrated this approach in commercial settings, primarily for on-the-go grain cart unloading during harvest.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.2 Agricultural Robotics and Autonomous Systems'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 19.6 -->\n\nIn practice, agricultural swarm robotics is still in its early stages, but the theoretical advantages are substantial.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.6 Swarm Robotics and Multi-Agent Systems'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ their slow individual work rate remains a competitive disadvantage compared to conventional large machinery.",
+    "correct": "However,",
+    "explanation": "However, their slow individual work rate remains a competitive disadvantage compared to conventional large machinery."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Decomposition of agricultural tasks into robotic behaviours', *___: The CIGR Ejournal*, IX, PM 07 006.",
+    "correct": "Agricultural Engineering International",
+    "explanation": "(2007) 'Decomposition of agricultural tasks into robotic behaviours', *Agricultural Engineering International: The CIGR Ejournal*, IX, PM 07 006."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2020) 'Digital agriculture to design sustainable agricultural systems', *___*, 3(4), 254--256.",
+    "correct": "Nature Sustainability",
+    "explanation": "(2020) 'Digital agriculture to design sustainable agricultural systems', *Nature Sustainability*, 3(4), 254--256."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2023) 'SIELU: a novel activation function for deep learning in classification of abiotic stress protein sequences', *___ and Chemistry*, 105, 107905.",
+    "correct": "Computational Biology",
+    "explanation": "(2023) 'SIELU: a novel activation function for deep learning in classification of abiotic stress protein sequences', *Computational Biology and Chemistry*, 105, 107905."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2013) 'Future prospects', in ___ M.A.",
+    "correct": "Oliver,",
+    "explanation": "(2013) 'Future prospects', in Oliver, M.A."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2014) 'An analysis of energy requirements for robotic field crop production', *ASABE ___.",
+    "correct": "Paper No",
+    "explanation": "(2014) 'An analysis of energy requirements for robotic field crop production', *ASABE Paper No."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2022) '___ technologies in pasture-based livestock systems', *Animal*, 16(1), 100429.",
+    "correct": "Precision Livestock Farming",
+    "explanation": "(2022) 'Precision Livestock Farming technologies in pasture-based livestock systems', *Animal*, 16(1), 100429."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2019) 'Setting the record straight on precision agriculture adoption', *___*, 111, 1--18.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2019) 'Setting the record straight on precision agriculture adoption', *Agronomy Journal*, 111, 1--18."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ the alignment between the data-generating capabilities of precision agriculture and the data-hungry requirements of carbon markets is a powerful structural advantage that is likely to grow in importance.",
+    "correct": "Nonetheless,",
+    "explanation": "Nonetheless, the alignment between the data-generating capabilities of precision agriculture and the data-hungry requirements of carbon markets is a powerful structural advantage that is likely to grow in importance."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 19.7 -->\n\n___ twins and blockchain traceability further strengthen the connection.",
+    "correct": "Digital",
+    "explanation": "<!-- FIGURE 19.7 -->\n\nDigital twins and blockchain traceability further strengthen the connection."
+  }
+]

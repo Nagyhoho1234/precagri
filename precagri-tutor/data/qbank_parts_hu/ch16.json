@@ -1,0 +1,146 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 16 (References): (2003) 'Precision farming or convenience agriculture', in *Proceedings of the _______ th Australian Agronomy Conference*, Australian Society of Agronomy, Geelong.",
+    "options": [
+      "A) 6 t",
+      "B) 8 t",
+      "C) 11 t",
+      "D) 22 t"
+    ],
+    "correct": "C",
+    "explanation": "(2003) 'Precision farming or convenience agriculture', in *Proceedings of the 11th Australian Agronomy Conference*, Australian Society of Agronomy, Geelong."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 16 (References): (2005) 'Whole-of-vineyard experimentation: an improved basis for knowledge generation and decision making', in *Proceedings of the _______ th Australian Wine Industry Technical Conference*, Australian Wine Industry Technical Conference Inc., Adelaide.",
+    "options": [
+      "A) 6 t",
+      "B) 18 t",
+      "C) 12 t",
+      "D) 24 t"
+    ],
+    "correct": "C",
+    "explanation": "(2005) 'Whole-of-vineyard experimentation: an improved basis for knowledge generation and decision making', in *Proceedings of the 12th Australian Wine Industry Technical Conference*, Australian Wine Industry Technical Conference Inc., Adelaide."
+  },
+  {
+    "type": "true_false",
+    "question": "(2002) 'Improving nitrogen use efficiency in cereal grain production with optical sensing and variable rate application', *Agronomy Journal*, 94, 815--20.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2003) 'An overview of APSIM, a model designed for farming systems simulation', *European Journal of Agronomy*, 18, 267--88.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 16.4 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section '16.4 Üzemi kísérletek és sávos próbák'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2018) 'Precision agriculture data management', in D.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 16.1 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section '16.1 Mi az a döntéstámogató rendszer?'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2012) 'Spatial modelling of the yield response of winter wheat to applications of potassium', *Precision Agriculture*, 13, 154--70.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2004) 'Field-scale experiments for site-specific crop management.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(1998) 'Precision agriculture -- opportunities, benefits and pitfalls of site-specific crop management in Australia', *Australian Journal of Experimental Agriculture*, 38, 753--63.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2007) 'Value of site-specific management in grain production', in A.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2003) 'The DSSAT cropping system model', *European Journal of Agronomy*, 18, 235--65.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A ___ államban végzett vizsgálatok megerősítették, hogy az érzékelőalapú nitrogéngazdálkodás hozzávetőlegesen 25 százalékkal csökkentette a kijuttatott nitrogént a szemtermésben elvittnél, egyidejűleg javítva a jövedelmezőséget és csökkentve a környezeti kockázatot.",
+    "correct": "Missouri",
+    "explanation": "A Missouri államban végzett vizsgálatok megerősítették, hogy az érzékelőalapú nitrogéngazdálkodás hozzávetőlegesen 25 százalékkal csökkentette a kijuttatott nitrogént a szemtermésben elvittnél, egyidejűleg javítva a jövedelmezőséget és csökkentve a környezeti kockázatot."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2000) 'On-farm experimentation: application of different analytical techniques for interpretation', in *Proceedings of the ___ on Precision Agriculture*, ASA-CSSA-SSSA, Madison, WI.",
+    "correct": "Fifth International Conference",
+    "explanation": "(2000) 'On-farm experimentation: application of different analytical techniques for interpretation', in *Proceedings of the Fifth International Conference on Precision Agriculture*, ASA-CSSA-SSSA, Madison, WI."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(1997) 'Methods of on-farm experimentation using precision agriculture technology', in *Proceedings of the ___ on Precision Agriculture*, BIOS Scientific Publishers, Warwick, UK.",
+    "correct": "First European Conference",
+    "explanation": "(1997) 'Methods of on-farm experimentation using precision agriculture technology', in *Proceedings of the First European Conference on Precision Agriculture*, BIOS Scientific Publishers, Warwick, UK."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2008) 'On-farm profitability of remote sensing in agriculture', *Journal of ___*, 1, 50--59.",
+    "correct": "Terrestrial Observation",
+    "explanation": "(2008) 'On-farm profitability of remote sensing in agriculture', *Journal of Terrestrial Observation*, 1, 50--59."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2006) 'Understanding and promoting adoption of conservation practices by rural landholders', *___ of Experimental Agriculture*, 46, 1407--24.",
+    "correct": "Australian Journal",
+    "explanation": "(2006) 'Understanding and promoting adoption of conservation practices by rural landholders', *Australian Journal of Experimental Agriculture*, 46, 1407--24."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2011) 'Sensor-based nitrogen applications out-performed producer-chosen rates for corn in on-farm demonstrations', *___*, 103, 1683--91.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2011) 'Sensor-based nitrogen applications out-performed producer-chosen rates for corn in on-farm demonstrations', *Agronomy Journal*, 103, 1683--91."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2004) 'Whole-of-vineyard experimentation: a new approach to investigating vineyard management', *Australian and ___*, 19, 26--30.",
+    "correct": "New Zealand Wine Industry Journal",
+    "explanation": "(2004) 'Whole-of-vineyard experimentation: a new approach to investigating vineyard management', *Australian and New Zealand Wine Industry Journal*, 19, 26--30."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2011) 'Innovation and productivity in dryland agriculture: a return-risk analysis for Australia', *Journal of ___*, 149, 77--89.",
+    "correct": "Agricultural Science",
+    "explanation": "(2011) 'Innovation and productivity in dryland agriculture: a return-risk analysis for Australia', *Journal of Agricultural Science*, 149, 77--89."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2001) 'Development of a methodology for the variable-rate application of fertilizer in irrigated cotton fields', in *Proceedings of the ___ on Precision Agriculture*, Montpellier, pp.",
+    "correct": "Third European Conference",
+    "explanation": "(2001) 'Development of a methodology for the variable-rate application of fertilizer in irrigated cotton fields', in *Proceedings of the Third European Conference on Precision Agriculture*, Montpellier, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2012) 'A simple method for the analysis of on-farm strip trials', *___*, 104, 371--77.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2012) 'A simple method for the analysis of on-farm strip trials', *Agronomy Journal*, 104, 371--77."
+  }
+]

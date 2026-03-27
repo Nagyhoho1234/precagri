@@ -1,0 +1,146 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 19 (References): (2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *Proceedings of the _______ th International Conference on Service Systems and Service Management (ICSSSM)*.",
+    "options": [
+      "A) 39 t",
+      "B) 20 t",
+      "C) 13 t",
+      "D) 10 t"
+    ],
+    "correct": "C",
+    "explanation": "(2016) 'An agri-food supply chain traceability system for China based on RFID and blockchain technology', in *Proceedings of the 13th International Conference on Service Systems and Service Management (ICSSSM)*."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 19 (19.1 Hol tartunk most? Az alkalmazás jelenlegi helyzete): Becslések szerint értéke 2034-re meghaladja a _______ milliárd dollárt, éves összetett növekedési üteme megközelíti a 19 százalékot.",
+    "options": [
+      "A) 58 m",
+      "B) 117 m",
+      "C) 176 m",
+      "D) 29 m"
+    ],
+    "correct": "B",
+    "explanation": "Becslések szerint értéke 2034-re meghaladja a 117 milliárd dollárt, éves összetett növekedési üteme megközelíti a 19 százalékot."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 19.1 -->\n\nEzek a kiemelt számok ugyanakkor jelentős különbségeket takarnak.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.1 Hol tartunk most? Az alkalmazás jelenlegi helyzete'."
+  },
+  {
+    "type": "true_false",
+    "question": "A 2040-re megvalósuló talán legfontosabb fejlemény a mezőgazdasági siker mérésének szemléletváltása lesz.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.9 Jövőkép 2040-re'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2013) 'Agricultural vehicle robot', *Journal of Robotics and Mechatronics*, 25(6), 943--948.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(eds.) (2013) *Agricultural Automation: Fundamentals and Practices*.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2010) 'Fuzzy logic to classify date palm trees based on some physical properties related to precision agriculture', *Precision Agriculture*, 11, 258--273.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2024) 'Smart farming: integrating IoT, AI, and big data for sustainable agriculture', in Fiaz, S.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2022) 'Soil priorities for Hungary', *Geoderma Regional*, 29, e00521.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Magyarországon például az aratási idényben napi 15 000 forint feletti napszám sem elegendő ahhoz, hogy elég idénymunkást vonzzanak, és a gazdálkodók kénytelenek voltak külföldről munkaerőt importálni.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.8.2 Munkaerő-kiváltás és a vidéki gazdaság'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2020) 'Digital agriculture to design sustainable agricultural systems', *Nature Sustainability*, 3(4), 254--256.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 19.9 -->\n\nA peremhálózati MI olyan érettségi fokot ér el, amelyen az egyes gépek környezetükről kifinomult értékelést alkotnak.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 19, section '19.9 Jövőkép 2040-re'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Decomposition of agricultural tasks into robotic behaviours', *___: The CIGR Ejournal*, IX, PM 07 006.",
+    "correct": "Agricultural Engineering International",
+    "explanation": "(2007) 'Decomposition of agricultural tasks into robotic behaviours', *Agricultural Engineering International: The CIGR Ejournal*, IX, PM 07 006."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2002) '___ system for automated harvesting', *Autonomous Robots*, 13, 9--20.",
+    "correct": "The Demeter",
+    "explanation": "(2002) 'The Demeter system for automated harvesting', *Autonomous Robots*, 13, 9--20."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2009) 'Crop yield gaps: their importance, magnitudes, and causes', *___ of Environment and Resources*, 34, 179--204.",
+    "correct": "Annual Review",
+    "explanation": "(2009) 'Crop yield gaps: their importance, magnitudes, and causes', *Annual Review of Environment and Resources*, 34, 179--204."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2014) 'An analysis of energy requirements for robotic field crop production', *ASABE ___.",
+    "correct": "Paper No",
+    "explanation": "(2014) 'An analysis of energy requirements for robotic field crop production', *ASABE Paper No."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2023) *Precizios mezogazdasag helyzetkep* [___].",
+    "correct": "Precision Agriculture Situation Report",
+    "explanation": "(2023) *Precizios mezogazdasag helyzetkep* [Precision Agriculture Situation Report]."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2018) 'Research and development in agricultural robotics: a perspective of digital farming', *___ of Agricultural and Biological Engineering*, 11(4), 1--14.",
+    "correct": "International Journal",
+    "explanation": "(2018) 'Research and development in agricultural robotics: a perspective of digital farming', *International Journal of Agricultural and Biological Engineering*, 11(4), 1--14."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2023) 'SIELU: a novel activation function for deep learning in classification of abiotic stress protein sequences', *___ and Chemistry*, 105, 107905.",
+    "correct": "Computational Biology",
+    "explanation": "(2023) 'SIELU: a novel activation function for deep learning in classification of abiotic stress protein sequences', *Computational Biology and Chemistry*, 105, 107905."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 19.5 -->\n\n___ egy gyakorlati példát.",
+    "correct": "Vegyünk",
+    "explanation": "<!-- FIGURE 19.5 -->\n\nVegyünk egy gyakorlati példát."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A ___, a Case IH V2V rendszere és a Fendt GuideConnect egyaránt demonstrálta ezt a megközelítést kereskedelmi környezetben, elsősorban az aratás közbeni gabonaátrakodásnál.",
+    "correct": "John Deere Machine Sync",
+    "explanation": "A John Deere Machine Sync, a Case IH V2V rendszere és a Fendt GuideConnect egyaránt demonstrálta ezt a megközelítést kereskedelmi környezetben, elsősorban az aratás közbeni gabonaátrakodásnál."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2022) '___ technologies in pasture-based livestock systems', *Animal*, 16(1), 100429.",
+    "correct": "Precision Livestock Farming",
+    "explanation": "(2022) 'Precision Livestock Farming technologies in pasture-based livestock systems', *Animal*, 16(1), 100429."
+  }
+]

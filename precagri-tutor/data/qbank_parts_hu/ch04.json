@@ -1,0 +1,230 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.2.4 Nagy felbontású kereskedelmi műholdak): A Maxar Technologies a WorldView konstellációt üzemelteti; a WorldView-3 31 centiméteres pankromatikus és _______ méteres multispektrális felbontást kínál 29 spektrális sávban, beleértve a SWIR csatornákat.",
+    "options": [
+      "A) 62 m",
+      "B) 124 m",
+      "C) 31 m",
+      "D) 248 m"
+    ],
+    "correct": "B",
+    "explanation": "A Maxar Technologies a WorldView konstellációt üzemelteti; a WorldView-3 31 centiméteres pankromatikus és 1,24 méteres multispektrális felbontást kínál 29 spektrális sávban, beleértve a SWIR csatornákat."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.2.1 A Landsat öröksége): A 2013-ban felbocsátott Landsat 8 az Operational Land Imager (OLI) szenzort hordozza, tizenegy spektrális sávval, _______ méteres térbeli felbontással a multispektrális sávokban és 15 méterrel a pankromatikus sávban.",
+    "options": [
+      "A) 30 m",
+      "B) 8 m",
+      "C) 15 m",
+      "D) 90 m"
+    ],
+    "correct": "A",
+    "explanation": "A 2013-ban felbocsátott Landsat 8 az Operational Land Imager (OLI) szenzort hordozza, tizenegy spektrális sávval, 30 méteres térbeli felbontással a multispektrális sávokban és 15 méterrel a pankromatikus sávban."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.2.4 Nagy felbontású kereskedelmi műholdak): Az Airbus Defence and Space a Pléiades és a SPOT műholdakat üzemelteti, amelyek méter alatti és _______ méteres felbontást nyújtanak.",
+    "options": [
+      "A) 12 m",
+      "B) 3 m",
+      "C) 2 m",
+      "D) 6 m"
+    ],
+    "correct": "D",
+    "explanation": "Az Airbus Defence and Space a Pléiades és a SPOT műholdakat üzemelteti, amelyek méter alatti és 6 méteres felbontást nyújtanak."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.5.2 Termális érzékelési platformok): Műholdas termális adatok a Landsat 8/9-ről (_______ méteres termális felbontással, amely 30 méterre van újramintavételezve), az ASTER-ről (90 méteres termális felbontás) és különböző MODIS-termékekből állnak rendelkezésre.",
+    "options": [
+      "A) 75 m",
+      "B) 300 m",
+      "C) 100 m",
+      "D) 25 m"
+    ],
+    "correct": "C",
+    "explanation": "Műholdas termális adatok a Landsat 8/9-ről (100 méteres termális felbontással, amely 30 méterre van újramintavételezve), az ASTER-ről (90 méteres termális felbontás) és különböző MODIS-termékekből állnak rendelkezésre."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.2.2 A Sentinel-forradalom): A 2015-ben és 2017-ben felbocsátott két azonos Sentinel-_______ műhold 13 sávban készít multispektrális felvételeket 10, 20 és 60 méteres térbeli felbontással, az Egyenlítőnél 5 napos, magasabb szélességeken még gyakoribb visszatérési idővel.",
+    "options": [
+      "A) 2 m",
+      "B) 2 m",
+      "C) 4 m",
+      "D) 0 m"
+    ],
+    "correct": "A",
+    "explanation": "A 2015-ben és 2017-ben felbocsátott két azonos Sentinel-2 műhold 13 sávban készít multispektrális felvételeket 10, 20 és 60 méteres térbeli felbontással, az Egyenlítőnél 5 napos, magasabb szélességeken még gyakoribb visszatérési idővel."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.3.3 Szenzortípusok): A drónos hőfelvételek jóval finomabb térbeli felbontást biztosítanak, mint a műholdas termális adatok (amelyek jellemzően 60-_______ méteres felbontásúak).",
+    "options": [
+      "A) 200 m",
+      "B) 50 m",
+      "C) 25 m",
+      "D) 100 m"
+    ],
+    "correct": "D",
+    "explanation": "A drónos hőfelvételek jóval finomabb térbeli felbontást biztosítanak, mint a műholdas termális adatok (amelyek jellemzően 60-100 méteres felbontásúak)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.3.1 Miért változtatták meg a drónok a játékszabályokat): Először is, a térbeli felbontás rendkívül magas: egy _______ méter magasságban repülő drónra szerelt multispektrális kamera 5-10 centiméteres pixelméretű felvételeket készíthet, ami két-három nagyságrenddel finomabb a műholdas adatoknál.",
+    "options": [
+      "A) 240 m",
+      "B) 60 m",
+      "C) 90 m",
+      "D) 120 m"
+    ],
+    "correct": "D",
+    "explanation": "Először is, a térbeli felbontás rendkívül magas: egy 120 méter magasságban repülő drónra szerelt multispektrális kamera 5-10 centiméteres pixelméretű felvételeket készíthet, ami két-három nagyságrenddel finomabb a műholdas adatoknál."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.2.1 A Landsat öröksége): A tábla léptékű precíziós gazdálkodás szempontjából a Landsat _______ méteres felbontása azt jelenti, hogy egy pixel nagyjából 900 négyzetmétert, vagyis mintegy egytized hektárt fed le.",
+    "options": [
+      "A) 22 m",
+      "B) 15 m",
+      "C) 30 m",
+      "D) 45 m"
+    ],
+    "correct": "C",
+    "explanation": "A tábla léptékű precíziós gazdálkodás szempontjából a Landsat 30 méteres felbontása azt jelenti, hogy egy pixel nagyjából 900 négyzetmétert, vagyis mintegy egytized hektárt fed le."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.2.4 Nagy felbontású kereskedelmi műholdak): <!-- FIGURE 4.3: Comparison of spatial resolution across major satellite platforms -- Landsat (_______ m), Sentinel-2 (10 m), Planet (3 m), and WorldView-3 (0.31 m) -- showing the same agricultural landscape at each resolution -->",
+    "options": [
+      "A) 15 m",
+      "B) 30 m",
+      "C) 22 m",
+      "D) 8 m"
+    ],
+    "correct": "B",
+    "explanation": "<!-- FIGURE 4.3: Comparison of spatial resolution across major satellite platforms -- Landsat (30 m), Sentinel-2 (10 m), Planet (3 m), and WorldView-3 (0.31 m) -- showing the same agricultural landscape at each resolution -->"
+  },
+  {
+    "type": "true_false",
+    "question": "A látható és a közeli infravörös hullámhosszak határán, 700 nm körül drámai változás következik be: a visszaverődés meredeken megemelkedik -- ezt a váltást „vörös élnek\" (red edge) nevezik.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.1.2 Hogyan alakítják a növények a fényt'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az optikai és radaradatok fúziója (például a Sentinel-2 és Sentinel-1 kombinálása) segíthet kitölteni a felhőtakaró okozta időbeli hézagokat.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.6.1 A nyers adatoktól a reflektanciáig'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Precision Agriculture*, 15, 361--376.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A csupasz talaj jellemzően 0,1 és 0,2 közötti NDVI-értékeket ad; a ritka növényzet 0,2 és 0,5 közé esik; a sűrű, egészséges növényállomány pedig általában 0,6 és 0,9 közötti értékeket produkál.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.4.2 Normalizált differenciál vegetációs index (NDVI)'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Remote Sensing*, 12(22), 3783.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Geophysical Research Letters*, 32, L08403.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az olyan algoritmusok, mint a Sen2Cor (Sentinel-2-höz) vagy a Landsat Surface Reflectance termék, eltávolítják ezeket a légköri hatásokat, és időben és térben összehasonlítható felszíni reflektanciaértékeket állítanak elő.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.6.1 A nyers adatoktól a reflektanciáig'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Journal of Sensors*, 2017, 1353691.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Photogrammetric Engineering and Remote Sensing*, 69, 647--664.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Képlete egyszerű:\n\nNDVI = (NIR - RED) / (NIR + RED)\n\nAz értékek -1,0 és +1,0 között mozognak.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.4.2 Normalizált differenciál vegetációs index (NDVI)'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Environment*, 81, 416--426.",
+    "correct": "Remote Sensing",
+    "explanation": "*Remote Sensing of Environment*, 81, 416--426."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ ciklusa 16 nap.",
+    "correct": "Visszatérési",
+    "explanation": "Visszatérési ciklusa 16 nap."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Environment*, 48, 119--126.",
+    "correct": "Remote Sensing",
+    "explanation": "*Remote Sensing of Environment*, 48, 119--126."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ sugarcane 'orange rust' disease using EO-1 Hyperion hyperspectral imagery.",
+    "correct": "Detecting",
+    "explanation": "Detecting sugarcane 'orange rust' disease using EO-1 Hyperion hyperspectral imagery."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Remote Sensing*, 25(2), 489--498.",
+    "correct": "International Journal",
+    "explanation": "*International Journal of Remote Sensing*, 25(2), 489--498."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 114(4), 358--371.",
+    "correct": "Biosystems Engineering",
+    "explanation": "*Biosystems Engineering*, 114(4), 358--371."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A ___ három vörös éli sávja és a drónra szerelhető multispektrális kamerák, mint a MicaSense RedEdge sorozat vörös éli csatornája az NDRE-t a precíziós nitrogéngazdálkodás standard eszközévé tette.",
+    "correct": "Sentinel-2",
+    "explanation": "A Sentinel-2 három vörös éli sávja és a drónra szerelhető multispektrális kamerák, mint a MicaSense RedEdge sorozat vörös éli csatornája az NDRE-t a precíziós nitrogéngazdálkodás standard eszközévé tette."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 100, 117--131.",
+    "correct": "Agronomy Journal",
+    "explanation": "*Agronomy Journal*, 100, 117--131."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az időbeli felbontás -- napi visszatérés a ___ 16 vagy a Sentinel-2 5 napjával szemben -- jelentős előny a mezőgazdaságban, ahol az állomány állapota gyorsan változhat időjárási események, kártevőkitörések vagy öntözési meghibásodások következtében.",
+    "correct": "Landsat",
+    "explanation": "Az időbeli felbontás -- napi visszatérés a Landsat 16 vagy a Sentinel-2 5 napjával szemben -- jelentős előny a mezőgazdaságban, ahol az állomány állapota gyorsan változhat időjárási események, kártevőkitörések vagy öntözési meghibásodások következtében."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ repüléssel több száz hektárt képesek lefedni, akkumulátorral 45 perctől egy óránál is tovább képesek a levegőben maradni, és a multikoptereknél nagyobb sebességgel repülnek.",
+    "correct": "Egyetlen",
+    "explanation": "Egyetlen repüléssel több száz hektárt képesek lefedni, akkumulátorral 45 perctől egy óránál is tovább képesek a levegőben maradni, és a multikoptereknél nagyobb sebességgel repülnek."
+  }
+]

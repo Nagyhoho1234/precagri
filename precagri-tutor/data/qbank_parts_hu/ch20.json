@@ -1,0 +1,227 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.1 A magyar mezőgazdaság: táj és kontextus): Az ország teljes mezőgazdasági területe megközelítőleg _______ millió hektár, ebből mintegy 4,5 millió hektár művelt szántó.",
+    "options": [
+      "A) 159 m",
+      "B) 53 m",
+      "C) 40 m",
+      "D) 106 m"
+    ],
+    "correct": "B",
+    "explanation": "Az ország teljes mezőgazdasági területe megközelítőleg 5,3 millió hektár, ebből mintegy 4,5 millió hektár művelt szántó."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.5 Talajtérképezés és tápanyaggazdálkodás a magyar szántóföldeken): Az elektromos vezetőképességi (EC) felméréseket — amelyeket Veris vagy EM_______ típusú talajalapú szenzorokkal végeznek — a talaj szövetéről és sótartalmáról nyert térbeli mintázatok feltárására használják.",
+    "options": [
+      "A) 28 t",
+      "B) 38 t",
+      "C) 57 t",
+      "D) 76 t"
+    ],
+    "correct": "B",
+    "explanation": "Az elektromos vezetőképességi (EC) felméréseket — amelyeket Veris vagy EM38 típusú talajalapú szenzorokkal végeznek — a talaj szövetéről és sótartalmáról nyert térbeli mintázatok feltárására használják."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.2 A precíziós mezőgazdaság elterjedésének helyzete Magyarországon): 2023-ra Magyarország RTK-infrastruktúrája mintegy _______ mezőgazdasági gépet szolgált ki, hozzávetőleg 1,2 millió hektárt lefedve — a teljes művelt terület több mint negyedét.",
+    "options": [
+      "A) 2250 m",
+      "B) 4500 m",
+      "C) 3000 m",
+      "D) 750 m"
+    ],
+    "correct": "C",
+    "explanation": "2023-ra Magyarország RTK-infrastruktúrája mintegy 3000 mezőgazdasági gépet szolgált ki, hozzávetőleg 1,2 millió hektárt lefedve — a teljes művelt terület több mint negyedét."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.8 Szakpolitikai keretrendszer: KAP, nemzeti támogatások és digitális agrár stratégia): A benyújtott pályázatok a rendelkezésre álló keretet többszörösen meghaladták, és végül mintegy _______ milliárd forintot (nagyjából 1 milliárd eurót) osztottak ki.",
+    "options": [
+      "A) 800 m",
+      "B) 200 m",
+      "C) 1200 m",
+      "D) 400 m"
+    ],
+    "correct": "D",
+    "explanation": "A benyújtott pályázatok a rendelkezésre álló keretet többszörösen meghaladták, és végül mintegy 400 milliárd forintot (nagyjából 1 milliárd eurót) osztottak ki."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.1 A magyar mezőgazdaság: táj és kontextus): A döntő kihívás a változékonyság: egyazon tábla egyik nyáron _______ mm, a következőn 600 mm csapadékot kaphat.",
+    "options": [
+      "A) 600 m",
+      "B) 300 m",
+      "C) 75 m",
+      "D) 150 m"
+    ],
+    "correct": "B",
+    "explanation": "A döntő kihívás a változékonyság: egyazon tábla egyik nyáron 300 mm, a következőn 600 mm csapadékot kaphat."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.1 A magyar mezőgazdaság: táj és kontextus): Az éves átlagos csapadékmennyiség az Alföld központi területein mért mintegy _______ mm-től a nyugat-dunántúli 700–800 mm-ig terjed.",
+    "options": [
+      "A) 500 m",
+      "B) 375 m",
+      "C) 1000 m",
+      "D) 750 m"
+    ],
+    "correct": "A",
+    "explanation": "Az éves átlagos csapadékmennyiség az Alföld központi területein mért mintegy 500 mm-től a nyugat-dunántúli 700–800 mm-ig terjed."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.4 Távérzékelés és térinformatika a magyar mezőgazdaságban): Az EOV-koordinátákat az értéktartományuk alapján kell azonosítani, nem pedig a fejlécek alapján, amelyek az adatállományokban gyakran hibásak: az **északi koordináták** (Northing) a 0–400 _______ tartományba esnek, míg a **keleti koordináták** (Easting) 400 000 és 1 000 000 közöttiek.",
+    "options": [
+      "A) 0 t"
+    ],
+    "correct": "A",
+    "explanation": "Az EOV-koordinátákat az értéktartományuk alapján kell azonosítani, nem pedig a fejlécek alapján, amelyek az adatállományokban gyakran hibásak: az **északi koordináták** (Northing) a 0–400 000 tartományba esnek, míg a **keleti koordináták** (Easting) 400 000 és 1 000 000 közöttiek."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (References): *_______ th International Conference on Sustainable Agriculture and Environment*, Konya, Turkey.",
+    "options": [
+      "A) 4 t",
+      "B) 9 t",
+      "C) 6 t",
+      "D) 12 t"
+    ],
+    "correct": "C",
+    "explanation": "*6th International Conference on Sustainable Agriculture and Environment*, Konya, Turkey."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.4 Távérzékelés és térinformatika a magyar mezőgazdaságban): A Sentinel-_______ műholdak ingyenes, nyílt hozzáférésű multispektrális képeket szolgáltatnak 10 méteres felbontásban, ötnapos visszatérési ciklussal.",
+    "options": [
+      "A) 2 m",
+      "B) 4 m",
+      "C) 6 m",
+      "D) 3 m"
+    ],
+    "correct": "A",
+    "explanation": "A Sentinel-2 műholdak ingyenes, nyílt hozzáférésű multispektrális képeket szolgáltatnak 10 méteres felbontásban, ötnapos visszatérési ciklussal."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agriculture and Human Values*, 38, 1181--1199.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "https://doi.org/10.1016/j.geodrs.2022.e00521\n\nMilics, G., et al.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Multidiszciplináris kihívások, sokszínű válaszok*, 2020/2.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Computers and Electronics in Agriculture*, 170, 105256.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A magyar precíziós mezőgazdaság modern korszaka nagyjából a 2010-es évek közepétől datálható, amikor az RTK (valós idejű kinematikai) korrekciós hálózatok széles körben elérhetővé váltak.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.2 A precíziós mezőgazdaság elterjedésének helyzete Magyarországon'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Hungarian Geographical Bulletin*, 71(4), 313--323.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 20.4 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.4 Távérzékelés és térinformatika a magyar mezőgazdaságban'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 20.7 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.7 Magyar kutatóintézetek és innováció'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 20.5 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.5 Talajtérképezés és tápanyaggazdálkodás a magyar szántóföldeken'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Mezőgazdasági Technika*, July 2018, 2--6.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ support systems for agriculture 4.0: Survey and challenges.",
+    "correct": "Decision",
+    "explanation": "Decision support systems for agriculture 4.0: Survey and challenges."
+  },
+  {
+    "type": "fill_blank",
+    "question": "https://doi.org/10.1007/978-3-319-68715-5\n\n___ (2022).",
+    "correct": "Precedence Research",
+    "explanation": "https://doi.org/10.1007/978-3-319-68715-5\n\nPrecedence Research (2022)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Egy tipikus munkafolyamat a ___ adatokkal indul, amelyek azonosítják a táblákon belüli variabilitás fő zónáit, majd célzott drónrepülések következnek multispektrális kamerákkal a zónahatárok finomítására, végül helyszíni ellenőrzés talajmintavétellel vagy kézi NDVI-mérőkkel.",
+    "correct": "Sentinel-2",
+    "explanation": "Egy tipikus munkafolyamat a Sentinel-2 adatokkal indul, amelyek azonosítják a táblákon belüli variabilitás fő zónáit, majd célzott drónrepülések következnek multispektrális kamerákkal a zónahatárok finomítására, végül helyszíni ellenőrzés talajmintavétellel vagy kézi NDVI-mérőkkel."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 93 030 négyzetkilométere figyelemreméltóan elkülönülő mezőgazdasági régiókra oszlik, amelyeket a földtani adottságok, a vízrajz és az évszázados emberi tájhasználat formált.",
+    "correct": "Magyarország",
+    "explanation": "Magyarország 93 030 négyzetkilométere figyelemreméltóan elkülönülő mezőgazdasági régiókra oszlik, amelyeket a földtani adottságok, a vízrajz és az évszázados emberi tájhasználat formált."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A ___ multispektrális szenzorkészlettel felszerelt DJI Matrice 300 RTK mára megszokott látvány a magyar szántóföldek felett.",
+    "correct": "Micasense Altum",
+    "explanation": "A Micasense Altum multispektrális szenzorkészlettel felszerelt DJI Matrice 300 RTK mára megszokott látvány a magyar szántóföldek felett."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ in agriculture -- from precision farming to farming 4.0.",
+    "correct": "Digitisation",
+    "explanation": "Digitisation in agriculture -- from precision farming to farming 4.0."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A 2022-es tenyészidőszak szélsőséges aszályt hozott — ___ évtizedek óta nem látott alacsony kukoricahozamot produkált, és az ország, amely történelmileg a világ tizenötödik legnagyobb kukoricatermelője volt, messze elmaradt korábbi teljesítményétől.",
+    "correct": "Magyarország",
+    "explanation": "A 2022-es tenyészidőszak szélsőséges aszályt hozott — Magyarország évtizedek óta nem látott alacsony kukoricahozamot produkált, és az ország, amely történelmileg a világ tizenötödik legnagyobb kukoricatermelője volt, messze elmaradt korábbi teljesítményétől."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 24(1), 384--406.",
+    "correct": "Precision Agriculture",
+    "explanation": "*Precision Agriculture*, 24(1), 384--406."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ posztgraduális programja — szemeszterenként 200 000 forintos költséggel — jelentős érdeklődést váltott ki, ami jelzi, hogy a magyar agrárszakemberek felismerik a pilóta nélküli légi járművekhez kapcsolódó kompetenciák értékét.",
+    "correct": "Háromféléves",
+    "explanation": "Háromféléves posztgraduális programja — szemeszterenként 200 000 forintos költséggel — jelentős érdeklődést váltott ki, ami jelzi, hogy a magyar agrárszakemberek felismerik a pilóta nélküli légi járművekhez kapcsolódó kompetenciák értékét."
+  },
+  {
+    "type": "fill_blank",
+    "question": "https://doi.org/10.54597/mate.0092\n\n___",
+    "correct": "VP2-4.1.8-21.",
+    "explanation": "https://doi.org/10.54597/mate.0092\n\nVP2-4.1.8-21."
+  }
+]

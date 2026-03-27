@@ -1,0 +1,218 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.2.1 Rácshálós mintavétel): A rácscellás mintavételnél a fúrásokat a teljes cella területén belül véletlenszerű helyekről gyűjtik, olykor a csomóponttól _______ méter sugarú körben.",
+    "options": [
+      "A) 8 m",
+      "B) 24 m",
+      "C) 12 m",
+      "D) 2 m"
+    ],
+    "correct": "A",
+    "explanation": "A rácscellás mintavételnél a fúrásokat a teljes cella területén belül véletlenszerű helyekről gyűjtik, olykor a csomóponttól 8 méter sugarú körben."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.2.1 Rácshálós mintavétel): _______ méter), és egyetlen kevert mintát készítenek.",
+    "options": [
+      "A) 6 m",
+      "B) 3 m",
+      "C) 4 m",
+      "D) 2 m"
+    ],
+    "correct": "B",
+    "explanation": "3 méter), és egyetlen kevert mintát készítenek."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.1.1 Öröklött változatosság és talajképző tényezők): Ahol a lösz vastag -- akár _______ méter a Mississippi folyó közelében kelet-Iowában --, ott a felszíni talajjellemzők viszonylag egységesek, mivel a lösz dominál.",
+    "options": [
+      "A) 60 m",
+      "B) 30 m",
+      "C) 45 m",
+      "D) 90 m"
+    ],
+    "correct": "B",
+    "explanation": "Ahol a lösz vastag -- akár 30 méter a Mississippi folyó közelében kelet-Iowában --, ott a felszíni talajjellemzők viszonylag egységesek, mivel a lösz dominál."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.5.1 Adatforrások a zóna-kijelöléshez): A műholdkonstellációk elterjedése 3--_______ méteres pixelfelbontású felvételeket tett könnyen elérhetővé, bár a felhőborítottság továbbra is korlátozó tényező.",
+    "options": [
+      "A) 15 m",
+      "B) 5 m",
+      "C) 1 m",
+      "D) 10 m"
+    ],
+    "correct": "B",
+    "explanation": "A műholdkonstellációk elterjedése 3--5 méteres pixelfelbontású felvételeket tett könnyen elérhetővé, bár a felhőborítottság továbbra is korlátozó tényező."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (References): (1988) 'Mapping soil test results from large irrigation circles', in *Proceedings of the _______ th Annual Far West Regional Fertilizer Conference*, Pasco, WA, pp.",
+    "options": [
+      "A) 39 t",
+      "B) 10 t",
+      "C) 117 t",
+      "D) 78 t"
+    ],
+    "correct": "A",
+    "explanation": "(1988) 'Mapping soil test results from large irrigation circles', in *Proceedings of the 39th Annual Far West Regional Fertilizer Conference*, Pasco, WA, pp."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.3.3 Blokk-krigelés és méretváltás): Egy modern műtrágyaszóró munkaszélessége _______ méter vagy több, és a legkisebb kezelési egység jellemzően ilyen szélességű blokk.",
+    "options": [
+      "A) 36 m",
+      "B) 24 m",
+      "C) 72 m",
+      "D) 12 m"
+    ],
+    "correct": "B",
+    "explanation": "Egy modern műtrágyaszóró munkaszélessége 24 méter vagy több, és a legkisebb kezelési egység jellemzően ilyen szélességű blokk."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (References): (2012) 'Spatial management of potassium, accounting for the uncertainty of kriged predictions', in *Proceedings of the _______ th Global Workshop on Digital Soil Mapping*, Rome: FAO.",
+    "options": [
+      "A) 1 t",
+      "B) 4 t",
+      "C) 6 t",
+      "D) 2 t"
+    ],
+    "correct": "B",
+    "explanation": "(2012) 'Spatial management of potassium, accounting for the uncertainty of kriged predictions', in *Proceedings of the 4th Global Workshop on Digital Soil Mapping*, Rome: FAO."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.3.1 Térbeli korreláció és a variogram): lag-re, h) eső összes mérési pár összehasonlításával és a párosított értékek közötti átlagos négyzetes különbség kiszámításával kapjuk:\n\n$$\\hat{\\gamma}(h) = \\frac{1}{_______ m(h)} \\sum_{i=1}^{m(h)} [z(\\mathbf{x}_i) - z(\\mathbf{x}_i + h)]^2$$\n\nahol $m(h)$ a $h$ távolságra eső párok száma.",
+    "options": [
+      "A) 1 m",
+      "B) 2 m",
+      "C) 3 m",
+      "D) 2 m"
+    ],
+    "correct": "B",
+    "explanation": "lag-re, h) eső összes mérési pár összehasonlításával és a párosított értékek közötti átlagos négyzetes különbség kiszámításával kapjuk:\n\n$$\\hat{\\gamma}(h) = \\frac{1}{2m(h)} \\sum_{i=1}^{m(h)} [z(\\mathbf{x}_i) - z(\\mathbf{x}_i + h)]^2$$\n\nahol $m(h)$ a $h$ távolságra eső párok száma."
+  },
+  {
+    "type": "true_false",
+    "question": "Mivel a gamma-sugárzás a talaj felső 30-50 centiméteréből származik, a gamma-sugár spektrometria elsősorban a felszíni rétegről nyújt információt.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.4.2 Gamma-sugár spektrometria'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2004) 'On-the-go soil sensors for precision agriculture', *Computers and Electronics in Agriculture*, 44, 71--91.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "80) lényegesen nagyobb, mint a levegőé (1) vagy az ásványoké (3--6), a GPR különösen hasznos a talajnedvesség térképezésére, valamint a textúrahatárok, a talplemezek és a felszín alatti üregek felismerésére.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.4.4 Egyéb érzékelési technológiák'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2003) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *Agronomy Journal*, 95, 455--71.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 8.7: Conceptual diagram of data integration in precision agriculture -- multiple spatial layers (soil, terrain, yield, imagery) combined in a GIS to produce management zones and variable-rate prescriptions -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.7.4 Döntéstámogatás'."
+  },
+  {
+    "type": "true_false",
+    "question": "Sampling strategy', *Journal of Soil Science*, 32, 643--54.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az egyes csatornák ($^{40}$K, $^{238}$U, $^{232}$Th és összszámlálás) eltérően reagálnak a különböző talaj-összetevőkre, és arányaik segíthetnek megkülönböztetni az eltérő alapkőzetű, mállási intenzitású és textúraosztályú talajokat.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.4.2 Gamma-sugár spektrometria'."
+  },
+  {
+    "type": "true_false",
+    "question": "Egyes becslések szerint 2150-re a világ szántóterületeinek fele szembesülhet sóhatárokkal, ami a sóval érintett területek pontos azonosítását és kezelését egyre sürgetőbb feladattá teszi.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.1.3 Szikesedés és szodicítás'."
+  },
+  {
+    "type": "true_false",
+    "question": "(1941) *Factors of Soil Formation: A System of Quantitative Pedology*, New York: McGraw-Hill.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A nugget ($c_0$) a zéró távolságnál mutatkozó látszólagos szemi-variancia, és a mérési hibát, valamint a mintavételi távolságnál kisebb léptékű térbeli változatosságot képviseli.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.3.1 Térbeli korreláció és a variogram'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az elektromágneses indukciós (EMI) műszerek, mint a ___ EM-38, talajérintkezés nélkül működnek.",
+    "correct": "Geonics",
+    "explanation": "Az elektromágneses indukciós (EMI) műszerek, mint a Geonics EM-38, talajérintkezés nélkül működnek."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2005) 'Soil electrical conductivity as a crop productivity measure for claypan soils', *Journal of ___*, 12, 607--17.",
+    "correct": "Production Agriculture",
+    "explanation": "(2005) 'Soil electrical conductivity as a crop productivity measure for claypan soils', *Journal of Production Agriculture*, 12, 607--17."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 8.1: ___ of within-field soil variability -- schematic cross-section of a landscape showing how parent material, topography, erosion, and management history create spatial patterns in soil properties -->",
+    "correct": "Sources",
+    "explanation": "<!-- FIGURE 8.1: Sources of within-field soil variability -- schematic cross-section of a landscape showing how parent material, topography, erosion, and management history create spatial patterns in soil properties -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2005) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and ___ in Agriculture*, 46, 11--43.",
+    "correct": "Electronics",
+    "explanation": "(2005) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, 11--43."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 15 centiméteres szintkülönbség elég ahhoz, hogy az egyik ponton a pH 6, a szomszédos ponton viszont meghaladja a 7,5-öt, és a kalcium-karbonát-tartalom eléri a tömeg 20 százalékát.",
+    "correct": "Mindössze",
+    "explanation": "Mindössze 15 centiméteres szintkülönbség elég ahhoz, hogy az egyik ponton a pH 6, a szomszédos ponton viszont meghaladja a 7,5-öt, és a kalcium-karbonát-tartalom eléri a tömeg 20 százalékát."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ a szántóterület felének legalább 15 centiméter termőrétege pusztult el az 1930-as évek katasztrofális porviharai során, és kilencmillió acre olyan súlyosan degradálódott, hogy legelőnek minősítették át.",
+    "correct": "Észak-Dakotában",
+    "explanation": "Észak-Dakotában a szántóterület felének legalább 15 centiméter termőrétege pusztult el az 1930-as évek katasztrofális porviharai során, és kilencmillió acre olyan súlyosan degradálódott, hogy legelőnek minősítették át."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2004) 'Efficacy of grid and zone soil sampling approaches for site-specific assessment of phosphorus, potassium, pH, and organic matter', *___*, 5, 131--44.",
+    "correct": "Precision Agriculture",
+    "explanation": "(2004) 'Efficacy of grid and zone soil sampling approaches for site-specific assessment of phosphorus, potassium, pH, and organic matter', *Precision Agriculture*, 5, 131--44."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) *Geostatistics for ___*, 2nd edn, Chichester: John Wiley & Sons.",
+    "correct": "Environmental Scientists",
+    "explanation": "(2007) *Geostatistics for Environmental Scientists*, 2nd edn, Chichester: John Wiley & Sons."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(1963) 'Principles of geostatistics', *___*, 58, 1246--66.",
+    "correct": "Economic Geology",
+    "explanation": "(1963) 'Principles of geostatistics', *Economic Geology*, 58, 1246--66."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(eds) (2008) *Handbook of ___*, Boca Raton, FL: CRC Press.",
+    "correct": "Agricultural Geophysics",
+    "explanation": "(eds) (2008) *Handbook of Agricultural Geophysics*, Boca Raton, FL: CRC Press."
+  }
+]

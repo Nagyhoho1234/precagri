@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.7.3 Agrárfinanszírozás és bankrendszer): A Világbank becslése szerint a globális élelmiszertermelés 2050-ig szükséges _______ %-os növeléséhez évi 80 milliárd dollár többletfinanszírozásra lesz szükség a mezőgazdaságban, és a precíziós mezőgazdasági technológia várhatóan ennek jelentős részét teszi ki.",
+    "options": [
+      "A) 70 %",
+      "B) 105 %",
+      "C) 52 %",
+      "D) 140 %"
+    ],
+    "correct": "A",
+    "explanation": "A Világbank becslése szerint a globális élelmiszertermelés 2050-ig szükséges 70%-os növeléséhez évi 80 milliárd dollár többletfinanszírozásra lesz szükség a mezőgazdaságban, és a precíziós mezőgazdasági technológia várhatóan ennek jelentős részét teszi ki."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.9.2 A bevezetés jelenlegi állása): A magyar mezőgazdasági vállalkozások átlagosan bevételük mintegy _______ %-át fordították digitalizációra és kapcsolódó fejlesztésekre.",
+    "options": [
+      "A) 8 %",
+      "B) 17 %",
+      "C) 26 %",
+      "D) 51 %"
+    ],
+    "correct": "B",
+    "explanation": "A magyar mezőgazdasági vállalkozások átlagosan bevételük mintegy 17%-át fordították digitalizációra és kapcsolódó fejlesztésekre."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.5 Üzemméret, földbérlet és gazdasági életképesség): Az uniós gazdaságoknak mindössze körülbelül _______ %-a haladja meg a 100 hektáros küszöböt, amelynél a precíziós technológiák terjedése általánosan megfigyelhető.",
+    "options": [
+      "A) 25 %",
+      "B) 50 %",
+      "C) 6 %",
+      "D) 38 %"
+    ],
+    "correct": "A",
+    "explanation": "Az uniós gazdaságoknak mindössze körülbelül 25%-a haladja meg a 100 hektáros küszöböt, amelynél a precíziós technológiák terjedése általánosan megfigyelhető."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.9.5 Pénzügyi támogatás és piaci kilátások): A VP2-4.1.8-21 program megközelítőleg _______ milliárd forintot (nagyjából egymilliárd eurót) biztosított a precíziós mezőgazdaság fejlesztésére, projektenként legfeljebb egymillió eurós támogatással.",
+    "options": [
+      "A) 800 m",
+      "B) 100 m",
+      "C) 400 m",
+      "D) 300 m"
+    ],
+    "correct": "C",
+    "explanation": "A VP2-4.1.8-21 program megközelítőleg 400 milliárd forintot (nagyjából egymilliárd eurót) biztosított a precíziós mezőgazdaság fejlesztésére, projektenként legfeljebb egymillió eurós támogatással."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (References): In: Proceedings of the _______ th International Conference on Sustainable Agriculture and Environment.",
+    "options": [
+      "A) 9 t",
+      "B) 4 t",
+      "C) 6 t",
+      "D) 18 t"
+    ],
+    "correct": "C",
+    "explanation": "In: Proceedings of the 6th International Conference on Sustainable Agriculture and Environment."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.7.1 Az Európai Unió és a Közös Agrárpolitika): A támogatási intenzitás fiatal gazdálkodók vagy generációváltás esetén _______ %-ra, ökológiai termelők vagy kollektív beruházások esetén további 10%-kal volt növelhető.",
+    "options": [
+      "A) 16 %",
+      "B) 32 %",
+      "C) 195 %",
+      "D) 65 %"
+    ],
+    "correct": "D",
+    "explanation": "A támogatási intenzitás fiatal gazdálkodók vagy generációváltás esetén 65%-ra, ökológiai termelők vagy kollektív beruházások esetén további 10%-kal volt növelhető."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.7.1 Az Európai Unió és a Közös Agrárpolitika): A KSH 2020-as mezőgazdasági összeírása szerint a gazdálkodók _______ %-ának nincs semmilyen formális mezőgazdasági végzettsége, és mindössze 9,1%-uk rendelkezik egyetemi diplomával.",
+    "options": [
+      "A) 460 %",
+      "B) 153 %",
+      "C) 613 %",
+      "D) 1226 %"
+    ],
+    "correct": "C",
+    "explanation": "A KSH 2020-as mezőgazdasági összeírása szerint a gazdálkodók 61,3%-ának nincs semmilyen formális mezőgazdasági végzettsége, és mindössze 9,1%-uk rendelkezik egyetemi diplomával."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.3.2 Adatintenzív technológiák): A University of Kentucky vizsgálata szerint a változó dózisú műtrágyázás _______ %-kal csökkentheti a műtrágyafelhasználást, miközben 9%-kal növelheti a hozamot, ami hektáronként 20-35 dollár nettó bevételtöbbletet eredményez.",
+    "options": [
+      "A) 3 %",
+      "B) 36 %",
+      "C) 12 %",
+      "D) 18 %"
+    ],
+    "correct": "C",
+    "explanation": "A University of Kentucky vizsgálata szerint a változó dózisú műtrágyázás 12%-kal csökkentheti a műtrágyafelhasználást, miközben 9%-kal növelheti a hozamot, ami hektáronként 20-35 dollár nettó bevételtöbbletet eredményez."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.9.5 Pénzügyi támogatás és piaci kilátások): A globális precíziós mezőgazdasági piac 2021-es _______ milliárd dollárról 2030-ra 26,8 milliárd dollárra vetített növekedése, a kulcstechnológiák növekvő érettsége és csökkenő költsége arra utal, hogy a gazdaságosság tovább fog javulni.",
+    "options": [
+      "A) 612 m",
+      "B) 816 m",
+      "C) 1632 m",
+      "D) 1224 m"
+    ],
+    "correct": "B",
+    "explanation": "A globális precíziós mezőgazdasági piac 2021-es 8,16 milliárd dollárról 2030-ra 26,8 milliárd dollárra vetített növekedése, a kulcstechnológiák növekvő érettsége és csökkenő költsége arra utal, hogy a gazdaságosság tovább fog javulni."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.3.1 Automatizált technológiák): Griffin és munkatársai kimutatták, hogy a GNSS-kormányzás lehetővé tette, hogy egy 42 láb széles kultivátor menetenként ténylegesen 41,5 lábat dolgozzon meg 37,8 láb helyett, ami mintegy _______ %-os növekedést jelent.",
+    "options": [
+      "A) 10 %",
+      "B) 20 %",
+      "C) 5 %",
+      "D) 8 %"
+    ],
+    "correct": "A",
+    "explanation": "Griffin és munkatársai kimutatták, hogy a GNSS-kormányzás lehetővé tette, hogy egy 42 láb széles kultivátor menetenként ténylegesen 41,5 lábat dolgozzon meg 37,8 láb helyett, ami mintegy 10%-os növekedést jelent."
+  },
+  {
+    "type": "true_false",
+    "question": "*Precision Agriculture*, 24(1), 384--406.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "European Commission (2023) The New Common Agricultural Policy: 2023--2027.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Egy 14 órás munkanapon ez 35 akkerrel több megművelt területet eredményezett.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.3.1 Automatizált technológiák'."
+  },
+  {
+    "type": "true_false",
+    "question": "Egy etióp kutatás -- merőben eltérő környezetben -- azt állapította meg, hogy a precíziós talajelemzés és a műtrágyázási ajánlások 46%-kal növelhetik a hozamot és 51%-kal a nettó bevételt, 4,9-es haszon-költség aránnyal.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.3.2 Adatintenzív technológiák'."
+  },
+  {
+    "type": "true_false",
+    "question": "https://doi.org/10.54597/mate.0092.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Körülbelül 3000 mezőgazdasági gép csatlakozik RTK (Real Time Kinematic) korrekciós hálózatokhoz, amelyek mintegy 1,2 millió hektárt fednek le -- Magyarország 4,5 millió hektárnyi mezőgazdasági területének több mint negyedét.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.9.2 A bevezetés jelenlegi állása'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2019) Economic assessment of precision agriculture: A short review.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "-- a precíziós mezőgazdaság fejlődésének minden szakaszát végigkísérte, amióta az 1990-es évek elején megjelentek az első hozammonitorok a kombájnokon.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17. fejezet: A precíziós mezőgazdaság ökonómiája'."
+  },
+  {
+    "type": "true_false",
+    "question": "A globális precíziós mezőgazdasági piac értéke 2021-ben megközelítőleg 8,16 milliárd dollár volt, és az előrejelzések szerint 2030-ra meghaladja a 26,8 milliárd dollárt, évi mintegy 14%-os összetett növekedési ráta mellett.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.8 Precíziós mezőgazdaság a fejlődő országokban és a kis gazdaságokban'."
+  },
+  {
+    "type": "true_false",
+    "question": "A 2022-es súlyos aszály rávilágított a magyar öntözési infrastruktúra gyengeségeire, amelyet évtizedek óta elhanyagoltak.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.9.1 Kontextus: miért szükséges a modernizáció'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ (2021) List of potential agricultural practices that eco-schemes could support.",
+    "correct": "European Commission",
+    "explanation": "European Commission (2021) List of potential agricultural practices that eco-schemes could support."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Agricultural Economics*, 100(3), 931--954.",
+    "correct": "American Journal",
+    "explanation": "*American Journal of Agricultural Economics*, 100(3), 931--954."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2018) The effect of land access on youth employment and migration decisions: ___ from rural Ethiopia.",
+    "correct": "Evidence",
+    "explanation": "(2018) The effect of land access on youth employment and migration decisions: Evidence from rural Ethiopia."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2005) ___ profits: The economics of a precision agricultural sprayer system.",
+    "correct": "Precision",
+    "explanation": "(2005) Precision profits: The economics of a precision agricultural sprayer system."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ tekintsünk egy 30 000 dollár kezdeti költségű és öt éves várható élettartamú precíziós technológiát.",
+    "correct": "Szemléltetésképpen:",
+    "explanation": "Szemléltetésképpen: tekintsünk egy 30 000 dollár kezdeti költségű és öt éves várható élettartamú precíziós technológiát."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(eds.) (2013) *___ for Sustainability and Environmental Protection*.",
+    "correct": "Precision Agriculture",
+    "explanation": "(eds.) (2013) *Precision Agriculture for Sustainability and Environmental Protection*."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 111, 1--18.",
+    "correct": "Agronomy Journal",
+    "explanation": "*Agronomy Journal*, 111, 1--18."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az ___ 1-2 centiméteres pontosságú pozícionálást biztosít, ami a legigényesebb precíziós alkalmazásokhoz is elegendő.",
+    "correct": "RTK-rendszer",
+    "explanation": "Az RTK-rendszer 1-2 centiméteres pontosságú pozícionálást biztosít, ami a legigényesebb precíziós alkalmazásokhoz is elegendő."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2016) Guidance and ___.",
+    "correct": "Section Control Profit Calculator",
+    "explanation": "(2016) Guidance and Section Control Profit Calculator."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ a vizsgálatok azt mutatták, hogy a GNSS-kormányzás bevezetésével a gazdálkodó mintegy 3%-kal bővítheti a megművelt területet anélkül, hogy további gépeket vásárolna.",
+    "correct": "Ugyanezek",
+    "explanation": "Ugyanezek a vizsgálatok azt mutatták, hogy a GNSS-kormányzás bevezetésével a gazdálkodó mintegy 3%-kal bővítheti a megművelt területet anélkül, hogy további gépeket vásárolna."
+  }
+]

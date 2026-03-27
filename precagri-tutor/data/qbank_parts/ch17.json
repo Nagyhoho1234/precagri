@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.5 Farm Size, Land Tenure, and Economic Viability): In the European Union, _______ % of farms are smaller than 20 hectares.",
+    "options": [
+      "A) 86 %",
+      "B) 258 %",
+      "C) 43 %",
+      "D) 129 %"
+    ],
+    "correct": "A",
+    "explanation": "In the European Union, 86% of farms are smaller than 20 hectares."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.9.2 The State of Adoption): On average, Hungarian agricultural companies reinvested about _______ % of revenue in digitalization and related development.",
+    "options": [
+      "A) 17 %",
+      "B) 4 %",
+      "C) 26 %",
+      "D) 51 %"
+    ],
+    "correct": "A",
+    "explanation": "On average, Hungarian agricultural companies reinvested about 17% of revenue in digitalization and related development."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.3.2 Data-Intensive Technologies): In Sweden, farms that adopted precision agriculture technologies experienced an average yield increase of approximately one metric ton per hectare (a _______ % increase) and a roughly 4% reduction in income variability.",
+    "options": [
+      "A) 17.8 %",
+      "B) 35.5 %",
+      "C) 23.7 %",
+      "D) 47.4 %"
+    ],
+    "correct": "C",
+    "explanation": "In Sweden, farms that adopted precision agriculture technologies experienced an average yield increase of approximately one metric ton per hectare (a 23.7% increase) and a roughly 4% reduction in income variability."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.3.1 Automated Technologies): The same studies showed that adopting GNSS guidance could allow a farmer to expand cultivated area by approximately _______ % without purchasing additional equipment.",
+    "options": [
+      "A) 1 %",
+      "B) 9 %",
+      "C) 3 %",
+      "D) 2 %"
+    ],
+    "correct": "C",
+    "explanation": "The same studies showed that adopting GNSS guidance could allow a farmer to expand cultivated area by approximately 3% without purchasing additional equipment."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.3.2 Data-Intensive Technologies): A study from the University of Kentucky found that variable-rate fertilizer application could reduce fertilizer use by _______ % while increasing yield by 9%, resulting in a net revenue increase of $20 to $35 per hectare.",
+    "options": [
+      "A) 36 %",
+      "B) 9 %",
+      "C) 24 %",
+      "D) 12 %"
+    ],
+    "correct": "D",
+    "explanation": "A study from the University of Kentucky found that variable-rate fertilizer application could reduce fertilizer use by 12% while increasing yield by 9%, resulting in a net revenue increase of $20 to $35 per hectare."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.8 Precision Agriculture in Developing Countries and Small Farms): The global precision agriculture market was valued at approximately $8.16 billion in 2021 and is projected to exceed $26.8 billion by 2030, growing at a compound annual growth rate of about _______ %.",
+    "options": [
+      "A) 7 %",
+      "B) 21 %",
+      "C) 28 %",
+      "D) 14 %"
+    ],
+    "correct": "D",
+    "explanation": "The global precision agriculture market was valued at approximately $8.16 billion in 2021 and is projected to exceed $26.8 billion by 2030, growing at a compound annual growth rate of about 14%."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (References): In: Proceedings of the _______ th International Conference on Sustainable Agriculture and Environment.",
+    "options": [
+      "A) 6 t",
+      "B) 4 t",
+      "C) 9 t",
+      "D) 2 t"
+    ],
+    "correct": "A",
+    "explanation": "In: Proceedings of the 6th International Conference on Sustainable Agriculture and Environment."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.7.1 The European Union and the Common Agricultural Policy): Support intensity could be increased to _______ % for young farmers or in cases of farm succession, and an additional 10% for organic producers or collective investments.",
+    "options": [
+      "A) 16 %",
+      "B) 65 %",
+      "C) 195 %",
+      "D) 32 %"
+    ],
+    "correct": "B",
+    "explanation": "Support intensity could be increased to 65% for young farmers or in cases of farm succession, and an additional 10% for organic producers or collective investments."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.9.3 The Education Gap): Only _______ % have a university degree.",
+    "options": [
+      "A) 18.2 %",
+      "B) 27.3 %",
+      "C) 9.1 %",
+      "D) 2.3 %"
+    ],
+    "correct": "C",
+    "explanation": "Only 9.1% have a university degree."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 17 (17.4.2 Barriers): In the United States, the Federal Communications Commission updated its broadband standard in _______ to 25 Mbps download and 3 Mbps upload, but many agricultural areas still fall short of these thresholds.",
+    "options": [
+      "A) 1008 t",
+      "B) 3022 t",
+      "C) 2015 t",
+      "D) 6045 t"
+    ],
+    "correct": "C",
+    "explanation": "In the United States, the Federal Communications Commission updated its broadband standard in 2015 to 25 Mbps download and 3 Mbps upload, but many agricultural areas still fall short of these thresholds."
+  },
+  {
+    "type": "true_false",
+    "question": "A significant legislative development occurred in 2021, when Senator Deb Fischer introduced the Precision Agriculture Loan Program Act.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.7.2 The United States'."
+  },
+  {
+    "type": "true_false",
+    "question": "Over a 14-hour workday, this translated to 35 additional acres cultivated.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.3.1 Automated Technologies'."
+  },
+  {
+    "type": "true_false",
+    "question": "The threshold at which precision technologies become economically viable for owned equipment varies by technology and region but is commonly cited at around 100 hectares for the full suite of PA tools.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.5 Farm Size, Land Tenure, and Economic Viability'."
+  },
+  {
+    "type": "true_false",
+    "question": "The VP2-4.1.8-21 program provided approximately 400 billion HUF (roughly one billion euros) for precision agriculture development, with individual project support up to one million euros.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.9.5 Financial Support and Market Outlook'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agronomy Journal*, 111, 1--18.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "The initial investment cost is the most visible: the purchase price of hardware such as yield monitors, GNSS receivers, variable-rate controllers, soil sensors, or drones.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.2.1 Identifying Costs'."
+  },
+  {
+    "type": "true_false",
+    "question": "The analysis in this section draws heavily on the work of Vertesy (2023), published by the Hungarian University of Agriculture and Life Sciences (MATE).",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.9 The Hungarian PA Market'."
+  },
+  {
+    "type": "true_false",
+    "question": "Research has shown that PA adoption reduces income variability by approximately 4% on average and is closely associated with increased yields per hectare.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section '17.7.3 Agricultural Finance and Banking'."
+  },
+  {
+    "type": "true_false",
+    "question": "We begin with the basic business case, then work through cost-benefit frameworks, the empirical evidence on returns, the factors that drive or hinder adoption, and the influence of farm size, land tenure, and institutional support.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section 'Chapter 17: Economics of Precision Agriculture'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2019) Economic assessment of precision agriculture: A short review.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 17, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A survey by K&H Bank in ___ in 2022 found that only 12% of agricultural enterprises considered themselves leading innovators, and seven out of ten were cautious about digitalization and innovation.",
+    "correct": "Hungary",
+    "explanation": "A survey by K&H Bank in Hungary in 2022 found that only 12% of agricultural enterprises considered themselves leading innovators, and seven out of ten were cautious about digitalization and innovation."
+  },
+  {
+    "type": "fill_blank",
+    "question": "The severe drought of 2022 exposed the weaknesses of ___ irrigation infrastructure, which has been neglected for decades.",
+    "correct": "Hungary's",
+    "explanation": "The severe drought of 2022 exposed the weaknesses of Hungary's irrigation infrastructure, which has been neglected for decades."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(eds.) (2013) *___ for Sustainability and Environmental Protection*.",
+    "correct": "Precision Agriculture",
+    "explanation": "(eds.) (2013) *Precision Agriculture for Sustainability and Environmental Protection*."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ (2022) Agriculture Finance and Agriculture Insurance.",
+    "correct": "World Bank",
+    "explanation": "World Bank (2022) Agriculture Finance and Agriculture Insurance."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2018) The effect of land access on youth employment and migration decisions: ___ from rural Ethiopia.",
+    "correct": "Evidence",
+    "explanation": "(2018) The effect of land access on youth employment and migration decisions: Evidence from rural Ethiopia."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ a single fertilizer rate across a field where soil fertility varies means overfertilizing some zones and underfertilizing others.",
+    "correct": "Applying",
+    "explanation": "Applying a single fertilizer rate across a field where soil fertility varies means overfertilizing some zones and underfertilizing others."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Approximately 3,000 agricultural machines are connected to RTK (___) correction networks, covering about 1.2 million hectares -- more than a quarter of Hungary's 4.5 million hectares of agricultural land.",
+    "correct": "Real Time Kinematic",
+    "explanation": "Approximately 3,000 agricultural machines are connected to RTK (Real Time Kinematic) correction networks, covering about 1.2 million hectares -- more than a quarter of Hungary's 4.5 million hectares of agricultural land."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ (2022) Report Scope of the Precision Farming Market.",
+    "correct": "Precedence Research",
+    "explanation": "Precedence Research (2022) Report Scope of the Precision Farming Market."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2023) *Precizios mezogazdasag: helyzetkep es gazdasagi megfontolosok* [___: Status and Economic Considerations].",
+    "correct": "Precision Agriculture",
+    "explanation": "(2023) *Precizios mezogazdasag: helyzetkep es gazdasagi megfontolosok* [Precision Agriculture: Status and Economic Considerations]."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2018) ___ and Access to Agri-Finance: How Precision Technology Can Make Farmers Better Applicants.",
+    "correct": "Precision Agriculture",
+    "explanation": "(2018) Precision Agriculture and Access to Agri-Finance: How Precision Technology Can Make Farmers Better Applicants."
+  }
+]

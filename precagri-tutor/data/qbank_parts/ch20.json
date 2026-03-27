@@ -1,0 +1,239 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.9 Lessons Learned and the Path Forward): More than _______ percent of farmers have no formal agricultural training, let alone competence in geospatial analysis or data science.",
+    "options": [
+      "A) 60 percent",
+      "B) 30 percent",
+      "C) 180 percent",
+      "D) 120 percent"
+    ],
+    "correct": "A",
+    "explanation": "More than 60 percent of farmers have no formal agricultural training, let alone competence in geospatial analysis or data science."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.1 Hungarian Agriculture: Landscape and Context): The critical challenge is variability: the same field may receive _______ mm of rain one summer and 600 mm the next.",
+    "options": [
+      "A) 75 m",
+      "B) 300 m",
+      "C) 600 m",
+      "D) 450 m"
+    ],
+    "correct": "B",
+    "explanation": "The critical challenge is variability: the same field may receive 300 mm of rain one summer and 600 mm the next."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.1 Hungarian Agriculture: Landscape and Context): The country's total agricultural area is approximately _______ million hectares, of which about 4.5 million hectares are cultivated arable land.",
+    "options": [
+      "A) 2.6 m",
+      "B) 4.0 m",
+      "C) 1.3 m",
+      "D) 5.3 m"
+    ],
+    "correct": "D",
+    "explanation": "The country's total agricultural area is approximately 5.3 million hectares, of which about 4.5 million hectares are cultivated arable land."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.4 Remote Sensing and GIS in Hungarian Agriculture): EOV coordinates should be identified by their value ranges rather than by header labels, which are frequently mislabelled in datasets: **Northing** values fall in the range _______ to 400,000, while **Easting** values range from 400,00_______ to 1,000,000.",
+    "options": [
+      "A) 0 t"
+    ],
+    "correct": "A",
+    "explanation": "EOV coordinates should be identified by their value ranges rather than by header labels, which are frequently mislabelled in datasets: **Northing** values fall in the range 0 to 400,000, while **Easting** values range from 400,000 to 1,000,000."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.8 Policy Framework: CAP, National Subsidies, and Digital Agriculture Strategy): These practices align with the European Green Deal's Farm to Fork and Biodiversity strategies, which set ambitious targets for reducing pesticide use by _______ percent and nutrient losses by at least _______ percent by 2030.",
+    "options": [
+      "A) 50 percent",
+      "B) 25 percent",
+      "C) 12 percent",
+      "D) 150 percent"
+    ],
+    "correct": "A",
+    "explanation": "These practices align with the European Green Deal's Farm to Fork and Biodiversity strategies, which set ambitious targets for reducing pesticide use by 50 percent and nutrient losses by at least 50 percent by 2030."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.2 The State of Precision Agriculture Adoption in Hungary): By 2023, Hungary's RTK infrastructure served approximately 3,000 agricultural machines, covering some _______ million hectares — more than a quarter of the total cultivated area.",
+    "options": [
+      "A) 0.6 m",
+      "B) 1.8 m",
+      "C) 1.2 m",
+      "D) 0.3 m"
+    ],
+    "correct": "C",
+    "explanation": "By 2023, Hungary's RTK infrastructure served approximately 3,000 agricultural machines, covering some 1.2 million hectares — more than a quarter of the total cultivated area."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.4 Remote Sensing and GIS in Hungarian Agriculture): Hungarian researchers and agricultural advisors routinely derive within-field variability maps from Sentinel-_______ time series, using them to delineate management zones for variable-rate fertilisation and seeding.",
+    "options": [
+      "A) 2 t",
+      "B) 6 t",
+      "C) 4 t",
+      "D) 2 t"
+    ],
+    "correct": "D",
+    "explanation": "Hungarian researchers and agricultural advisors routinely derive within-field variability maps from Sentinel-2 time series, using them to delineate management zones for variable-rate fertilisation and seeding."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.2 The State of Precision Agriculture Adoption in Hungary): The 2020 agricultural census by the Hungarian Central Statistical Office (KSH) revealed a stark educational deficit: _______ percent of farmers had received no formal agricultural education whatsoever, and only 9.1 percent held a higher-education degree.",
+    "options": [
+      "A) 91.9 percent",
+      "B) 122.6 percent",
+      "C) 46.0 percent",
+      "D) 61.3 percent"
+    ],
+    "correct": "D",
+    "explanation": "The 2020 agricultural census by the Hungarian Central Statistical Office (KSH) revealed a stark educational deficit: 61.3 percent of farmers had received no formal agricultural education whatsoever, and only 9.1 percent held a higher-education degree."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.2 The State of Precision Agriculture Adoption in Hungary): A 2022 survey by K&H Bank found that only _______ percent of agricultural enterprises considered themselves leading innovators, and seven out of ten firms described themselves as cautious when it came to digitalisation.",
+    "options": [
+      "A) 18 percent",
+      "B) 24 percent",
+      "C) 36 percent",
+      "D) 12 percent"
+    ],
+    "correct": "D",
+    "explanation": "A 2022 survey by K&H Bank found that only 12 percent of agricultural enterprises considered themselves leading innovators, and seven out of ten firms described themselves as cautious when it came to digitalisation."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 20 (20.8 Policy Framework: CAP, National Subsidies, and Digital Agriculture Strategy): The intensity can be increased to _______ percent for young farmers or farm succession, and a further 10 percent bonus is available for organic-certified producers or collective investments.",
+    "options": [
+      "A) 32 percent",
+      "B) 65 percent",
+      "C) 195 percent",
+      "D) 49 percent"
+    ],
+    "correct": "B",
+    "explanation": "The intensity can be increased to 65 percent for young farmers or farm succession, and a further 10 percent bonus is available for organic-certified producers or collective investments."
+  },
+  {
+    "type": "true_false",
+    "question": "DiVA, id: diva2:1223690.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 20.8 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.8 Policy Framework: CAP, National Subsidies, and Digital Agriculture Strategy'."
+  },
+  {
+    "type": "true_false",
+    "question": "The DJI Matrice 300 RTK, equipped with the Micasense Altum multispectral sensor kit, has become a common sight over Hungarian fields.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.3 The Hungarian Machinery Market'."
+  },
+  {
+    "type": "true_false",
+    "question": "The **Magyar Agrar- es Elettudomanyi Egyetem (MATE)** — the Hungarian University of Agriculture and Life Sciences — is the flagship institution.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.7 Hungarian Research Institutions and Innovation'."
+  },
+  {
+    "type": "true_false",
+    "question": "When the regime changed in 1989-1990, the immediate priority was land restitution and privatisation, not technological modernisation.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.2 The State of Precision Agriculture Adoption in Hungary'."
+  },
+  {
+    "type": "true_false",
+    "question": "*6th International Conference on Sustainable Agriculture and Environment*, Konya, Turkey.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "**Fourth, water is the existential issue.** Climate change is making the Carpathian Basin drier and more variable.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.9 Lessons Learned and the Path Forward'."
+  },
+  {
+    "type": "true_false",
+    "question": "https://doi.org/10.1007/s10460-021-10244-8\n\nErdeiné Késmárki-Gally, Sz.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Only 7 percent of agricultural companies treated digital transformation as a core strategic issue, although 37 percent reported engaging with it alongside other priorities.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section '20.2 The State of Precision Agriculture Adoption in Hungary'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Geoderma Regional*, 29, e00521.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 20, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Computers and ___ in Agriculture*, 170, 105256.",
+    "correct": "Electronics",
+    "explanation": "*Computers and Electronics in Agriculture*, 170, 105256."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Mean annual precipitation ranges from about 500 mm on the central Plain to 700-800 mm in western ___",
+    "correct": "Transdanubia.",
+    "explanation": "Mean annual precipitation ranges from about 500 mm on the central Plain to 700-800 mm in western Transdanubia."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Its postgraduate programme, three semesters at 200,000 HUF per semester, has attracted significant enrolment — a sign that ___ agricultural professionals recognise the value of unmanned-aerial-vehicle competencies.",
+    "correct": "Hungarian",
+    "explanation": "Its postgraduate programme, three semesters at 200,000 HUF per semester, has attracted significant enrolment — a sign that Hungarian agricultural professionals recognise the value of unmanned-aerial-vehicle competencies."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ in agriculture -- from precision farming to farming 4.0.",
+    "correct": "Digitisation",
+    "explanation": "Digitisation in agriculture -- from precision farming to farming 4.0."
+  },
+  {
+    "type": "fill_blank",
+    "question": "**Second, education is the binding constraint.** ___ agricultural workforce is aging and under-educated.",
+    "correct": "Hungary's",
+    "explanation": "**Second, education is the binding constraint.** Hungary's agricultural workforce is aging and under-educated."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ Sajtóiroda (2023).",
+    "correct": "Agrárminisztérium",
+    "explanation": "Agrárminisztérium Sajtóiroda (2023)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ satellites provide free, open-access multispectral imagery at 10-metre resolution with a five-day revisit cycle.",
+    "correct": "Sentinel-2",
+    "explanation": "Sentinel-2 satellites provide free, open-access multispectral imagery at 10-metre resolution with a five-day revisit cycle."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ services, manufacturer training programmes, and farmer-to-farmer knowledge networks all have essential roles to play.",
+    "correct": "Extension",
+    "explanation": "Extension services, manufacturer training programmes, and farmer-to-farmer knowledge networks all have essential roles to play."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ bifurcated farm structure — large former cooperatives alongside tiny smallholdings — means that the technology is accessible to some and prohibitively expensive for others.",
+    "correct": "Hungary's",
+    "explanation": "Hungary's bifurcated farm structure — large former cooperatives alongside tiny smallholdings — means that the technology is accessible to some and prohibitively expensive for others."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Agriculture and ___*, 38, 1181--1199.",
+    "correct": "Human Values",
+    "explanation": "*Agriculture and Human Values*, 38, 1181--1199."
+  }
+]

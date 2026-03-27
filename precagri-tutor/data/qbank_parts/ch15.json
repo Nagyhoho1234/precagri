@@ -1,0 +1,230 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Yield Prediction): The ACNN-OBDLSTM hybrid model achieved _______ % accuracy in predicting brinjal price trends by integrating soil type, pH, fertility, and water-holding capacity.",
+    "options": [
+      "A) 48.8 %",
+      "B) 97.6 %",
+      "C) 292.8 %",
+      "D) 24.4 %"
+    ],
+    "correct": "B",
+    "explanation": "The ACNN-OBDLSTM hybrid model achieved 97.6% accuracy in predicting brinjal price trends by integrating soil type, pH, fertility, and water-holding capacity."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Image-Based Disease Detection): EfficientNet-b6 achieved _______ percent accuracy on sugarcane disease classification using a dataset of nearly 7,000 images.",
+    "options": [
+      "A) 186.8 percent",
+      "B) 23.3 percent",
+      "C) 93.4 percent",
+      "D) 280.2 percent"
+    ],
+    "correct": "C",
+    "explanation": "EfficientNet-b6 achieved 93.39 percent accuracy on sugarcane disease classification using a dataset of nearly 7,000 images."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Image-Based Disease Detection): Models trained on PlantVillage data have achieved classification accuracies above _______ percent in controlled settings.",
+    "options": [
+      "A) 297 percent",
+      "B) 99 percent",
+      "C) 148 percent",
+      "D) 50 percent"
+    ],
+    "correct": "B",
+    "explanation": "Models trained on PlantVillage data have achieved classification accuracies above 99 percent in controlled settings."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Knowledge Extraction and Decision Support): AI systems can automatically scan this literature, extract key findings (e.g., \"foliar application of zinc at _______ % increased wheat yield by 12% in calcareous soils\"), and organize them into searchable knowledge bases that inform decision support systems.",
+    "options": [
+      "A) 0.1 %",
+      "B) 0.4 %",
+      "C) 0.5 %",
+      "D) 0.8 %"
+    ],
+    "correct": "C",
+    "explanation": "AI systems can automatically scan this literature, extract key findings (e.g., \"foliar application of zinc at 0.5% increased wheat yield by 12% in calcareous soils\"), and organize them into searchable knowledge bases that inform decision support systems."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Yield Prediction): NASA Harvest's ARYA system, which combines satellite data with machine learning, was able to predict national-level wheat yields two to two and a half months before harvest with errors of only _______ to 15 percent.",
+    "options": [
+      "A) 2 t",
+      "B) 15 t",
+      "C) 1 t",
+      "D) 5 t"
+    ],
+    "correct": "D",
+    "explanation": "NASA Harvest's ARYA system, which combines satellite data with machine learning, was able to predict national-level wheat yields two to two and a half months before harvest with errors of only 5 to 15 percent."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Explainability and the Black-Box Problem): A CNN might classify a leaf image as \"infected with late blight\" with _______ percent confidence, but it cannot explain which visual features led to that diagnosis in terms that a farmer or agronomist can understand.",
+    "options": [
+      "A) 98 percent",
+      "B) 49 percent",
+      "C) 196 percent",
+      "D) 74 percent"
+    ],
+    "correct": "A",
+    "explanation": "A CNN might classify a leaf image as \"infected with late blight\" with 98 percent confidence, but it cannot explain which visual features led to that diagnosis in terms that a farmer or agronomist can understand."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (15.5 Disease and Pest Detection with AI): Crop diseases and pests are among the most destructive threats to agricultural production worldwide, responsible for losses estimated at _______ to 40 percent of global crop output each year.",
+    "options": [
+      "A) 5 t",
+      "B) 20 t",
+      "C) 10 t",
+      "D) 30 t"
+    ],
+    "correct": "B",
+    "explanation": "Crop diseases and pests are among the most destructive threats to agricultural production worldwide, responsible for losses estimated at 20 to 40 percent of global crop output each year."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Image-Based Disease Detection): An SVM-based system detected wheat diseases with _______ percent accuracy.",
+    "options": [
+      "A) 25 percent",
+      "B) 148 percent",
+      "C) 50 percent",
+      "D) 99 percent"
+    ],
+    "correct": "D",
+    "explanation": "An SVM-based system detected wheat diseases with 99 percent accuracy."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Image-Based Disease Detection): MobileNet and CNN architectures classified 22 distinct types of leaf diseases in grape, orange, and tomato with _______ percent accuracy.",
+    "options": [
+      "A) 48 percent",
+      "B) 288 percent",
+      "C) 96 percent",
+      "D) 144 percent"
+    ],
+    "correct": "C",
+    "explanation": "MobileNet and CNN architectures classified 22 distinct types of leaf diseases in grape, orange, and tomato with 96 percent accuracy."
+  },
+  {
+    "type": "true_false",
+    "question": "PCA can reduce this to a handful of principal components that capture the most important variation -- such as differences in chlorophyll content, water stress, and canopy structure -- without drowning the analysis in redundant information.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Unsupervised Learning'."
+  },
+  {
+    "type": "true_false",
+    "question": "Multilingual support is essential -- farmers worldwide speak thousands of languages, and most agricultural NLP tools have been developed for English.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Challenges and Limitations'."
+  },
+  {
+    "type": "true_false",
+    "question": "*International Journal of Advanced Computer Science and Applications*, 14(2).",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 15.2 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Reinforcement Learning'."
+  },
+  {
+    "type": "true_false",
+    "question": "In *Proceedings of the AAAI Conference on Artificial Intelligence*, 37(1), 322--330.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Sensors*, 21(13), 4363.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Scientific Reports*, 13(1), 2251.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*International Journal of Mathematics, Statistics, and Computer Science*, 2, 75--84.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 15.6 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Robotics and Automation'."
+  },
+  {
+    "type": "true_false",
+    "question": "The modern era began in the 2010s, when three developments converged.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section '15.1 What Is Artificial Intelligence? A Farmer-Friendly Introduction'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Frontiers in ___*, 7, 1328530.",
+    "correct": "Artificial Intelligence",
+    "explanation": "*Frontiers in Artificial Intelligence*, 7, 1328530."
+  },
+  {
+    "type": "fill_blank",
+    "question": "The carbon footprint of training large language models is also a concern; researchers at the ___ of Massachusetts estimated that training a single NLP model can emit as much as 300,000 kilograms of carbon dioxide.",
+    "correct": "University",
+    "explanation": "The carbon footprint of training large language models is also a concern; researchers at the University of Massachusetts estimated that training a single NLP model can emit as much as 300,000 kilograms of carbon dioxide."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 4(2), 104--109.",
+    "correct": "Nature Machine Intelligence",
+    "explanation": "*Nature Machine Intelligence*, 4(2), 104--109."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Applied Earth Observation and Geoinformation*, 104, 102552.",
+    "correct": "International Journal",
+    "explanation": "*International Journal of Applied Earth Observation and Geoinformation*, 104, 102552."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ adaptive models that can detect when conditions are drifting outside their training distribution, and that can update themselves with new data in real time, is a critical research frontier.",
+    "correct": "Developing",
+    "explanation": "Developing adaptive models that can detect when conditions are drifting outside their training distribution, and that can update themselves with new data in real time, is a critical research frontier."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 153, 69--80.",
+    "correct": "Agricultural Systems",
+    "explanation": "*Agricultural Systems*, 153, 69--80."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ these categories is essential for appreciating how different agricultural problems are tackled.",
+    "correct": "Understanding",
+    "explanation": "Understanding these categories is essential for appreciating how different agricultural problems are tackled."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ learning is the least commonly applied of the three families in agriculture, but it holds great promise.",
+    "correct": "Reinforcement",
+    "explanation": "Reinforcement learning is the least commonly applied of the three families in agriculture, but it holds great promise."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ learning is the subfield of artificial intelligence in which algorithms learn patterns from data and use those patterns to make predictions or decisions, without being explicitly programmed for each specific scenario.",
+    "correct": "Machine",
+    "explanation": "Machine learning is the subfield of artificial intelligence in which algorithms learn patterns from data and use those patterns to make predictions or decisions, without being explicitly programmed for each specific scenario."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___, the English mathematician, had already asked in 1950 whether machines could truly \"think,\" and the question has echoed through every subsequent decade of research.",
+    "correct": "Alan Turing",
+    "explanation": "Alan Turing, the English mathematician, had already asked in 1950 whether machines could truly \"think,\" and the question has echoed through every subsequent decade of research."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.3 Categories of Differential Correction): SBAS corrections can improve positioning accuracy to approximately _______ meter or slightly better, sufficient for basic mapping, yield monitoring, and wide-swath guidance.",
+    "options": [
+      "A) 2 m",
+      "B) 3 m",
+      "C) 2 m",
+      "D) 1 m"
+    ],
+    "correct": "D",
+    "explanation": "SBAS corrections can improve positioning accuracy to approximately 1 meter or slightly better, sufficient for basic mapping, yield monitoring, and wide-swath guidance."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.4 RTK Infrastructure): Traditional PPP required long convergence times (_______ minutes or more), but newer PPP-RTK services combine precise point positioning with regional correction data to achieve convergence times of just a few minutes and accuracy approaching that of traditional RTK.",
+    "options": [
+      "A) 5 m",
+      "B) 30 m",
+      "C) 20 m",
+      "D) 60 m"
+    ],
+    "correct": "C",
+    "explanation": "Traditional PPP required long convergence times (20 minutes or more), but newer PPP-RTK services combine precise point positioning with regional correction data to achieve convergence times of just a few minutes and accuracy approaching that of traditional RTK."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.7.2 Technologies for Indoor Positioning): **Bluetooth Low Energy (BLE)** beacons provide lower accuracy, typically _______ to 3 meters, but at very low cost and power consumption.",
+    "options": [
+      "A) 1 t",
+      "B) 1 t",
+      "C) 0 t",
+      "D) 3 t"
+    ],
+    "correct": "B",
+    "explanation": "**Bluetooth Low Energy (BLE)** beacons provide lower accuracy, typically 1 to 3 meters, but at very low cost and power consumption."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.4 RTK Infrastructure): This approach provides the highest accuracy when the rover is close to the base, but the radio range is typically limited to _______ to 15 kilometers, and terrain or obstacles can reduce coverage further.",
+    "options": [
+      "A) 5 t",
+      "B) 20 t",
+      "C) 10 t",
+      "D) 15 t"
+    ],
+    "correct": "C",
+    "explanation": "This approach provides the highest accuracy when the rover is close to the base, but the radio range is typically limited to 10 to 15 kilometers, and terrain or obstacles can reduce coverage further."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.1 Sources of GNSS Error): A standalone GNSS receiver, even one tracking multiple constellations, is subject to several sources of error that limit its positioning accuracy to roughly _______ to 5 meters under typical conditions.",
+    "options": [
+      "A) 2 t",
+      "B) 1 t",
+      "C) 9 t",
+      "D) 3 t"
+    ],
+    "correct": "D",
+    "explanation": "A standalone GNSS receiver, even one tracking multiple constellations, is subject to several sources of error that limit its positioning accuracy to roughly 3 to 5 meters under typical conditions."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.1 Sources of GNSS Error): To counteract this, many receivers are configured to ignore satellites below a certain elevation angle, typically _______ to 14 degrees above the horizon.",
+    "options": [
+      "A) 8 t",
+      "B) 4 t",
+      "C) 12 t",
+      "D) 16 t"
+    ],
+    "correct": "A",
+    "explanation": "To counteract this, many receivers are configured to ignore satellites below a certain elevation angle, typically 8 to 14 degrees above the horizon."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.4.4 Benefits of Auto-Steering): The savings depend on the width of the implement and the accuracy of the system, but reductions in overlap of _______ to 10 percent are typical when comparing auto-steering to manual operation.",
+    "options": [
+      "A) 5 t",
+      "B) 8 t",
+      "C) 15 t",
+      "D) 4 t"
+    ],
+    "correct": "A",
+    "explanation": "The savings depend on the width of the implement and the accuracy of the system, but reductions in overlap of 5 to 10 percent are typical when comparing auto-steering to manual operation."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.2.2 The GPS Constellation): Department of Defense intentionally degraded the accuracy of the public signal through a policy called Selective Availability, which introduced deliberate errors that limited civilian positioning accuracy to roughly _______ meters.",
+    "options": [
+      "A) 100 m",
+      "B) 50 m",
+      "C) 75 m",
+      "D) 25 m"
+    ],
+    "correct": "A",
+    "explanation": "Department of Defense intentionally degraded the accuracy of the public signal through a policy called Selective Availability, which introduced deliberate errors that limited civilian positioning accuracy to roughly 100 meters."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.3.5 Choosing the Right Accuracy Level): For basic field scouting, soil sampling, and area measurement, a handheld GNSS unit or smartphone with accuracy of _______ to 5 meters is entirely adequate.",
+    "options": [
+      "A) 4 t",
+      "B) 3 t",
+      "C) 6 t",
+      "D) 1 t"
+    ],
+    "correct": "B",
+    "explanation": "For basic field scouting, soil sampling, and area measurement, a handheld GNSS unit or smartphone with accuracy of 3 to 5 meters is entirely adequate."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 7 (7.2.3 GLONASS): GLONASS satellites orbit at a slightly lower altitude than GPS satellites and complete their orbits in approximately 11 hours and _______ minutes.",
+    "options": [
+      "A) 45 m",
+      "B) 11 m",
+      "C) 15 m",
+      "D) 22 m"
+    ],
+    "correct": "C",
+    "explanation": "GLONASS satellites orbit at a slightly lower altitude than GPS satellites and complete their orbits in approximately 11 hours and 15 minutes."
+  },
+  {
+    "type": "true_false",
+    "question": "A multi-constellation receiver can often see 20 or more satellites at any given time, compared to six or eight from a single system.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.2.6 Multi-Constellation Receivers'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 7.5: Comparison of manual steering versus auto-steering showing reduced overlap, uniform swath spacing, and input savings -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.4.4 Benefits of Auto-Steering'."
+  },
+  {
+    "type": "true_false",
+    "question": "UWB can achieve positioning accuracy of 10 to 30 centimeters in indoor environments, making it suitable for applications that require precise tracking.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.7.2 Technologies for Indoor Positioning'."
+  },
+  {
+    "type": "true_false",
+    "question": "Russia's Global Navigation Satellite System, known by its Russian acronym GLONASS (Globalnaya Navigazionnaya Sputnikovaya Sistema), is the second fully operational global satellite positioning system.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.2.3 GLONASS'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 7.1: Illustration showing the consequences of imprecise positioning: overlapping and skipped swaths in a field operation, contrasted with uniform coverage under accurate GNSS guidance -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.1 Why Position Matters in Agriculture'."
+  },
+  {
+    "type": "true_false",
+    "question": "In practical terms, RTK accuracy degrades by approximately 1 centimeter per 10 kilometers of baseline distance.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.3.2 The Principle of Differential Correction'."
+  },
+  {
+    "type": "true_false",
+    "question": "Each message on the ISOBUS network includes a 29-bit identifier containing the sender's address, the destination address, and a Parameter Group Number (PGN) that describes the content of the message.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.6.2 How ISOBUS Works'."
+  },
+  {
+    "type": "true_false",
+    "question": "Understanding these error sources is essential to understanding why differential correction is necessary and how it works.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.3.1 Sources of GNSS Error'."
+  },
+  {
+    "type": "true_false",
+    "question": "A third frequency, L5, at 1176.45 MHz, has been added to newer satellites.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.2.2 The GPS Constellation'."
+  },
+  {
+    "type": "true_false",
+    "question": "The most common SBAS in the United States is the Wide Area Augmentation System (WAAS), developed by the Federal Aviation Administration.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 7, section '7.3.3 Categories of Differential Correction'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ completed constellation comprises 30 satellites providing global coverage, with additional regional satellites enhancing accuracy in Asia.",
+    "correct": "BeiDou's",
+    "explanation": "BeiDou's completed constellation comprises 30 satellites providing global coverage, with additional regional satellites enhancing accuracy in Asia."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ and Electronics in Agriculture 36(2-3):113-132.",
+    "correct": "Computers",
+    "explanation": "Computers and Electronics in Agriculture 36(2-3):113-132."
+  },
+  {
+    "type": "fill_blank",
+    "question": "In the case of ___ (GNSS), those objects are satellites orbiting the Earth at an altitude of roughly 20,000 kilometers.",
+    "correct": "Global Navigation Satellite Systems",
+    "explanation": "In the case of Global Navigation Satellite Systems (GNSS), those objects are satellites orbiting the Earth at an altitude of roughly 20,000 kilometers."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ means some areas receive a double dose of nitrogen, wasting money and increasing the risk of nutrient runoff into waterways.",
+    "correct": "Overlap",
+    "explanation": "Overlap means some areas receive a double dose of nitrogen, wasting money and increasing the risk of nutrient runoff into waterways."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 327(5967):828-831.",
+    "correct": "Science",
+    "explanation": "Science 327(5967):828-831."
+  },
+  {
+    "type": "fill_blank",
+    "question": "ASABE ___ 28:1-67.",
+    "correct": "Distinguished Lecture Series",
+    "explanation": "ASABE Distinguished Lecture Series 28:1-67."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ the wavelength of the L1 GPS carrier frequency is only about 19 centimeters, the distance resolution is correspondingly fine.",
+    "correct": "Because",
+    "explanation": "Because the wavelength of the L1 GPS carrier frequency is only about 19 centimeters, the distance resolution is correspondingly fine."
+  },
+  {
+    "type": "fill_blank",
+    "question": "One of the most user-visible benefits of ISOBUS is the ___ (UT), a standardized in-cab display that can control any ISOBUS-compatible implement.",
+    "correct": "Universal Terminal",
+    "explanation": "One of the most user-visible benefits of ISOBUS is the Universal Terminal (UT), a standardized in-cab display that can control any ISOBUS-compatible implement."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ and machinery for agriculture and forestry: Test procedures for positioning and guidance systems in agriculture, Part 2.",
+    "correct": "Tractors",
+    "explanation": "Tractors and machinery for agriculture and forestry: Test procedures for positioning and guidance systems in agriculture, Part 2."
+  },
+  {
+    "type": "fill_blank",
+    "question": "ISO 11783: ___ and its implementation.",
+    "correct": "Standard",
+    "explanation": "ISO 11783: Standard and its implementation."
+  }
+]

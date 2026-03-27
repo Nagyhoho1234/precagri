@@ -1,0 +1,122 @@
+[
+  {
+    "type": "true_false",
+    "question": "Some manufacturers have been reluctant to open their systems fully, viewing proprietary data ecosystems as a competitive advantage.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section '14.8 Open Data and Interoperability Standards (ISOBUS, ADAPT)'."
+  },
+  {
+    "type": "true_false",
+    "question": "In response to these concerns, the American Farm Bureau Federation in 2015 released the Privacy and Security Principles for Farm Data, a voluntary framework outlining how agricultural technology providers should handle farmer data.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section '14.7 Data Sharing, Privacy, and Ownership'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 14.6 -->\n\nAgGateway, the organization behind ADAPT, is a non-profit consortium of businesses serving the agriculture industry.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section '14.8 Open Data and Interoperability Standards (ISOBUS, ADAPT)'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 14.4 -->\n\nDespite these advances, FMIS adoption faces persistent challenges.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section '14.6 Farm Management Information Systems (FMIS)'."
+  },
+  {
+    "type": "true_false",
+    "question": "Precision Agriculture 18:823--842.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "While the program is voluntary and lacks enforcement mechanisms, it represents an important step toward establishing norms of data stewardship in agriculture.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section '14.7 Data Sharing, Privacy, and Ownership'."
+  },
+  {
+    "type": "true_false",
+    "question": "Communications in Soil Science and Plant Analysis 36:2759--2781.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Sound agronomic interpretation is essential to avoid drawing misleading conclusions from spatial analysis.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section '14.5 Spatial Data Integration and GIS Workflows'."
+  },
+  {
+    "type": "true_false",
+    "question": "The value of the data increases when it is aggregated: a single farm's yield history is useful to that farmer, but the combined yield histories of thousands of farms in a region can reveal patterns and train models that benefit everyone.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section '14.7 Data Sharing, Privacy, and Ownership'."
+  },
+  {
+    "type": "true_false",
+    "question": "Agronomy Journal 102:71--84.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 14, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ how that pipeline works, where it can fail, and how to maintain it is an essential competency for anyone involved in modern crop production.",
+    "correct": "Understanding",
+    "explanation": "Understanding how that pipeline works, where it can fail, and how to maintain it is an essential competency for anyone involved in modern crop production."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ systems worldwide were estimated to be producing on the order of several zettabytes of data per year by the mid-2020s, a figure that continues to climb as sensor density increases and connectivity improves.",
+    "correct": "Agricultural",
+    "explanation": "Agricultural systems worldwide were estimated to be producing on the order of several zettabytes of data per year by the mid-2020s, a figure that continues to climb as sensor density increases and connectivity improves."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 14.2 -->\n\n___ cloud storage also introduces new concerns.",
+    "correct": "However,",
+    "explanation": "<!-- FIGURE 14.2 -->\n\nHowever, cloud storage also introduces new concerns."
+  },
+  {
+    "type": "fill_blank",
+    "question": "The most important interoperability standard in agricultural equipment is ISO 11783, universally known as ___",
+    "correct": "ISOBUS.",
+    "explanation": "The most important interoperability standard in agricultural equipment is ISO 11783, universally known as ISOBUS."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ worry that their data could be sold to third parties, used by competitors to gain a market advantage, or exploited by agribusinesses to negotiate more favorable terms.",
+    "correct": "Farmers",
+    "explanation": "Farmers worry that their data could be sold to third parties, used by competitors to gain a market advantage, or exploited by agribusinesses to negotiate more favorable terms."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 6:7--23.",
+    "correct": "Precision Agriculture",
+    "explanation": "Precision Agriculture 6:7--23."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 114:358--371.",
+    "correct": "Biosystems Engineering",
+    "explanation": "Biosystems Engineering 114:358--371."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ this vision will require continued progress on technical standards, but equally important will be the development of governance frameworks, business models, and cultural norms that support open, trustworthy data exchange.",
+    "correct": "Achieving",
+    "explanation": "Achieving this vision will require continued progress on technical standards, but equally important will be the development of governance frameworks, business models, and cultural norms that support open, trustworthy data exchange."
+  },
+  {
+    "type": "fill_blank",
+    "question": "The ISO 11783 standard, commonly known as ___ establishes a common communication protocol for agricultural equipment.",
+    "correct": "ISOBUS,",
+    "explanation": "The ISO 11783 standard, commonly known as ISOBUS, establishes a common communication protocol for agricultural equipment."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ around 2012, major equipment manufacturers began selling tractors and combines with built-in cellular modems, enabling the wireless transfer of machine and agronomic data to remote servers.",
+    "correct": "Beginning",
+    "explanation": "Beginning around 2012, major equipment manufacturers began selling tractors and combines with built-in cellular modems, enabling the wireless transfer of machine and agronomic data to remote servers."
+  }
+]

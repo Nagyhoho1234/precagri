@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.2.1 The Landsat Legacy): Landsat 8, launched in 2013, carries the Operational Land Imager (OLI) with eleven spectral bands and spatial resolution of _______ meters in the multispectral bands and 15 meters in the panchromatic band.",
+    "options": [
+      "A) 90 m",
+      "B) 15 m",
+      "C) 22 m",
+      "D) 30 m"
+    ],
+    "correct": "D",
+    "explanation": "Landsat 8, launched in 2013, carries the Operational Land Imager (OLI) with eleven spectral bands and spatial resolution of 30 meters in the multispectral bands and 15 meters in the panchromatic band."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.2.4 High-Resolution Commercial Satellites): <!-- FIGURE 4.3: Comparison of spatial resolution across major satellite platforms -- Landsat (_______ m), Sentinel-2 (10 m), Planet (3 m), and WorldView-3 (0.31 m) -- showing the same agricultural landscape at each resolution -->",
+    "options": [
+      "A) 45 m",
+      "B) 15 m",
+      "C) 60 m",
+      "D) 30 m"
+    ],
+    "correct": "D",
+    "explanation": "<!-- FIGURE 4.3: Comparison of spatial resolution across major satellite platforms -- Landsat (30 m), Sentinel-2 (10 m), Planet (3 m), and WorldView-3 (0.31 m) -- showing the same agricultural landscape at each resolution -->"
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.1.1 A Sea of Radiation): The near-infrared (NIR) region extends from _______ to about 1300 nm, invisible to us but rich in information about plant cell structure.",
+    "options": [
+      "A) 1400 t",
+      "B) 175 t",
+      "C) 1050 t",
+      "D) 700 t"
+    ],
+    "correct": "D",
+    "explanation": "The near-infrared (NIR) region extends from 700 to about 1300 nm, invisible to us but rich in information about plant cell structure."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.3.4 Regulatory Considerations and Practical Constraints): In the United States, the Federal Aviation Administration (FAA) established rules for commercial drone operations in 2016, requiring operators to hold a Remote Pilot Certificate and to fly below _______ meters (400 feet) altitude, within visual line of sight, and during daylight hours.",
+    "options": [
+      "A) 180 m",
+      "B) 120 m",
+      "C) 90 m",
+      "D) 360 m"
+    ],
+    "correct": "B",
+    "explanation": "In the United States, the Federal Aviation Administration (FAA) established rules for commercial drone operations in 2016, requiring operators to hold a Remote Pilot Certificate and to fly below 120 meters (400 feet) altitude, within visual line of sight, and during daylight hours."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.1.2 How Plants Shape Light): Reflectance rises steeply -- a transition known as the \"red edge.\" In the NIR region, reflectance from a healthy leaf can exceed _______ percent.",
+    "options": [
+      "A) 100 percent",
+      "B) 50 percent",
+      "C) 25 percent",
+      "D) 75 percent"
+    ],
+    "correct": "B",
+    "explanation": "Reflectance rises steeply -- a transition known as the \"red edge.\" In the NIR region, reflectance from a healthy leaf can exceed 50 percent."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.3.2 Platform Types: Fixed-Wing and Multirotor): Their flight endurance is shorter (typically _______ to 40 minutes), limiting the area they can cover in one sortie to roughly _______ to 50 hectares depending on altitude and flight speed.",
+    "options": [
+      "A) 60 t",
+      "B) 20 t",
+      "C) 40 t",
+      "D) 15 t"
+    ],
+    "correct": "B",
+    "explanation": "Their flight endurance is shorter (typically 20 to 40 minutes), limiting the area they can cover in one sortie to roughly 20 to 50 hectares depending on altitude and flight speed."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.3.2 Platform Types: Fixed-Wing and Multirotor): They can cover hundreds of hectares in a single flight, staying aloft for _______ minutes to over an hour on battery power, and they fly at higher speeds than multirotors.",
+    "options": [
+      "A) 22 m",
+      "B) 90 m",
+      "C) 45 m",
+      "D) 135 m"
+    ],
+    "correct": "C",
+    "explanation": "They can cover hundreds of hectares in a single flight, staying aloft for 45 minutes to over an hour on battery power, and they fly at higher speeds than multirotors."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.3.3 Sensor Payloads): Thermal imagery from drones provides much finer spatial resolution than satellite-based thermal data (which typically has resolution of _______ to 100 meters).",
+    "options": [
+      "A) 60 t",
+      "B) 30 t",
+      "C) 90 t",
+      "D) 120 t"
+    ],
+    "correct": "A",
+    "explanation": "Thermal imagery from drones provides much finer spatial resolution than satellite-based thermal data (which typically has resolution of 60 to 100 meters)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.5.2 Thermal Sensing Platforms): Satellite-based thermal data is available from Landsat 8/9 (with 100-meter thermal resolution resampled to _______ meters), ASTER (90-meter thermal resolution), and various MODIS products.",
+    "options": [
+      "A) 45 m",
+      "B) 30 m",
+      "C) 60 m",
+      "D) 8 m"
+    ],
+    "correct": "B",
+    "explanation": "Satellite-based thermal data is available from Landsat 8/9 (with 100-meter thermal resolution resampled to 30 meters), ASTER (90-meter thermal resolution), and various MODIS products."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 4 (4.7.1 Nitrogen Management): In winter wheat, corn, rice, and cotton, in-season nitrogen management guided by remote sensing has been shown to reduce fertilizer use by _______ to 20 percent while maintaining or even increasing yield, because nitrogen is redirected from over-supplied areas to deficient ones.",
+    "options": [
+      "A) 8 t",
+      "B) 20 t",
+      "C) 10 t",
+      "D) 2 t"
+    ],
+    "correct": "C",
+    "explanation": "In winter wheat, corn, rice, and cotton, in-season nitrogen management guided by remote sensing has been shown to reduce fertilizer use by 10 to 20 percent while maintaining or even increasing yield, because nitrogen is redirected from over-supplied areas to deficient ones."
+  },
+  {
+    "type": "true_false",
+    "question": "*Remote Sensing of Environment*, 55, 95--107.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Precision Agriculture*, 5, 477--508.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Its formula is straightforward:\n\nNDVI = (NIR - RED) / (NIR + RED)\n\nValues range from -1.0 to +1.0.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.4.2 Normalized Difference Vegetation Index (NDVI)'."
+  },
+  {
+    "type": "true_false",
+    "question": "More than 150 vegetation indices have been developed, each with its own strengths and intended applications.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.4.1 The Logic of Indices'."
+  },
+  {
+    "type": "true_false",
+    "question": "Agricultural drones come in two primary configurations.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.3.2 Platform Types: Fixed-Wing and Multirotor'."
+  },
+  {
+    "type": "true_false",
+    "question": "Their disadvantage is that they require a runway or catapult for launch and cannot hover in place.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.3.2 Platform Types: Fixed-Wing and Multirotor'."
+  },
+  {
+    "type": "true_false",
+    "question": "*International Journal of Remote Sensing*, 25(23), 5403--5413.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "The visible region spans wavelengths of approximately 400 to 700 nanometers (nm) and contains the colors the human eye can perceive: blue (400--500 nm), green (500--600 nm), and red (600--700 nm).",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.1.1 A Sea of Radiation'."
+  },
+  {
+    "type": "true_false",
+    "question": "Vegetation indices, particularly NDVI, measured at key growth stages are correlated with final grain yield in cereals, oilseeds, and other crops.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.7.5 Yield Estimation and Forecasting'."
+  },
+  {
+    "type": "true_false",
+    "question": "Sentinel-2, a pair of identical satellites launched in 2015 and 2017, provides multispectral imagery in 13 bands at spatial resolutions of 10, 20, and 60 meters, with a combined revisit time of five days at the equator (and even more frequent coverage at higher latitudes).",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 4, section '4.2.2 The Sentinel Revolution'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 92, 261--268.",
+    "correct": "Agronomy Journal",
+    "explanation": "*Agronomy Journal*, 92, 261--268."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Environment*, 225, 127--147.",
+    "correct": "Remote Sensing",
+    "explanation": "*Remote Sensing of Environment*, 225, 127--147."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A newer approach to Earth observation comes from ___ (now simply Planet), a commercial company that operates a constellation of more than 200 small satellites (\"Doves\") providing daily imaging of the Earth's entire landmass at approximately 3-meter spatial resolution.",
+    "correct": "Planet Labs",
+    "explanation": "A newer approach to Earth observation comes from Planet Labs (now simply Planet), a commercial company that operates a constellation of more than 200 small satellites (\"Doves\") providing daily imaging of the Earth's entire landmass at approximately 3-meter spatial resolution."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 4.7: ___ workflow from raw satellite or drone imagery through pre-processing, index calculation, management zone delineation, and prescription map generation for variable-rate application -->",
+    "correct": "Schematic",
+    "explanation": "<!-- FIGURE 4.7: Schematic workflow from raw satellite or drone imagery through pre-processing, index calculation, management zone delineation, and prescription map generation for variable-rate application -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ aerial vehicles, commonly known as drones, have introduced a fundamentally new capability in agricultural remote sensing.",
+    "correct": "Unmanned",
+    "explanation": "Unmanned aerial vehicles, commonly known as drones, have introduced a fundamentally new capability in agricultural remote sensing."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ methods, particularly kriging, have become important tools for managing this uncertainty.",
+    "correct": "Geostatistical",
+    "explanation": "Geostatistical methods, particularly kriging, have become important tools for managing this uncertainty."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 12(22), 3783.",
+    "correct": "Remote Sensing",
+    "explanation": "*Remote Sensing*, 12(22), 3783."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ herbicide application guided by weed maps can reduce herbicide use by 20 percent or more, with corresponding economic and environmental benefits.",
+    "correct": "Site-specific",
+    "explanation": "Site-specific herbicide application guided by weed maps can reduce herbicide use by 20 percent or more, with corresponding economic and environmental benefits."
+  },
+  {
+    "type": "fill_blank",
+    "question": "This relationship between water status and canopy temperature was formalized in the ___ (CWSI), developed by Idso, Jackson, and their colleagues in the early 1980s.",
+    "correct": "Crop Water Stress Index",
+    "explanation": "This relationship between water status and canopy temperature was formalized in the Crop Water Stress Index (CWSI), developed by Idso, Jackson, and their colleagues in the early 1980s."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Remote Sensing*, 20(14), 2741--2759.",
+    "correct": "International Journal",
+    "explanation": "*International Journal of Remote Sensing*, 20(14), 2741--2759."
+  }
+]

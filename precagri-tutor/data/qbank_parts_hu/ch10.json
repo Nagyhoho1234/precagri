@@ -1,0 +1,218 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.3.3 Geostatisztikai megközelítések a tápanyag-térképezésben): A variogram-elemzés feltárta, hogy a kálium és a magnézium térbeli korrelációs hatótávolsága mintegy _______ méter, míg a foszfor hosszabb, körülbelül 255 méteres hatótávolsággal rendelkezett, de nagy nugget-varianciával, ami jelentős, a mintavételi intervallum alatti rövid távú változékonyságra utalt.",
+    "options": [
+      "A) 390 m",
+      "B) 32 m",
+      "C) 130 m",
+      "D) 98 m"
+    ],
+    "correct": "C",
+    "explanation": "A variogram-elemzés feltárta, hogy a kálium és a magnézium térbeli korrelációs hatótávolsága mintegy 130 méter, míg a foszfor hosszabb, körülbelül 255 méteres hatótávolsággal rendelkezett, de nagy nugget-varianciával, ami jelentős, a mintavételi intervallum alatti rövid távú változékonyságra utalt."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.3.3 Geostatisztikai megközelítések a tápanyag-térképezésben): Amikor az adatkészletet 230-ról _______ mintára ritkították, a krigelt térképek még elfogadhatóak voltak a gazdálkodási döntésekhez.",
+    "options": [
+      "A) 136 m",
+      "B) 91 m",
+      "C) 273 m",
+      "D) 182 m"
+    ],
+    "correct": "B",
+    "explanation": "Amikor az adatkészletet 230-ról 91 mintára ritkították, a krigelt térképek még elfogadhatóak voltak a gazdálkodási döntésekhez."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.1.1 Talajképződés és alapkőzet): A Mississippi folyó közelében, Iowa keleti részén a lösz akár _______ méter vastag is lehet; keletebbre, Indianában viszont mindössze 30--45 centiméter.",
+    "options": [
+      "A) 45 m",
+      "B) 30 m",
+      "C) 22 m",
+      "D) 60 m"
+    ],
+    "correct": "B",
+    "explanation": "A Mississippi folyó közelében, Iowa keleti részén a lösz akár 30 méter vastag is lehet; keletebbre, Indianában viszont mindössze 30--45 centiméter."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.7.2 Ipari melléktermékek a cukornád-rendszerekben): A vinasz káliumot és némi nitrogént szolgáltat, átlagosan köbméterenként _______ kg K2O-t és 0,36 kg nitrogént.",
+    "options": [
+      "A) 1 kg",
+      "B) 0 kg",
+      "C) 3 kg",
+      "D) 2 kg"
+    ],
+    "correct": "D",
+    "explanation": "A vinasz káliumot és némi nitrogént szolgáltat, átlagosan köbméterenként 2 kg K2O-t és 0,36 kg nitrogént."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.3.3 Geostatisztikai megközelítések a tápanyag-térképezésben): _______ mintára való további ritkítás esetén viszont a térképek megbízhatatlanná váltak -- a káliumkijuttatást leginkább igénylő területek többé nem voltak azonosíthatók.",
+    "options": [
+      "A) 56 m",
+      "B) 84 m",
+      "C) 28 m",
+      "D) 112 m"
+    ],
+    "correct": "A",
+    "explanation": "56 mintára való további ritkítás esetén viszont a térképek megbízhatatlanná váltak -- a káliumkijuttatást leginkább igénylő területek többé nem voltak azonosíthatók."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.5.2 Változó dózisú foszfor- és káliumkijuttatás): Hasonlóképpen, a káliumtérképek egyértelműen kirajzolt területeket mutattak a délnyugati és északkeleti részeken, ahol a koncentráció _______ mg/liter alatt volt és pótlólagos kijuttatást igényelt, míg a tábla többi része nem.",
+    "options": [
+      "A) 172 m",
+      "B) 58 m",
+      "C) 29 m",
+      "D) 115 m"
+    ],
+    "correct": "D",
+    "explanation": "Hasonlóképpen, a káliumtérképek egyértelműen kirajzolt területeket mutattak a délnyugati és északkeleti részeken, ahol a koncentráció 115 mg/liter alatt volt és pótlólagos kijuttatást igényelt, míg a tábla többi része nem."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (References): (2014) 'Impacts of variable-rate fertilizer application on environmental sustainability', *Proceedings of the _______ th International Conference on Precision Agriculture*.",
+    "options": [
+      "A) 18 t",
+      "B) 3 t",
+      "C) 12 t",
+      "D) 9 t"
+    ],
+    "correct": "C",
+    "explanation": "(2014) 'Impacts of variable-rate fertilizer application on environmental sustainability', *Proceedings of the 12th International Conference on Precision Agriculture*."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.3.3 Geostatisztikai megközelítések a tápanyag-térképezésben): Egy 23 hektáros táblán a berkshire-i Yattendon birtokon (Anglia) a kutatók _______ méteres rácshálóban, rövidebb transzektekkel kiegészítve vettek mintát, összesen 2_______ mintát gyűjtve.",
+    "options": [
+      "A) 30 m",
+      "B) 45 m",
+      "C) 15 m",
+      "D) 22 m"
+    ],
+    "correct": "A",
+    "explanation": "Egy 23 hektáros táblán a berkshire-i Yattendon birtokon (Anglia) a kutatók 30 méteres rácshálóban, rövidebb transzektekkel kiegészítve vettek mintát, összesen 230 mintát gyűjtve."
+  },
+  {
+    "type": "true_false",
+    "question": "(2018) 'Soil variability and fertility management', in D.K.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "15--250 hektáros táblákon jellemzően három-öt zóna elegendő.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.3.2 Zóna alapú mintavétel'."
+  },
+  {
+    "type": "true_false",
+    "question": "(1995) 'Field soil sampling density for variable rate fertilization', *Journal of Production Agriculture*, 8, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A korábban tárgyalt yattendoni esettanulmányból a foszfor krigelt térképei azt mutatták, hogy a tábla nyugati harmadában az értékek a kritikus küszöbérték (2-es index) alatt voltak, míg a többi rész megfelelő szinteket mutatott.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.5.2 Változó dózisú foszfor- és káliumkijuttatás'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 10.7: Conceptual diagram of nutrient loss pathways (leaching, runoff, volatilization, denitrification) and how precision management reduces each -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.8.3 A fenntarthatóság tágabb képe'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 10.6: Precision manure application system with NIR nutrient sensor and GPS-guided rate control -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.7.2 Ipari melléktermékek a cukornád-rendszerekben'."
+  },
+  {
+    "type": "true_false",
+    "question": "A szűrőpogácsa foszforban gazdag (1,2--1,8 százalék), amelynek mintegy fele közvetlenül elérhető, és jelentős mennyiségű kalciumot és mikroelemeket is tartalmaz.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.7.2 Ipari melléktermékek a cukornád-rendszerekben'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2002) 'Site-specific nutrient management for intensive rice cropping systems in Asia', *Field Crops Research*, 74, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Egy korszakos tanulmányban a szenzor alapú változó dózisú nitrogénkijuttatás búzában több mint 15 százalékkal javította a nitrogén-hasznosulási hatékonyságot az egységes kijuttatáshoz képest.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.4.2 Szenzor alapú szezonközi nitrogén-gazdálkodás'."
+  },
+  {
+    "type": "true_false",
+    "question": "Kukoricában a szenzor alapú gazdálkodás egyszerre növelte a hozamot és mintegy 8 százalékkal csökkentette az összes nitrogénfelhasználást.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.4.2 Szenzor alapú szezonközi nitrogén-gazdálkodás'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2005) 'The contribution of commercial fertilizer nutrients to food production', *___*, 97, pp.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2005) 'The contribution of commercial fertilizer nutrients to food production', *Agronomy Journal*, 97, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Perceived importance of precision farming technologies in improving phosphorus and potassium efficiency in cotton production', *___*, 8, pp.",
+    "correct": "Precision Agriculture",
+    "explanation": "(2007) 'Perceived importance of precision farming technologies in improving phosphorus and potassium efficiency in cotton production', *Precision Agriculture*, 8, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 10.4: ___ phosphorus and potassium prescription maps derived from soil test data, showing zones of build, maintain, and reduce application -->",
+    "correct": "Variable-rate",
+    "explanation": "<!-- FIGURE 10.4: Variable-rate phosphorus and potassium prescription maps derived from soil test data, showing zones of build, maintain, and reduce application -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ szerint 2150-re a világ szántóterületeinek fele valamilyen sókorlátozással küzdhet a növénytermesztés szempontjából, ami aláhúzza e változékonyság megfigyelésének és kezelésének fontosságát.",
+    "correct": "Becslések",
+    "explanation": "Becslések szerint 2150-re a világ szántóterületeinek fele valamilyen sókorlátozással küzdhet a növénytermesztés szempontjából, ami aláhúzza e változékonyság megfigyelésének és kezelésének fontosságát."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 10.3: ___ of sensor-based in-season nitrogen management, showing ground-based optical sensors reading crop reflectance and adjusting fertilizer rate in real time -->",
+    "correct": "Schematic",
+    "explanation": "<!-- FIGURE 10.3: Schematic of sensor-based in-season nitrogen management, showing ground-based optical sensors reading crop reflectance and adjusting fertilizer rate in real time -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2016) 'Economic and environmental effects of sensor-based variable-rate nitrogen management', *Journal of ___*, 121, pp.",
+    "correct": "Cleaner Production",
+    "explanation": "(2016) 'Economic and environmental effects of sensor-based variable-rate nitrogen management', *Journal of Cleaner Production*, 121, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2005) 'Modelling the effects of variable-rate and uniform-rate fertilizer applications on phosphorus transport', *Journal of ___*, 34, pp.",
+    "correct": "Environmental Quality",
+    "explanation": "(2005) 'Modelling the effects of variable-rate and uniform-rate fertilizer applications on phosphorus transport', *Journal of Environmental Quality*, 34, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 10.1: ___ of grid sampling strategies -- random, systematic, staggered-start, and systematic unaligned -- with the resulting nutrient maps at different densities -->",
+    "correct": "Comparison",
+    "explanation": "<!-- FIGURE 10.1: Comparison of grid sampling strategies -- random, systematic, staggered-start, and systematic unaligned -- with the resulting nutrient maps at different densities -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Economically optimal nitrogen rate reduces soil residual nitrate', *Journal of ___*, 36, pp.",
+    "correct": "Environmental Quality",
+    "explanation": "(2007) 'Economically optimal nitrogen rate reduces soil residual nitrate', *Journal of Environmental Quality*, 36, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2002) 'Improving nitrogen use efficiency in cereal grain production with optical sensing and variable rate application', *___*, 94, pp.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2002) 'Improving nitrogen use efficiency in cereal grain production with optical sensing and variable rate application', *Agronomy Journal*, 94, pp."
+  }
+]

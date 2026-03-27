@@ -1,0 +1,170 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 11 (11.1 The Concept of Variable Rate Application): A spinner-disc dry fertilizer spreader, with its wide and overlapping throw pattern, may only be able to change rates meaningfully at resolutions of _______ metres or more.",
+    "options": [
+      "A) 90 m",
+      "B) 22 m",
+      "C) 45 m",
+      "D) 30 m"
+    ],
+    "correct": "D",
+    "explanation": "A spinner-disc dry fertilizer spreader, with its wide and overlapping throw pattern, may only be able to change rates meaningfully at resolutions of 30 metres or more."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 11 (11.5 Variable Rate Spraying and Weed Management): The chemical savings from such targeted application can be enormous -- studies have shown reductions in herbicide use of _______ to 90 per cent in fields with patchy weed distributions.",
+    "options": [
+      "A) 30 t",
+      "B) 45 t",
+      "C) 60 t",
+      "D) 120 t"
+    ],
+    "correct": "C",
+    "explanation": "The chemical savings from such targeted application can be enormous -- studies have shown reductions in herbicide use of 60 to 90 per cent in fields with patchy weed distributions."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 11 (Agronomic Evaluation): Sensor-based VRT nitrogen systems have consistently shown improvements in nitrogen use efficiency of _______ to 20 per cent relative to uniform applications, with the magnitude of improvement depending on the degree of within-field variability.",
+    "options": [
+      "A) 30 t",
+      "B) 15 t",
+      "C) 10 t",
+      "D) 2 t"
+    ],
+    "correct": "C",
+    "explanation": "Sensor-based VRT nitrogen systems have consistently shown improvements in nitrogen use efficiency of 10 to 20 per cent relative to uniform applications, with the magnitude of improvement depending on the degree of within-field variability."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 11 (Phosphorus, Potassium, and Lime): Grid sampling at intervals of _______ to 1 hectare provides a direct measurement of nutrient status at each grid cell.",
+    "options": [
+      "A) 0.2 t",
+      "B) 0.8 t",
+      "C) 0.4 t",
+      "D) 0.6 t"
+    ],
+    "correct": "C",
+    "explanation": "Grid sampling at intervals of 0.4 to 1 hectare provides a direct measurement of nutrient status at each grid cell."
+  },
+  {
+    "type": "true_false",
+    "question": "If precision agriculture is the philosophy of managing spatial and temporal variability, then VRT is the mechanism that translates that philosophy into physical action on the ground.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section 'Chapter 11: Variable Rate Technology'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 11.4 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section 'Nitrogen'."
+  },
+  {
+    "type": "true_false",
+    "question": "Together, these technologies ensure that the seeds delivered by a variable-rate prescription actually establish uniformly, which is a prerequisite for realising the agronomic benefit of VRS.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section '11.3 Variable Rate Seeding'."
+  },
+  {
+    "type": "true_false",
+    "question": "A field where the variable-rate prescription reduces total nitrogen by 10 per cent without reducing yield, for example, may save enough in fertiliser cost to cover the annual cost of the sensing system and data processing.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section 'Economic Evaluation'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agronomy Journal* 102:71--84.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Critical information such as ground speed and position is sent at high frequency -- typically ten times per second -- while less urgent data may be sent once per second or less.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section 'ISOBUS: The Universal Language'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 11.7 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section 'From Zones to Rates'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Transactions of the ASABE* 51(2):385--390.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "The key components of this chain are the GNSS receiver, the task controller, the rate controller or electronic control unit (ECU), and the actuators.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section '11.8 Equipment, Controllers, and ISOBUS'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agronomy Journal* 103:1683--1691.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 11, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "ISO 11783: ___ and machinery for agriculture and forestry -- Serial control and communications data network.",
+    "correct": "Tractors",
+    "explanation": "ISO 11783: Tractors and machinery for agriculture and forestry -- Serial control and communications data network."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Communications in ___ and Plant Analysis* 36:2759--2781.",
+    "correct": "Soil Science",
+    "explanation": "*Communications in Soil Science and Plant Analysis* 36:2759--2781."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ use efficiency is another important metric.",
+    "correct": "Nutrient",
+    "explanation": "Nutrient use efficiency is another important metric."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ formally known as ISO 11783, is the international standard for serial control and communications data networks on tractors and agricultural implements.",
+    "correct": "ISOBUS,",
+    "explanation": "ISOBUS, formally known as ISO 11783, is the international standard for serial control and communications data networks on tractors and agricultural implements."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___* 94:815--820.",
+    "correct": "Agronomy Journal",
+    "explanation": "*Agronomy Journal* 94:815--820."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___* 95:352--364.",
+    "correct": "Agronomy Journal",
+    "explanation": "*Agronomy Journal* 95:352--364."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Computers and ___ in Agriculture* 46:11--43.",
+    "correct": "Electronics",
+    "explanation": "*Computers and Electronics in Agriculture* 46:11--43."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___* 102:85--95.",
+    "correct": "Agronomy Journal",
+    "explanation": "*Agronomy Journal* 102:85--95."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___* 91:357--363.",
+    "correct": "Agronomy Journal",
+    "explanation": "*Agronomy Journal* 91:357--363."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___* 6(12).",
+    "correct": "Field Facts",
+    "explanation": "*Field Facts* 6(12)."
+  }
+]

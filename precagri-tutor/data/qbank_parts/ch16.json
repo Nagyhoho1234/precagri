@@ -1,0 +1,158 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 16 (References): (2003) 'Precision farming or convenience agriculture', in *Proceedings of the _______ th Australian Agronomy Conference*, Australian Society of Agronomy, Geelong.",
+    "options": [
+      "A) 6 t",
+      "B) 33 t",
+      "C) 11 t",
+      "D) 8 t"
+    ],
+    "correct": "C",
+    "explanation": "(2003) 'Precision farming or convenience agriculture', in *Proceedings of the 11th Australian Agronomy Conference*, Australian Society of Agronomy, Geelong."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 16 (References): (2005) 'Whole-of-vineyard experimentation: an improved basis for knowledge generation and decision making', in *Proceedings of the _______ th Australian Wine Industry Technical Conference*, Australian Wine Industry Technical Conference Inc., Adelaide.",
+    "options": [
+      "A) 6 t",
+      "B) 24 t",
+      "C) 12 t",
+      "D) 9 t"
+    ],
+    "correct": "C",
+    "explanation": "(2005) 'Whole-of-vineyard experimentation: an improved basis for knowledge generation and decision making', in *Proceedings of the 12th Australian Wine Industry Technical Conference*, Australian Wine Industry Technical Conference Inc., Adelaide."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 16 (16.3 Crop Growth Models as Decision Tools): Studies in Missouri confirmed that sensor-based nitrogen management reduced applied nitrogen by approximately _______ percent beyond what was removed in the grain, simultaneously improving profitability and reducing environmental risk.",
+    "options": [
+      "A) 50 percent",
+      "B) 38 percent",
+      "C) 25 percent",
+      "D) 75 percent"
+    ],
+    "correct": "C",
+    "explanation": "Studies in Missouri confirmed that sensor-based nitrogen management reduced applied nitrogen by approximately 25 percent beyond what was removed in the grain, simultaneously improving profitability and reducing environmental risk."
+  },
+  {
+    "type": "true_false",
+    "question": "(2005) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, 11--43.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "In the 1990s and 2000s, precision agriculture data management was dominated by desktop geographic information systems such as ESRI's ArcGIS, supplemented by specialized software from equipment manufacturers.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section '16.6 Commercial Farm Management Platforms'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 16.7 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section '16.7 Integrating AI into Decision Support'."
+  },
+  {
+    "type": "true_false",
+    "question": "AquaCrop uses canopy cover rather than leaf area index as its primary state variable, which reduces the number of parameters that must be calibrated.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section '16.3 Crop Growth Models as Decision Tools'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2007) 'Establishing management classes for broadacre agricultural production', *Agronomy Journal*, 99, 1366--76.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2011) 'Adoption of variable rate fertiliser application in the Australian grains industry: status, issues and prospects', *Precision Agriculture*, 13, 181--99.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 16.4 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section '16.4 On-Farm Experimentation and Strip Trials'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2011) 'Innovation and productivity in dryland agriculture: a return-risk analysis for Australia', *Journal of Agricultural Science*, 149, 77--89.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2018) 'On-farm replicated strip trials', in D.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2000) 'Economic optimality of input application rates in precision farming', *Precision Agriculture*, 2, 71--101.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 16, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2009) 'AquaCrop -- the FAO crop model to simulate yield response to water', *___*, 101, 426--37.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2009) 'AquaCrop -- the FAO crop model to simulate yield response to water', *Agronomy Journal*, 101, 426--37."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(1997) 'Methods of on-farm experimentation using precision agriculture technology', in *Proceedings of the ___ on Precision Agriculture*, BIOS Scientific Publishers, Warwick, UK.",
+    "correct": "First European Conference",
+    "explanation": "(1997) 'Methods of on-farm experimentation using precision agriculture technology', in *Proceedings of the First European Conference on Precision Agriculture*, BIOS Scientific Publishers, Warwick, UK."
+  },
+  {
+    "type": "fill_blank",
+    "question": "**AquaCrop**, developed by the Food and ___ (FAO) of the United Nations, was designed with a different philosophy: to be simpler and more accessible than DSSAT or APSIM, while still capturing the essential biophysics of crop response to water.",
+    "correct": "Agriculture Organization",
+    "explanation": "**AquaCrop**, developed by the Food and Agriculture Organization (FAO) of the United Nations, was designed with a different philosophy: to be simpler and more accessible than DSSAT or APSIM, while still capturing the essential biophysics of crop response to water."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2009) 'Lessons from nearly 20 years of ___ research, development, and adoption as a guide to its appropriate application', *Crop and Pasture Science*, 60, 197--217.",
+    "correct": "Precision Agriculture",
+    "explanation": "(2009) 'Lessons from nearly 20 years of Precision Agriculture research, development, and adoption as a guide to its appropriate application', *Crop and Pasture Science*, 60, 197--217."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) *Geostatistics for ___*, 2nd edn, John Wiley and Sons, Chichester.",
+    "correct": "Environmental Scientists",
+    "explanation": "(2007) *Geostatistics for Environmental Scientists*, 2nd edn, John Wiley and Sons, Chichester."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(1998) 'Precision agriculture -- opportunities, benefits and pitfalls of site-specific crop management in Australia', *___ of Experimental Agriculture*, 38, 753--63.",
+    "correct": "Australian Journal",
+    "explanation": "(1998) 'Precision agriculture -- opportunities, benefits and pitfalls of site-specific crop management in Australia', *Australian Journal of Experimental Agriculture*, 38, 753--63."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Information quality and effectiveness for more rapid adoption decisions by farmers', *___*, 104, 148--56.",
+    "correct": "Field Crops Research",
+    "explanation": "(2007) 'Information quality and effectiveness for more rapid adoption decisions by farmers', *Field Crops Research*, 104, 148--56."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2002) 'Improving nitrogen use efficiency in cereal grain production with optical sensing and variable rate application', *___*, 94, 815--20.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2002) 'Improving nitrogen use efficiency in cereal grain production with optical sensing and variable rate application', *Agronomy Journal*, 94, 815--20."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2012) 'Spatial modelling of the yield response of winter wheat to applications of potassium', *___*, 13, 154--70.",
+    "correct": "Precision Agriculture",
+    "explanation": "(2012) 'Spatial modelling of the yield response of winter wheat to applications of potassium', *Precision Agriculture*, 13, 154--70."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2004) 'Whole-of-vineyard experimentation: a new approach to investigating vineyard management', *Australian and ___*, 19, 26--30.",
+    "correct": "New Zealand Wine Industry Journal",
+    "explanation": "(2004) 'Whole-of-vineyard experimentation: a new approach to investigating vineyard management', *Australian and New Zealand Wine Industry Journal*, 19, 26--30."
+  }
+]

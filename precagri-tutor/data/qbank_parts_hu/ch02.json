@@ -1,0 +1,122 @@
+[
+  {
+    "type": "true_false",
+    "question": "(1973) 'Spatial variability of field-measured soil-water properties', *Hilgardia*, 42, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2002) 'Exploring the spatial relations between cereal yield and soil chemical properties and the implications for sampling', *Soil Use and Management*, 18, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2003a) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *Agronomy Journal*, 95, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 2.1: Aerial photograph of a field showing visible within-field variability in crop vigour, illustrating how soil, topography, and management history create a mosaic of growing conditions within a single field boundary.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.1.2 Emberi tevékenység okozta változékonyság'."
+  },
+  {
+    "type": "true_false",
+    "question": "A legtöbb szántóföldi növény a hozzávetőleg 5,5--7,5 pH-tartományban fejlődik a legjobban, és az ettől való eltérés súlyosan korlátozhatja a tápanyag-hozzáférhetőséget, a mikrobiális aktivitást és a gyökérfunkciót.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.2.4 Talaj-pH'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2007) *Geostatistics for Environmental Scientists*, 2nd edn, Chichester: John Wiley & Sons.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2004) 'On-the-go soil sensors for precision agriculture', *Computers and Electronics in Agriculture*, 44, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2005a) 'Apparent soil electrical conductivity measurements in agriculture', *Computers and Electronics in Agriculture*, 46, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 2.7: Paired yield maps from the same field in a wet year and a dry year, showing how spatial yield patterns shift in response to weather.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.6.3 A tér és az idő kölcsönhatása'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2012) 'Spatial patterns of water and nitrogen response within corn production fields', in T.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ jelentett az 1980-as évek eleje, amikor hozammérőket szereltek kombájnokra, és a gazdálkodók felfedezték, hogy a búzahozamok egyetlen táblán belül akár tíz tonna/hektár eltérést is mutathatnak.",
+    "correct": "Fordulópontot",
+    "explanation": "Fordulópontot jelentett az 1980-as évek eleje, amikor hozammérőket szereltek kombájnokra, és a gazdálkodók felfedezték, hogy a búzahozamok egyetlen táblán belül akár tíz tonna/hektár eltérést is mutathatnak."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(1939) *___*, New York: McGraw-Hill.",
+    "correct": "Soil Conservation",
+    "explanation": "(1939) *Soil Conservation*, New York: McGraw-Hill."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2005) 'Development of a conservation-oriented precision agriculture system: water and soil quality assessment', *Journal of Soil and ___*, 60, pp.",
+    "correct": "Water Conservation",
+    "explanation": "(2005) 'Development of a conservation-oriented precision agriculture system: water and soil quality assessment', *Journal of Soil and Water Conservation*, 60, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Stafford (ed.) *___ '97*, Oxford: BIOS Scientific Publishers, pp.",
+    "correct": "Precision Agriculture",
+    "explanation": "Stafford (ed.) *Precision Agriculture '97*, Oxford: BIOS Scientific Publishers, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 2.6: ___ showing the major abiotic and biotic stress factors affecting crop yield, with spatial and temporal dimensions indicated for each factor.",
+    "correct": "Diagram",
+    "explanation": "<!-- FIGURE 2.6: Diagram showing the major abiotic and biotic stress factors affecting crop yield, with spatial and temporal dimensions indicated for each factor."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(eds) (2018) *___*, Madison, WI: ASA-CSSA-SSSA.",
+    "correct": "Precision Agriculture Basics",
+    "explanation": "(eds) (2018) *Precision Agriculture Basics*, Madison, WI: ASA-CSSA-SSSA."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 2.5: ___ illustrating microclimate variation within a field: cold air pooling in a depression, differential solar radiation on north- versus south-facing slopes, and the effect of soil colour on surface temperature.",
+    "correct": "Diagram",
+    "explanation": "<!-- FIGURE 2.5: Diagram illustrating microclimate variation within a field: cold air pooling in a depression, differential solar radiation on north- versus south-facing slopes, and the effect of soil colour on surface temperature."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Spatial variation of rainfall over a large watershed in central Iowa', *Theoretical and ___*, 89, pp.",
+    "correct": "Applied Climatology",
+    "explanation": "(2007) 'Spatial variation of rainfall over a large watershed in central Iowa', *Theoretical and Applied Climatology*, 89, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az elhúzódó aszály, mint az 1930-as évek amerikai ___ idején tapasztalt, katasztrofális széleróziót válthat ki.",
+    "correct": "Dust Bowlja",
+    "explanation": "Az elhúzódó aszály, mint az 1930-as évek amerikai Dust Bowlja idején tapasztalt, katasztrofális széleróziót válthat ki."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) '___ fertilizer recommendation tables and equations', North Dakota State University Extension Service Bulletin SF-882.",
+    "correct": "North Dakota",
+    "explanation": "(2007) 'North Dakota fertilizer recommendation tables and equations', North Dakota State University Extension Service Bulletin SF-882."
+  }
+]

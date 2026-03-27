@@ -1,0 +1,134 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 2 (2.2.4 Soil pH): Most crop plants grow best in the pH range of roughly _______ to 7.5, and departures from this range can severely limit nutrient availability, microbial activity, and root function.",
+    "options": [
+      "A) 8.2 t",
+      "B) 1.4 t",
+      "C) 5.5 t",
+      "D) 2.8 t"
+    ],
+    "correct": "C",
+    "explanation": "Most crop plants grow best in the pH range of roughly 5.5 to 7.5, and departures from this range can severely limit nutrient availability, microbial activity, and root function."
+  },
+  {
+    "type": "true_false",
+    "question": "Texture matters for precision agriculture because it governs the soil's water-holding capacity, which is often the single most important factor in determining crop yield in rain-fed systems.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.2.1 Soil Texture'."
+  },
+  {
+    "type": "true_false",
+    "question": "The foundation of within-field variability lies in the five classical soil-forming factors identified by Hans Jenny in 1941: parent material, topography, climate, biological activity, and time.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.1.1 Natural Causes of Variability'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2017) 'South Dakota soil-landscapes', in D.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Understanding and predicting these fluctuations is essential for site-specific pest management, which aims to apply pesticides only where and when pest populations exceed economic thresholds rather than treating the entire field uniformly.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.5.3 Biotic Stresses'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 2.8: Flowchart showing the progression from uniform management to site-specific management: data collection (sensors, sampling, yield monitors) -> spatial analysis and mapping -> management zone delineation -> variable-rate application -> outcome evaluation and feedback.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.7.5 The Continuing Challenge'."
+  },
+  {
+    "type": "true_false",
+    "question": "Soil texture refers to the relative proportions of sand, silt, and clay particles in the soil.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.2.1 Soil Texture'."
+  },
+  {
+    "type": "true_false",
+    "question": "(1997) 'Spatial modeling of crop yield using soil and topographic data', in J.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2012) 'Spatial patterns of water and nitrogen response within corn production fields', in T.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "In the claypan soils of central Missouri, the depth to the clay pan is a primary determinant of crop productivity: the shallower the clay pan, the smaller the root zone, the lower the plant-available water, and the more vulnerable the crop to mid-season drought.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section '2.5.2 Roots and the Soil-Plant Interface'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2005) 'Delineating productivity zones on claypan soil fields using apparent soil electrical conductivity', *Computers and Electronics in Agriculture*, 46, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 2, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(1939) *___*, New York: McGraw-Hill.",
+    "correct": "Soil Conservation",
+    "explanation": "(1939) *Soil Conservation*, New York: McGraw-Hill."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(1998) 'Real-time assessment of seed dormancy and seedling growth for weed management', *___*, 8, pp.",
+    "correct": "Seed Science Research",
+    "explanation": "(1998) 'Real-time assessment of seed dormancy and seedling growth for weed management', *Seed Science Research*, 8, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2003a) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *___*, 95, pp.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2003a) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *Agronomy Journal*, 95, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Spatial variability of southeastern US ___ soil physical properties: implications for site-specific management', *Geoderma*, 137, pp.",
+    "correct": "Coastal Plain",
+    "explanation": "(2007) 'Spatial variability of southeastern US Coastal Plain soil physical properties: implications for site-specific management', *Geoderma*, 137, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 2.3: ___ diagram of a soil profile showing the relationships among texture, structure, organic matter, pH, and CEC at different depths, with annotations highlighting how each property influences crop growth.",
+    "correct": "Cross-section",
+    "explanation": "<!-- FIGURE 2.3: Cross-section diagram of a soil profile showing the relationships among texture, structure, organic matter, pH, and CEC at different depths, with annotations highlighting how each property influences crop growth."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ is the single most important source of temporal variability in crop production.",
+    "correct": "Weather",
+    "explanation": "Weather is the single most important source of temporal variability in crop production."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Spatial variation of rainfall over a large watershed in central Iowa', *Theoretical and ___*, 89, pp.",
+    "correct": "Applied Climatology",
+    "explanation": "(2007) 'Spatial variation of rainfall over a large watershed in central Iowa', *Theoretical and Applied Climatology*, 89, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Prolonged drought, as witnessed during the ___ of the 1930s, can trigger catastrophic wind erosion.",
+    "correct": "American Dust Bowl",
+    "explanation": "Prolonged drought, as witnessed during the American Dust Bowl of the 1930s, can trigger catastrophic wind erosion."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ management (SSM) is the precision agriculture approach that attempts to manage soil, pests, and crops based on spatial variation within a field.",
+    "correct": "Site-specific",
+    "explanation": "Site-specific management (SSM) is the precision agriculture approach that attempts to manage soil, pests, and crops based on spatial variation within a field."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(eds) (2018) *___*, Madison, WI: ASA-CSSA-SSSA.",
+    "correct": "Precision Agriculture Basics",
+    "explanation": "(eds) (2018) *Precision Agriculture Basics*, Madison, WI: ASA-CSSA-SSSA."
+  }
+]

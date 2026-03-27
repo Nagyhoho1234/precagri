@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.5.1 Nutrient management and water quality): In many regions, strict regulations limit allowable nitrate concentrations in drinking water -- _______ milligrams per liter in the European Union, 10 milligrams per liter in the United States.",
+    "options": [
+      "A) 50 m",
+      "B) 38 m",
+      "C) 75 m",
+      "D) 12 m"
+    ],
+    "correct": "A",
+    "explanation": "In many regions, strict regulations limit allowable nitrate concentrations in drinking water -- 50 milligrams per liter in the European Union, 10 milligrams per liter in the United States."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.1.1 Population growth and shifting diets): The Food and Agriculture Organization (FAO) estimates that global food production will need to increase by at least _______ percent relative to 2012 levels to meet demand in 2050.",
+    "options": [
+      "A) 60 percent",
+      "B) 15 percent",
+      "C) 30 percent",
+      "D) 120 percent"
+    ],
+    "correct": "A",
+    "explanation": "The Food and Agriculture Organization (FAO) estimates that global food production will need to increase by at least 60 percent relative to 2012 levels to meet demand in 2050."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.5.3 Water use efficiency): With agriculture consuming approximately _______ percent of global freshwater withdrawals, improving irrigation efficiency is a critical sustainability imperative.",
+    "options": [
+      "A) 35 percent",
+      "B) 140 percent",
+      "C) 70 percent",
+      "D) 105 percent"
+    ],
+    "correct": "C",
+    "explanation": "With agriculture consuming approximately 70 percent of global freshwater withdrawals, improving irrigation efficiency is a critical sustainability imperative."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.2.4 The technology revolution (1980s--2000s)): A 1984 field trial in the United Kingdom demonstrated that wheat yields could vary by as much as _______ tonnes per hectare within a single field -- a stunning illustration of the variability that uniform management was ignoring.",
+    "options": [
+      "A) 8 t",
+      "B) 10 t",
+      "C) 20 t",
+      "D) 15 t"
+    ],
+    "correct": "B",
+    "explanation": "A 1984 field trial in the United Kingdom demonstrated that wheat yields could vary by as much as 10 tonnes per hectare within a single field -- a stunning illustration of the variability that uniform management was ignoring."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.7 Scope and Structure of This Book): Chapter _______ treats remote sensing from satellites, aircraft, and drones.",
+    "options": [
+      "A) 7 t",
+      "B) 2 t",
+      "C) 14 t",
+      "D) 10 t"
+    ],
+    "correct": "A",
+    "explanation": "Chapter 7 treats remote sensing from satellites, aircraft, and drones."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.5.2 Pesticide use): In the United States alone, _______ percent of corn and soybean acres receive herbicide applications.",
+    "options": [
+      "A) 196 percent",
+      "B) 294 percent",
+      "C) 98 percent",
+      "D) 147 percent"
+    ],
+    "correct": "C",
+    "explanation": "In the United States alone, 98 percent of corn and soybean acres receive herbicide applications."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.5.3 Water use efficiency): AI-driven irrigation projects have demonstrated water savings of approximately _______ percent while maintaining or increasing yields.",
+    "options": [
+      "A) 12 percent",
+      "B) 25 percent",
+      "C) 6 percent",
+      "D) 50 percent"
+    ],
+    "correct": "B",
+    "explanation": "AI-driven irrigation projects have demonstrated water savings of approximately 25 percent while maintaining or increasing yields."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.2.2 The statistical foundation (1920s--1960s)): However, as mechanical fertilizer spreaders proliferated through the 1930s -- by _______ there were dozens of models available -- the economics shifted.",
+    "options": [
+      "A) 969 t",
+      "B) 1938 t",
+      "C) 5814 t",
+      "D) 484 t"
+    ],
+    "correct": "B",
+    "explanation": "However, as mechanical fertilizer spreaders proliferated through the 1930s -- by 1938 there were dozens of models available -- the economics shifted."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.1.2 Land and water constraints): Agricultural irrigation accounts for roughly _______ percent of global freshwater withdrawals.",
+    "options": [
+      "A) 35 percent",
+      "B) 70 percent",
+      "C) 105 percent",
+      "D) 52 percent"
+    ],
+    "correct": "B",
+    "explanation": "Agricultural irrigation accounts for roughly 70 percent of global freshwater withdrawals."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.1.2 Land and water constraints): In 2009, roughly _______ percent of total land area was classified as agricultural -- encompassing arable crops, permanent crops, and pastures -- but of that total, less than one-third was actually devoted to arable farming, amounting to only about 11 percent of the world's land surface.",
+    "options": [
+      "A) 76 percent",
+      "B) 114 percent",
+      "C) 10 percent",
+      "D) 38 percent"
+    ],
+    "correct": "D",
+    "explanation": "In 2009, roughly 38 percent of total land area was classified as agricultural -- encompassing arable crops, permanent crops, and pastures -- but of that total, less than one-third was actually devoted to arable farming, amounting to only about 11 percent of the world's land surface."
+  },
+  {
+    "type": "true_false",
+    "question": "Reports of variable-rate pesticide technologies reducing application volumes by 50 percent or more are not uncommon.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.5.2 Pesticide use'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Journal of Production Agriculture*, 7, 441--448.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "University of Illinois Circular 346.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Economic Geology*, 58, 1246--1266.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "In China, for example, meat consumption increased approximately eightfold between 1978 and 2008.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.1.1 Population growth and shifting diets'."
+  },
+  {
+    "type": "true_false",
+    "question": "Chapter 15 discusses data management, interoperability, and the emerging challenges of agricultural data governance.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.7 Scope and Structure of This Book'."
+  },
+  {
+    "type": "true_false",
+    "question": "The United Nations projects that the world's population will reach approximately 9.7 billion by 2050 and exceed 10 billion before the end of the century.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.1.1 Population growth and shifting diets'."
+  },
+  {
+    "type": "true_false",
+    "question": "By the mid-1990s, one major combine manufacturer reported that a third of its new harvesters were equipped with yield monitors.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.2.4 The technology revolution (1980s--2000s)'."
+  },
+  {
+    "type": "true_false",
+    "question": "Practices guided by precision data -- cover cropping, variable-rate residue management, targeted compaction remediation -- help maintain and build this critical resource.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.5.4 Soil health and carbon'."
+  },
+  {
+    "type": "true_false",
+    "question": "Whether a farmer is managing nutrients, water, pests, or seeding rates, the logic is the same: gather data about conditions in the field, interpret that data to understand what is happening and why, and then implement a targeted response.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.4 The Precision Agriculture Cycle: Sense, Analyze, Act'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 13 examines precision irrigation and water management.",
+    "correct": "Chapter",
+    "explanation": "Chapter 13 examines precision irrigation and water management."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 17 examines environmental implications and the role of precision agriculture in sustainability.",
+    "correct": "Chapter",
+    "explanation": "Chapter 17 examines environmental implications and the role of precision agriculture in sustainability."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 10 discusses management zone delineation and variable-rate prescription development.",
+    "correct": "Chapter",
+    "explanation": "Chapter 10 discusses management zone delineation and variable-rate prescription development."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ and Management*, 18, 1--9.",
+    "correct": "Soil Use",
+    "explanation": "*Soil Use and Management*, 18, 1--9."
+  },
+  {
+    "type": "fill_blank",
+    "question": "The concluding ___ 19 looks ahead to emerging trends and future directions.",
+    "correct": "Chapter",
+    "explanation": "The concluding Chapter 19 looks ahead to emerging trends and future directions."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ had already created a spreader capable of changing blend and rate \"on the go\" in 1985, and by the late 1980s the first variable-rate machines were in commercial operation.",
+    "correct": "SoilTeq",
+    "explanation": "SoilTeq had already created a spreader capable of changing blend and rate \"on the go\" in 1985, and by the late 1980s the first variable-rate machines were in commercial operation."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Several developments converged in rapid succession:\n\n**Yield monitoring.** In 1982, ___ introduced a yield meter that allowed grain yields to be recorded continuously for the first time.",
+    "correct": "Massey Ferguson",
+    "explanation": "Several developments converged in rapid succession:\n\n**Yield monitoring.** In 1982, Massey Ferguson introduced a yield meter that allowed grain yields to be recorded continuously for the first time."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ crop yield forecasting algorithms can predict national wheat production two to three months before harvest with errors of only 5--15 percent.",
+    "correct": "Satellite-based",
+    "explanation": "Satellite-based crop yield forecasting algorithms can predict national wheat production two to three months before harvest with errors of only 5--15 percent."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 12 addresses site-specific pest management.",
+    "correct": "Chapter",
+    "explanation": "Chapter 12 addresses site-specific pest management."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 5 addresses yield monitoring and mapping.",
+    "correct": "Chapter",
+    "explanation": "Chapter 5 addresses yield monitoring and mapping."
+  }
+]

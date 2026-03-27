@@ -1,0 +1,182 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.2.3 Electromagnetic Induction: The EM38): In the standard configuration with one-metre coil spacing, the horizontal coplanar (HCP) mode provides an effective exploration depth of about _______ metres, while the vertical coplanar (VCP) mode is shallower, reaching about 0.75 metres.",
+    "options": [
+      "A) 1.1 m",
+      "B) 0.8 m",
+      "C) 4.5 m",
+      "D) 1.5 m"
+    ],
+    "correct": "D",
+    "explanation": "In the standard configuration with one-metre coil spacing, the horizontal coplanar (HCP) mode provides an effective exploration depth of about 1.5 metres, while the vertical coplanar (VCP) mode is shallower, reaching about 0.75 metres."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.3.2 Ion-Selective Electrodes for Soil pH): The system operates by scooping small soil samples (5--10 g) from approximately _______ cm depth using a sampling mechanism on a toolbar-mounted shank.",
+    "options": [
+      "A) 10 cm",
+      "B) 2 cm",
+      "C) 15 cm",
+      "D) 8 cm"
+    ],
+    "correct": "A",
+    "explanation": "The system operates by scooping small soil samples (5--10 g) from approximately 10 cm depth using a sampling mechanism on a toolbar-mounted shank."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.2.3 Electromagnetic Induction: The EM38): The EM_______ has been available since 1980 and has been used extensively in both agricultural and environmental investigations.",
+    "options": [
+      "A) 38 ha",
+      "B) 10 ha",
+      "C) 57 ha",
+      "D) 28 ha"
+    ],
+    "correct": "A",
+    "explanation": "The EM38 has been available since 1980 and has been used extensively in both agricultural and environmental investigations."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.2.2 Galvanic Contact Methods: The Veris System): The Veris 3100 uses two different electrode spacings simultaneously, providing measurements that represent two different effective soil depths --- typically a shallow reading (approximately 0--_______ cm) and a deeper reading (0--90 cm).",
+    "options": [
+      "A) 30 cm",
+      "B) 90 cm",
+      "C) 45 cm",
+      "D) 8 cm"
+    ],
+    "correct": "A",
+    "explanation": "The Veris 3100 uses two different electrode spacings simultaneously, providing measurements that represent two different effective soil depths --- typically a shallow reading (approximately 0--30 cm) and a deeper reading (0--90 cm)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.2.2 Galvanic Contact Methods: The Veris System): The instrument is typically pulled at speeds of 10--_______ km/h, with readings logged every one to two seconds along with GNSS coordinates, yielding measurement densities of hundreds to thousands of points per hectare.",
+    "options": [
+      "A) 30 km",
+      "B) 15 km",
+      "C) 22 km",
+      "D) 11 km"
+    ],
+    "correct": "B",
+    "explanation": "The instrument is typically pulled at speeds of 10--15 km/h, with readings logged every one to two seconds along with GNSS coordinates, yielding measurement densities of hundreds to thousands of points per hectare."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 6.2: Side-by-side photographs of Veris 3100 coulter system and EM38 sled being towed across a field, with example ECa maps produced by each -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.2.5 Interpreting ECa Maps'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2018) 'Proximal soil and plant sensing', in Shannon, D.K., Clay, D.E.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 6.1: Diagram showing the families of proximal soil sensing tools classified by measurement principle: electrical/electromagnetic, optical/radiometric, mechanical, and electrochemical -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.1.4 What Proximal Sensors Actually Measure'."
+  },
+  {
+    "type": "true_false",
+    "question": "Current CropCircle models incorporate three wavebands --- for example, the ACS-430 provides data at 670, 730, and 780 nm --- allowing the calculation of multiple vegetation indices beyond NDVI, including those that exploit the red-edge region (around 730 nm) of the spectrum.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.4.4 CropCircle'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2004) 'Growth stage, development, and spatial variability in corn evaluated using optical sensor readings', *Journal of Plant Nutrition*, 27, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Electromagnetic induction instruments like the EM38 generate a primary magnetic field through a transmitter coil; the secondary field induced in the soil provides the measurement.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.1.3 Active versus Passive Sensors'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2011a) 'Sensor fusion for precision agriculture', in Thomas, C.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Passive crop canopy sensors, for instance, measure reflected sunlight, which means their readings are affected by cloud cover, sun angle, and haze.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.1.3 Active versus Passive Sensors'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2011) 'Proximal soil sensing: an effective approach for soil measurements in space and time', *Advances in Agronomy*, 113, pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A critical point that users must understand is that most proximal sensors do not directly measure the soil property of agronomic interest.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.1.4 What Proximal Sensors Actually Measure'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Rather than requiring a physical nitrogen-rich strip in the field, the system uses the greenest portion of the field encountered during the application pass as its internal standard (Holland and ___ 2013).",
+    "correct": "Schepers,",
+    "explanation": "Rather than requiring a physical nitrogen-rich strip in the field, the system uses the greenest portion of the field encountered during the application pass as its internal standard (Holland and Schepers, 2013)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "The most successful on-the-go soil chemistry sensor to date is the **Veris pH Manager** (___), which uses ion-selective electrodes (ISEs) to measure soil pH.",
+    "correct": "Veris Technologies",
+    "explanation": "The most successful on-the-go soil chemistry sensor to date is the **Veris pH Manager** (Veris Technologies), which uses ion-selective electrodes (ISEs) to measure soil pH."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2001) 'Evaluation of an on-the-go soil pH mapping system', in *Proceedings of the 3rd ___ on Precision Agriculture*, Montpellier, France, pp.",
+    "correct": "European Conference",
+    "explanation": "(2001) 'Evaluation of an on-the-go soil pH mapping system', in *Proceedings of the 3rd European Conference on Precision Agriculture*, Montpellier, France, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2001) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *___*, 95, pp.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2001) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *Agronomy Journal*, 95, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ experiments with flat-surface combination electrodes for pH, potassium, and nitrate have shown that all sensors achieve similar repeatability, with a root mean squared error of approximately 0.25 on the log scale of ion activity.",
+    "correct": "Laboratory",
+    "explanation": "Laboratory experiments with flat-surface combination electrodes for pH, potassium, and nitrate have shown that all sensors achieve similar repeatability, with a root mean squared error of approximately 0.25 on the log scale of ion activity."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2013) 'Proximal soil sensing', in ___ M.A.",
+    "correct": "Oliver,",
+    "explanation": "(2013) 'Proximal soil sensing', in Oliver, M.A."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Development, construction, and field evaluation of a soil compaction profile sensor', *Transactions of the ___ 50, pp.",
+    "correct": "ASABE*,",
+    "explanation": "(2007) 'Development, construction, and field evaluation of a soil compaction profile sensor', *Transactions of the ASABE*, 50, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2011) 'Evaluation of methods to determine residual soil nitrate zones across the northern ___ of the USA', *Precision Agriculture*, 12, pp.",
+    "correct": "Great Plains",
+    "explanation": "(2011) 'Evaluation of methods to determine residual soil nitrate zones across the northern Great Plains of the USA', *Precision Agriculture*, 12, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ the height of the instrument above the ground also affects the depth response, and theoretical analyses have shown that calibration at different heights can introduce errors of several per cent, particularly over layered soils (Dabas and Tabbagh, 2003).",
+    "correct": "Changing",
+    "explanation": "Changing the height of the instrument above the ground also affects the depth response, and theoretical analyses have shown that calibration at different heights can introduce errors of several per cent, particularly over layered soils (Dabas and Tabbagh, 2003)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A distinctive feature of the ___ approach is the use of a \"virtual reference\" concept.",
+    "correct": "CropCircle",
+    "explanation": "A distinctive feature of the CropCircle approach is the use of a \"virtual reference\" concept."
+  }
+]

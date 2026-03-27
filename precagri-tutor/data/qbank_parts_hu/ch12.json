@@ -1,0 +1,206 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (12.1 A növényegészség térbeli változékonyságának okai): A vetőmaglegyak például _______ °C-os bázishőmérsékletnél válnak aktívvá, és kora tavaszi veszélyt jelentenek hűvös talajokban, míg a kukoricabogár-lárvák melegebb feltételeket igényelnek és később jelennek meg.",
+    "options": [
+      "A) 4 °",
+      "B) 12 °",
+      "C) 2 °",
+      "D) 8 °"
+    ],
+    "correct": "A",
+    "explanation": "A vetőmaglegyak például 4 °C-os bázishőmérsékletnél válnak aktívvá, és kora tavaszi veszélyt jelentenek hűvös talajokban, míg a kukoricabogár-lárvák melegebb feltételeket igényelnek és később jelennek meg."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (References): *Plant Pathology* (_______ th ed.).",
+    "options": [
+      "A) 10 t",
+      "B) 15 t",
+      "C) 5 t",
+      "D) 8 t"
+    ],
+    "correct": "C",
+    "explanation": "*Plant Pathology* (5th ed.)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Platformok és szenzorok): Az Európai Űrügynökség által üzemeltetett Sentinel-_______ műholdak ingyenes multispektrális felvételeket biztosítanak 10 méteres felbontásban, öt napos visszatérési idővel, így alkalmasak a tábla szintű monitorozásra nagy régiókban.",
+    "options": [
+      "A) 2 m",
+      "B) 3 m",
+      "C) 2 m",
+      "D) 4 m"
+    ],
+    "correct": "C",
+    "explanation": "Az Európai Űrügynökség által üzemeltetett Sentinel-2 műholdak ingyenes multispektrális felvételeket biztosítanak 10 méteres felbontásban, öt napos visszatérési idővel, így alkalmasak a tábla szintű monitorozásra nagy régiókban."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Hőösszeges modellek és az időzítés előrejelzése): A vetőmaglegyak például _______ °C-os bázishőmérséklettel rendelkeznek és hűvös talajokban korán jelennek meg, míg a drótférgek 10 °C alatt inaktívak, és a felderítés a szezon későbbi szakaszában szükséges.",
+    "options": [
+      "A) 3 °",
+      "B) 4 °",
+      "C) 1 °",
+      "D) 8 °"
+    ],
+    "correct": "B",
+    "explanation": "A vetőmaglegyak például 4 °C-os bázishőmérséklettel rendelkeznek és hűvös talajokban korán jelennek meg, míg a drótférgek 10 °C alatt inaktívak, és a felderítés a szezon későbbi szakaszában szükséges."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (12.5 Távérzékelés a növénystressz értékeléséhez): A szántóföldek távolból történő megfigyelésével -- legyen az a Föld felett több száz kilométerre keringő műhold, személyzetes repülőgép vagy 30--_______ méter magasságban repülő drón -- a szenzorok percek alatt képesek rögzíteni a növényállomány állapotát teljes tájegységeken keresztül.",
+    "options": [
+      "A) 60 m",
+      "B) 120 m",
+      "C) 180 m",
+      "D) 90 m"
+    ],
+    "correct": "B",
+    "explanation": "A szántóföldek távolból történő megfigyelésével -- legyen az a Föld felett több száz kilométerre keringő műhold, személyzetes repülőgép vagy 30--120 méter magasságban repülő drón -- a szenzorok percek alatt képesek rögzíteni a növényállomány állapotát teljes tájegységeken keresztül."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (12. fejezet: Növényegészség-monitoring és növényvédelem): A világ évente mintegy _______ millió tonna növényvédő szert használ fel, a kártevők által okozott termésveszteségek aránya mégsem csökkent számottevően az elmúlt évtizedekben.",
+    "options": [
+      "A) 54 m",
+      "B) 27 m",
+      "C) 81 m",
+      "D) 7 m"
+    ],
+    "correct": "B",
+    "explanation": "A világ évente mintegy 2,7 millió tonna növényvédő szert használ fel, a kártevők által okozott termésveszteségek aránya mégsem csökkent számottevően az elmúlt évtizedekben."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Platformok és szenzorok): A felhőborítottság azonban kritikus időpontokban megakadályozhatja az adatgyűjtést, és a _______ méteres pixelek túl durvák lehetnek a kis kártevőgócok felismeréséhez.",
+    "options": [
+      "A) 15 m",
+      "B) 10 m",
+      "C) 20 m",
+      "D) 30 m"
+    ],
+    "correct": "B",
+    "explanation": "A felhőborítottság azonban kritikus időpontokban megakadályozhatja az adatgyűjtést, és a 10 méteres pixelek túl durvák lehetnek a kis kártevőgócok felismeréséhez."
+  },
+  {
+    "type": "true_false",
+    "question": "*Ecological Informatics*, 83, 102815.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Phytopathology*, 91, S81.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Térinformatikai rendszerek segítségével egymásra vetítették az éves térképeket, és kiderült, hogy a vizsgált terület 36 százaléka következetesen mentes volt a napraforgótól, 62,5 százaléka a kenderszeláktól, és mindössze 1 százaléka a selyemmályvától.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section '12.1 A növényegészség térbeli változékonyságának okai'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 12.1: Schematic illustration of spatial variability in crop health drivers within a single field, showing how soil type, topography, microclimate, and management history create a mosaic of pest and disease risk zones -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section '12.1 A növényegészség térbeli változékonyságának okai'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Intelligent Service Robotics*, 16(1), 109--137.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Plant Pathology*, 50, 10--27.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*International Journal of Environmental Research and Public Health*, 18(3), 1112.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Egy kis multispektrális kamerát hordozó kvadrokopter 30 perc alatt képes felmérni egy 50 hektáros táblát, 2--5 centiméteres talajfelbontású felvételeket előállítva.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'Platformok és szenzorok'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az ilyen kamerák három méteres közönként a szórókeretre szerelve, másodpercenként készített felvételekkel egyetlen menetben a tábla területének mintegy 10 százalékát mintavételezik, messze meghaladva a kézi rácsmintavétel lefedettségét.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'Gyomfelismerési technológiák'."
+  },
+  {
+    "type": "true_false",
+    "question": "A légi távérzékelést vadóc-populációk azonosítására használták búzában, bár a korai vizsgálatok megállapították, hogy a 19 növény/m² alatti sűrűségek a szenzor felbontásának korlátai miatt nem voltak kimutathatók.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'Gyomfelismerési technológiák'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 43, 1--8.",
+    "correct": "Weed Research",
+    "explanation": "*Weed Research*, 43, 1--8."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 12.2: ___ of uniform versus site-specific herbicide application in a winter wheat field, showing weed distribution map, application map with treated and untreated zones, and resulting herbicide savings -->",
+    "correct": "Comparison",
+    "explanation": "<!-- FIGURE 12.2: Comparison of uniform versus site-specific herbicide application in a winter wheat field, showing weed distribution map, application map with treated and untreated zones, and resulting herbicide savings -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 2024(1), 2126734.",
+    "correct": "The Scientific World Journal",
+    "explanation": "*The Scientific World Journal*, 2024(1), 2126734."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 12.8: ___ change impacts on crop health, showing projected range expansion of key pest species, changes in generation times under warming scenarios, and the role of precision monitoring networks in early detection and rapid response -->",
+    "correct": "Climate",
+    "explanation": "<!-- FIGURE 12.8: Climate change impacts on crop health, showing projected range expansion of key pest species, changes in generation times under warming scenarios, and the role of precision monitoring networks in early detection and rapid response -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 47, 674--681.",
+    "correct": "Weed Science",
+    "explanation": "*Weed Science*, 47, 674--681."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Communications in Agricultural and ___*, 69, 359--363.",
+    "correct": "Applied Biological Sciences",
+    "explanation": "*Communications in Agricultural and Applied Biological Sciences*, 69, 359--363."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 47, 381--395.",
+    "correct": "Weed Research",
+    "explanation": "*Weed Research*, 47, 381--395."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 31, 367--373.",
+    "correct": "Weed Research",
+    "explanation": "*Weed Research*, 31, 367--373."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 12.7: ___ of biological control with precision agriculture, showing drone-based release of parasitoid wasps guided by pest monitoring data, alongside a landscape view of ecological infrastructure (hedgerows, flower strips) supporting natural enemy populations -->",
+    "correct": "Integration",
+    "explanation": "<!-- FIGURE 12.7: Integration of biological control with precision agriculture, showing drone-based release of parasitoid wasps guided by pest monitoring data, alongside a landscape view of ecological infrastructure (hedgerows, flower strips) supporting natural enemy populations -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 12.4: ___ of a precision integrated pest management system, showing IoT-connected pheromone traps, drone surveillance, ground-truth scouting, growing degree day models, and economic threshold decision rules feeding into a site-specific treatment map -->",
+    "correct": "Components",
+    "explanation": "<!-- FIGURE 12.4: Components of a precision integrated pest management system, showing IoT-connected pheromone traps, drone surveillance, ground-truth scouting, growing degree day models, and economic threshold decision rules feeding into a site-specific treatment map -->"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (Sántaság): Tejelő szarvasmarháknál riasztóan magas a prevalencia: az egyes országokban _______ % és 55% közötti arányokat jelentenek.",
+    "options": [
+      "A) 56 %",
+      "B) 28 %",
+      "C) 7 %",
+      "D) 84 %"
+    ],
+    "correct": "B",
+    "explanation": "Tejelő szarvasmarháknál riasztóan magas a prevalencia: az egyes országokban 28% és 55% közötti arányokat jelentenek."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (18.8 Precíziós takarmányozás és takarmányhasznosítás): A takarmány a legtöbb állattenyésztési vállalkozás legnagyobb költségtétele, amely jellemzően az összes termelési költség 50--_______ %-át teszi ki.",
+    "options": [
+      "A) 52 %",
+      "B) 140 %",
+      "C) 210 %",
+      "D) 70 %"
+    ],
+    "correct": "D",
+    "explanation": "A takarmány a legtöbb állattenyésztési vállalkozás legnagyobb költségtétele, amely jellemzően az összes termelési költség 50--70%-át teszi ki."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (18.6 Szaporodás- és termékenységmonitorozás): Az USA Holstein-állományaiban az első termékenyítésre való vemhesülési arány évente körülbelül _______ %-ot csökkent 1975 és 1997 között.",
+    "options": [
+      "A) 45 %",
+      "B) 34 %",
+      "C) 22 %",
+      "D) 90 %"
+    ],
+    "correct": "A",
+    "explanation": "Az USA Holstein-állományaiban az első termékenyítésre való vemhesülési arány évente körülbelül 0,45%-ot csökkent 1975 és 1997 között."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (18.7 Automata fejőrendszerek): Hollandiában az utóbbi években újonnan telepített fejőrendszereknek közel a fele automata volt, és a holland tejtermelők több mint _______ %-a már automata fejőrendszert üzemeltet.",
+    "options": [
+      "A) 11 %",
+      "B) 6 %",
+      "C) 22 %",
+      "D) 33 %"
+    ],
+    "correct": "C",
+    "explanation": "Hollandiában az utóbbi években újonnan telepített fejőrendszereknek közel a fele automata volt, és a holland tejtermelők több mint 22%-a már automata fejőrendszert üzemeltet."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (Tőgygyulladás): A Nemzetközi Szabványügyi Szervezet (ISO) _______ %-os szenzitivitást és 99%-os specificitást tűzött ki célként a klinikai tőgygyulladás kimutatásához AMS-ben, de a publikált tanulmányok még nem teljesítik következetesen ezt a mércét.",
+    "options": [
+      "A) 240 %",
+      "B) 80 %",
+      "C) 20 %",
+      "D) 160 %"
+    ],
+    "correct": "B",
+    "explanation": "A Nemzetközi Szabványügyi Szervezet (ISO) 80%-os szenzitivitást és 99%-os specificitást tűzött ki célként a klinikai tőgygyulladás kimutatásához AMS-ben, de a publikált tanulmányok még nem teljesítik következetesen ezt a mércét."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (Infravörös termográfia): Egy vizsgálat megállapította, hogy az IRT viselkedéselemzéssel történő kombinálása a BRDC pozitív prediktív értékét _______ %-ról (csak klinikai pontozás) 85%-ra, a teszthatékonyságot pedig 55%-ról 84%-ra emelte, négy-hat nappal a klinikai tünetek megjelenése előtt.",
+    "options": [
+      "A) 52 %",
+      "B) 70 %",
+      "C) 35 %",
+      "D) 210 %"
+    ],
+    "correct": "B",
+    "explanation": "Egy vizsgálat megállapította, hogy az IRT viselkedéselemzéssel történő kombinálása a BRDC pozitív prediktív értékét 70%-ról (csak klinikai pontozás) 85%-ra, a teszthatékonyságot pedig 55%-ról 84%-ra emelte, négy-hat nappal a klinikai tünetek megjelenése előtt."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (18.6 Szaporodás- és termékenységmonitorozás): A világos „áll a felszállónak\" ivarzási viselkedést mutató tehenek aránya _______ %-ról 50%-ra esett vissza, és az álló ivarzás időtartama 15 óráról mindössze 5 órára csökkent.",
+    "options": [
+      "A) 60 %",
+      "B) 80 %",
+      "C) 240 %",
+      "D) 20 %"
+    ],
+    "correct": "B",
+    "explanation": "A világos „áll a felszállónak\" ivarzási viselkedést mutató tehenek aránya 80%-ról 50%-ra esett vissza, és az álló ivarzás időtartama 15 óráról mindössze 5 órára csökkent."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (18.7 Automata fejőrendszerek): A leggyakoribb AM-konfiguráció az egyállásúegység, amely körülbelül _______ tehenet szolgál ki napi kétszeri fejéssel.",
+    "options": [
+      "A) 18 t",
+      "B) 70 t",
+      "C) 210 t",
+      "D) 52 t"
+    ],
+    "correct": "B",
+    "explanation": "A leggyakoribb AM-konfiguráció az egyállásúegység, amely körülbelül 70 tehenet szolgál ki napi kétszeri fejéssel."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (18.6 Szaporodás- és termékenységmonitorozás): Vizsgálatok 80--_______ %-os ivarzás-kimutatási arányt jelentettek ezekkel a rendszerekkel, ami lényegesen meghaladja a kizárólag vizuális megfigyelés eredményeit.",
+    "options": [
+      "A) 68 %",
+      "B) 180 %",
+      "C) 135 %",
+      "D) 90 %"
+    ],
+    "correct": "D",
+    "explanation": "Vizsgálatok 80--90%-os ivarzás-kimutatási arányt jelentettek ezekkel a rendszerekkel, ami lényegesen meghaladja a kizárólag vizuális megfigyelés eredményeit."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 18 (18.6 Szaporodás- és termékenységmonitorozás): Az átlagos ivarzás-kimutatási arány a nagy hozamú állományokban mintegy _______ % -- ami azt jelenti, hogy minden második ivarzás elkerüli a figyelmet.",
+    "options": [
+      "A) 100 %",
+      "B) 150 %",
+      "C) 50 %",
+      "D) 38 %"
+    ],
+    "correct": "C",
+    "explanation": "Az átlagos ivarzás-kimutatási arány a nagy hozamú állományokban mintegy 50% -- ami azt jelenti, hogy minden második ivarzás elkerüli a figyelmet."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 18.5 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section 'Szarvasmarha légzőszervi betegségkomplex'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 18.2 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section 'Energia, kommunikáció és adatok'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 18.10 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section '18.10 Legelőkezelés és virtuális kerítés'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 18.4 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section '18.4 Számítógépes látás és gépi tanulás az állatviselkedés elemzésében'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az ammónia önmagában felelős a dolgozók és az állatok légzőszervi betegségeiért, hozzájárul a talajsavasodáshoz és az eutrofizációhoz, és a súlyos humánegészségügyi hatású finom szálló por (PM2,5) prekurzora.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section '18.9 Az istállókörnyezet szabályozása'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 18.3 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section 'Akusztikus monitorozás'."
+  },
+  {
+    "type": "true_false",
+    "question": "A háromtengelyes gyorsulásmérők három egymásra merőleges tengely mentén mérik a gyorsulást, akár 500 Hz-et meghaladó frekvencián is, hatalmas adatmennyiséget generálva.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section 'Gyorsulásmérők'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Computers and Electronics in Agriculture* 162, 573--581.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Animal Frontiers* 7(1), 4--5.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Journal of Dairy Science* 102(6), 5419--5429.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 18, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Research in ___* 93(2), 928--935.",
+    "correct": "Veterinary Science",
+    "explanation": "*Research in Veterinary Science* 93(2), 928--935."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Journal of ___* 96(4), 1928--1952.",
+    "correct": "Dairy Science",
+    "explanation": "*Journal of Dairy Science* 96(4), 1928--1952."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Journal of ___* 99(3), 2086--2101.",
+    "correct": "Dairy Science",
+    "explanation": "*Journal of Dairy Science* 99(3), 2086--2101."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___* 96(11), 3938--3943.",
+    "correct": "Poultry Science",
+    "explanation": "*Poultry Science* 96(11), 3938--3943."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Animal Biosciences* 7(1), 403--425.",
+    "correct": "Annual Review",
+    "explanation": "*Annual Review of Animal Biosciences* 7(1), 403--425."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___* 7(1), 6--11.",
+    "correct": "Animal Frontiers",
+    "explanation": "*Animal Frontiers* 7(1), 6--11."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Tejelő teheneknél a 72 feletti ___ hőstresszt jeleznek, ami csökkenti a takarmányfelvételt, mérsékli a tejhozamot, rontja a termékenységet, növeli a légzőszervi és szív-érrendszeri betegségek kockázatát, és a bendőműködés megzavarásával még az enterális metánkibocsátást is fokozza.",
+    "correct": "THI-értékek",
+    "explanation": "Tejelő teheneknél a 72 feletti THI-értékek hőstresszt jeleznek, ami csökkenti a takarmányfelvételt, mérsékli a tejhozamot, rontja a termékenységet, növeli a légzőszervi és szív-érrendszeri betegségek kockázatát, és a bendőműködés megzavarásával még az enterális metánkibocsátást is fokozza."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Journal of ___* 95(2), 735--742.",
+    "correct": "Dairy Science",
+    "explanation": "*Journal of Dairy Science* 95(2), 735--742."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ Észak-Olaszországban a nyári hőmérsékletek rendszeresen meghaladják a 35 Celsius-fokot, ami a nem megfelelően kezelt istállókban a THI-t jóval a stresszküszöb fölé tolja.",
+    "correct": "Például",
+    "explanation": "Például Észak-Olaszországban a nyári hőmérsékletek rendszeresen meghaladják a 35 Celsius-fokot, ami a nem megfelelően kezelt istállókban a THI-t jóval a stresszküszöb fölé tolja."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 3D kamerák ma már a felszíni hőmérsékletet a felszín függvényében fejezik ki, a 4D rendszerek pedig idősor-komponenst is tartalmaznak, rögzítve például a légzőszervi betegség során fokozódó „nyugtalanság\" dinamikus viselkedési mintáit.",
+    "correct": "Multispektrális",
+    "explanation": "Multispektrális 3D kamerák ma már a felszíni hőmérsékletet a felszín függvényében fejezik ki, a 4D rendszerek pedig idősor-komponenst is tartalmaznak, rögzítve például a légzőszervi betegség során fokozódó „nyugtalanság\" dinamikus viselkedési mintáit."
+  }
+]

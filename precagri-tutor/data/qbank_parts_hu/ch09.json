@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.3.1 Referencia-evapotranszspiráció és az FAO Penman-Monteith-egyenlet): Az ET becslésének legszélesebb körben elfogadott módszere a referencia-evapotranszspiráció (ET~0~) kiszámításával kezdődik, amelyet egy meghatározott jellemzőkkel bíró hipotetikus gyepfelszín ET-rátájaként definiálnak: _______ méter magasság, 70 s/m felszíni ellenállás és 0,23-as albedó.",
+    "options": [
+      "A) 6 m",
+      "B) 12 m",
+      "C) 3 m",
+      "D) 9 m"
+    ],
+    "correct": "B",
+    "explanation": "Az ET becslésének legszélesebb körben elfogadott módszere a referencia-evapotranszspiráció (ET~0~) kiszámításával kezdődik, amelyet egy meghatározott jellemzőkkel bíró hipotetikus gyepfelszín ET-rátájaként definiálnak: 0,12 méter magasság, 70 s/m felszíni ellenállás és 0,23-as albedó."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.8.2 Drénezési rendszerek): A felszín alatti drénezés perforált csöveket (alagcsöveket) használ, amelyeket 0,8-_______ méter mélyen fektetnek szabályos közönként (jellemzően 10-50 méterenként, a talaj áteresztőképességétől függően).",
+    "options": [
+      "A) 45 m",
+      "B) 22 m",
+      "C) 15 m",
+      "D) 4 m"
+    ],
+    "correct": "C",
+    "explanation": "A felszín alatti drénezés perforált csöveket (alagcsöveket) használ, amelyeket 0,8-1,5 méter mélyen fektetnek szabályos közönként (jellemzően 10-50 méterenként, a talaj áteresztőképességétől függően)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.4.1 Közvetlen és közvetett mérési módszerek): A talajnedvesség mérésének legrégebbi és legalapvetőbb módja a gravimetrikus mintavétel: talajfúrással mintát vesznek, megmérik, _______ °C-on 24 órán át szárítják, majd újra megmérik.",
+    "options": [
+      "A) 105 °",
+      "B) 79 °",
+      "C) 26 °",
+      "D) 315 °"
+    ],
+    "correct": "A",
+    "explanation": "A talajnedvesség mérésének legrégebbi és legalapvetőbb módja a gravimetrikus mintavétel: talajfúrással mintát vesznek, megmérik, 105 °C-on 24 órán át szárítják, majd újra megmérik."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.1 A víz mint a leginkább korlátozó tényező): Globálisan az öntözéses mezőgazdaság az összes édesvíz-kivétel mintegy 70 százalékát teszi ki, évente megközelítőleg _______ milliárd köbméter vizet felhasználva.",
+    "options": [
+      "A) 1400 m",
+      "B) 700 m",
+      "C) 175 m",
+      "D) 1050 m"
+    ],
+    "correct": "B",
+    "explanation": "Globálisan az öntözéses mezőgazdaság az összes édesvíz-kivétel mintegy 70 százalékát teszi ki, évente megközelítőleg 700 milliárd köbméter vizet felhasználva."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.1 A víz mint a leginkább korlátozó tényező): A lehetőség hatalmas: ha az intelligens öntözést a világ _______ millió hektárnyi öntözött területének csupán 30 százalékára terjesztenék ki, az becslések szerint évi 120 milliárd köbméter vizet takaríthatna meg, ami több milliárd ember háztartási vízigényének fedezéséhez lenne elegendő.",
+    "options": [
+      "A) 300 m",
+      "B) 225 m",
+      "C) 450 m",
+      "D) 75 m"
+    ],
+    "correct": "A",
+    "explanation": "A lehetőség hatalmas: ha az intelligens öntözést a világ 300 millió hektárnyi öntözött területének csupán 30 százalékára terjesztenék ki, az becslések szerint évi 120 milliárd köbméter vizet takaríthatna meg, ami több milliárd ember háztartási vízigényének fedezéséhez lenne elegendő."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.2.1 Víz a talajban): A szántóföldi vízkapacitás és a hervadáspont különbsége a teljes hasznosítható vízkészlet (TAW -- Total Available Water), amely óriási mértékben változik a talajtextúrával: egy homokos talaj méterenként 60-_______ milliméter hasznosítható vizet tarthat, míg egy agyagos vályog 150-200 millimétert.",
+    "options": [
+      "A) 240 m",
+      "B) 80 m",
+      "C) 60 m",
+      "D) 20 m"
+    ],
+    "correct": "B",
+    "explanation": "A szántóföldi vízkapacitás és a hervadáspont különbsége a teljes hasznosítható vízkészlet (TAW -- Total Available Water), amely óriási mértékben változik a talajtextúrával: egy homokos talaj méterenként 60-80 milliméter hasznosítható vizet tarthat, míg egy agyagos vályog 150-200 millimétert."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.1 A víz mint a leginkább korlátozó tényező): <!-- FIGURE 9.1: Global freshwater withdrawal by sector, highlighting agriculture's dominant _______ % share, with a secondary panel showing water use efficiency ranges for different irrigation methods (flood, furrow, sprinkler, drip, smart drip) -->",
+    "options": [
+      "A) 105 %",
+      "B) 18 %",
+      "C) 70 %",
+      "D) 35 %"
+    ],
+    "correct": "C",
+    "explanation": "<!-- FIGURE 9.1: Global freshwater withdrawal by sector, highlighting agriculture's dominant 70% share, with a secondary panel showing water use efficiency ranges for different irrigation methods (flood, furrow, sprinkler, drip, smart drip) -->"
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.2.3 A légköri igény): A magyar Alföldön például a nyári potenciális evapotranszspiráció meghaladhatja az 5-_______ millimétert naponta, míg télen elhanyagolható.",
+    "options": [
+      "A) 6 m",
+      "B) 4 m",
+      "C) 2 m",
+      "D) 18 m"
+    ],
+    "correct": "A",
+    "explanation": "A magyar Alföldön például a nyári potenciális evapotranszspiráció meghaladhatja az 5-6 millimétert naponta, míg télen elhanyagolható."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (References): In *Proceedings of the _______ th Decennial National Irrigation Symposium* (pp.",
+    "options": [
+      "A) 8 t",
+      "B) 1 t",
+      "C) 4 t",
+      "D) 2 t"
+    ],
+    "correct": "C",
+    "explanation": "In *Proceedings of the 4th Decennial National Irrigation Symposium* (pp."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.1 A víz mint a leginkább korlátozó tényező): A túlöntözés belvizesedést okoz, amelyben a telített talaj megfosztja a gyökereket az oxigéntől, és elősegíti a talaj szikesedését -- ez az állapot ma már az öntözött területek mintegy 20 százalékát érinti világszerte, és évente becslések szerint _______ millió hektár szántóterületet degradál.",
+    "options": [
+      "A) 30 m",
+      "B) 4 m",
+      "C) 22 m",
+      "D) 15 m"
+    ],
+    "correct": "D",
+    "explanation": "A túlöntözés belvizesedést okoz, amelyben a telített talaj megfosztja a gyökereket az oxigéntől, és elősegíti a talaj szikesedését -- ez az állapot ma már az öntözött területek mintegy 20 százalékát érinti világszerte, és évente becslések szerint 1,5 millió hektár szántóterületet degradál."
+  },
+  {
+    "type": "true_false",
+    "question": "A kritikus növekedési fázisokkal egyidejű belvizesedés esetén 20-50 százalékos hozamcsökkenés a jellemző, hosszabb telítettség esetén teljes termésvesztés is lehetséges.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.8.1 A belvizesedés okai és következményei'."
+  },
+  {
+    "type": "true_false",
+    "question": "Például egy kontinentális éghajlatú őszi búza kezdeti K~c~-je 0,4, szezon közepi K~c~-je 1,15, késő szezonbeli K~c~-je 0,25 lehet.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.3.2 Növénytényezők (K~c~)'."
+  },
+  {
+    "type": "true_false",
+    "question": "Tanulmányok kimutatták, hogy a szabályozott drénezés 30-50 százalékkal csökkentheti a drénvíz nitrátterhelését, miközben a hozamokat fenntartja vagy javítja.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.8.3 Precíziós drénezés'."
+  },
+  {
+    "type": "true_false",
+    "question": "A szántóföldi kísérletek az egyenletes kijuttatáshoz képest 15-30 százalékos víztakarékosságot mutattak a VRI esetében, 5-15 százalékos hozamnövekedéssel a csökkent belvizesedés és a javított vízeloszlás révén.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.6.4 Gazdasági és környezeti előnyök'."
+  },
+  {
+    "type": "true_false",
+    "question": "Másodszor az ET~0~ és a növénytényezős görbék kombinálásával becsüli a növényi vízigényt a felhasználó növényére és tenyészidőszakára.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.7.2 CROPWAT'."
+  },
+  {
+    "type": "true_false",
+    "question": "A felszín alatti csepegtetőöntözésnél (SDI -- Subsurface Drip Irrigation), ahol a csövet 10-40 centiméterrel a felszín alá temetik, teljesen kiküszöböli a felszíni párolgást, és megvédi a csövet a napkárosodástól és a mechanikai bolygatástól, de telepítése drágább, ellenőrzése és javítása nehezebb.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.5.3 Mikroöntözés: csepegtetés és mikroszórófejes rendszerek'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az arid és szemiarid régiókban ez az arány meghaladhatja a 90 százalékot.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.1 A víz mint a leginkább korlátozó tényező'."
+  },
+  {
+    "type": "true_false",
+    "question": "Ugyanakkor több mint kétmilliárd ember él már most vízszűkösségnek kitett területeken, és az előrejelzések szerint az édesvíz-elérhetőség 2030-ra a népességnövekedés, az urbanizáció és a változó csapadékmintázatok miatt 40 százalékkal csökkenhet.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.1 A víz mint a leginkább korlátozó tényező'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az FAO Penman-Monteith-egyenlet, amelyet az FAO 56-os „Irrigation and Drainage Paper\"-ben tettek közzé (Allen és mtsai., 1998), a nemzetközi szabvány az ET~0~ kiszámítására.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.3.1 Referencia-evapotranszspiráció és az FAO Penman-Monteith-egyenlet'."
+  },
+  {
+    "type": "true_false",
+    "question": "Eredetileg DOS-programként jelent meg az 1990-es években, majd Windows-alkalmazásként (CROPWAT 8.0) frissítették; az FAO Penman-Monteith-módszertant valósítja meg az ET~0~ számításához és az FAO növénytényezős megközelítést a növényi vízigény becsléséhez.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.7.2 CROPWAT'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 17, 1133--1138.",
+    "correct": "Water Resources Research",
+    "explanation": "*Water Resources Research*, 17, 1133--1138."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 9.5: ___ diagram of irrigation system types showing (a) flood/furrow, (b) center-pivot sprinkler, (c) surface drip, and (d) subsurface drip, with typical water use efficiency ranges and wetted soil volume patterns for each -->",
+    "correct": "Comparative",
+    "explanation": "<!-- FIGURE 9.5: Comparative diagram of irrigation system types showing (a) flood/furrow, (b) center-pivot sprinkler, (c) surface drip, and (d) subsurface drip, with typical water use efficiency ranges and wetted soil volume patterns for each -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 9.3: ___ of the soil water balance for a cropped field, showing inputs (rainfall, irrigation) and outputs (evapotranspiration, deep drainage, runoff), with a soil profile schematic indicating field capacity, MAD threshold, and permanent wilting point -->",
+    "correct": "Diagram",
+    "explanation": "<!-- FIGURE 9.3: Diagram of the soil water balance for a cropped field, showing inputs (rainfall, irrigation) and outputs (evapotranspiration, deep drainage, runoff), with a soil profile schematic indicating field capacity, MAD threshold, and permanent wilting point -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 9.2: ___ diagram of the soil-plant-atmosphere continuum, showing water potential gradients from saturated soil (-0.01 MPa) through roots (-0.5 MPa), stems (-1.0 MPa), leaves (-1.5 MPa), and atmosphere (-100 MPa), with annotations of key processes at each stage -->",
+    "correct": "Schematic",
+    "explanation": "<!-- FIGURE 9.2: Schematic diagram of the soil-plant-atmosphere continuum, showing water potential gradients from saturated soil (-0.01 MPa) through roots (-0.5 MPa), stems (-1.0 MPa), leaves (-1.5 MPa), and atmosphere (-100 MPa), with annotations of key processes at each stage -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az 1960-as években ___ bevezetett csepegtetőöntözés lassan és közvetlenül a gyökérzónába juttatja a vizet beépített emitterekkel ellátott műanyag csőhálózaton keresztül.",
+    "correct": "Izraelben",
+    "explanation": "Az 1960-as években Izraelben bevezetett csepegtetőöntözés lassan és közvetlenül a gyökérzónába juttatja a vizet beépített emitterekkel ellátott műanyag csőhálózaton keresztül."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ kiszámítja a referencia-evapotranszspirációt havi vagy dekádonkénti (tíznapos) éghajlati adatokból, amelyeket kézzel lehet megadni vagy a CLIMWAT adatbázisból importálni, amely a világ több mint 5000 állomásának éghajlati adatait tartalmazza.",
+    "correct": "Először",
+    "explanation": "Először kiszámítja a referencia-evapotranszspirációt havi vagy dekádonkénti (tíznapos) éghajlati adatokból, amelyeket kézzel lehet megadni vagy a CLIMWAT adatbázisból importálni, amely a világ több mint 5000 állomásának éghajlati adatait tartalmazza."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Ezek az együtthatók a helyi ___ kombinálva lehetővé teszik a gazdálkodók és agronómusok számára a napi növényi vízfogyasztás kiszámítását és az öntözés ennek megfelelő tervezését.",
+    "correct": "ET~0~-adatokkal",
+    "explanation": "Ezek az együtthatók a helyi ET~0~-adatokkal kombinálva lehetővé teszik a gazdálkodók és agronómusok számára a napi növényi vízfogyasztás kiszámítását és az öntözés ennek megfelelő tervezését."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ az a zóna, amelynek a normál adag 50 százalékára van szüksége, szórófejeinek működési idejét 50 százalékra csökkentik, míg a teljes adagot igénylő zónában a szórófejek folyamatosan üzemelnek.",
+    "correct": "Például",
+    "explanation": "Például az a zóna, amelynek a normál adag 50 százalékára van szüksége, szórófejeinek működési idejét 50 százalékra csökkentik, míg a teljes adagot igénylő zónában a szórófejek folyamatosan üzemelnek."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Transactions of the ___ 55(2), 493--504.",
+    "correct": "ASABE*,",
+    "explanation": "*Transactions of the ASABE*, 55(2), 493--504."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A körforgó ___ a kör alakú táblát szögletes pozíció (ék alakú szektorok, jellemzően 5-10 fokos szélességben) és a központtól mért sugárirányú távolság (a forgókar hossza mentén akár 48 zóna) által meghatározott kezelési zónák rácsára osztja.",
+    "correct": "VRI-rendszer",
+    "explanation": "A körforgó VRI-rendszer a kör alakú táblát szögletes pozíció (ék alakú szektorok, jellemzően 5-10 fokos szélességben) és a központtól mért sugárirányú távolság (a forgókar hossza mentén akár 48 zóna) által meghatározott kezelési zónák rácsára osztja."
+  }
+]

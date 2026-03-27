@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Herbicide Savings and Economic Returns): In the long-term University of Bonn trials, herbicide savings ranged from _______ percent in maize to 81 percent in winter wheat for herbicides targeting broadleaf weeds, and from 20 percent in winter rape to 79 percent in winter wheat for herbicides targeting grass weeds.",
+    "options": [
+      "A) 6 percent",
+      "B) 2 percent",
+      "C) 18 percent",
+      "D) 9 percent"
+    ],
+    "correct": "A",
+    "explanation": "In the long-term University of Bonn trials, herbicide savings ranged from 6 percent in maize to 81 percent in winter wheat for herbicides targeting broadleaf weeds, and from 20 percent in winter rape to 79 percent in winter wheat for herbicides targeting grass weeds."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Weed Detection Technologies): Such cameras mounted on a spray boom at three-meter intervals, capturing images every second, can sample approximately _______ percent of the field area in a single pass, far exceeding the coverage of manual grid sampling.",
+    "options": [
+      "A) 15 percent",
+      "B) 20 percent",
+      "C) 10 percent",
+      "D) 8 percent"
+    ],
+    "correct": "C",
+    "explanation": "Such cameras mounted on a spray boom at three-meter intervals, capturing images every second, can sample approximately 10 percent of the field area in a single pass, far exceeding the coverage of manual grid sampling."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (12.1 Why Crop Health Varies Spatially): Geographic information systems were used to overlay annual maps, revealing that _______ percent of the sampled area was consistently free of common sunflower, 62.5 percent was consistently free of hemp dogbane, and only 1 percent was consistently free of velvetleaf.",
+    "options": [
+      "A) 72 percent",
+      "B) 36 percent",
+      "C) 54 percent",
+      "D) 9 percent"
+    ],
+    "correct": "B",
+    "explanation": "Geographic information systems were used to overlay annual maps, revealing that 36 percent of the sampled area was consistently free of common sunflower, 62.5 percent was consistently free of hemp dogbane, and only 1 percent was consistently free of velvetleaf."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (The Patchy Nature of Weeds): Perennial weeds such as Convolvulus arvensis and Cirsium arvense were found to be highly aggregated, with less than _______ percent of the field area being infested.",
+    "options": [
+      "A) 20 percent",
+      "B) 5 percent",
+      "C) 40 percent",
+      "D) 60 percent"
+    ],
+    "correct": "A",
+    "explanation": "Perennial weeds such as Convolvulus arvensis and Cirsium arvense were found to be highly aggregated, with less than 20 percent of the field area being infested."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Chapter 12: Crop Health Monitoring and Protection): Global crop losses to pests, diseases, and weeds still amount to an estimated _______ to 40 percent of potential production each year, representing hundreds of billions of dollars in lost food.",
+    "options": [
+      "A) 20 t",
+      "B) 10 t",
+      "C) 30 t",
+      "D) 60 t"
+    ],
+    "correct": "A",
+    "explanation": "Global crop losses to pests, diseases, and weeds still amount to an estimated 20 to 40 percent of potential production each year, representing hundreds of billions of dollars in lost food."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (References): *Plant Pathology* (_______ th ed.).",
+    "options": [
+      "A) 15 t",
+      "B) 5 t",
+      "C) 8 t",
+      "D) 10 t"
+    ],
+    "correct": "B",
+    "explanation": "*Plant Pathology* (5th ed.)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Platforms and Sensors): A small quadcopter carrying a multispectral camera can survey a 50-hectare field in under _______ minutes, producing imagery with a ground resolution of 2 to 5 centimeters.",
+    "options": [
+      "A) 45 m",
+      "B) 90 m",
+      "C) 30 m",
+      "D) 22 m"
+    ],
+    "correct": "C",
+    "explanation": "A small quadcopter carrying a multispectral camera can survey a 50-hectare field in under 30 minutes, producing imagery with a ground resolution of 2 to 5 centimeters."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Drone-Based Application): Spray drones capable of carrying payloads of _______ to 20 liters are increasingly used for targeted pesticide and biopesticide application, particularly in difficult terrain where ground equipment cannot easily operate, such as steep hillsides, paddy fields, and orchards.",
+    "options": [
+      "A) 30 t",
+      "B) 5 t",
+      "C) 8 t",
+      "D) 10 t"
+    ],
+    "correct": "D",
+    "explanation": "Spray drones capable of carrying payloads of 10 to 20 liters are increasingly used for targeted pesticide and biopesticide application, particularly in difficult terrain where ground equipment cannot easily operate, such as steep hillsides, paddy fields, and orchards."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Robotic Sprayers and Autonomous Platforms): This plant-level precision can reduce herbicide use by up to _______ percent compared with broadcast spraying.",
+    "options": [
+      "A) 190 percent",
+      "B) 285 percent",
+      "C) 95 percent",
+      "D) 71 percent"
+    ],
+    "correct": "C",
+    "explanation": "This plant-level precision can reduce herbicide use by up to 95 percent compared with broadcast spraying."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 12 (Weed Detection Technologies): Identification rates between 73 and _______ percent have been achieved when weed species are grouped into three classes: grass weeds, annual broadleaves, and perennial weed species.",
+    "options": [
+      "A) 67 percent",
+      "B) 22 percent",
+      "C) 89 percent",
+      "D) 44 percent"
+    ],
+    "correct": "C",
+    "explanation": "Identification rates between 73 and 89 percent have been achieved when weed species are grouped into three classes: grass weeds, annual broadleaves, and perennial weed species."
+  },
+  {
+    "type": "true_false",
+    "question": "Microclimate is another critical factor.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section '12.1 Why Crop Health Varies Spatially'."
+  },
+  {
+    "type": "true_false",
+    "question": "Airborne remote sensing has been used to identify wild oat populations in wheat, although early studies found that densities below 19 plants per square meter could not be detected due to sensor resolution limitations.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'Weed Detection Technologies'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Journal of Farm Sciences*, 33, 9--14.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "They compete with crops for light, water, and nutrients, and their presence during the critical weed-free period in the first few weeks of crop growth can reduce yields even at low densities.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section '12.2 Weed Detection and Site-Specific Weed Management'."
+  },
+  {
+    "type": "true_false",
+    "question": "For wheat scab, the critical factor is crop growth stage combined with weather: if high humidity and rain coincide with early flowering, the risk of infection is high and fungicide should be applied within a narrow window.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'Decision Support for Disease Management'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 12.2: Comparison of uniform versus site-specific herbicide application in a winter wheat field, showing weed distribution map, application map with treated and untreated zones, and resulting herbicide savings -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'Herbicide Savings and Economic Returns'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Asian Journal of Research in Computer Science*, 17, 95--109.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Nature Sustainability*, 4(2), 120--128.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "The most fundamental is the problem of equifinality: many different stresses produce similar spectral responses.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'Limitations and the Need for Ground Truth'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 12.7: Integration of biological control with precision agriculture, showing drone-based release of parasitoid wasps guided by pest monitoring data, alongside a landscape view of ecological infrastructure (hedgerows, flower strips) supporting natural enemy populations -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 12, section 'The Role of Landscape Ecology'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 11, 413--431.",
+    "correct": "Precision Agriculture",
+    "explanation": "*Precision Agriculture*, 11, 413--431."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 67, 123--139.",
+    "correct": "Field Crops Research",
+    "explanation": "*Field Crops Research*, 67, 123--139."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 12.5: ___ remote sensing for crop health, showing satellite, manned aircraft, and drone platforms at their respective altitudes, with example imagery at each resolution scale and the types of stress detectable at each level -->",
+    "correct": "Multi-scale",
+    "explanation": "<!-- FIGURE 12.5: Multi-scale remote sensing for crop health, showing satellite, manned aircraft, and drone platforms at their respective altitudes, with example imagery at each resolution scale and the types of stress detectable at each level -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 12.4: ___ of a precision integrated pest management system, showing IoT-connected pheromone traps, drone surveillance, ground-truth scouting, growing degree day models, and economic threshold decision rules feeding into a site-specific treatment map -->",
+    "correct": "Components",
+    "explanation": "<!-- FIGURE 12.4: Components of a precision integrated pest management system, showing IoT-connected pheromone traps, drone surveillance, ground-truth scouting, growing degree day models, and economic threshold decision rules feeding into a site-specific treatment map -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "At the ___ of Bonn, long-term studies in five fields from 1997 onward showed that weed species distributions were heterogeneous in all crops studied.",
+    "correct": "University",
+    "explanation": "At the University of Bonn, long-term studies in five fields from 1997 onward showed that weed species distributions were heterogeneous in all crops studied."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 46, 185--193.",
+    "correct": "Weed Research",
+    "explanation": "*Weed Research*, 46, 185--193."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Communications in Agricultural and ___*, 69, 359--363.",
+    "correct": "Applied Biological Sciences",
+    "explanation": "*Communications in Agricultural and Applied Biological Sciences*, 69, 359--363."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 61, 541--549.",
+    "correct": "Weed Science",
+    "explanation": "*Weed Science*, 61, 541--549."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 11(1), 100410.",
+    "correct": "Emerging Contaminants",
+    "explanation": "*Emerging Contaminants*, 11(1), 100410."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ biological control involves mass-rearing natural enemies and releasing them into the crop at critical times.",
+    "correct": "Augmentative",
+    "explanation": "Augmentative biological control involves mass-rearing natural enemies and releasing them into the crop at critical times."
+  }
+]

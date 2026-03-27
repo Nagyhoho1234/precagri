@@ -1,0 +1,146 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 3 (References): *Geographic Information Science and Systems* (_______ th ed.).",
+    "options": [
+      "A) 8 t",
+      "B) 12 t",
+      "C) 1 t",
+      "D) 4 t"
+    ],
+    "correct": "D",
+    "explanation": "*Geographic Information Science and Systems* (4th ed.)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 3 (3.2.3 Spektrális adatok): A multispektrális és hiperspektrális felvételek — a Sentinel-2 és a Landsat-_______ műholdakról, pilóta vezette repülőgépekről és speciális kamerákkal felszerelt pilóta nélküli légi járművekről (UAV) — a precíziós mezőgazdaság szerves részévé váltak.",
+    "options": [
+      "A) 8 m",
+      "B) 2 m",
+      "C) 24 m",
+      "D) 4 m"
+    ],
+    "correct": "A",
+    "explanation": "A multispektrális és hiperspektrális felvételek — a Sentinel-2 és a Landsat-8 műholdakról, pilóta vezette repülőgépekről és speciális kamerákkal felszerelt pilóta nélküli légi járművekről (UAV) — a precíziós mezőgazdaság szerves részévé váltak."
+  },
+  {
+    "type": "true_false",
+    "question": "A koncepció az 1960-as évek óta létezik, de a GIS csak a GPS-korszakban, az 1990-es években vált általánosan alkalmazott mezőgazdasági eszközzé, amikor a georeferált terepi adatok tömeges előállítása gyakorlatilag megvalósíthatóvá vált.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section '3.3.1 Mire képes egy GIS'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Precision Agriculture*, 12(4), 508--518.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az emberi szem a spektrumnak csak egy szűk sávját érzékeli, hozzávetőleg 400 és 700 nanométer között.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section '3.2.3 Spektrális adatok'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Photogrammetric Engineering and Remote Sensing*, 79(5), 413--421.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*International Journal of Agricultural Robotics*, 8(2), 99--114.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Journal of Precision Agriculture*, 15(4), 325--340.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az érzékelőalapú nitrogénkezelés optimálisan megközelítőleg 0,4 négyzetméteres térbeli léptékben működik — ez az a felbontás, amely megragadja az egyedi növényi válaszok szempontjából releváns változatosságot.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section '3.2.1 Térbeli adatok'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Future Generation Computer Systems*, 86, 110--120.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agricultural Systems and Data Science*, 15(4), 132--148.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 3.2: Diagram showing the four categories of agricultural data (spatial, temporal, spectral, tabular/machine) with examples of each and how they converge in a farm management information system -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section '3.2.4 Táblázatos és gépi adatok'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Journal of ___ and Environmental Sustainability*, 19(3), 220--235.",
+    "correct": "Smart Farming",
+    "explanation": "*Journal of Smart Farming and Environmental Sustainability*, 19(3), 220--235."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 3.1: ___ showing the evolution from manual record-keeping (pre-1990s) through GPS-enabled mapping (1990s), variable-rate technology adoption (2000s), connected machinery and cloud platforms (2010s), to AI-driven predictive agriculture (2020s) -->",
+    "correct": "Timeline",
+    "explanation": "<!-- FIGURE 3.1: Timeline showing the evolution from manual record-keeping (pre-1990s) through GPS-enabled mapping (1990s), variable-rate technology adoption (2000s), connected machinery and cloud platforms (2010s), to AI-driven predictive agriculture (2020s) -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ and Agricultural Technology*, 21(3), 67--82.",
+    "correct": "Water Resources",
+    "explanation": "*Water Resources and Agricultural Technology*, 21(3), 67--82."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Computers and ___ in Agriculture*, 187, 106294.",
+    "correct": "Electronics",
+    "explanation": "*Computers and Electronics in Agriculture*, 187, 106294."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A ___ Szabványügyi Szervezet (ISO) mezőgazdasági elektronikai szabványokat adott ki, köztük az ISO 11783 (ISOBUS) szabványt a traktorok és munkagépek közötti kommunikációra, amely lehetővé teszi, hogy a különböző gyártók berendezései közös protokollon keresztül cseréljenek adatot.",
+    "correct": "Nemzetközi",
+    "explanation": "A Nemzetközi Szabványügyi Szervezet (ISO) mezőgazdasági elektronikai szabványokat adott ki, köztük az ISO 11783 (ISOBUS) szabványt a traktorok és munkagépek közötti kommunikációra, amely lehetővé teszi, hogy a különböző gyártók berendezései közös protokollon keresztül cseréljenek adatot."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 3.3: ___ of a GIS data structure showing multiple data layers (field boundary, soil type, yield, elevation, as-applied fertilizer) stacked and aligned by georeferencing, with the attribute table linked to map features -->",
+    "correct": "Schematic",
+    "explanation": "<!-- FIGURE 3.3: Schematic of a GIS data structure showing multiple data layers (field boundary, soil type, yield, elevation, as-applied fertilizer) stacked and aligned by georeferencing, with the attribute table linked to map features -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 103(6), 1683--1691.",
+    "correct": "Agronomy Journal",
+    "explanation": "*Agronomy Journal*, 103(6), 1683--1691."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Journal of ___ and Smart Farming*, 14(2), 88--102.",
+    "correct": "Precision Agriculture",
+    "explanation": "*Journal of Precision Agriculture and Smart Farming*, 14(2), 88--102."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Agricultural and Statistical Sciences*, 12(3), 199--214.",
+    "correct": "International Journal",
+    "explanation": "*International Journal of Agricultural and Statistical Sciences*, 12(3), 199--214."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ in Agriculture*, 9, 101--117.",
+    "correct": "Artificial Intelligence",
+    "explanation": "*Artificial Intelligence in Agriculture*, 9, 101--117."
+  }
+]

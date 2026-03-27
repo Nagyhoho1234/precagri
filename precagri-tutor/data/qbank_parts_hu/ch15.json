@@ -1,0 +1,146 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Hozam-előrejelzés): Az ACNN-OBDLSTM hibrid modell _______ %-os pontosságot ért el padlizsán ár-trend előrejelzésében a talajtípus, a pH, a termékenység és a víztartóképesség integrálásával.",
+    "options": [
+      "A) 976 %",
+      "B) 1464 %",
+      "C) 732 %",
+      "D) 244 %"
+    ],
+    "correct": "A",
+    "explanation": "Az ACNN-OBDLSTM hibrid modell 97,6%-os pontosságot ért el padlizsán ár-trend előrejelzésében a talajtípus, a pH, a termékenység és a víztartóképesség integrálásával."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 15 (Tudáskinyerés és döntéstámogatás): „a cink _______ %-os levéltrágyázása 12%-kal növelte a búzahozamot meszes talajokon\"), és kereshető tudásbázisokba rendezhetik azokat, amelyek döntéstámogató rendszereket alimentálnak.",
+    "options": [
+      "A) 2 %",
+      "B) 5 %",
+      "C) 15 %",
+      "D) 10 %"
+    ],
+    "correct": "B",
+    "explanation": "„a cink 0,5%-os levéltrágyázása 12%-kal növelte a búzahozamot meszes talajokon\"), és kereshető tudásbázisokba rendezhetik azokat, amelyek döntéstámogató rendszereket alimentálnak."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 15.3 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Számítógépes látás a terepen'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 15.5 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Több adatforrás integrálása'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 15.9 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Az autonóm gazdálkodási rendszerek felé'."
+  },
+  {
+    "type": "true_false",
+    "question": "Alan Turing, az angol matematikus már 1950-ben feltette a kérdést, vajon a gépek képesek-e valóban „gondolkodni\", és ez a kérdés a kutatás minden következő évtizedében visszhangzott.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section '15.1 Mi a mesterséges intelligencia? Gazdálkodóbarát bevezetés'."
+  },
+  {
+    "type": "true_false",
+    "question": "*International Journal of Mathematics, Statistics, and Computer Science*, 2, 75--84.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Computers and Electronics in Agriculture*, 147, 70--90.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 15.7 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Kihívások és korlátok'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az EfficientNet-b6 93,39 százalékos pontosságot ért el a cukornád-betegségek osztályozásában, közel 7000 képből álló adathalmazon.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Képalapú betegségfelismerés'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Annual Review of Plant Biology*, 75.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 15.2 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 15, section 'Megerősítéses tanulás'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Egy tipikus növényosztályozási folyamat műholdfelvételekkel indul -- gyakran az európai ___ vagy az amerikai Landsat műholdakról --, amelyeket a tenyészidőszak több időpontjában rögzítettek.",
+    "correct": "Sentinel-2",
+    "explanation": "Egy tipikus növényosztályozási folyamat műholdfelvételekkel indul -- gyakran az európai Sentinel-2 vagy az amerikai Landsat műholdakról --, amelyeket a tenyészidőszak több időpontjában rögzítettek."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Egy ___ rendszer 99 százalékos pontossággal ismerte fel a búzabetegségeket.",
+    "correct": "SVM-alapú",
+    "explanation": "Egy SVM-alapú rendszer 99 százalékos pontossággal ismerte fel a búzabetegségeket."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 153, 69--80.",
+    "correct": "Agricultural Systems",
+    "explanation": "*Agricultural Systems*, 153, 69--80."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 4(2), 104--109.",
+    "correct": "Nature Machine Intelligence",
+    "explanation": "*Nature Machine Intelligence*, 4(2), 104--109."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A kifejezést 1956-ban alkotta meg John ___ amerikai informatikus, de a mögötte álló ambíció ennél jóval régebbi.",
+    "correct": "McCarthy",
+    "explanation": "A kifejezést 1956-ban alkotta meg John McCarthy amerikai informatikus, de a mögötte álló ambíció ennél jóval régebbi."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Frontiers in ___*, 7, 1419.",
+    "correct": "Plant Science",
+    "explanation": "*Frontiers in Plant Science*, 7, 1419."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Computers and ___ in Agriculture*, 145, 311--318.",
+    "correct": "Electronics",
+    "explanation": "*Computers and Electronics in Agriculture*, 145, 311--318."
+  },
+  {
+    "type": "fill_blank",
+    "question": "An efficient real-time weed detection technique using ___",
+    "correct": "YOLOv7.",
+    "explanation": "An efficient real-time weed detection technique using YOLOv7."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Advanced Computer Science and Applications*, 14(2).",
+    "correct": "International Journal",
+    "explanation": "*International Journal of Advanced Computer Science and Applications*, 14(2)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A ___ adatokon betanított modellek kontrollált körülmények között 99 százalék feletti osztályozási pontosságot értek el.",
+    "correct": "PlantVillage",
+    "explanation": "A PlantVillage adatokon betanított modellek kontrollált körülmények között 99 százalék feletti osztályozási pontosságot értek el."
+  }
+]

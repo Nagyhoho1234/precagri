@@ -1,0 +1,182 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Grain Moisture Sensor): This correction is performed using a simple ratio:\n\n*Mass at market moisture = Mass at harvest moisture x (_______ % - Harvest moisture%) / (_______ % - Market moisture%)*\n\nGrain moisture is measured using a capacitance-based sensor that exploits the dielectric properties of grain.",
+    "options": [
+      "A) 25 %",
+      "B) 100 %",
+      "C) 150 %",
+      "D) 300 %"
+    ],
+    "correct": "B",
+    "explanation": "This correction is performed using a simple ratio:\n\n*Mass at market moisture = Mass at harvest moisture x (100% - Harvest moisture%) / (100% - Market moisture%)*\n\nGrain moisture is measured using a capacitance-based sensor that exploits the dielectric properties of grain."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Statistical Methods for Zone Delineation): For example, locations with mean relative yield above _______ % and CV below 15% might be classified as \"high and stable.\" These methods are intuitive but somewhat arbitrary in their choice of thresholds.",
+    "options": [
+      "A) 75 %",
+      "B) 150 %",
+      "C) 50 %",
+      "D) 100 %"
+    ],
+    "correct": "D",
+    "explanation": "For example, locations with mean relative yield above 100% and CV below 15% might be classified as \"high and stable.\" These methods are intuitive but somewhat arbitrary in their choice of thresholds."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Grain Moisture Sensor): Accurate yield estimation requires knowing the moisture content of the harvested grain, because grain is traded and reported at standardized moisture levels (for example, _______ % for corn, 13.0% for soybeans, 13.5% for wheat).",
+    "options": [
+      "A) 46.5 %",
+      "B) 7.8 %",
+      "C) 31.0 %",
+      "D) 15.5 %"
+    ],
+    "correct": "D",
+    "explanation": "Accurate yield estimation requires knowing the moisture content of the harvested grain, because grain is traded and reported at standardized moisture levels (for example, 15.5% for corn, 13.0% for soybeans, 13.5% for wheat)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (A General Cleaning Framework): If the measured yield falls outside the _______ % confidence interval of the locally predicted value, the point is discarded.",
+    "options": [
+      "A) 25 %",
+      "B) 50 %",
+      "C) 297 %",
+      "D) 99 %"
+    ],
+    "correct": "D",
+    "explanation": "If the measured yield falls outside the 99% confidence interval of the locally predicted value, the point is discarded."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Putting It All Together): A typical data record for a soybean harvest might show 13.60 pounds per second of mass flow at _______ % moisture, with the combine traveling 77 inches in a one-second cycle at a header width of 420 inches.",
+    "options": [
+      "A) 27.9 %",
+      "B) 9.3 %",
+      "C) 14.0 %",
+      "D) 7.0 %"
+    ],
+    "correct": "B",
+    "explanation": "A typical data record for a soybean harvest might show 13.60 pounds per second of mass flow at 9.3% moisture, with the combine traveling 77 inches in a one-second cycle at a header width of 420 inches."
+  },
+  {
+    "type": "true_false",
+    "question": "**Step 1: Remove header-up points.** Any data recorded while the header is in the raised position is discarded.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'A General Cleaning Framework'."
+  },
+  {
+    "type": "true_false",
+    "question": "The yield equation divides mass by area, and area is the product of header width and distance traveled.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'Header Width and Overlap Errors'."
+  },
+  {
+    "type": "true_false",
+    "question": "Biosystems Engineering 114:358--371.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "The mass flow sensor is the heart of the yield monitor, responsible for estimating the rate at which harvested material passes through the machine.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'Mass Flow Sensors'."
+  },
+  {
+    "type": "true_false",
+    "question": "Annals of Applied Biology 130:111--121.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Calibration loads should contain at least 1,360 kilograms (3,000 pounds) of grain, be collected from relatively uniform areas of the field, and represent a range of yield conditions achieved by varying harvest speed or header width.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'Calibration Errors'."
+  },
+  {
+    "type": "true_false",
+    "question": "Computers and Electronics in Agriculture 26:37--51.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 13.7 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'The Promise and the Challenge'."
+  },
+  {
+    "type": "true_false",
+    "question": "Agronomy Journal 80:655--662.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "**Step 5: Remove local spatial outliers.** Even after global filtering, individual points may be wildly different from their immediate neighbors.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'A General Cleaning Framework'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 3:135--154.",
+    "correct": "Precision Agriculture",
+    "explanation": "Precision Agriculture 3:135--154."
+  },
+  {
+    "type": "fill_blank",
+    "question": "While ground speed can alternatively come from a radar sensor or a wheel rotation counter, ___ speed has the advantage of being unaffected by wheel slippage in muddy or loose soil.",
+    "correct": "GNSS-derived",
+    "explanation": "While ground speed can alternatively come from a radar sensor or a wheel rotation counter, GNSS-derived speed has the advantage of being unaffected by wheel slippage in muddy or loose soil."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ years of remote sensing in precision agriculture: Key advances and remaining knowledge gaps.",
+    "correct": "Twenty-five",
+    "explanation": "Twenty-five years of remote sensing in precision agriculture: Key advances and remaining knowledge gaps."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ of more robust yield prediction tools has been identified by international research leaders as one of the most critical needs for advancing precision agriculture.",
+    "correct": "Development",
+    "explanation": "Development of more robust yield prediction tools has been identified by international research leaders as one of the most critical needs for advancing precision agriculture."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ this classification requires standardizing yield maps across years (as described in Section 13.4), computing the mean relative yield and its coefficient of variation (CV) at each grid cell, and then applying a classification algorithm.",
+    "correct": "Implementing",
+    "explanation": "Implementing this classification requires standardizing yield maps across years (as described in Section 13.4), computing the mean relative yield and its coefficient of variation (CV) at each grid cell, and then applying a classification algorithm."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ in Agriculture 15:189--195.",
+    "correct": "Applied Engineering",
+    "explanation": "Applied Engineering in Agriculture 15:189--195."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 4:17--33.",
+    "correct": "Precision Agriculture",
+    "explanation": "Precision Agriculture 4:17--33."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ the limitation is persistent, management options may include reducing inputs to match the lower yield potential, converting the area to a different land use, or investing in remediation (such as drainage) if economically justified.",
+    "correct": "Because",
+    "explanation": "Because the limitation is persistent, management options may include reducing inputs to match the lower yield potential, converting the area to a different land use, or investing in remediation (such as drainage) if economically justified."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 4:87--101.",
+    "correct": "Precision Agriculture",
+    "explanation": "Precision Agriculture 4:87--101."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ at the University of Nebraska has shown that fuzzy k-means classification of five-year normalized yield data produces zones that are both spatially coherent and agronomically interpretable, explaining a large fraction of total yield variability.",
+    "correct": "Research",
+    "explanation": "Research at the University of Nebraska has shown that fuzzy k-means classification of five-year normalized yield data produces zones that are both spatially coherent and agronomically interpretable, explaining a large fraction of total yield variability."
+  }
+]

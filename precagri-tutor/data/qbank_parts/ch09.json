@@ -1,0 +1,239 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.5.1 Surface Irrigation): Improvements such as surge irrigation (intermittent application that improves advance uniformity) and cutback irrigation (reducing inflow as the water front reaches the end of the field) can improve efficiencies to _______ to 75 percent without major capital investment.",
+    "options": [
+      "A) 49 t",
+      "B) 65 t",
+      "C) 130 t",
+      "D) 98 t"
+    ],
+    "correct": "B",
+    "explanation": "Improvements such as surge irrigation (intermittent application that improves advance uniformity) and cutback irrigation (reducing inflow as the water front reaches the end of the field) can improve efficiencies to 65 to 75 percent without major capital investment."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.4.2 Sensor Networks and IoT Integration): A typical deployment for a 50-hectare field might include _______ to 20 sensor nodes, providing sufficient spatial coverage to capture the major patterns of soil moisture variability.",
+    "options": [
+      "A) 8 t",
+      "B) 15 t",
+      "C) 2 t",
+      "D) 10 t"
+    ],
+    "correct": "D",
+    "explanation": "A typical deployment for a 50-hectare field might include 10 to 20 sensor nodes, providing sufficient spatial coverage to capture the major patterns of soil moisture variability."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.6.2 VRI Technology for Center-Pivot Systems): For example, a zone that needs only _______ percent of the normal application rate would have its sprinklers operating for _______ percent of the time, while a zone needing the full rate would have its sprinklers running continuously.",
+    "options": [
+      "A) 150 percent",
+      "B) 75 percent",
+      "C) 38 percent",
+      "D) 50 percent"
+    ],
+    "correct": "D",
+    "explanation": "For example, a zone that needs only 50 percent of the normal application rate would have its sprinklers operating for 50 percent of the time, while a zone needing the full rate would have its sprinklers running continuously."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.6.4 Economic and Environmental Benefits): The return on investment for VRI retrofits on existing center pivots is typically achieved within _______ to 5 years, depending on water costs and crop value.",
+    "options": [
+      "A) 3 t",
+      "B) 6 t",
+      "C) 2 t",
+      "D) 1 t"
+    ],
+    "correct": "A",
+    "explanation": "The return on investment for VRI retrofits on existing center pivots is typically achieved within 3 to 5 years, depending on water costs and crop value."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.6.2 VRI Technology for Center-Pivot Systems): The operator uses information from soil maps, yield maps, aerial imagery, and field knowledge to assign application rates (expressed as a percentage of the full rate, from _______ to 200 percent) to each zone.",
+    "options": [
+      "A) 0 t"
+    ],
+    "correct": "A",
+    "explanation": "The operator uses information from soil maps, yield maps, aerial imagery, and field knowledge to assign application rates (expressed as a percentage of the full rate, from 0 to 200 percent) to each zone."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.1 Water as the Most Limiting Factor): In arid and semi-arid regions, that figure can exceed _______ percent.",
+    "options": [
+      "A) 270 percent",
+      "B) 68 percent",
+      "C) 180 percent",
+      "D) 90 percent"
+    ],
+    "correct": "D",
+    "explanation": "In arid and semi-arid regions, that figure can exceed 90 percent."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.2.1 Water in the Soil): The difference between field capacity and the permanent wilting point is the total available water (TAW), which varies enormously with soil texture: a sandy soil might hold _______ to 80 millimeters of available water per meter of depth, while a clay loam might hold 150 to 200 millimeters per meter.",
+    "options": [
+      "A) 60 t",
+      "B) 30 t",
+      "C) 180 t",
+      "D) 120 t"
+    ],
+    "correct": "A",
+    "explanation": "The difference between field capacity and the permanent wilting point is the total available water (TAW), which varies enormously with soil texture: a sandy soil might hold 60 to 80 millimeters of available water per meter of depth, while a clay loam might hold 150 to 200 millimeters per meter."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.7.4 Smart Decision Support and AI Integration): Machine learning approaches, including neural networks, random forests, and support vector machines, have been applied to predict crop water requirements with _______ to 90 percent accuracy by learning patterns in historical data that traditional models might miss.",
+    "options": [
+      "A) 42 t",
+      "B) 170 t",
+      "C) 85 t",
+      "D) 64 t"
+    ],
+    "correct": "C",
+    "explanation": "Machine learning approaches, including neural networks, random forests, and support vector machines, have been applied to predict crop water requirements with 85 to 90 percent accuracy by learning patterns in historical data that traditional models might miss."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.1 Water as the Most Limiting Factor): Flood irrigation, still used on roughly _______ percent of the world's irrigated land, loses 30 to 60 percent of applied water to evaporation, surface runoff, and deep percolation below the root zone.",
+    "options": [
+      "A) 135 percent",
+      "B) 34 percent",
+      "C) 90 percent",
+      "D) 45 percent"
+    ],
+    "correct": "D",
+    "explanation": "Flood irrigation, still used on roughly 45 percent of the world's irrigated land, loses 30 to 60 percent of applied water to evaporation, surface runoff, and deep percolation below the root zone."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 9 (9.5.3 Micro-irrigation: Drip and Micro-sprinkler Systems): Subsurface drip irrigation (SDI), where the tubing is buried _______ to 40 centimeters below the surface, eliminates surface evaporation entirely and protects the tubing from sun damage and mechanical disturbance, but it is more expensive to install and harder to inspect and repair.",
+    "options": [
+      "A) 15 t",
+      "B) 10 t",
+      "C) 30 t",
+      "D) 20 t"
+    ],
+    "correct": "B",
+    "explanation": "Subsurface drip irrigation (SDI), where the tubing is buried 10 to 40 centimeters below the surface, eliminates surface evaporation entirely and protects the tubing from sun damage and mechanical disturbance, but it is more expensive to install and harder to inspect and repair."
+  },
+  {
+    "type": "true_false",
+    "question": "The oldest and most fundamental method of measuring soil moisture is gravimetric sampling: a soil core is extracted, weighed, oven-dried at 105 degrees Celsius for 24 hours, and weighed again.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.4.1 Direct and Indirect Measurement Methods'."
+  },
+  {
+    "type": "true_false",
+    "question": "Research in Australian cotton fields and vineyards has demonstrated that aerial thermal mapping with high-resolution cameras (0.1-meter pixel resolution) can clearly distinguish between recently irrigated sections, sections approaching irrigation, and sections under severe stress.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.4.3 Remote Sensing of Crop Water Status'."
+  },
+  {
+    "type": "true_false",
+    "question": "Low Energy Precision Application (LEPA) systems, which deliver water through drop tubes hanging close to the ground, address the last two problems and can achieve efficiencies approaching 95 percent.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.5.2 Sprinkler Irrigation'."
+  },
+  {
+    "type": "true_false",
+    "question": "Plant-based methods have the advantage of integrating all factors affecting the crop's water status, but they are reactive rather than predictive and may require expensive instruments.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.7.1 Scheduling Approaches'."
+  },
+  {
+    "type": "true_false",
+    "question": "Agriculture is the largest consumer of freshwater on Earth.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.1 Water as the Most Limiting Factor'."
+  },
+  {
+    "type": "true_false",
+    "question": "Critically, the on-off cycling of sprinklers did not degrade the overall uniformity of water distribution, a key concern that had to be addressed before the technology could be considered practical.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.6.2 VRI Technology for Center-Pivot Systems'."
+  },
+  {
+    "type": "true_false",
+    "question": "Even conventional sprinkler systems, while a significant improvement, rarely achieve water use efficiencies above 70 percent.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.1 Water as the Most Limiting Factor'."
+  },
+  {
+    "type": "true_false",
+    "question": "In the Hungarian Great Plain, for example, potential evapotranspiration during summer can exceed 5 to 6 millimeters per day, while winter values may be negligible.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.2.3 The Atmospheric Demand'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agriculture*, 14, 1141.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Conventional wisdom holds that saving water means accepting lower yields, but precision technologies aim to achieve more crop per drop by eliminating waste rather than reducing supply.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 9, section '9.1 Water as the Most Limiting Factor'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 9.3: ___ of the soil water balance for a cropped field, showing inputs (rainfall, irrigation) and outputs (evapotranspiration, deep drainage, runoff), with a soil profile schematic indicating field capacity, MAD threshold, and permanent wilting point -->",
+    "correct": "Diagram",
+    "explanation": "<!-- FIGURE 9.3: Diagram of the soil water balance for a cropped field, showing inputs (rainfall, irrigation) and outputs (evapotranspiration, deep drainage, runoff), with a soil profile schematic indicating field capacity, MAD threshold, and permanent wilting point -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ wide-area network (LPWAN) protocols such as LoRaWAN can transmit data over distances of up to 15 kilometers with battery lifetimes of 5 to 10 years, making them well suited to agricultural applications where sensor nodes may be distributed over large areas with limited infrastructure.",
+    "correct": "Low-power",
+    "explanation": "Low-power wide-area network (LPWAN) protocols such as LoRaWAN can transmit data over distances of up to 15 kilometers with battery lifetimes of 5 to 10 years, making them well suited to agricultural applications where sensor nodes may be distributed over large areas with limited infrastructure."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ irrigation systems have become one of the most important developments in large-scale irrigated agriculture.",
+    "correct": "Center-pivot",
+    "explanation": "Center-pivot irrigation systems have become one of the most important developments in large-scale irrigated agriculture."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ irrigation monitoring has been shown to reduce water use by 30 percent in cotton while improving yields by 10 percent.",
+    "correct": "Drone-assisted",
+    "explanation": "Drone-assisted irrigation monitoring has been shown to reduce water use by 30 percent in cotton while improving yields by 10 percent."
+  },
+  {
+    "type": "fill_blank",
+    "question": "In *Proceedings of the 3rd ___ on Precision Agriculture* (pp.",
+    "correct": "European Conference",
+    "explanation": "In *Proceedings of the 3rd European Conference on Precision Agriculture* (pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ scheduling is the process of answering these questions, and decision support systems (DSS) are the tools that make accurate scheduling accessible to practitioners.",
+    "correct": "Irrigation",
+    "explanation": "Irrigation scheduling is the process of answering these questions, and decision support systems (DSS) are the tools that make accurate scheduling accessible to practitioners."
+  },
+  {
+    "type": "fill_blank",
+    "question": "In *Proceedings of the 4th ___* (pp.",
+    "correct": "Decennial National Irrigation Symposium",
+    "explanation": "In *Proceedings of the 4th Decennial National Irrigation Symposium* (pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "First, it calculates reference evapotranspiration from monthly or dekadal (ten-day) climate data, which can be entered manually or imported from the ___ database, a companion FAO product containing climate data for more than 5,000 stations worldwide.",
+    "correct": "CLIMWAT",
+    "explanation": "First, it calculates reference evapotranspiration from monthly or dekadal (ten-day) climate data, which can be entered manually or imported from the CLIMWAT database, a companion FAO product containing climate data for more than 5,000 stations worldwide."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 17, 1133--1138.",
+    "correct": "Water Resources Research",
+    "explanation": "*Water Resources Research*, 17, 1133--1138."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ drainage uses perforated pipes (tile drains) buried 0.8 to 1.5 meters below the surface at regular intervals (typically 10 to 50 meters apart, depending on soil permeability).",
+    "correct": "Subsurface",
+    "explanation": "Subsurface drainage uses perforated pipes (tile drains) buried 0.8 to 1.5 meters below the surface at regular intervals (typically 10 to 50 meters apart, depending on soil permeability)."
+  }
+]

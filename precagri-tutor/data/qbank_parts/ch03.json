@@ -1,0 +1,146 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 3 (3.2.3 Spectral Data): The human eye perceives only a narrow band of the spectrum, roughly _______ to 700 nanometers.",
+    "options": [
+      "A) 100 t",
+      "B) 400 t",
+      "C) 300 t",
+      "D) 600 t"
+    ],
+    "correct": "B",
+    "explanation": "The human eye perceives only a narrow band of the spectrum, roughly 400 to 700 nanometers."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 3 (References): *Geographic Information Science and Systems* (_______ th ed.).",
+    "options": [
+      "A) 1 t",
+      "B) 3 t",
+      "C) 2 t",
+      "D) 4 t"
+    ],
+    "correct": "D",
+    "explanation": "*Geographic Information Science and Systems* (4th ed.)."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agricultural Systems*, 203, 103472.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "The transition from analog observation to digital data collection began in the early 1990s, when Global Positioning System receivers became available for civilian use and Geographic Information Systems moved from the domain of large research institutions into practical agriculture.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section '3.1.2 The Arrival of Digital Information'."
+  },
+  {
+    "type": "true_false",
+    "question": "The International Organization for Standardization (ISO) has published standards for agricultural electronics, including the ISO 11783 (ISOBUS) standard for communication between tractors and implements, which enables equipment from different manufacturers to exchange data through a common protocol.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section '3.7.2 Standards and Solutions'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Computers and Electronics in Agriculture*, 151, 69--83.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "**Display and visualization** is the most basic function.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section '3.3.2 GIS Functions That Matter for Agriculture'."
+  },
+  {
+    "type": "true_false",
+    "question": "Data is the means by which precision becomes possible, not as a distant aspiration but as a daily practice, field by field, season by season.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section '3.7.4 The Path Forward'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Journal of Precision Agriculture*, 15(4), 325--340.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agricultural Systems*, 153, 69--80.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Climate Change and Agricultural Sustainability*, 18(1), 55--72.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*International Journal of Agricultural and Statistical Sciences*, 12(3), 199--214.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 3, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Both forms are handled within ___, and both are essential for precision agriculture.",
+    "correct": "Geographic Information Systems",
+    "explanation": "Both forms are handled within Geographic Information Systems, and both are essential for precision agriculture."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ tools quantify spatial autocorrelation and predict values at unsampled locations, which is the foundation for creating prescription maps that guide variable-rate application equipment.",
+    "correct": "Geostatistical",
+    "explanation": "Geostatistical tools quantify spatial autocorrelation and predict values at unsampled locations, which is the foundation for creating prescription maps that guide variable-rate application equipment."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Agricultural Robotics*, 8(2), 99--114.",
+    "correct": "International Journal",
+    "explanation": "*International Journal of Agricultural Robotics*, 8(2), 99--114."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Computers and ___ in Agriculture*, 187, 106294.",
+    "correct": "Electronics",
+    "explanation": "*Computers and Electronics in Agriculture*, 187, 106294."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 3.6: Flowchart of the agricultural big data analytics pipeline: ___ (satellites, drones, sensors, machines) to Data Cleaning and Preprocessing to Exploratory Analysis and Visualization to Predictive Modeling to Prescriptive Recommendations -->",
+    "correct": "Data Collection",
+    "explanation": "<!-- FIGURE 3.6: Flowchart of the agricultural big data analytics pipeline: Data Collection (satellites, drones, sensors, machines) to Data Cleaning and Preprocessing to Exploratory Analysis and Visualization to Predictive Modeling to Prescriptive Recommendations -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ and hyperspectral imagery from satellites such as Sentinel-2 and Landsat-8, from manned aircraft, and from unmanned aerial vehicles (UAVs) equipped with specialized cameras have become integral to precision agriculture.",
+    "correct": "Multispectral",
+    "explanation": "Multispectral and hyperspectral imagery from satellites such as Sentinel-2 and Landsat-8, from manned aircraft, and from unmanned aerial vehicles (UAVs) equipped with specialized cameras have become integral to precision agriculture."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Journal of ___ and Environmental Sustainability*, 19(3), 220--235.",
+    "correct": "Smart Farming",
+    "explanation": "*Journal of Smart Farming and Environmental Sustainability*, 19(3), 220--235."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ and tablets serve as the primary interface through which most farmers engage with digital agriculture.",
+    "correct": "Smartphones",
+    "explanation": "Smartphones and tablets serve as the primary interface through which most farmers engage with digital agriculture."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 3.1: ___ showing the evolution from manual record-keeping (pre-1990s) through GPS-enabled mapping (1990s), variable-rate technology adoption (2000s), connected machinery and cloud platforms (2010s), to AI-driven predictive agriculture (2020s) -->",
+    "correct": "Timeline",
+    "explanation": "<!-- FIGURE 3.1: Timeline showing the evolution from manual record-keeping (pre-1990s) through GPS-enabled mapping (1990s), variable-rate technology adoption (2000s), connected machinery and cloud platforms (2010s), to AI-driven predictive agriculture (2020s) -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ and Data Science*, 15(4), 132--148.",
+    "correct": "Agricultural Systems",
+    "explanation": "*Agricultural Systems and Data Science*, 15(4), 132--148."
+  }
+]

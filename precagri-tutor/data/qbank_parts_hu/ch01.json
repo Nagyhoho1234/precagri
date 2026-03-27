@@ -1,0 +1,170 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.2.4 A technológiai forradalom (1980-as--2000-es évek)): Egy 1984-es angliai szabadföldi kísérlet kimutatta, hogy a búzahozamok egyetlen táblán belül akár _______ tonna/hektár eltérést is mutathatnak -- ez a változékonyság lenyűgöző szemléltetése volt, amelyet az egyenletes kezelés figyelmen kívül hagyott.",
+    "options": [
+      "A) 8 t",
+      "B) 2 t",
+      "C) 10 t",
+      "D) 20 t"
+    ],
+    "correct": "C",
+    "explanation": "Egy 1984-es angliai szabadföldi kísérlet kimutatta, hogy a búzahozamok egyetlen táblán belül akár 10 tonna/hektár eltérést is mutathatnak -- ez a változékonyság lenyűgöző szemléltetése volt, amelyet az egyenletes kezelés figyelmen kívül hagyott."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.2.4 A technológiai forradalom (1980-as--2000-es évek)): A teljes, _______ műholdas konstelláció 1994-ben készült el, és egy 1993-as megállapodás a Védelmi és a Közlekedési Minisztérium között megnyitotta a rendszert a polgári felhasználók előtt.",
+    "options": [
+      "A) 72 m",
+      "B) 24 m",
+      "C) 12 m",
+      "D) 6 m"
+    ],
+    "correct": "B",
+    "explanation": "A teljes, 24 műholdas konstelláció 1994-ben készült el, és egy 1993-as megállapodás a Védelmi és a Közlekedési Minisztérium között megnyitotta a rendszert a polgári felhasználók előtt."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.1.1 Népességnövekedés és változó étrendi szokások): Az ENSZ előrejelzése szerint a világ népessége 2050-re megközelítőleg _______ milliárdra nő, és a század vége előtt meghaladja a tízmilliárdot.",
+    "options": [
+      "A) 194 m",
+      "B) 73 m",
+      "C) 97 m",
+      "D) 48 m"
+    ],
+    "correct": "C",
+    "explanation": "Az ENSZ előrejelzése szerint a világ népessége 2050-re megközelítőleg 9,7 milliárdra nő, és a század vége előtt meghaladja a tízmilliárdot."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 1 (1.5.1 Tápanyag-gazdálkodás és vízminőség): Számos régióban szigorú szabályozás korlátozza az ivóvízben megengedett nitrátkoncentrációt -- az Európai Unióban _______ milligramm/liter, az Egyesült Államokban 10 milligramm/liter.",
+    "options": [
+      "A) 50 m",
+      "B) 75 m",
+      "C) 38 m",
+      "D) 12 m"
+    ],
+    "correct": "A",
+    "explanation": "Számos régióban szigorú szabályozás korlátozza az ivóvízben megengedett nitrátkoncentrációt -- az Európai Unióban 50 milligramm/liter, az Egyesült Államokban 10 milligramm/liter."
+  },
+  {
+    "type": "true_false",
+    "question": "A műholdas termésbecslő algoritmusok két-három hónappal a betakarítás előtt, mindössze 5--15 százalékos hibával képesek előre jelezni az országos búzatermelést.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.2.5 A digitális korszak (2000-es évektől napjainkig)'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az 1950-es évektől a legtöbb régióban az volt a bevett gyakorlat, hogy egyetlen átlagmintát vettek az egész tábláról, és erre alapozták a trágyázási javaslatot.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.2.2 A statisztikai alap (1920-as--1960-as évek)'."
+  },
+  {
+    "type": "true_false",
+    "question": "Mulla és Hammond 1988-ban közölték a geostatisztika első precíziós mezőgazdasági alkalmazását, krigelést használva a talajfoszfor és -kálium feltérképezéséhez, valamint a főbb térbeli mintázatok rögzítéséhez szükséges mintavételi sűrűség meghatározásához.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.2.3 A geostatisztikai fordulat (1960-as--1980-as évek)'."
+  },
+  {
+    "type": "true_false",
+    "question": "Stafford (Ed.), *Precision Agriculture '97* (pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az 1990-es évek közepére az egyik nagy kombájngyártó arról számolt be, hogy új arató-cséplő gépeinek harmada már hozammonitorral volt felszerelve.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.2.4 A technológiai forradalom (1980-as--2000-es évek)'."
+  },
+  {
+    "type": "true_false",
+    "question": "**Az első konferenciák.** Az Első Nemzetközi Precíziós Mezőgazdasági Konferenciát 1992-ben tartották Minneapolis-ban (Minnesota), jelezve, hogy ez a technológia- és gondolategyüttes önálló szakterületté érett.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.2.4 A technológiai forradalom (1980-as--2000-es évek)'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az 1960-as évek új matematikai eszközöket hoztak a térbeli mintázatok leírására.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.2.3 A geostatisztikai fordulat (1960-as--1980-as évek)'."
+  },
+  {
+    "type": "true_false",
+    "question": "A FAO becslései szerint a Föld szárazföldi felszínének több mint 75 százaléka alkalmatlan az öntözés nélküli szántóföldi növénytermesztésre, és mindössze mintegy 3,5 százaléka mentes a jelentős fizikai korlátoktól.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.1.2 Földterületi és vízkészlet-korlátok'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Journal of the Chemical, Metallurgical and Mining Society of South Africa*, 52, 119--139.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A mesterségesintelligencia-vezérelt öntözési projektek mintegy 25 százalékos vízmegtakarítást mutattak a hozamok fenntartása vagy növelése mellett.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 1, section '1.5.3 Vízfelhasználás hatékonysága'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Journal of ___*, 8, 568--574.",
+    "correct": "Production Agriculture",
+    "explanation": "*Journal of Production Agriculture*, 8, 568--574."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of America Journal*, 60, 1237--1247.",
+    "correct": "Soil Science Society",
+    "explanation": "*Soil Science Society of America Journal*, 60, 1237--1247."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Stafford (Ed.), *Proceedings of the 2nd ___ on Precision Agriculture* (pp.",
+    "correct": "European Conference",
+    "explanation": "Stafford (Ed.), *Proceedings of the 2nd European Conference on Precision Agriculture* (pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ az Egyesült Államokban a kukorica- és szójatáblák 98 százaléka kap herbicidkezelést.",
+    "correct": "Egyedül",
+    "explanation": "Egyedül az Egyesült Államokban a kukorica- és szójatáblák 98 százaléka kap herbicidkezelést."
+  },
+  {
+    "type": "fill_blank",
+    "question": "1963-ban a francia matematikus, ___ formalizálta a geostatisztika tudományterületét, a dél-afrikai bányamérnök, D.",
+    "correct": "Georges Matheron",
+    "explanation": "1963-ban a francia matematikus, Georges Matheron formalizálta a geostatisztika tudományterületét, a dél-afrikai bányamérnök, D."
+  },
+  {
+    "type": "fill_blank",
+    "question": "**Változó dózisú technológia.** Az 1980-as évek végén a minnesotai Jackson városban működő AgChem ___ fejlesztette ki az első kereskedelmileg sikeres változó dózisú műtrágyaszórót.",
+    "correct": "Equipment Company",
+    "explanation": "**Változó dózisú technológia.** Az 1980-as évek végén a minnesotai Jackson városban működő AgChem Equipment Company fejlesztette ki az első kereskedelmileg sikeres változó dózisú műtrágyaszórót."
+  },
+  {
+    "type": "fill_blank",
+    "question": "doi:10.1093/acrefore/9780199389414.013.196\n\n___ W.",
+    "correct": "Cochrane,",
+    "explanation": "doi:10.1093/acrefore/9780199389414.013.196\n\nCochrane, W."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Geostatistics for ___* (2nd ed.).",
+    "correct": "Environmental Scientists",
+    "explanation": "*Geostatistics for Environmental Scientists* (2nd ed.)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 58, 1246--1266.",
+    "correct": "Economic Geology",
+    "explanation": "*Economic Geology*, 58, 1246--1266."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az ENSZ ___ és Mezőgazdasági Szervezete (FAO) becslése szerint a globális élelmiszer-termelésnek 2050-re a 2012-es szinthez képest legalább 60 százalékkal kell növekednie ahhoz, hogy a kereslet kielégíthető legyen.",
+    "correct": "Élelmezésügyi",
+    "explanation": "Az ENSZ Élelmezésügyi és Mezőgazdasági Szervezete (FAO) becslése szerint a globális élelmiszer-termelésnek 2050-re a 2012-es szinthez képest legalább 60 százalékkal kell növekednie ahhoz, hogy a kereslet kielégíthető legyen."
+  }
+]

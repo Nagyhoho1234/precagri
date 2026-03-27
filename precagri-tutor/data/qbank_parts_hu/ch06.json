@@ -1,0 +1,182 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.2.3 Elektromágneses indukció: az EM38): _______ méteres mélységet ér el.",
+    "options": [
+      "A) 56 m",
+      "B) 75 m",
+      "C) 112 m",
+      "D) 19 m"
+    ],
+    "correct": "B",
+    "explanation": "0,75 méteres mélységet ér el."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.2.2 Galvanikus kontaktmódszerek: a Veris rendszer): A műszert jellemzően 10--_______ km/h sebességgel vontatják, a leolvasásokat egy-két másodpercenként rögzítik GNSS-koordinátákkal együtt, ami hektáronként több száztól több ezer mérési pont sűrűséget eredményez.",
+    "options": [
+      "A) 11 km",
+      "B) 30 km",
+      "C) 4 km",
+      "D) 15 km"
+    ],
+    "correct": "D",
+    "explanation": "A műszert jellemzően 10--15 km/h sebességgel vontatják, a leolvasásokat egy-két másodpercenként rögzítik GNSS-koordinátákkal együtt, ami hektáronként több száztól több ezer mérési pont sűrűséget eredményez."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.2.3 Elektromágneses indukció: az EM38): _______ méteres effektív kutatási mélységet biztosít, míg a vertikális koplanáris (VCP) üzemmód sekélyebb, kb.",
+    "options": [
+      "A) 22 m",
+      "B) 15 m",
+      "C) 11 m",
+      "D) 30 m"
+    ],
+    "correct": "B",
+    "explanation": "1,5 méteres effektív kutatási mélységet biztosít, míg a vertikális koplanáris (VCP) üzemmód sekélyebb, kb."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.3.2 Ionszelektív elektródák a talaj pH-jának méréséhez): Minden mintát egy pH-szelektív üvegelektród sík felületéhez nyomnak, és a leolvasás stabilizálódása után (jellemzően 5--_______ másodperc) az elektródát leöblítik, majd újabb mintát vesznek.",
+    "options": [
+      "A) 22 m",
+      "B) 4 m",
+      "C) 11 m",
+      "D) 15 m"
+    ],
+    "correct": "D",
+    "explanation": "Minden mintát egy pH-szelektív üvegelektród sík felületéhez nyomnak, és a leolvasás stabilizálódása után (jellemzően 5--15 másodperc) az elektródát leöblítik, majd újabb mintát vesznek."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 6 (6.2.2 Galvanikus kontaktmódszerek: a Veris rendszer): 0--_______ cm) és egy mélyebb (0--90 cm) leolvasást biztosít.",
+    "options": [
+      "A) 30 cm",
+      "B) 22 cm",
+      "C) 8 cm",
+      "D) 45 cm"
+    ],
+    "correct": "A",
+    "explanation": "0--30 cm) és egy mélyebb (0--90 cm) leolvasást biztosít."
+  },
+  {
+    "type": "true_false",
+    "question": "(2003) 'A comparison of EMI and DC methods used in soil mapping --- theoretical considerations for precision agriculture', in Stafford, J.V.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A mezőgazdasági talajokban három fő természetesen előforduló radioaktív izotóp mutatható ki: a kálium-40 (40K), az urán-238 (238U és bomlástermékei) és a tórium-232 (232Th).",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.7.1 Gamma-sugár spektrometria'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 6.5: Layout of a field-deployed weather station and wireless sensor network, showing a central weather station and distributed soil/air sensor nodes communicating to a cloud platform -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.5.3 Integrálás döntéstámogató rendszerekbe'."
+  },
+  {
+    "type": "true_false",
+    "question": "A műszer talaj feletti magasságának változtatása szintén befolyásolja a mélységi válaszfüggvényt, és elméleti elemzések kimutatták, hogy a különböző magasságokon végzett kalibráció több százalékos hibát okozhat, különösen rétegzett talajokon (Dabas és Tabbagh, 2003).",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.2.3 Elektromágneses indukció: az EM38'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az EM38 szánkón szállítható, járműre szerelhető, vagy akár kézben is tartható, ami köves vagy nagyon nedves talajokon is alkalmassá teszi, ahol a coulter-alapú rendszerek nehézségekkel küzdhetnének.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.2.3 Elektromágneses indukció: az EM38'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 6.8: Conceptual diagram of sensor data fusion workflow: multiple sensor data layers feeding into calibration models, producing predicted soil property maps that inform variable-rate application prescriptions -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.8.5 Az adatoktól a döntésekig'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2013) 'Proximal soil sensing', in Oliver, M.A.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A jelenlegi CropCircle-modellek három hullámhosszon dolgoznak --- például az ACS-430 670, 730 és 780 nm-en biztosít adatokat ---, ami az NDVI-n túl további vegetációs indexek kiszámítását is lehetővé teszi, beleértve a spektrum vörös határ (red-edge) tartományát (730 nm körül) hasznosító indexeket.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.4.4 CropCircle'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2018) 'Proximal soil and plant sensing', in Shannon, D.K., Clay, D.E.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Az Oklahoma State University-n végzett kutatások kimutatták, hogy az NDVI szoros korrelációban áll az őszi búza összesített nitrogénfelvételével (Sembiring et al., 2000), és felhasználható a tenyészidőszakon belüli hozampotenciál előrejelzésére (Raun et al., 2001).",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 6, section '6.4.2 A normalizált differenciált vegetációs index'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2000) 'Detection of nitrogen and phosphorus nutrient status in winter wheat using spectral radiance', *Journal of ___*, 23, pp.",
+    "correct": "Plant Nutrition",
+    "explanation": "(2000) 'Detection of nitrogen and phosphorus nutrient status in winter wheat using spectral radiance', *Journal of Plant Nutrition*, 23, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A **Veris 3100** (___, Salina, Kansas) a legelterjedtebb kereskedelmi forgalomban kapható ilyen típusú műszer.",
+    "correct": "Veris Technologies",
+    "explanation": "A **Veris 3100** (Veris Technologies, Salina, Kansas) a legelterjedtebb kereskedelmi forgalomban kapható ilyen típusú műszer."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Development, construction, and field evaluation of a soil compaction profile sensor', *Transactions of the ___ 50, pp.",
+    "correct": "ASABE*,",
+    "explanation": "(2007) 'Development, construction, and field evaluation of a soil compaction profile sensor', *Transactions of the ASABE*, 50, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ és Adamchuk (2013) lépcsős többszörös lineáris regresszióval modellezte a talaj szerves szén tartalmát egy többérzékelős platform adataiból, amely gamma-sugár spektrométert, ECa-szenzort, vis-NIR spektrométert és nagy pontosságú GNSS-t tartalmazott.",
+    "correct": "Viscarra Rossel",
+    "explanation": "Viscarra Rossel és Adamchuk (2013) lépcsős többszörös lineáris regresszióval modellezte a talaj szerves szén tartalmát egy többérzékelős platform adataiból, amely gamma-sugár spektrométert, ECa-szenzort, vis-NIR spektrométert és nagy pontosságú GNSS-t tartalmazott."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2007) 'Multivariate calibration of hyperspectral γ-ray energy spectra for proximal soil sensing', *___ of Soil Science*, 58, pp.",
+    "correct": "European Journal",
+    "explanation": "(2007) 'Multivariate calibration of hyperspectral γ-ray energy spectra for proximal soil sensing', *European Journal of Soil Science*, 58, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Kis, hordozható gamma-sugár érzékelőket jármű-alapú platformokra szerelve tábla szintű térképezésre alkalmaztak (___ et al., 2007; Wong et al., 2009).",
+    "correct": "Viscarra Rossel",
+    "explanation": "Kis, hordozható gamma-sugár érzékelőket jármű-alapú platformokra szerelve tábla szintű térképezésre alkalmaztak (Viscarra Rossel et al., 2007; Wong et al., 2009)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2012) 'Sensing soil properties in the laboratory, in situ, and on-line: a review', *Advances in ___ 114, pp.",
+    "correct": "Agronomy*,",
+    "explanation": "(2012) 'Sensing soil properties in the laboratory, in situ, and on-line: a review', *Advances in Agronomy*, 114, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "A ___ igen nagy frekvenciájú elektromágneses hullámokat (30 MHz--1,2 GHz) sugároz a talajba egy felszínen mozgatott antennán keresztül.",
+    "correct": "GPR-rendszer",
+    "explanation": "A GPR-rendszer igen nagy frekvenciájú elektromágneses hullámokat (30 MHz--1,2 GHz) sugároz a talajba egy felszínen mozgatott antennán keresztül."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ kísérletek sík felületű kombinált elektródákkal pH-ra, káliumra és nitrátra azt mutatták, hogy valamennyi szenzor hasonló ismételhetőséget ér el, az ionaktivitás logaritmikus skáláján körülbelül 0,25 négyzetes középhibával.",
+    "correct": "Laboratóriumi",
+    "explanation": "Laboratóriumi kísérletek sík felületű kombinált elektródákkal pH-ra, káliumra és nitrátra azt mutatták, hogy valamennyi szenzor hasonló ismételhetőséget ér el, az ionaktivitás logaritmikus skáláján körülbelül 0,25 négyzetes középhibával."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ kimutatták, hogy a szenzor-hálózat adatain alapuló optimalizált öntözés jelentősen csökkentheti a vízfelhasználást, miközben a hozamokat fenntartja vagy javítja (Pan et al., 2013).",
+    "correct": "Kutatások",
+    "explanation": "Kutatások kimutatták, hogy a szenzor-hálózat adatain alapuló optimalizált öntözés jelentősen csökkentheti a vízfelhasználást, miközben a hozamokat fenntartja vagy javítja (Pan et al., 2013)."
+  }
+]

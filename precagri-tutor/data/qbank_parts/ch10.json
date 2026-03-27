@@ -1,0 +1,242 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.7.2 Industrial By-Products in Sugarcane Systems): Vinasse supplies potassium and some nitrogen, with average concentrations of _______ kg per cubic metre of K2O and 0.36 kg per cubic metre of nitrogen.",
+    "options": [
+      "A) 2 kg",
+      "B) 2 kg",
+      "C) 0 kg",
+      "D) 6 kg"
+    ],
+    "correct": "A",
+    "explanation": "Vinasse supplies potassium and some nitrogen, with average concentrations of 2 kg per cubic metre of K2O and 0.36 kg per cubic metre of nitrogen."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.3.3 Geostatistical Approaches to Nutrient Mapping): When the dataset was thinned from _______ to 91 samples, the kriged maps were still reasonably acceptable for management decisions.",
+    "options": [
+      "A) 345 t",
+      "B) 230 t",
+      "C) 690 t",
+      "D) 460 t"
+    ],
+    "correct": "B",
+    "explanation": "When the dataset was thinned from 230 to 91 samples, the kriged maps were still reasonably acceptable for management decisions."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.1.2 Topography and Landscape Position): In parts of the Red River Valley, elevation differences of just fifteen centimetres are enough to create sharp contrasts in soil pH, with limestone-enriched bumps at pH _______ to 7.8 sitting just fifty metres from leached depressions at pH 6.",
+    "options": [
+      "A) 1.9 t",
+      "B) 15.0 t",
+      "C) 7.5 t",
+      "D) 22.5 t"
+    ],
+    "correct": "C",
+    "explanation": "In parts of the Red River Valley, elevation differences of just fifteen centimetres are enough to create sharp contrasts in soil pH, with limestone-enriched bumps at pH 7.5 to 7.8 sitting just fifty metres from leached depressions at pH 6."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.3.2 Zone Sampling): Three to five zones are usually sufficient for fields of _______ to 250 hectares.",
+    "options": [
+      "A) 22 t",
+      "B) 45 t",
+      "C) 15 t",
+      "D) 4 t"
+    ],
+    "correct": "C",
+    "explanation": "Three to five zones are usually sufficient for fields of 15 to 250 hectares."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.3.3 Geostatistical Approaches to Nutrient Mapping): Variogram analysis revealed that potassium and magnesium had spatial correlation ranges of about _______ metres, while phosphorus varied over a longer range of approximately 255 metres but had a large nugget variance, indicating substantial short-range variation below the sampling interval.",
+    "options": [
+      "A) 130 m",
+      "B) 260 m",
+      "C) 32 m",
+      "D) 195 m"
+    ],
+    "correct": "A",
+    "explanation": "Variogram analysis revealed that potassium and magnesium had spatial correlation ranges of about 130 metres, while phosphorus varied over a longer range of approximately 255 metres but had a large nugget variance, indicating substantial short-range variation below the sampling interval."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.3.3 Geostatistical Approaches to Nutrient Mapping): The resulting kriged maps clearly delineated areas where potassium concentrations were in the very low range (below _______ mg per litre) and areas where levels were adequate -- information that would be obscured by uniform management but that directly supports site-specific fertilizer prescriptions.",
+    "options": [
+      "A) 58 m",
+      "B) 345 m",
+      "C) 115 m",
+      "D) 29 m"
+    ],
+    "correct": "C",
+    "explanation": "The resulting kriged maps clearly delineated areas where potassium concentrations were in the very low range (below 115 mg per litre) and areas where levels were adequate -- information that would be obscured by uniform management but that directly supports site-specific fertilizer prescriptions."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.5.1 Mapping Phosphorus and Potassium): Grid sampling at a density of one sample per _______ to 1 hectare is the standard method for mapping these nutrients.",
+    "options": [
+      "A) 0.1 t",
+      "B) 0.2 t",
+      "C) 0.4 t",
+      "D) 0.3 t"
+    ],
+    "correct": "C",
+    "explanation": "Grid sampling at a density of one sample per 0.4 to 1 hectare is the standard method for mapping these nutrients."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.8.1 Nitrogen and Environmental Quality): Nitrous oxide (N2O) released from soils through nitrification and denitrification is a potent greenhouse gas -- _______ times more effective at trapping heat than carbon dioxide -- and contributes to stratospheric ozone depletion.",
+    "options": [
+      "A) 78 t",
+      "B) 155 t",
+      "C) 310 t",
+      "D) 232 t"
+    ],
+    "correct": "C",
+    "explanation": "Nitrous oxide (N2O) released from soils through nitrification and denitrification is a potent greenhouse gas -- 310 times more effective at trapping heat than carbon dioxide -- and contributes to stratospheric ozone depletion."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.7.2 Industrial By-Products in Sugarcane Systems): Filter cake is rich in phosphorus (_______ to 1.8 per cent), with about half readily available, and also contains significant calcium and micronutrients.",
+    "options": [
+      "A) 1.2 t",
+      "B) 1.8 t",
+      "C) 0.3 t",
+      "D) 0.9 t"
+    ],
+    "correct": "A",
+    "explanation": "Filter cake is rich in phosphorus (1.2 to 1.8 per cent), with about half readily available, and also contains significant calcium and micronutrients."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 10 (10.1.1 Soil Formation and Parent Material): Near the Mississippi River in eastern Iowa, loess may be _______ metres thick; further east in Indiana, it may be only 30 to 45 centimetres.",
+    "options": [
+      "A) 30 m",
+      "B) 60 m",
+      "C) 22 m",
+      "D) 15 m"
+    ],
+    "correct": "A",
+    "explanation": "Near the Mississippi River in eastern Iowa, loess may be 30 metres thick; further east in Indiana, it may be only 30 to 45 centimetres."
+  },
+  {
+    "type": "true_false",
+    "question": "Many commercial services sample at one point per hectare or even less, which can miss important patterns.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.3.1 Grid Sampling'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2018) 'Environmental implications of precision agriculture', in D.K.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "In a landmark study, sensor-based variable-rate nitrogen application for wheat improved nitrogen use efficiency by more than 15 per cent compared with uniform application.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.4.2 Sensor-Based In-Season Nitrogen Management'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2009) 'The delineation of agricultural management zones with high resolution remotely sensed data', *Precision Agriculture*, 10(6), pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "In Lincoln County, Missouri, sensor-based variable-rate nitrogen management reduced total nitrogen use by 11 per cent without decreasing grain yields, while also reducing nitrous oxide emissions by 10 per cent, ammonia volatilization by 23 per cent, and nitrate leaching by 16 per cent.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.4.2 Sensor-Based In-Season Nitrogen Management'."
+  },
+  {
+    "type": "true_false",
+    "question": "In parts of the North American Great Plains, the severity of wind erosion during the 1930s Dust Bowl was catastrophic.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.1.2 Topography and Landscape Position'."
+  },
+  {
+    "type": "true_false",
+    "question": "**Right place** means varying the rate spatially to account for within-field differences in soil supply, yield potential, and loss risk.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.4.3 The 4R Framework for Nitrogen'."
+  },
+  {
+    "type": "true_false",
+    "question": "In arid and semi-arid regions, and increasingly in some humid areas with shallow water tables, salinity and sodicity are important sources of within-field variability.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section '10.1.4 Salinity and Sodicity'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2013) 'Precision agriculture and management of cotton', in M.A.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2013) 'Analysis of temporal and spatial variation of soil properties on the winter wheat--summer maize rotation field', *Scientia Agricultura Sinica*, 46(12), pp.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 10, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ application systems, which use self-propelled reel sprinklers guided by GNSS, already have the infrastructure for rate control; the missing piece is the integration of site-specific soil information into application prescriptions.",
+    "correct": "Vinasse",
+    "explanation": "Vinasse application systems, which use self-propelled reel sprinklers guided by GNSS, already have the infrastructure for rate control; the missing piece is the integration of site-specific soil information into application prescriptions."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ phosphorus, and potassium are the primary macronutrients -- required in the largest quantities and most frequently limiting to crop growth.",
+    "correct": "Nitrogen,",
+    "explanation": "Nitrogen, phosphorus, and potassium are the primary macronutrients -- required in the largest quantities and most frequently limiting to crop growth."
+  },
+  {
+    "type": "fill_blank",
+    "question": "The prescription map must be in the coordinate system expected by the ___ applicator, typically WGS-84.",
+    "correct": "GPS-guided",
+    "explanation": "The prescription map must be in the coordinate system expected by the GPS-guided applicator, typically WGS-84."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2004) *Description of ___ in Soil to Optimize Cereal Management*.",
+    "correct": "Spatial Variation",
+    "explanation": "(2004) *Description of Spatial Variation in Soil to Optimize Cereal Management*."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2008) 'Perceived improvements in nitrogen fertilizer efficiency from cotton precision farming', *Computers and ___ in Agriculture*, 64, pp.",
+    "correct": "Electronics",
+    "explanation": "(2008) 'Perceived improvements in nitrogen fertilizer efficiency from cotton precision farming', *Computers and Electronics in Agriculture*, 64, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ phosphorus is strongly sorbed to soil particles, its primary transport pathway is erosion and surface runoff rather than leaching (though leaching can be significant in sandy soils with low sorption capacity).",
+    "correct": "Because",
+    "explanation": "Because phosphorus is strongly sorbed to soil particles, its primary transport pathway is erosion and surface runoff rather than leaching (though leaching can be significant in sandy soils with low sorption capacity)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Surveys of cotton precision farmers in the southern ___ found that 63 per cent rated the decision-making value of precision agriculture technologies at 4 or 5 on a five-point scale for improving both nitrogen and phosphorus-potassium efficiency.",
+    "correct": "United States",
+    "explanation": "Surveys of cotton precision farmers in the southern United States found that 63 per cent rated the decision-making value of precision agriculture technologies at 4 or 5 on a five-point scale for improving both nitrogen and phosphorus-potassium efficiency."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2016) 'Economic and environmental effects of sensor-based variable-rate nitrogen management', *Journal of ___*, 121, pp.",
+    "correct": "Cleaner Production",
+    "explanation": "(2016) 'Economic and environmental effects of sensor-based variable-rate nitrogen management', *Journal of Cleaner Production*, 121, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2002) 'Site-specific nutrient management for intensive rice cropping systems in Asia', *___*, 74, pp.",
+    "correct": "Field Crops Research",
+    "explanation": "(2002) 'Site-specific nutrient management for intensive rice cropping systems in Asia', *Field Crops Research*, 74, pp."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 10.6: ___ manure application system with NIR nutrient sensor and GPS-guided rate control -->",
+    "correct": "Precision",
+    "explanation": "<!-- FIGURE 10.6: Precision manure application system with NIR nutrient sensor and GPS-guided rate control -->"
+  }
+]

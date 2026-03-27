@@ -1,0 +1,218 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.4.1 The Logic of Vegetation Indices): The normalised ratio ranges from -_______ to +1, with dense healthy vegetation typically producing values between 0.6 and 0.9.",
+    "options": [
+      "A) 3 t",
+      "B) 2 t",
+      "C) 1 t",
+      "D) 1 t"
+    ],
+    "correct": "C",
+    "explanation": "The normalised ratio ranges from -1 to +1, with dense healthy vegetation typically producing values between 0.6 and 0.9."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.1 Satellite Platforms): Multispectral satellites such as Sentinel-2 (European Space Agency) and Landsat-8/9 (NASA/USGS) deliver global coverage with revisit times of days to weeks and spatial resolutions of 10--_______ metres.",
+    "options": [
+      "A) 30 m",
+      "B) 45 m",
+      "C) 90 m",
+      "D) 15 m"
+    ],
+    "correct": "A",
+    "explanation": "Multispectral satellites such as Sentinel-2 (European Space Agency) and Landsat-8/9 (NASA/USGS) deliver global coverage with revisit times of days to weeks and spatial resolutions of 10--30 metres."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.2 Unmanned Aerial Vehicles): Typical UAV flight protocols for agricultural monitoring involve altitudes of 20--_______ metres, forward overlap of 80--85 per cent, and side overlap of 70--80 per cent.",
+    "options": [
+      "A) 50 m",
+      "B) 75 m",
+      "C) 100 m",
+      "D) 12 m"
+    ],
+    "correct": "A",
+    "explanation": "Typical UAV flight protocols for agricultural monitoring involve altitudes of 20--50 metres, forward overlap of 80--85 per cent, and side overlap of 70--80 per cent."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.1 Satellite Platforms): Their limitation is spatial resolution: at 10--_______ metres per pixel, individual plants and small field features are not resolved, and mixed pixels containing both crop and soil may complicate analysis.",
+    "options": [
+      "A) 30 m",
+      "B) 8 m",
+      "C) 60 m",
+      "D) 45 m"
+    ],
+    "correct": "A",
+    "explanation": "Their limitation is spatial resolution: at 10--30 metres per pixel, individual plants and small field features are not resolved, and mixed pixels containing both crop and soil may complicate analysis."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.2 Unmanned Aerial Vehicles): Pre-flight calibration using reflectance reference panels of known albedo (typically _______ %, 40%, and 60% reflectance) is essential for converting raw digital numbers to calibrated reflectance values.",
+    "options": [
+      "A) 15 %",
+      "B) 30 %",
+      "C) 20 %",
+      "D) 10 %"
+    ],
+    "correct": "C",
+    "explanation": "Pre-flight calibration using reflectance reference panels of known albedo (typically 20%, 40%, and 60% reflectance) is essential for converting raw digital numbers to calibrated reflectance values."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.1 Satellite Platforms): For hyperspectral applications, the ZY1-02D satellite (launched in 2019) carries the Advanced Hyperspectral Imager with spectral coverage from _______ to 2500 nm, enabling soil property estimation and crop characterisation from space.",
+    "options": [
+      "A) 400 t",
+      "B) 1200 t",
+      "C) 800 t",
+      "D) 300 t"
+    ],
+    "correct": "A",
+    "explanation": "For hyperspectral applications, the ZY1-02D satellite (launched in 2019) carries the Advanced Hyperspectral Imager with spectral coverage from 400 to 2500 nm, enabling soil property estimation and crop characterisation from space."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.2 Multispectral vs. Hyperspectral: What's the Difference?): Satellite platforms such as Sentinel-2 offer thirteen bands spanning the visible to shortwave infrared, with spatial resolutions ranging from _______ to 60 metres.",
+    "options": [
+      "A) 20 t",
+      "B) 2 t",
+      "C) 10 t",
+      "D) 30 t"
+    ],
+    "correct": "C",
+    "explanation": "Satellite platforms such as Sentinel-2 offer thirteen bands spanning the visible to shortwave infrared, with spatial resolutions ranging from 10 to 60 metres."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.8.1 Atmospheric Correction): This approach was validated under varying aerosol optical depth (AOD) conditions from _______ to 1.0, with the retrieval maintaining R-squared values above 0.99, demonstrating its robustness to atmospheric variability.",
+    "options": [
+      "A) 0.1 t",
+      "B) 0.1 t",
+      "C) 0.3 t",
+      "D) 0.2 t"
+    ],
+    "correct": "A",
+    "explanation": "This approach was validated under varying aerosol optical depth (AOD) conditions from 0.1 to 1.0, with the retrieval maintaining R-squared values above 0.99, demonstrating its robustness to atmospheric variability."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agronomy*, 14, 1052.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Remote Sensing of Environment*, 113, S56--S66.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agronomy*, 13, 1842.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Geoderma*, 337, 758--769.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "The RF algorithm delivered the highest accuracy, with the optimal model (1.5-order differential, RF method) achieving a validation R-squared of 0.792 and an RMSE of 0.004 g/kg.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.6.2 Soil Moisture Content'."
+  },
+  {
+    "type": "true_false",
+    "question": "The highest overall accuracy was achieved with the PLS model at 14 days after heading, with a test set R-squared of 0.878 and an RMSE of 2.405 SPAD units.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.5.1 Chlorophyll Content'."
+  },
+  {
+    "type": "true_false",
+    "question": "Flights are generally conducted between 10:00 and 14:00 local solar time under clear skies to minimise shadow effects and ensure consistent illumination.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.7.2 Unmanned Aerial Vehicles'."
+  },
+  {
+    "type": "true_false",
+    "question": "The use of robust validation strategies -- cross-validation, independent test sets, and uncertainty metrics such as the d-factor -- is essential for building trustworthy models.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.8.3 The Data Volume Challenge'."
+  },
+  {
+    "type": "true_false",
+    "question": "The Simplified Canopy Chlorophyll Content Index (SCCCI) is defined as the ratio NDRE/NDVI.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.4.2 A Family of Indices'."
+  },
+  {
+    "type": "true_false",
+    "question": "The mesophyll cell structure of a leaf produces very high reflectance in the near-infrared (NIR, roughly 700--1100 nm), a property almost invisible to the human eye but rich with information about plant health and canopy density.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.1 Beyond RGB: The Power of Many Bands'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___*, 116, 318--324.",
+    "correct": "Field Crops Research",
+    "explanation": "*Field Crops Research*, 116, 318--324."
+  },
+  {
+    "type": "fill_blank",
+    "question": "For satellite data, this is a well-established but still imperfect process, relying on radiative transfer codes such as 6SV, ___ and the atmospheric components of the UNL-VRTM model.",
+    "correct": "MODTRAN,",
+    "explanation": "For satellite data, this is a well-established but still imperfect process, relying on radiative transfer codes such as 6SV, MODTRAN, and the atmospheric components of the UNL-VRTM model."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ (SAVI) introduces a correction factor L to minimise soil brightness effects: SAVI = (R_NIR - R_Red) / (R_NIR + R_Red + L) x (1 + L).",
+    "correct": "The Soil Adjusted Vegetation Index",
+    "explanation": "The Soil Adjusted Vegetation Index (SAVI) introduces a correction factor L to minimise soil brightness effects: SAVI = (R_NIR - R_Red) / (R_NIR + R_Red + L) x (1 + L)."
+  },
+  {
+    "type": "fill_blank",
+    "question": "The ZY1-02D satellite, for example, carries the ___ (AHSI), which provides continuous spectral coverage from approximately 400 nm to 2500 nm in narrow channels.",
+    "correct": "Advanced Hyperspectral Imager",
+    "explanation": "The ZY1-02D satellite, for example, carries the Advanced Hyperspectral Imager (AHSI), which provides continuous spectral coverage from approximately 400 nm to 2500 nm in narrow channels."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 5.2: ___ illustration of a multispectral data cube (few broad bands) and a hyperspectral data cube (many narrow contiguous bands) for the same agricultural scene -->",
+    "correct": "Side-by-side",
+    "explanation": "<!-- FIGURE 5.2: Side-by-side illustration of a multispectral data cube (few broad bands) and a hyperspectral data cube (many narrow contiguous bands) for the same agricultural scene -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ correction is the process of removing these effects to recover the true surface reflectance from the at-sensor radiance.",
+    "correct": "Atmospheric",
+    "explanation": "Atmospheric correction is the process of removing these effects to recover the true surface reflectance from the at-sensor radiance."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ selection proved critical.",
+    "correct": "Feature",
+    "explanation": "Feature selection proved critical."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ instruments remain essential for calibration, validation, and detailed physiological research.",
+    "correct": "Handheld",
+    "explanation": "Handheld instruments remain essential for calibration, validation, and detailed physiological research."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Environment*, 48, 119--126.",
+    "correct": "Remote Sensing",
+    "explanation": "*Remote Sensing of Environment*, 48, 119--126."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ consistency is particularly important when using multi-temporal data for change detection or growth monitoring.",
+    "correct": "Temporal",
+    "explanation": "Temporal consistency is particularly important when using multi-temporal data for change detection or growth monitoring."
+  }
+]

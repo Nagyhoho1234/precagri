@@ -1,0 +1,218 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.4.2 Gamma-Ray Spectrometry): Because gamma radiation originates in the top _______ to 50 centimetres of soil, gamma-ray spectrometry provides information primarily about the surface layer.",
+    "options": [
+      "A) 15 t",
+      "B) 22 t",
+      "C) 45 t",
+      "D) 30 t"
+    ],
+    "correct": "D",
+    "explanation": "Because gamma radiation originates in the top 30 to 50 centimetres of soil, gamma-ray spectrometry provides information primarily about the surface layer."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.5.1 Data Sources for Zone Delineation): The proliferation of satellite constellations has made imagery at 3--_______ metre pixel resolution readily available, though cloud interference remains a limitation.",
+    "options": [
+      "A) 1 m",
+      "B) 2 m",
+      "C) 5 m",
+      "D) 8 m"
+    ],
+    "correct": "C",
+    "explanation": "The proliferation of satellite constellations has made imagery at 3--5 metre pixel resolution readily available, though cloud interference remains a limitation."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.3.3 Block Kriging and Change of Support): A modern fertiliser spreader has a working width of _______ metres or more, and the smallest management unit is typically a block of that width.",
+    "options": [
+      "A) 24 m",
+      "B) 72 m",
+      "C) 36 m",
+      "D) 12 m"
+    ],
+    "correct": "A",
+    "explanation": "A modern fertiliser spreader has a working width of 24 metres or more, and the smallest management unit is typically a block of that width."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.5.2 Approaches to Zone Delineation): Most practitioners use three to five zones for fields of _______ to 260 hectares, though extreme cases may warrant up to ten.",
+    "options": [
+      "A) 15 t",
+      "B) 30 t",
+      "C) 22 t",
+      "D) 45 t"
+    ],
+    "correct": "A",
+    "explanation": "Most practitioners use three to five zones for fields of 15 to 260 hectares, though extreme cases may warrant up to ten."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.2.1 Grid Sampling): In grid-point sampling, five to eight individual cores are collected within a small radius (around _______ metres) of the grid node and composited into a single sample.",
+    "options": [
+      "A) 2 m",
+      "B) 9 m",
+      "C) 2 m",
+      "D) 3 m"
+    ],
+    "correct": "D",
+    "explanation": "In grid-point sampling, five to eight individual cores are collected within a small radius (around 3 metres) of the grid node and composited into a single sample."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (References): (2012) 'Spatial management of potassium, accounting for the uncertainty of kriged predictions', in *Proceedings of the _______ th Global Workshop on Digital Soil Mapping*, Rome: FAO.",
+    "options": [
+      "A) 1 t",
+      "B) 4 t",
+      "C) 3 t",
+      "D) 2 t"
+    ],
+    "correct": "B",
+    "explanation": "(2012) 'Spatial management of potassium, accounting for the uncertainty of kriged predictions', in *Proceedings of the 4th Global Workshop on Digital Soil Mapping*, Rome: FAO."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (8.1.1 Inherent Variability and Soil-Forming Factors): Where the loess is deep -- up to _______ metres near the Mississippi River in eastern Iowa -- the surface soil properties are relatively uniform because the loess dominates.",
+    "options": [
+      "A) 30 m",
+      "B) 90 m",
+      "C) 15 m",
+      "D) 45 m"
+    ],
+    "correct": "A",
+    "explanation": "Where the loess is deep -- up to 30 metres near the Mississippi River in eastern Iowa -- the surface soil properties are relatively uniform because the loess dominates."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 8 (References): (1988) 'Mapping soil test results from large irrigation circles', in *Proceedings of the _______ th Annual Far West Regional Fertilizer Conference*, Pasco, WA, pp.",
+    "options": [
+      "A) 58 t",
+      "B) 20 t",
+      "C) 39 t",
+      "D) 78 t"
+    ],
+    "correct": "C",
+    "explanation": "(1988) 'Mapping soil test results from large irrigation circles', in *Proceedings of the 39th Annual Far West Regional Fertilizer Conference*, Pasco, WA, pp."
+  },
+  {
+    "type": "true_false",
+    "question": "Sensitivity analysis revealed that leaching fraction was the single most important factor, causing a 9.6 per cent yield reduction per standard deviation change.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.5.3 ECa-Directed Soil Sampling for Management Zone Development'."
+  },
+  {
+    "type": "true_false",
+    "question": "The range ($a$) is the distance at which the variogram reaches its sill, and it defines the spatial extent of autocorrelation.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.3.1 Spatial Correlation and the Variogram'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2005) 'Soil electrical conductivity as a crop productivity measure for claypan soils', *Journal of Production Agriculture*, 12, 607--17.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 8.1: Sources of within-field soil variability -- schematic cross-section of a landscape showing how parent material, topography, erosion, and management history create spatial patterns in soil properties -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.1.4 Systematic Variability from Management'."
+  },
+  {
+    "type": "true_false",
+    "question": "(2003) 'Identifying soil properties that influence cotton yield using soil sampling directed by apparent soil electrical conductivity', *Agronomy Journal*, 95, 352--64.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "With as few as 60 strategically placed sample sites across a 32-hectare field, directed sampling can provide sufficient information to build quantitative crop-yield response models and delineate site-specific management units.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.2.3 Directed Sampling'."
+  },
+  {
+    "type": "true_false",
+    "question": "Grid sampling is the most widely used approach in commercial precision agriculture.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.2.1 Grid Sampling'."
+  },
+  {
+    "type": "true_false",
+    "question": "The main challenge with electrochemical sensors is that the relationship between ion activity measured in situ and the laboratory-standard extractable concentration depends on soil physical properties, so auxiliary information from geophysical sensors is often needed for accurate interpretation.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.4.4 Other Sensing Technologies'."
+  },
+  {
+    "type": "true_false",
+    "question": "The classic framework of soil science identifies five soil-forming factors: parent material, vegetation, climate, topography, and time (Jenny, 1941).",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section '8.1.1 Inherent Variability and Soil-Forming Factors'."
+  },
+  {
+    "type": "true_false",
+    "question": "(1981) 'Optimal interpolation and isarithmic mapping of soil properties.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 8, section 'References'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(2003) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *___*, 95, 455--71.",
+    "correct": "Agronomy Journal",
+    "explanation": "(2003) 'Application of soil electrical conductivity to precision agriculture: theory, principles, and guidelines', *Agronomy Journal*, 95, 455--71."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ radar (GPR) uses the transmission and reflection of very high frequency (30 MHz to 1.2 GHz) electromagnetic waves to detect variations in soil properties and subsurface features.",
+    "correct": "Ground-penetrating",
+    "explanation": "Ground-penetrating radar (GPR) uses the transmission and reflection of very high frequency (30 MHz to 1.2 GHz) electromagnetic waves to detect variations in soil properties and subsurface features."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ of apparent soil electrical conductivity (ECa) is the most widely used proximal sensing method in precision agriculture.",
+    "correct": "Measurement",
+    "explanation": "Measurement of apparent soil electrical conductivity (ECa) is the most widely used proximal sensing method in precision agriculture."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ electrodes (ISE) and ion-selective field-effect transistors (ISFET) measure the activity of specific ions such as H$^+$ (for pH), NO$_3^-$, K$^+$, Na$^+$, and Ca$^{2+}$ by detecting changes in electrical potential at a selective membrane.",
+    "correct": "Ion-selective",
+    "explanation": "Ion-selective electrodes (ISE) and ion-selective field-effect transistors (ISFET) measure the activity of specific ions such as H$^+$ (for pH), NO$_3^-$, K$^+$, Na$^+$, and Ca$^{2+}$ by detecting changes in electrical potential at a selective membrane."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ classification algorithms, such as k-means clustering or fuzzy c-means clustering, are the most common automated methods.",
+    "correct": "Unsupervised",
+    "explanation": "Unsupervised classification algorithms, such as k-means clustering or fuzzy c-means clustering, are the most common automated methods."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ spectrometers measure the natural radioactive decay of potassium-40 ($^{40}$K), uranium-238 ($^{238}$U), and thorium-232 ($^{232}$Th) in the soil.",
+    "correct": "Gamma-ray",
+    "explanation": "Gamma-ray spectrometers measure the natural radioactive decay of potassium-40 ($^{40}$K), uranium-238 ($^{238}$U), and thorium-232 ($^{232}$Th) in the soil."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ has shown that a density of roughly one composite sample per 0.4 hectares (one per acre) is needed to reveal nutrient patterns accurately in fields where the range of variability spans different recommendation rates.",
+    "correct": "Research",
+    "explanation": "Research has shown that a density of roughly one composite sample per 0.4 hectares (one per acre) is needed to reveal nutrient patterns accurately in fields where the range of variability spans different recommendation rates."
+  },
+  {
+    "type": "fill_blank",
+    "question": "(1941) *Factors of ___: A System of Quantitative Pedology*, New York: McGraw-Hill.",
+    "correct": "Soil Formation",
+    "explanation": "(1941) *Factors of Soil Formation: A System of Quantitative Pedology*, New York: McGraw-Hill."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ induction (EMI) instruments, such as the Geonics EM-38, operate without soil contact.",
+    "correct": "Electromagnetic",
+    "explanation": "Electromagnetic induction (EMI) instruments, such as the Geonics EM-38, operate without soil contact."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ this interaction is critical for developing management strategies that perform well across a range of seasonal conditions.",
+    "correct": "Understanding",
+    "explanation": "Understanding this interaction is critical for developing management strategies that perform well across a range of seasonal conditions."
+  }
+]

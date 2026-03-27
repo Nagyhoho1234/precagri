@@ -1,0 +1,158 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Az egész rendszer összehangolása): Egy jellemző szójabetakarítási adatrekord például 13,60 font/másodperces tömegáramot mutathat _______ %-os nedvességnél, miközben a kombájn egy másodperc alatt 77 hüvelyket halad 420 hüvelyk vágóasztal-szélességgel.",
+    "options": [
+      "A) 23 %",
+      "B) 70 %",
+      "C) 93 %",
+      "D) 46 %"
+    ],
+    "correct": "C",
+    "explanation": "Egy jellemző szójabetakarítási adatrekord például 13,60 font/másodperces tömegáramot mutathat 9,3%-os nedvességnél, miközben a kombájn egy másodperc alatt 77 hüvelyket halad 420 hüvelyk vágóasztal-szélességgel."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Gabonanedvesség-érzékelő): A pontos hozambecsléshez ismerni kell a betakarított gabona nedvességtartalmát, mivel a gabonát szabványos nedvességszinteken forgalmazzák és jelentik (például kukorica esetén _______ %, szója esetén 13,0%, búza esetén 13,5%).",
+    "options": [
+      "A) 465 %",
+      "B) 310 %",
+      "C) 232 %",
+      "D) 155 %"
+    ],
+    "correct": "D",
+    "explanation": "A pontos hozambecsléshez ismerni kell a betakarított gabona nedvességtartalmát, mivel a gabonát szabványos nedvességszinteken forgalmazzák és jelentik (például kukorica esetén 15,5%, szója esetén 13,0%, búza esetén 13,5%)."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Általános tisztítási keretrendszer): Ha a mért hozam a helyileg előrejelzett érték _______ %-os konfidenciaintervallumán kívül esik, a pontot elvetjük.",
+    "options": [
+      "A) 297 %",
+      "B) 25 %",
+      "C) 198 %",
+      "D) 99 %"
+    ],
+    "correct": "D",
+    "explanation": "Ha a mért hozam a helyileg előrejelzett érték 99%-os konfidenciaintervallumán kívül esik, a pontot elvetjük."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Gabonanedvesség-érzékelő): Ez az átszámítás egy egyszerű aránnyal történik:\n\n*Tömeg piaci nedvességen = Tömeg betakarítási nedvességen × (_______ % − Betakarítási nedvesség%) / (_______ % − Piaci nedvesség%)*\n\nA gabonanedvességet kapacitáson alapuló érzékelő méri, amely a gabona dielektromos tulajdonságait használja ki.",
+    "options": [
+      "A) 150 %",
+      "B) 25 %",
+      "C) 75 %",
+      "D) 100 %"
+    ],
+    "correct": "D",
+    "explanation": "Ez az átszámítás egy egyszerű aránnyal történik:\n\n*Tömeg piaci nedvességen = Tömeg betakarítási nedvességen × (100% − Betakarítási nedvesség%) / (100% − Piaci nedvesség%)*\n\nA gabonanedvességet kapacitáson alapuló érzékelő méri, amely a gabona dielektromos tulajdonságait használja ki."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 13 (Zónalehatárolás statisztikai módszerei): Például a _______ % feletti átlagos relatív hozamú és 15% alatti CV-jű helyek „magas és stabil\" besorolást kaphatnak.",
+    "options": [
+      "A) 300 %",
+      "B) 25 %",
+      "C) 150 %",
+      "D) 100 %"
+    ],
+    "correct": "D",
+    "explanation": "Például a 100% feletti átlagos relatív hozamú és 15% alatti CV-jű helyek „magas és stabil\" besorolást kaphatnak."
+  },
+  {
+    "type": "true_false",
+    "question": "Computers and Electronics in Agriculture 26:37--51.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Precision Agriculture 4:17--33.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Transactions of the ASAE 40:883--889.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Precision Agriculture 4:87--101.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Precision Agriculture 3:135--154.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Twenty-five years of remote sensing in precision agriculture: Key advances and remaining knowledge gaps.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 13.5 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'Hány év elegendő?'."
+  },
+  {
+    "type": "true_false",
+    "question": "Agronomy Journal 80:655--662.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Agronomy Journal 100:52--59.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "<!-- FIGURE 13.6 -->",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 13, section 'A tápanyag-kivonási térképezés mint gazdasági eszköz'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 114:358--371.",
+    "correct": "Biosystems Engineering",
+    "explanation": "Biosystems Engineering 114:358--371."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Annals of ___ 130:111--121.",
+    "correct": "Applied Biology",
+    "explanation": "Annals of Applied Biology 130:111--121."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 1312.",
+    "correct": "Extension Paper",
+    "explanation": "Extension Paper 1312."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ in Agriculture 15:189--195.",
+    "correct": "Applied Engineering",
+    "explanation": "Applied Engineering in Agriculture 15:189--195."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ and Electronics in Agriculture 70:187--198.",
+    "correct": "Computers",
+    "explanation": "Computers and Electronics in Agriculture 70:187--198."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ 1:53--66.",
+    "correct": "Precision Agriculture",
+    "explanation": "Precision Agriculture 1:53--66."
+  }
+]

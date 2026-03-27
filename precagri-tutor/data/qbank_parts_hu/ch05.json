@@ -1,0 +1,194 @@
+[
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.1 Műholdplatformok): Korlátjuk a térbeli felbontás: 10–_______ méter/pixel mellett az egyes növények és kis táblajellemzők nem különülnek el, és a növényt és talajt egyaránt tartalmazó kevert pixelek megnehezíthetik az elemzést.",
+    "options": [
+      "A) 30 m",
+      "B) 60 m",
+      "C) 90 m",
+      "D) 15 m"
+    ],
+    "correct": "A",
+    "explanation": "Korlátjuk a térbeli felbontás: 10–30 méter/pixel mellett az egyes növények és kis táblajellemzők nem különülnek el, és a növényt és talajt egyaránt tartalmazó kevert pixelek megnehezíthetik az elemzést."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.2 Multispektrális vs. hiperspektrális: mi a különbség?): A Sentinel-2-höz hasonló műholdplatformok tizenhárom sávot kínálnak a láthatótól a rövidhullámú infravörösig, 10–_______ méteres térbeli felbontással.",
+    "options": [
+      "A) 15 m",
+      "B) 60 m",
+      "C) 45 m",
+      "D) 180 m"
+    ],
+    "correct": "B",
+    "explanation": "A Sentinel-2-höz hasonló műholdplatformok tizenhárom sávot kínálnak a láthatótól a rövidhullámú infravörösig, 10–60 méteres térbeli felbontással."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.2 Pilóta nélküli légi járművek): A repülés előtti kalibráció ismert albedójú reflektancia-referenciapanelekkel (jellemzően _______ %, 40% és 60% reflektancia) elengedhetetlen a nyers digitális értékek kalibrált reflektanciaértékekké való átváltásához.",
+    "options": [
+      "A) 60 %",
+      "B) 40 %",
+      "C) 10 %",
+      "D) 20 %"
+    ],
+    "correct": "D",
+    "explanation": "A repülés előtti kalibráció ismert albedójú reflektancia-referenciapanelekkel (jellemzően 20%, 40% és 60% reflektancia) elengedhetetlen a nyers digitális értékek kalibrált reflektanciaértékekké való átváltásához."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.6.1 Összes nitrogén a talajban): Egy mezőgazdasági régiót lefedő ZY1-02D hiperspektrális műholdfelvételek felhasználásával a kutatók _______ talajmintát és azok 400–2500 nm tartományú spektrális reflektanciáját elemezték.",
+    "options": [
+      "A) 595 t",
+      "B) 298 t",
+      "C) 149 t",
+      "D) 1190 t"
+    ],
+    "correct": "A",
+    "explanation": "Egy mezőgazdasági régiót lefedő ZY1-02D hiperspektrális műholdfelvételek felhasználásával a kutatók 595 talajmintát és azok 400–2500 nm tartományú spektrális reflektanciáját elemezték."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.1 Műholdplatformok): Az olyan multispektrális műholdak, mint a Sentinel-2 (Európai Űrügynökség) és a Landsat-8/9 (NASA/USGS), globális lefedettséget nyújtanak napos–hetes visszatérési idővel és 10–_______ méteres térbeli felbontással.",
+    "options": [
+      "A) 8 m",
+      "B) 22 m",
+      "C) 30 m",
+      "D) 15 m"
+    ],
+    "correct": "C",
+    "explanation": "Az olyan multispektrális műholdak, mint a Sentinel-2 (Európai Űrügynökség) és a Landsat-8/9 (NASA/USGS), globális lefedettséget nyújtanak napos–hetes visszatérési idővel és 10–30 méteres térbeli felbontással."
+  },
+  {
+    "type": "mcq",
+    "question": "According to Chapter 5 (5.7.2 Pilóta nélküli légi járművek): A mezőgazdasági monitoring tipikus UAV-repülési protokollja 20–_______ méteres repülési magasságot, 80–85 százalékos hosszirányú átfedést és 70–80 százalékos oldalirányú átfedést jelent.",
+    "options": [
+      "A) 12 m",
+      "B) 100 m",
+      "C) 50 m",
+      "D) 75 m"
+    ],
+    "correct": "C",
+    "explanation": "A mezőgazdasági monitoring tipikus UAV-repülési protokollja 20–50 méteres repülési magasságot, 80–85 százalékos hosszirányú átfedést és 70–80 százalékos oldalirányú átfedést jelent."
+  },
+  {
+    "type": "true_false",
+    "question": "Nem egész rendű deriváltak kiszámításával (például 0,5; 1,0; 1,5 vagy 2,0) a kutatók finomhangolhatják a zajcsökkentés és a jellemzőkiemelés közötti egyensúlyt.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.4.3 Az index-szerkesztés optimalizálása'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Remote Sensing of Environment*, 25, 295--309.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Remote estimation of crop and grass chlorophyll and nitrogen content using red-edge bands on Sentinel-2 and -3.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "A LASSO algoritmus például a 400-nál több hiperspektrális sávot mindössze 17-19 jellegzetes sávra csökkentette a talajnitrogén-becsléshez, minimális prediktív pontosságveszteséggel.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.8.3 Az adatmennyiség kihívása'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Agronomy*, 14, 184.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Hiperspektrális alkalmazásokhoz a ZY1-02D műhold (2019-ben indítva) hordozza a fejlett hiperspektrális képalkotót, amely 400-tól 2500 nm-ig terjedő spektrális lefedettséget biztosít, lehetővé téve talajtulajdonságok becslését és növényjellemzést az űrből.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.7.1 Műholdplatformok'."
+  },
+  {
+    "type": "true_false",
+    "question": "*Remote Sensing of Environment*, 118, 127--139.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section 'References'."
+  },
+  {
+    "type": "true_false",
+    "question": "Egy egészséges zöld levél jellemzően alacsony reflektanciát mutat a látható tartományban (kis csúccsal 550 nm közelében), meredek emelkedést a „vörös élnél\" 700 nm körül, magas reflektanciát a közeli infravörös plató tartományban, és vízelnyelési mélyedéseket a rövidhullámú infravörösben.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.3.1 Mi a spektrális jel?'."
+  },
+  {
+    "type": "true_false",
+    "question": "A klorofill erősen elnyel 680 nm és 450 nm közelében, de visszaver 550 nm körül – ezért tűnik az egészséges növényzet zöldnek.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.1 Az RGB-n túl: a sok sáv ereje'."
+  },
+  {
+    "type": "true_false",
+    "question": "A legmagasabb összpontosságot a PLS modell érte el a kalászolás utáni 14.",
+    "correct": true,
+    "explanation": "This statement is directly from Chapter 5, section '5.5.1 Klorofilltartalom'."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 5.5: ___ of PROSAIL model inversion for simultaneous retrieval of LAI and chlorophyll content from multispectral reflectance data, showing the forward model, cost function minimisation, and retrieved parameter maps -->",
+    "correct": "Schematic",
+    "explanation": "<!-- FIGURE 5.5: Schematic of PROSAIL model inversion for simultaneous retrieval of LAI and chlorophyll content from multispectral reflectance data, showing the forward model, cost function minimisation, and retrieved parameter maps -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "*Advances in ___*, 22, 689--692.",
+    "correct": "Space Research",
+    "explanation": "*Advances in Space Research*, 22, 689--692."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ esetében ez jól megalapozott, bár továbbra sem tökéletes eljárás, amely sugárzásátviteli kódokra támaszkodik – ilyenek a 6SV, a MODTRAN és az UNL-VRTM modell légköri komponensei.",
+    "correct": "Műholdadatok",
+    "explanation": "Műholdadatok esetében ez jól megalapozott, bár továbbra sem tökéletes eljárás, amely sugárzásátviteli kódokra támaszkodik – ilyenek a 6SV, a MODTRAN és az UNL-VRTM modell légköri komponensei."
+  },
+  {
+    "type": "fill_blank",
+    "question": "<!-- FIGURE 5.2: ___ illustration of a multispectral data cube (few broad bands) and a hyperspectral data cube (many narrow contiguous bands) for the same agricultural scene -->",
+    "correct": "Side-by-side",
+    "explanation": "<!-- FIGURE 5.2: Side-by-side illustration of a multispectral data cube (few broad bands) and a hyperspectral data cube (many narrow contiguous bands) for the same agricultural scene -->"
+  },
+  {
+    "type": "fill_blank",
+    "question": "napon, 0,878-as tesztkészlet-R²-tel és 2,405 SPAD egység ___",
+    "correct": "RMSE-vel.",
+    "explanation": "napon, 0,878-as tesztkészlet-R²-tel és 2,405 SPAD egység RMSE-vel."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Environment*, 48, 119--126.",
+    "correct": "Remote Sensing",
+    "explanation": "*Remote Sensing of Environment*, 48, 119--126."
+  },
+  {
+    "type": "fill_blank",
+    "question": "___ of the total soil nitrogen based on a differential evolution algorithm from ZY1-02D hyperspectral satellite imagery.",
+    "correct": "Estimation",
+    "explanation": "Estimation of the total soil nitrogen based on a differential evolution algorithm from ZY1-02D hyperspectral satellite imagery."
+  },
+  {
+    "type": "fill_blank",
+    "question": "Az ASD ___ sorozat hordozható spektroradiométerei a 350–2500 nm tartományt fedik le, és széles körben használják terepi referenciaadatok gyűjtésére, spektrális könyvtárak összeállítására és kis parcellás kutatásokra.",
+    "correct": "FieldSpec",
+    "explanation": "Az ASD FieldSpec sorozat hordozható spektroradiométerei a 350–2500 nm tartományt fedik le, és széles körben használják terepi referenciaadatok gyűjtésére, spektrális könyvtárak összeállítására és kis parcellás kutatásokra."
+  },
+  {
+    "type": "fill_blank",
+    "question": "napon, az ___ a 28.",
+    "correct": "AdaBoost",
+    "explanation": "napon, az AdaBoost a 28."
+  },
+  {
+    "type": "fill_blank",
+    "question": "*___ of Environment*, 64, 234--253.",
+    "correct": "Remote Sensing",
+    "explanation": "*Remote Sensing of Environment*, 64, 234--253."
+  }
+]
