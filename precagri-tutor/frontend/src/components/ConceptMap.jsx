@@ -182,7 +182,7 @@ export default function ConceptMap({ onChapterOpen, lang }) {
           </span>
         ))}
         <span className="ml-auto" style={{ color: 'var(--text-secondary)' }}>
-          {lang === 'hu' ? 'Kattints egy fejezetre a megnyitashoz' : 'Click a chapter to open it'}
+          {lang === 'hu' ? 'Kattints egy fejezetre a megnyitáshoz' : 'Click a chapter to open it'}
         </span>
       </div>
 

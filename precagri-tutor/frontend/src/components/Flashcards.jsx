@@ -116,28 +116,28 @@ export default function Flashcards({ sessionId, lang }) {
   const [sessionDone, setSessionDone] = useState(false);
 
   const t = lang === 'hu' ? {
-    title: 'Tanulokartyak',
+    title: 'Tanulókártyák',
     chapter: 'Fejezet',
     all: 'Mind',
     none: 'Egyik sem',
-    start: 'Kartyak betoltese',
-    flip: 'Kattints a megforditashoz',
+    start: 'Kártyák betöltése',
+    flip: 'Kattints a megfordításhoz',
     again: 'Újra',
-    hard: 'Nehez',
-    good: 'Jo',
-    easy: 'Konnyu',
-    loading: 'Kartyak betoltese...',
-    noCards: 'Nincs elerheto kartya. Valassz fejezeteket es probald ujra.',
+    hard: 'Nehéz',
+    good: 'Jó',
+    easy: 'Könnyű',
+    loading: 'Kártyák betöltése...',
+    noCards: 'Nincs elérhető kártya. Válassz fejezeteket és próbáld újra.',
     question: 'Kérdés',
     answer: 'Válasz',
-    correct: 'Helyes valasz',
+    correct: 'Helyes válasz',
     explanation: 'Magyarázat',
-    restart: 'Ujrakezdes',
-    done: 'Gratulalok! Minden esedekes kartyat atneztol.',
-    dueToday: 'Esedekes ma',
-    newLabel: 'Uj',
+    restart: 'Újrakezdés',
+    done: 'Gratulálok! Minden esedékes kártyát átnéztél.',
+    dueToday: 'Esedékes ma',
+    newLabel: 'Új',
     learned: 'Tanult',
-    sessionComplete: 'A mai adag kesz!',
+    sessionComplete: 'A mai adag kész!',
     backToSetup: 'Vissza',
   } : {
     title: 'Flashcards',
@@ -197,7 +197,7 @@ export default function Flashcards({ sessionId, lang }) {
   const loadCards = async () => {
     const activeChapters = Object.entries(selectedChapters).filter(([, v]) => v).map(([k]) => Number(k));
     if (activeChapters.length === 0) {
-      setError(lang === 'hu' ? 'Valassz legalabb egy fejezetet' : 'Select at least one chapter');
+      setError(lang === 'hu' ? 'Válassz legalább egy fejezetet' : 'Select at least one chapter');
       return;
     }
     setError('');
