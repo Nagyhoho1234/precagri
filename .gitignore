@@ -1,1 +1,11 @@
 .env
+.env
+node_modules/
+__pycache__/
+*.pyc
+precagri-tutor/data/chromadb/
+precagri-tutor/data/hidro_tutor.db
+precagri-tutor/data/precagri_tutor.db
+full_book_clean.md
+lector_fixes/debug_raw.txt
+scripts/__pycache__/
