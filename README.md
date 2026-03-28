@@ -10,8 +10,8 @@
 > **AI-Generated Content Disclosure**
 >
 > Both the textbook content (20 chapters, ~278K words) and the majority of this application's
-> source code were generated using **large language models (LLMs)** — Claude Opus 4.6, GPT-5.4,
-> and Google Gemini. The text has been through two full automated lector passes (~5,000 corrections)
+> source code were generated with the assistance of **large language models (LLMs)**.
+> The text has been through two full automated lector passes (~5,000 corrections)
 > but has not been independently peer-reviewed. This material should be treated as an
 > **educational technology demonstration**, not as an authoritative precision agriculture reference.
 
@@ -39,7 +39,7 @@ dependencies — all with a bilingual interface.
 | Quiz questions | 1,002 EN + 1,009 HU (4 types each) |
 | RAG chunks | 648 EN + 627 HU |
 | Concept graph | 81 concepts with prerequisites |
-| Lector corrections | ~5,000 (2 passes via GPT-5.4) |
+| Lector corrections | ~5,000 (2 passes via LLM) |
 | Source books | 8 reference books + 13 lecture note folders |
 
 ---
@@ -114,8 +114,8 @@ dependencies — all with a bilingual interface.
 | **Backend** | FastAPI, Python 3.11+ |
 | **Vector DB** | ChromaDB (local, persistent) |
 | **Embeddings** | sentence-transformers (all-MiniLM-L6-v2, local) |
-| **LLM** | Google Gemini 2.5 API (for chat/summaries) |
-| **Lector** | GPT-5.4 via OpenAI API |
+| **LLM** | Configurable (for chat/summaries) |
+| **Lector** | LLM-based automated review |
 | **PDF** | Pandoc + XeLaTeX |
 
 ---
@@ -206,7 +206,7 @@ precagri/
 
 ## Quality Assurance
 
-- **Two full lector passes** via GPT-5.4 API (~5,000 corrections across EN + HU)
+- **Two full lector passes** via LLM (~5,000 corrections across EN + HU)
 - **Fact-checking**: 76 quotes, dates, and claims verified against web sources
 - **3 factual errors corrected** (Landsat OLI bands, NDVI attribution date, AFBF date)
 - **1 misattribution flagged** (Socrates quote — uncertain provenance noted in text)
@@ -223,6 +223,6 @@ precagri/
 
 ## Acknowledgments
 
-Built with Claude Code (Anthropic), OpenAI GPT-5.4, and Google Gemini. Source materials include
+Built with the assistance of large language models. Source materials include
 works by Shannon et al., Oliver & Bishop, Stafford & Werner, Zhang, Fiaz et al., Berckmans et al.,
 and Vértesy (MATE Press). Hungarian lecture materials from the University of Debrecen and MATE Gödöllő.
