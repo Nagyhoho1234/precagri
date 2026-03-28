@@ -6,6 +6,7 @@
 [![Languages: EN/HU](https://img.shields.io/badge/Languages-EN%20%7C%20HU-red.svg)](#)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-green.svg)](https://python.org)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB.svg)](https://react.dev)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19285197.svg)](https://doi.org/10.5281/zenodo.19285197)
 
 > **AI-Generated Content Disclosure**
 >
