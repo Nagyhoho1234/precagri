@@ -1,0 +1,47 @@
+{
+  "title": "Precision Agriculture: A Comprehensive Guide — Bilingual (EN/HU) Interactive Learning Platform",
+  "description": "A bilingual (English/Hungarian) AI-powered interactive learning platform for a 20-chapter university precision agriculture textbook (~278,000 words). Covers remote sensing, soil variability, variable rate technology, crop health, yield mapping, AI/ML, precision livestock, economics, and Hungarian case studies. Features RAG-powered chat, 2,000+ quiz questions, SM-2 flashcards, interactive concept maps, and full bilingual UI.",
+  "creators": [
+    {
+      "name": "Fehér, Zsolt Zoltán",
+      "orcid": "0009-0007-6659-4197",
+      "affiliation": "University of Debrecen"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "precision agriculture",
+    "smart farming",
+    "remote sensing",
+    "GIS",
+    "soil science",
+    "variable rate technology",
+    "yield mapping",
+    "GNSS",
+    "NDVI",
+    "machine learning",
+    "education",
+    "AI tutoring",
+    "RAG",
+    "bilingual",
+    "Hungarian",
+    "livestock",
+    "irrigation",
+    "interactive learning"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Nagyhoho1234/precagri",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Nagyhoho1234/hidrotutor",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0"
+}

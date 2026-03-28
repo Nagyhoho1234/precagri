@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "Precision Agriculture: A Comprehensive Guide — Bilingual interactive learning platform"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Fehér"
+    given-names: "Zsolt Zoltán"
+    orcid: "https://orcid.org/0009-0007-6659-4197"
+    affiliation: "University of Debrecen"
+repository-code: "https://github.com/Nagyhoho1234/precagri"
+url: "https://github.com/Nagyhoho1234/precagri"
+license: MIT
+version: "1.0.0"
+date-released: "2026-03-28"
+keywords:
+  - precision agriculture
+  - smart farming
+  - remote sensing
+  - GIS
+  - soil science
+  - variable rate technology
+  - yield mapping
+  - GNSS
+  - NDVI
+  - machine learning
+  - education
+  - AI tutoring
+  - RAG
+  - spaced repetition
+  - interactive learning
+  - bilingual
+  - Hungarian
+  - English
+  - livestock
+  - irrigation
+abstract: >-
+  A bilingual (English/Hungarian) AI-powered interactive learning platform
+  for a 20-chapter university precision agriculture textbook (~278,000 words,
+  275+ pages). Covers remote sensing, soil variability, variable rate technology,
+  crop health, yield mapping, AI/ML, precision livestock, economics, and
+  Hungarian case studies. Features include a full book reader with markdown
+  and LaTeX rendering; RAG-powered chat in both languages; 2,000+ pre-generated
+  quiz questions (4 types: MCQ, T/F, fill-blank, essay); SM-2 spaced repetition
+  flashcards; interactive concept map (81 concepts); 20 practical exercises;
+  150+ term glossary with Hungarian translations; and a bilingual UI with
+  EN/HU toggle. Text quality-reviewed through two automated lector passes
+  (~5,000 corrections) and fact-checked against web sources.
